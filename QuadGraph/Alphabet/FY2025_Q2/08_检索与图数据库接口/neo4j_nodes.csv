@@ -1,0 +1,276 @@
+﻿node_id:ID,:LABEL,name,node_type,available_time,status,quarter_id
+COMM:GOOGL:Q2:ADVERTISING_SEARCH,COMMUNITY,Search and advertising,DisclosureCommunity,2025-07-23T18:59:31Z,DETERMINISTIC_TOPIC_COMMUNITY,ALPHABET_FY2025_Q2
+COMM:GOOGL:Q2:AI,COMMUNITY,"AI models, products and infrastructure",DisclosureCommunity,2025-04-23T19:42:31Z,DETERMINISTIC_TOPIC_COMMUNITY,ALPHABET_FY2025_Q2
+COMM:GOOGL:Q2:CLOUD,COMMUNITY,Google Cloud growth and customers,DisclosureCommunity,2025-07-16T17:48:24Z,DETERMINISTIC_TOPIC_COMMUNITY,ALPHABET_FY2025_Q2
+COMM:GOOGL:Q2:FINANCIAL,COMMUNITY,Financial performance and capital,DisclosureCommunity,2025-07-24T00:34:21Z,DETERMINISTIC_TOPIC_COMMUNITY,ALPHABET_FY2025_Q2
+COMM:GOOGL:Q2:INFRASTRUCTURE,COMMUNITY,Data centers and technical infrastructure,DisclosureCommunity,2025-07-22T16:28:41Z,DETERMINISTIC_TOPIC_COMMUNITY,ALPHABET_FY2025_Q2
+COMM:GOOGL:Q2:LEGAL,COMMUNITY,"Regulation, litigation and governance",DisclosureCommunity,2025-07-17T20:41:02Z,DETERMINISTIC_TOPIC_COMMUNITY,ALPHABET_FY2025_Q2
+COMM:GOOGL:Q2:MARKETS,COMMUNITY,Markets and competition,DisclosureCommunity,2025-07-22T16:21:12Z,DETERMINISTIC_TOPIC_COMMUNITY,ALPHABET_FY2025_Q2
+COMM:GOOGL:Q2:PRODUCTS_PLATFORMS,COMMUNITY,Consumer platforms and devices,DisclosureCommunity,2025-07-08T21:00:00Z,DETERMINISTIC_TOPIC_COMMUNITY,ALPHABET_FY2025_Q2
+COMM:GOOGL:Q2:WORKFORCE,COMMUNITY,Leadership and workforce,DisclosureCommunity,2025-05-09T16:58:02Z,DETERMINISTIC_TOPIC_COMMUNITY,ALPHABET_FY2025_Q2
+COMM:GOOGL:Q2:YOUTUBE,COMMUNITY,YouTube and subscriptions,DisclosureCommunity,2025-04-26T17:46:28Z,DETERMINISTIC_TOPIC_COMMUNITY,ALPHABET_FY2025_Q2
+DOC:GOOGL:FY2025Q2:10Q,DOCUMENT,Alphabet 10-Q for FY2025 Q2,FinancialReportDocument,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+DOC:GOOGL:FY2025Q2:ECC,DOCUMENT,Alphabet FY2025 Q2 Earnings Call,EarningsCallDocument,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250404:ea404eb4d3a8,DOCUMENT,"After Google, Meta, Apple, Elon Musk's THIS company faces fine of USD 1 billion, Know in details here",NewsDocument,2025-04-04T16:39:00Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250407:0541c09acb18,DOCUMENT,Google’s Sec-Gemini v1 Takes on Hackers & Outperforms Rivals by 11%,NewsDocument,2025-04-07T20:23:55Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250410:1801c46fd5f5,DOCUMENT,The $499 Google Pixel 9a just set a new record for me - and it's a big deal for power users,NewsDocument,2025-04-10T19:09:20Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250410:308eb36efffc,DOCUMENT,"Google to spend $75 billion to build data center capacity, as CEO Sundar Pichai say: The opportunity with AI is ...",NewsDocument,2025-04-10T20:22:55Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250415:140a73fe34f5,DOCUMENT,"Court Adjourns Nigerian’s $150m Suit against Google, GoDaddy.com",NewsDocument,2025-04-15T16:31:22Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250415:95d64b0846d3,DOCUMENT,Google's spam policy hit by EU antitrust complaint from German media company,NewsDocument,2025-04-15T16:43:27Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250417:a75385cb8b0f,DOCUMENT,Google's 2026 Plan and Telenor's $9.4M Investment-What's Drawing Cloud Giants to Norway? - Arizton,NewsDocument,2025-04-17T17:24:03Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250417:b75357574cbb,DOCUMENT,"Google hit with second antitrust blow, adding to concerns about future of ads business",NewsDocument,2025-04-17T19:55:10Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250417:6770285c3321,DOCUMENT,Google 'rejects' ruling that said Google has illegal monopolies in ad technology; says: We won half of this case and we will ...,NewsDocument,2025-04-17T20:15:24Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250422:e5d7555f129e,DOCUMENT,Google Parent In Talks To Shift Pixel Production To India,NewsDocument,2025-04-22T22:22:48Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250423:12e8fac4ad25,DOCUMENT,Google’s Gemini Reaches 350 Million Monthly Active Users but Lags Rivals,NewsDocument,2025-04-23T19:42:31Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250423:1659dcc8cf93,DOCUMENT,"Google’s Chrome Worth $50 Billion, DuckDuckGo CEO Tells Court",NewsDocument,2025-04-23T21:58:38Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250424:5adef70e35da,DOCUMENT,Google parent Alphabet beats quarterly revenue estimates,NewsDocument,2025-04-24T20:11:29Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250424:1cb58149dc71,DOCUMENT,$8.9B in YouTube Ads Help Power Alphabet to Hugely Profitable Quarter,NewsDocument,2025-04-24T20:15:53Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250424:424eb9910128,DOCUMENT,Shares of Google parent Alphabet jump as advertising growth lifts revenue to over $90B,NewsDocument,2025-04-24T20:58:49Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250426:65b0c6b959b2,DOCUMENT,Google records $90.23 billion revenue in Q1 2025,NewsDocument,2025-04-26T17:46:28Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250507:075c829a182d,DOCUMENT,Alphabet shares sink after Apple’s Cue says AI will replace search engines,NewsDocument,2025-05-07T16:14:14Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250507:d35099da194d,DOCUMENT,"Google's parent company Alphabet shares plunge over 5% amid AI search competition, malware threats",NewsDocument,2025-05-07T16:31:36Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250507:26424eee68b3,DOCUMENT,Google’s AI Max aims to help businesses reach more relevant customers,NewsDocument,2025-05-07T19:22:34Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250508:7a91774e6c3b,DOCUMENT,Apple Defends $20 Billion Sweetheart Deal at Google Search Antitrust Trial,NewsDocument,2025-05-08T16:17:02Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250508:ca7c0c444a2c,DOCUMENT,How Google Protects Searchers From Scams: Updates Announced,NewsDocument,2025-05-08T19:24:58Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250509:0b4268d480f2,DOCUMENT,Google to pay $50 million to settle racial discrimination lawsuit in a landmark judgment,NewsDocument,2025-05-09T16:30:42Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250509:c3b509f504f1,DOCUMENT,Google to pay $50M to settle black employees’ lawsuit alleging ‘racially biased corporate culture’,NewsDocument,2025-05-09T16:58:02Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250509:f1112b24b84d,DOCUMENT,Texas says it secures $1.38 billion settlement with Google over data privacy,NewsDocument,2025-05-09T22:51:24Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250510:ad29f87e3c80,DOCUMENT,"Alphabet stock drops 7% in five days on AI search warning, long-term risks; investors lose $138 billion",NewsDocument,2025-05-10T16:46:58Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250510:c3c26c390cc4,DOCUMENT,Google pays $1.375 billion to Texas in major privacy settlement,NewsDocument,2025-05-10T18:49:38Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250510:ab3eea862caa,DOCUMENT,Texas Secures Record $1.375bn Privacy Settlement from Google in Landmark Data Rights Case,NewsDocument,2025-05-10T20:13:07Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250512:d6ebb7de3895,DOCUMENT,"Google ramps up lobbying as Minnesota lawmakers debate tax breaks, regulations on data centers",NewsDocument,2025-05-12T17:32:25Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250512:82c68cef849b,DOCUMENT,Perplexity AI Soars to $14 Billion Valuation as It Takes On Google With AI-Powered Search,NewsDocument,2025-05-12T18:16:27Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250512:facfc106ad05,DOCUMENT,Texas’ $1.375 billion settlement with Google latest in wins against big tech,NewsDocument,2025-05-12T18:44:00Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250513:415e926928f7,DOCUMENT,Google facing at least 12 billion euros in civil claims across Europe,NewsDocument,2025-05-13T16:18:20Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250513:fe612424d5fd,DOCUMENT,Y Combinator says Google is a ‘monopolist’ that has ‘stunted’ the startup ecosystem,NewsDocument,2025-05-13T19:09:12Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250513:e26b4470d937,DOCUMENT,Google is testing AI search on its homepage,NewsDocument,2025-05-13T19:54:17Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250515:663291fbbee5,DOCUMENT,Google Faces $13 Billion in Lawsuits Over Antitrust Violations in Europe,NewsDocument,2025-05-15T17:48:04Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250515:a371d6472ae3,DOCUMENT,Rumble Adds David Boies to Legal Team for $2 Billion Antitrust Lawsuit Against Google,NewsDocument,2025-05-15T17:55:14Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250604:1885b4c87365,DOCUMENT,"Google hit with US lawsuit by Korean publishers, app developer",NewsDocument,2025-06-04T19:36:44Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250604:a83a8f35ea9b,DOCUMENT,Inside KPMG's $100 million AI investment: How Google Cloud's partnership is fueling the firm's new AI services,NewsDocument,2025-06-04T22:07:15Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250703:87fcacfc58f0,DOCUMENT,Starlight Retail Joins Google Cloud Partner Advantage Program To Deliver Advanced Cloud And AI Solutions In Pakistan,NewsDocument,2025-07-03T23:30:54Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250708:7f331b5baf2d,DOCUMENT,"In a blow to Google Cloud, Replit partners with Microsoft",NewsDocument,2025-07-08T17:24:56Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250708:85db2c232c8e,DOCUMENT,Best Prime Day phone deals: Up to $750 off our top Samsung and Google picks,NewsDocument,2025-07-08T17:29:17Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250708:3efe6d2da294,DOCUMENT,Google’s Lifesaver Pixel Watch 3 Now $100 Off for Prime Day,NewsDocument,2025-07-08T21:00:00Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250709:02a6b32d81cc,DOCUMENT,Google says discord over search results is unresolved; risks EU antitrust fine,NewsDocument,2025-07-09T16:46:01Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250711:d8f6f2568c81,DOCUMENT,"Google hires Windsurf CEO Varun Mohan, others in latest AI talent deal",NewsDocument,2025-07-11T23:03:23Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250712:846b9a68a68c,DOCUMENT,"How Microsoft 'killed' OpenAI's $3 billion acquisition of WindSurf, making Google the 'big winner'",NewsDocument,2025-07-12T20:36:48Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250713:7233544e23f3,DOCUMENT,Schechter Investment Advisors LLC Has $9.07 Million Stake in Alphabet Inc. (NASDAQ:GOOG),NewsDocument,2025-07-13T17:56:44Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250713:d688bf719059,DOCUMENT,How Google Killed OpenAI’s $3 Billion Deal Without an Acquisition,NewsDocument,2025-07-13T19:52:26Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250714:516a948fe304,DOCUMENT,"Epstein searches spike 1,200% on Google, outpacing other top topics. Here's why",NewsDocument,2025-07-14T16:56:24Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250715:435073fa09d4,DOCUMENT,Google to invest $25B in AI data centers across largest US electric grid over next 2 years,NewsDocument,2025-07-15T17:29:27Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250715:412690c5dd44,DOCUMENT,Implications of Google’s Decision to Cancel the Mittenwalde Data Center,NewsDocument,2025-07-15T17:42:01Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250715:1bb6e9cae374,DOCUMENT,Google To Spend $3 Billion For Hydropower From Brookfield,NewsDocument,2025-07-15T18:07:27Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250716:3c472b5e35a9,DOCUMENT,"Cloud GIS Market to Reach USD 5.23 Billion by 2031, Growing at 17.2% CAGR | Geospatial Intelligence and Mapping Trends 2025-2031 | ESRI, Google Maps (Google), Bing Maps (Microsoft)",NewsDocument,2025-07-16T17:48:24Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250716:c2f1208b9a94,DOCUMENT,OpenAI lists Google as cloud partner amid growing demand for computing capacity,NewsDocument,2025-07-16T23:10:48Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250717:00b128763b29,DOCUMENT,US judge delays Texas antitrust trial over Google digital ads,NewsDocument,2025-07-17T20:41:02Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250721:f18de7ddafe1,DOCUMENT,"Integrity Investment Advisors LLC Invests $449,000 in Alphabet Inc. (NASDAQ:GOOG)",NewsDocument,2025-07-21T20:24:43Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250722:f24df1c4f8d6,DOCUMENT,Microsoft poaches more Google DeepMind AI talent as it beefs up Copilot,NewsDocument,2025-07-22T16:21:12Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250722:783c93f53e18,DOCUMENT,"Alphabet (GOOGL) Poised To Deliver Modest Earnings Beat, Says Evercore ISI",NewsDocument,2025-07-22T16:28:41Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250722:f19ca20465df,DOCUMENT,"Google’s AI Summaries Slash Click-Through Rates by 15-20%, Threatening Publisher Revenue and SEO Strategies",NewsDocument,2025-07-22T19:30:00Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250723:bc20195eb355,DOCUMENT,Google expected to report $94bn in revenue after AI fuels second quarter,NewsDocument,2025-07-23T18:59:31Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250723:7bcee4a3aa47,DOCUMENT,"Alphabet Q2 Earnings: Revenue, EPS Beat Estimates, Google Parent Raises CapEx Outlook Due To 'Strong And Growing' Cloud Demand",NewsDocument,2025-07-23T20:24:28Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+NEWS:GOOGL:20250723:9f6396ad20ec,DOCUMENT,"Google's $85 billion capital spend spurred by cloud, AI demand",NewsDocument,2025-07-23T23:07:52Z,FINAL_HIGH_PRECISION_SELECTED,ALPHABET_FY2025_Q2
+COMPANY:GOOGL,KNOWLEDGE,Alphabet Inc.,Company,2025-04-04T16:39:00Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+PERSON:SUNDAR_PICHAI,KNOWLEDGE,Sundar Pichai,Person,2025-04-10T20:22:55Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+PERSON:ANAT_ASHKENAZI,KNOWLEDGE,Anat Ashkenazi,Person,2025-07-23T23:07:52Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+PERSON:RUTH_PORAT,KNOWLEDGE,Ruth Porat,Person,2025-07-15T17:29:27Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+SEGMENT:GOOGLE_SERVICES,KNOWLEDGE,Google Services,BusinessSegment,2025-04-26T17:46:28Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+SEGMENT:GOOGLE_CLOUD,KNOWLEDGE,Google Cloud,BusinessSegment,2025-04-10T20:22:55Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+SEGMENT:OTHER_BETS,KNOWLEDGE,Other Bets,BusinessSegment,2025-07-13T17:56:44Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+PRODUCT:GOOGLE_SEARCH,KNOWLEDGE,Google Search,Product,2025-04-10T20:22:55Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+PRODUCT:YOUTUBE,KNOWLEDGE,YouTube,Product,2025-04-15T16:31:22Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+PRODUCT:GEMINI,KNOWLEDGE,Gemini,Product,2025-04-07T20:23:55Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+PRODUCT:ANDROID,KNOWLEDGE,Android,Product,2025-04-10T19:09:20Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+PRODUCT:CHROME,KNOWLEDGE,Chrome,Product,2025-04-17T19:55:10Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+PRODUCT:GOOGLE_PLAY,KNOWLEDGE,Google Play,Product,2025-05-12T18:44:00Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+PRODUCT:PIXEL,KNOWLEDGE,Pixel,Product,2025-04-10T19:09:20Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+BUSINESS:WAYMO,KNOWLEDGE,Waymo,BusinessSegment,2025-07-24T00:34:21Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+ORG:DEEPMIND,KNOWLEDGE,Google DeepMind,Organization,2025-04-23T19:42:31Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+TECH:AI,KNOWLEDGE,Artificial intelligence,PolicyOrTechnology,2025-04-07T20:23:55Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+TECH:TPU,KNOWLEDGE,Tensor Processing Unit,PolicyOrTechnology,2025-07-24T00:34:21Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+ORG:OPENAI,KNOWLEDGE,OpenAI,Company,2025-04-07T20:23:55Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+ORG:MICROSOFT,KNOWLEDGE,Microsoft,Company,2025-04-07T20:23:55Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+ORG:AMAZON,KNOWLEDGE,Amazon,Company,2025-04-07T20:23:55Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+ORG:META,KNOWLEDGE,Meta Platforms,Company,2025-04-04T16:39:00Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+ORG:DOJ,KNOWLEDGE,U.S. Department of Justice,Organization,2025-04-17T19:55:10Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+ORG:FTC,KNOWLEDGE,Federal Trade Commission,Organization,2025-07-13T19:52:26Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+ORG:SEC,KNOWLEDGE,SEC,Organization,2025-04-07T20:23:55Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+ORG:EU,KNOWLEDGE,European Union,Organization,2025-04-04T16:39:00Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+GEO:UNITED_STATES,KNOWLEDGE,United States,Geography,2025-04-04T16:39:00Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+GEO:CHINA,KNOWLEDGE,China,Geography,2025-04-07T20:23:55Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+GEO:EUROPE,KNOWLEDGE,Europe,Geography,2025-04-04T16:39:00Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+GEO:INDIA,KNOWLEDGE,India,Geography,2025-04-04T16:39:00Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+FIN:REVENUES,KNOWLEDGE,Revenues,FinancialConcept,2025-04-04T16:39:00Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+FIN:ADVERTISING_REVENUES,KNOWLEDGE,Advertising revenues,FinancialConcept,2025-04-24T20:15:53Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+FIN:CLOUD_REVENUES,KNOWLEDGE,Google Cloud revenues,FinancialConcept,2025-04-26T17:46:28Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+FIN:OPERATING_INCOME,KNOWLEDGE,Operating income,FinancialConcept,2025-04-26T17:46:28Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+FIN:NET_INCOME,KNOWLEDGE,Net income,FinancialConcept,2025-04-23T19:42:31Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+FIN:OPERATING_CASH_FLOW,KNOWLEDGE,Operating cash flow,FinancialConcept,2025-07-24T00:00:00Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+FIN:FREE_CASH_FLOW,KNOWLEDGE,Free cash flow,FinancialConcept,2025-07-24T00:34:21Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+FIN:CAPEX,KNOWLEDGE,Capital expenditures,FinancialConcept,2025-07-23T20:24:28Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+POLICY:TARIFFS,KNOWLEDGE,Tariffs and trade policy,PolicyOrTechnology,2025-04-10T19:09:20Z,CANONICAL_LINKED_ENTITY,ALPHABET_FY2025_Q2
+EVENT:GOOGL:f309c46cc2a33ff79081,KNOWLEDGE,"Guidance Outlook: obligations, including our estimate of the remaining amount of commitments and when we expect t",Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:24ab3b3a2aeb79a2d9f0,KNOWLEDGE,"Guidance Outlook: • our expectation that our capital expenditures will increase, including our expected spend and",Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:f309c46cc2a33ff79081,KNOWLEDGE,"Guidance Outlook: obligations, including our estimate of the remaining amount of commitments and when we expect t",Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:2dca0f3125f291b41b6d,KNOWLEDGE,Financial Results: Diluted net income per share (Note 12) $ 1.,Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:43b1c25369cbe5f634d7,KNOWLEDGE,Financial Results: Basic net income per share (Note 12) $ 1.,Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:c01e2aa4aebfee73bff0,KNOWLEDGE,"Financial Results: Net income $ 23,619 $ 28,196 $ 47,281 $ 62,736",Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:ef0b37d9f436723448f2,KNOWLEDGE,Financial Results: We expect to recognize approximately 55% of the revenue backlog as revenues over the,Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:1438da597d6be5d4268a,KNOWLEDGE,"Search Or Advertising Change: Google Search & other $ 48,509 $ 54,190 $ 94,665 $ 104,892",Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:4a6afb2ee02114bf83bd,KNOWLEDGE,"Financial Results: Total deferred revenue as of June 30, 2025 was $6.",Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:0b450e9154e7feb6fe8a,KNOWLEDGE,"Financial Results: Total deferred revenue as of December 31, 2024 was $6.",Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:84b9dc0caef94a56c9fe,KNOWLEDGE,Capital Allocation Or Financing: Unrealized gain (loss) on fair value option debt securities $ (23) $ 130 $ (69) $ 227,Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:35bcbbab98dcc1633599,KNOWLEDGE,"Capital Allocation Or Financing: We had no foreign currency-denominated debt as of December 31, 2024 and $7.",Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:663ec24f950ce1651a7e,KNOWLEDGE,Capital Allocation Or Financing: Financing cash flows used for finance leases $ 97 $ 110 $ 187 $ 302,Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:e99f0ba6b37aa5787eab,KNOWLEDGE,Capital Allocation Or Financing: We have a short-term debt financing program of up to $25.,Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:c13c3c9c76499fc97442,KNOWLEDGE,Litigation Or Legal Dispute: 4 billion charge related to a settlement in principle,Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:763c32ab837fbf38ff37,KNOWLEDGE,Litigation Or Legal Dispute: We are subject to formal and informal inquiries and investigations as well as litigation on var,Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:1d44505faf6e87cbcfba,KNOWLEDGE,Regulatory Or Policy Action: 7 billion for the fine and appealed the EC decision.,Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:c721eb96f907d50a2ac6,KNOWLEDGE,"Regulatory Or Policy Action: 3 billion fine, and directed the termination",Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:8a782e97f26f22bc2368,KNOWLEDGE,Litigation Or Legal Dispute: Court for the Eastern District of Texas alleging that Google violated U.,Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:d57e3d8064d145ddb2bb,KNOWLEDGE,Litigation Or Legal Dispute: state Attorneys General subsequently joined the lawsuit.,Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:1c776e7a440bd4679915,KNOWLEDGE,"Litigation Or Legal Dispute: In May 2024, we funded the settlement amount to an escrow agent.",Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:82e83d1847b8d2192374,KNOWLEDGE,"Litigation Or Legal Dispute: In September 2023, we reached a settlement in principle",Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:414eeb7f97b24a625bd2,KNOWLEDGE,Regulatory Or Policy Action: 4 billion agreement in principle to settle certain privacy matters.,Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:3998dc75ab64cab70e43,KNOWLEDGE,Guidance Outlook: We do not expect these ongoing legal matters will have a material adverse effect.,Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:ddf6309653f49a12c929,KNOWLEDGE,"Executive Or Governance Change: In April 2024, the Board of Directors of Alphabet authorized the company to repurchase up to $7",Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:d7ba3856d5802b7deb68,KNOWLEDGE,"Executive Or Governance Change: In April 2025, the Board of Directors of Alphabet increased the quarterly cash dividend by 5% t",Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:9883a3bda13496fc9cb9,KNOWLEDGE,"Guidance Outlook: billion, including amounts associated with awards we expect to settle in Alphabet stock of $10.",Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:839e72b703b3613a4ad3,KNOWLEDGE,"Guidance Outlook: 0 billion, including amounts associated with awards we expect to settle in Alphabet stock of $5",Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:494bc73275fedc22299f,KNOWLEDGE,"Google Cloud Growth: Total Google Cloud costs and expenses $ 9,175 $ 10,798 $ 17,849 $ 20,881",Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:6fdaed794671fd6e9165,KNOWLEDGE,"Executive Or Governance Change: Employee compensation expenses $ 5,175 $ 5,517 $ 10,332 $ 10,929",Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:5d6e76d35d93ffc7b189,KNOWLEDGE,"Google Cloud Growth: 6 billion, or 12%, and an increase in Google Cloud revenues of $3.",Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:8b94f126f44ace200f27,KNOWLEDGE,Search Or Advertising Change: Google Search & other revenues increased $5.,Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:1438da597d6be5d4268a,KNOWLEDGE,"Search Or Advertising Change: Google Search & other $ 48,509 $ 54,190 $ 94,665 $ 104,892",Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:a61a07cad0b3e851bef6,KNOWLEDGE,"Google Cloud Growth: the three and six months ended June 30, 2025 primarily driven by growth in Google Cloud Platfor",Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:9fd6889167751c74f8eb,KNOWLEDGE,Search Or Advertising Change: properties partially offset by an increase in the Google Search & other TAC rate.,Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:57540432851297fdffd2,KNOWLEDGE,"Executive Or Governance Change: and six months ended June 30, 2025, primarily driven by increases in employee compensation expe",Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:a8ff250f227ef5a0d961,KNOWLEDGE,"Youtube Or Subscription Change: months ended June 30, 2025 was primarily due to increases in content acquisition costs, largely",Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:c40c00cf1ded65e2130d,KNOWLEDGE,Executive Or Governance Change: offset by a decrease in employee compensation expenses of $314 million.,Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:15f51081e74311c2b88d,KNOWLEDGE,"Workforce Change: by an increase in revenues, partially offset by increases in usage costs for technical infrastr",Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:41336b987bcac1ac2d1d,KNOWLEDGE,Waymo Or Other Bets Change: Other Bets operating loss increased $112 million and $318 million from the three and six months,Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:d83408e80ce9aa658de3,KNOWLEDGE,Capital Allocation Or Financing: 2025 primarily due to an increase in net gains on equity and debt securities.,Event,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:e8e2011a0eb7ce70aba2,KNOWLEDGE,Financial Results: Its annual revenue run rate is now more than $50 billion.,Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:4e79a3b7bc26ca48c13a,KNOWLEDGE,"Ai Model Or Product Launch: The Gemini app now has more than 450 million monthly active users, and we continue to see stron",Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:06c01867d1b1e2ed59d3,KNOWLEDGE,Ai Model Or Product Launch: 5 models have been a catalyst for growth and 9 million developers have now built with Gemini.,Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:8f665fe7842e567b406b,KNOWLEDGE,"Google Cloud Growth: And powered by Veo 3, our new short video product in Workspace called Google Vids reached nearl",Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:4b796a515b3c5dcbeda9,KNOWLEDGE,"Ai Model Or Product Launch: Three, the number of new GCP customers increased by nearly 28% quarter-over-quarter; four, more",Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:56fc0f43235bc84e540e,KNOWLEDGE,"Youtube Or Subscription Change: From sports to shorts, we now average over 200 billion daily views on YouTube Shorts.",Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:2bb48a92bc4f019436a3,KNOWLEDGE,"Youtube Or Subscription Change: Globally, they consume more than 40 billion hours of sports content on YouTube annually.",Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:bd2f0d02465600e33472,KNOWLEDGE,Waymo Or Other Bets Change: The Waymo driver has now autonomously driven over 100 million miles on public roads.,Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:4632ef241ab2cb54370a,KNOWLEDGE,"Waymo Or Other Bets Change: Last month, Waymo launched in Atlanta, more than doubled its Austin service territory and expan",Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:e1710d0fa0400b505faf,KNOWLEDGE,"Youtube Or Subscription Change: Google Services revenues were $83 billion for the quarter, up 12% year-on-year, driven by stron",Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:f08175346429dd69f363,KNOWLEDGE,"Financial Results: Starting with search and other revenues, which delivered over $54 billion in revenue for the qu",Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:69854e44201a0addc96a,KNOWLEDGE,"Youtube Or Subscription Change: It leveraged YouTube Shorts partnership adds to increase its reach, generating a 3.",Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:aa89c1dd789fba33ce59,KNOWLEDGE,"Consumer Platform Or Device Change: Small businesses benefit from top quality assets and deployment scaling capabilities, but large",Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:59981f2a567e4da22225,KNOWLEDGE,"Youtube Or Subscription Change: In the past 12 months, YouTube ads viewed on CTV screens drove over 1 billion conversions.",Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:3bd562dfbed511702d71,KNOWLEDGE,"Financial Results: 2 billion, and earnings per share increased 22% to $2.",Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:c79631657a621e9b2545,KNOWLEDGE,Financial Results: Operating margin benefited from strong revenue growth and continued efficiencies in our expense,Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:7eb7d8fd020c314d0f4c,KNOWLEDGE,"Financial Results: 6 billion in the second quarter, reflecting growth in GCP across core and AI products at the ra",Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:c700637576fc70e79783,KNOWLEDGE,Financial Results: Google Services operating income increased 11% to $33.,Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:f7059be00e4dc0a88b0c,KNOWLEDGE,"Google Cloud Growth: Google Cloud backlog increased 18% sequentially in Q2 and 38% year-over-year, reaching $106 bil",Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:22738a3cd28b283af204,KNOWLEDGE,"Capacity Or Datacenter Investment: With respect to CapEx in the second quarter, our CapEx was $22.",Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:345c7c18bbdb75e1aba0,KNOWLEDGE,"Guidance Outlook: Given the strong demand for our cloud products and services, we now expect to invest approximat",Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:0fb654204816ff779ee4,KNOWLEDGE,"Guidance Outlook: Looking out to 2026, we expect a further increase in CapEx due to the demand we're seeing from ",Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:3f75c78eb03d734dd7f5,KNOWLEDGE,"Guidance Outlook: In the third quarter, we expect a sequential increase in total headcount additions due in part ",Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:6ebef3cdf0e586443cff,KNOWLEDGE,"Guidance Outlook: Second, as we've previously said, we expect some headcount growth in 2025 in key investment are",Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:624b60fc7b7c4b85daf5,KNOWLEDGE,"Guidance Outlook: But overall, we expect as we build out our organic experiences.",Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:133099ffe76e156b4d3b,KNOWLEDGE,"Capacity Or Datacenter Investment: Sundar, can you just talk about how you're thinking about your current access to compute even a",Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:482e71fea82417f7a857,KNOWLEDGE,"Consumer Platform Or Device Change: Maybe could you just -- from a technology perspective, when you sit down with the engineering t",Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:14e396fb2ac4c07f0b71,KNOWLEDGE,"Capacity Or Datacenter Investment: And then secondly, just on the course change of CapEx, obviously, a bigger increase, which appe",Event,2025-07-24T00:34:21Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+EVENT:GOOGL:a4831836ae67527bf85c,KNOWLEDGE,Regulatory Or Policy Action: Elon Musk's social media platform X (formerly Twitter) is likely to face a massive fine from th,Event,2025-04-04T16:39:00Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:28cad6c413b0bb51430c,KNOWLEDGE,"Consumer Platform Or Device Change: Tesla wants to sell electric cars, and SpaceX hopes to launch its Starlink internet service in ",Event,2025-04-04T16:39:00Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:da1d4083d1035f4802d7,KNOWLEDGE,"Ai Model Or Product Launch: On the CTI-MCQ benchmark, which measures how well AI understands threat intelligence, Sec-Gemin",Event,2025-04-07T20:23:55Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:d75e169a00e4bf0a0578,KNOWLEDGE,Consumer Platform Or Device Change: The Google Pixel 9a is the latest midrange phone from the company and retails for $499.,Event,2025-04-10T19:09:20Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:c588e17770a14ba5b225,KNOWLEDGE,Capacity Or Datacenter Investment: Google parent Alphabet has reportedly reaffirmed its plan to invest $75 billion in 2025 to bols,Event,2025-04-10T20:22:55Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:7e25f34fda69a5764cf4,KNOWLEDGE,"Litigation Or Legal Dispute: The Federal High Court in Abuja has adjourned the 150 million dollars suit filed by a Nigerian,",Event,2025-04-15T16:31:22Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:ca273591164e333831b4,KNOWLEDGE,Youtube Or Subscription Change: He sought a $100 million in damages for loss of anticipated profits associated with the brand e,Event,2025-04-15T16:31:22Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:6a934b24819475a1f325,KNOWLEDGE,"Regulatory Or Policy Action: They said media outlets in France, Germany, Italy, Poland, Spain and other European countries h",Event,2025-04-15T16:43:27Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:d0ff5cfcab33b0dc57b3,KNOWLEDGE,Financial Results: 29% Colocation Market Size - Revenue (2030): $1.,Event,2025-04-17T17:24:03Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:34ac842a2196e0d90503,KNOWLEDGE,Google Cloud Growth: Tech giants are taking notice-Google has announced plans to expand its Google Cloud Platform in,Event,2025-04-17T17:24:03Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:e8d257de1e3a21e75bc8,KNOWLEDGE,Consumer Platform Or Device Change: Source link Alphabet is planning to shift a portion of its Pixel smartphone production from Vie,Event,2025-04-22T22:22:48Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:ffe25eb71c67f06a31e7,KNOWLEDGE,"Ai Model Or Product Launch: Gemini, Google’s chatbot, grew to reach 350 million monthly active users in March but still lag",Event,2025-04-23T19:42:31Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:49dbb0adc482512c67d9,KNOWLEDGE,"Consumer Platform Or Device Change: The post Google’s Chrome Worth $50 Billion, DuckDuckGo CEO Tells Court appeared first on PYMNTS",Event,2025-04-23T21:58:38Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:a01266141e16d8559d26,KNOWLEDGE,Financial Results: Google Cloud reported a 28% rise in revenue to $12.,Event,2025-04-24T20:11:29Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:7f26dc3ef835508223d4,KNOWLEDGE,"Financial Results: 24 billion, a 46 percent increase from the comparable quarter last year (revenue was up 12 perc",Event,2025-04-24T20:15:53Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:39308390965a4dbb8617,KNOWLEDGE,Financial Results: Google Cloud reported a 28% rise in revenue to $12.,Event,2025-04-24T20:58:49Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:e45dd40b8a5cc76cf571,KNOWLEDGE,"Partnership Or Acquisition: Recall that Google announced a $32 billion agreement to acquire Wiz, a leading cloud security p",Event,2025-04-26T17:46:28Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:ae619b40a75a4c80a387,KNOWLEDGE,"Ai Model Or Product Launch: 5 billion monthly users, active users in AI Studio and the Gemini API have grown by over 200% s",Event,2025-04-26T17:46:28Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:afb9e8a743a840c53714,KNOWLEDGE,"Youtube Or Subscription Change: Driven by YouTube and Google One, we surpassed 270 million paid subscriptions.",Event,2025-04-26T17:46:28Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:9c10f62d6fd602704621,KNOWLEDGE,"Litigation Or Legal Dispute: The lawsuit and any potential remedies threaten Google's lucrative advertising business, and Al",Event,2025-05-07T16:14:14Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:8ca50a40efc884795501,KNOWLEDGE,"Regulatory Or Policy Action: , the parent company of Google, plunged more than 5% on Wednesday following revelations from a ",Event,2025-05-07T16:31:36Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:fcfc595913daf94f2132,KNOWLEDGE,Guidance Outlook: Google: The relentless battle for AI supremacy “People are asking more specific questions on Se,Event,2025-05-07T19:22:34Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:db1f6466a6d9c5b5c556,KNOWLEDGE,Regulatory Or Policy Action: Apple Senior Vice President of Services Eddy Cue defended the company’s $20 billion a year deal,Event,2025-05-08T16:17:02Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:dc237ca01d2372b05abd,KNOWLEDGE,"Guidance Outlook: Under the settlement terms, lawyers for the plaintiffs are expected to seek up to $12.",Event,2025-05-09T16:30:42Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:60c14cee925530a809fb,KNOWLEDGE,Litigation Or Legal Dispute: Google agreed to pay $50 million to settle a lawsuit accusing the search engine company of syst,Event,2025-05-09T16:58:02Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:9f8f62e2d7ffdde90be0,KNOWLEDGE,Litigation Or Legal Dispute: 375 billion settlement in principle with Google (GOOGL.,Event,2025-05-09T22:51:24Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:1708940cef89ac29c7b7,KNOWLEDGE,Executive Or Governance Change: executive on Wednesday revealed that the iPhone maker is exploring adding AI services to its we,Event,2025-05-10T16:46:58Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:09b407b44c871ffea056,KNOWLEDGE,Guidance Outlook: are all rated buy by 90% or more of analysts — Alphabet trades nearly 30% below the average ana,Event,2025-05-10T16:46:58Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:b4c36b1e2c2e6a83e15b,KNOWLEDGE,"Financial Results: Current estimates calling for 2025 net income of $115 billion could be overly optimistic, accor",Event,2025-05-10T16:46:58Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:a19b5468ec4d5c0ca47d,KNOWLEDGE,Regulatory Or Policy Action: 375 billion to the state of Texas to settle two lawsuits accusing the company of violating resi,Event,2025-05-10T18:49:38Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:45c34c62cef66f656cc8,KNOWLEDGE,"Litigation Or Legal Dispute: In a settlement that underscores the growing scrutiny of Big Tech’s data practices, Google has ",Event,2025-05-10T20:13:07Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:3a53ce45cc74e93735cb,KNOWLEDGE,Regulatory Or Policy Action: Experts say the rising tide of state-led enforcement could create a patchwork of privacy regime,Event,2025-05-10T20:13:07Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:8aa01c6407d8762aec3a,KNOWLEDGE,Guidance Outlook: This influence campaign comes more than two years after Google abandoned its last known plan fo,Event,2025-05-12T17:32:25Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:ca69d9b955627b5c2fc3,KNOWLEDGE,"Capacity Or Datacenter Investment: The company is a top sponsor again for the 2025 event in Indiana, where Google is planning a $2",Event,2025-05-12T17:32:25Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:52e235574ba78feec842,KNOWLEDGE,"Ai Model Or Product Launch: Perplexity’s Meteoric Rise: AI Search Startup Hits $14 Billion Valuation Perplexity AI, the San",Event,2025-05-12T18:16:27Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:a8b97a3da42b6be8cc70,KNOWLEDGE,Regulatory Or Policy Action: ” The settlement was reached three years after Paxton sued Google multiple times alleging the s,Event,2025-05-12T18:44:00Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:c8a964f5a95da05b915e,KNOWLEDGE,"Litigation Or Legal Dispute: By October 2022, Paxton sued Google again, this time for unlawfully capturing and using biometr",Event,2025-05-12T18:44:00Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:75fb73d3e96f20e50f04,KNOWLEDGE,"Consumer Platform Or Device Change: In this lawsuit, Google was ordered to paid $630 million in restitution to consumers who purcha",Event,2025-05-12T18:44:00Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:2f70a4d04e0d471d9b02,KNOWLEDGE,"Regulatory Or Policy Action: The company, valued at just under $2 trillion as of early May, declined to say how many claims ",Event,2025-05-13T16:18:20Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:e5e02c8852f8c8e5888f,KNOWLEDGE,Consumer Platform Or Device Change: 49 billion for practices related to its Android system and advertising contracts.,Event,2025-05-13T16:18:20Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:d4239b4bea63696d19f6,KNOWLEDGE,Consumer Platform Or Device Change: 4 billion in data privacy settlement Fortnite applies to launch on Apple's App Store after Epic,Event,2025-05-13T19:54:17Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:dc468b089b4aa84aa731,KNOWLEDGE,"Ai Model Or Product Launch: Google's Gemini AI product has 35 million daily active users, according to a recent Google anal",Event,2025-05-13T19:54:17Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:49021d3ca05403bfff2e,KNOWLEDGE,"Regulatory Or Policy Action: is facing civil lawsuits totaling more than $13 billion (€12 billion) across Europe, as online ",Event,2025-05-15T17:48:04Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:318754878ee8eecef51c,KNOWLEDGE,Litigation Or Legal Dispute: June 4 (Reuters) - Two Korean publishing groups and a Korean app developer have sued Google in ,Event,2025-06-04T19:36:44Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:54dc8f874493fff2ace8,KNOWLEDGE,"Regulatory Or Policy Action: In 2021, Google agreed to pay $90 million to settle antitrust claims from small U.",Event,2025-06-04T19:36:44Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:8068b265248e6ad10991,KNOWLEDGE,Google Cloud Growth: The expansion includes a $100 million investment in KPMG's Google Cloud practice.,Event,2025-06-04T22:07:15Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:89634bc1b2136a1c57bb,KNOWLEDGE,"Financial Results: In June, CEO Amjad Masad tweeted that in six months, the company went from $10 million in annua",Event,2025-07-08T17:24:56Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:1e617081cae612380666,KNOWLEDGE,"Consumer Platform Or Device Change: Meanwhile, the Google Pixel 9a, our top budget phone recommendation, is $50 off, bringing it do",Event,2025-07-08T17:29:17Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:d39fe235a7d799f17410,KNOWLEDGE,"Consumer Platform Or Device Change: Particularly, Google’s latest Pixel Watch 3 is now down to a fresh new low of $249 from $349, t",Event,2025-07-08T21:00:00Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:8cdfa6126c2945350a12,KNOWLEDGE,"Guidance Outlook: Regarding fitness, it debuts with a new workout builder, cardio load, target load, and real-tim",Event,2025-07-08T21:00:00Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:ccf5b75b431da938a17c,KNOWLEDGE,"Financial Results: The landmark Digital Markets Act seeks to rein in the power of Big Tech, with violations subjec",Event,2025-07-09T16:46:01Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:38097980483e2d2b51ce,KNOWLEDGE,"Partnership Or Acquisition: "" The deal between Google and Windsurf comes after the AI coding startup had been in talks with",Event,2025-07-11T23:03:23Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:af68979465000636fee8,KNOWLEDGE,"Partnership Or Acquisition: In a swift turn of events, Alphabet Inc's Google has stepped in, striking a deal worth approxim",Event,2025-07-12T20:36:48Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:f5354cf45901c01ca0d6,KNOWLEDGE,"Guidance Outlook: com, Alphabet presently has a consensus rating of “Moderate Buy” and a consensus price target o",Event,2025-07-13T17:56:44Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:421d8c2877d47f7ea878,KNOWLEDGE,"Financial Results: 81 earnings per share for the quarter, topping analysts’ consensus estimates of $2.",Event,2025-07-13T17:56:44Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:7bf88a7269a8299a3584,KNOWLEDGE,Partnership Or Acquisition: ” Google announced on July 11 that it poached key talent from the rapidly rising AI startup Win,Event,2025-07-13T19:52:26Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:16230f6ecf47f4e26cb1,KNOWLEDGE,Ai Model Or Product Launch: Google will invest $25 billion in data centers across the nation’s largest electric grid over t,Event,2025-07-15T17:29:27Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:f014a05a65cc7df40fad,KNOWLEDGE,Ai Model Or Product Launch: The Brookfield-Google deal is part of an announcement of $70 billion of artificial intelligence,Event,2025-07-15T18:07:27Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:40dd8d760282f071748a,KNOWLEDGE,Guidance Outlook: Google Working To Revamp ‘At A Glance’ Feature On Pixel Phones: Here’s What To Expect .,Event,2025-07-15T18:07:27Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:c61eeb4344a74d9d821f,KNOWLEDGE,"Consumer Platform Or Device Change: 2% CAGR | Geospatial Intelligence and Mapping Trends 2025-2031 | ESRI, Google Maps (Google), Bi",Event,2025-07-16T17:48:24Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:a56a2928f900e14b5b37,KNOWLEDGE,"Partnership Or Acquisition: The deal with Google, finalized in May after months of discussions, was first reported by Reute",Event,2025-07-16T23:10:48Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:5c6e2a855aafa462fc9f,KNOWLEDGE,"Litigation Or Legal Dispute: They have said they are seeking more than $100 billion in penalties, court papers show.",Event,2025-07-17T20:41:02Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:c31381997ab3ee39e022,KNOWLEDGE,"Executive Or Governance Change: Following the transaction, the chief executive officer directly owned 2,527,392 shares of the c",Event,2025-07-21T20:24:43Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:793b095f7f60de949cbd,KNOWLEDGE,"Guidance Outlook: According to MarketBeat, Alphabet has an average rating of “Moderate Buy” and an average target",Event,2025-07-21T20:24:43Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:5271e72527b389ae6173,KNOWLEDGE,"Workforce Change: Earlier this month, Microsoft said it was laying off around 9,000 employees , representing less",Event,2025-07-22T16:21:12Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:31acbe887413ec68b37e,KNOWLEDGE,"Financial Results: 8% operating margin is also seen as fair, particularly based on product mix and owing to manage",Event,2025-07-22T16:28:41Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:d694f8a221c8ec150fdd,KNOWLEDGE,Financial Results: 18 in earnings per share (EPS) on $94bn in revenue.,Event,2025-07-23T18:59:31Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:47f8860e745beccd3732,KNOWLEDGE,Guidance Outlook: ” Google is also expected to give updates on its planned $75bn investment in building out its d,Event,2025-07-23T18:59:31Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:3b8e5624a7165b6ab813,KNOWLEDGE,Financial Results: Q2 Earnings: Google parent Alphabet reported second-quarter revenue of $96.,Event,2025-07-23T20:24:28Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:c7eaf4930f75a268870f,KNOWLEDGE,Guidance Outlook: ” Alphabet increased its capital expenditures outlook for 2025 to approximately $85 billion due,Event,2025-07-23T20:24:28Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:975fdc1ab90b452903ac,KNOWLEDGE,"Financial Results: In its second quarter earnings, Google reported that cloud revenues increased by 32% to $13.",Event,2025-07-23T23:07:52Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+EVENT:GOOGL:cc3106e90cc5a3c05670,KNOWLEDGE,"Guidance Outlook: "" Ashkenazi said that despite the company's ""improved"" pace of getting servers up and running, ",Event,2025-07-23T23:07:52Z,CANDIDATE_REVIEW,ALPHABET_FY2025_Q2
+ATTR:aa8ca0014bc5a012f896,ATTRIBUTE,Revenues: 96428.0 USD_MILLIONS,AttributeObservation,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+ATTR:65105f14e7d01e2d1b16,ATTRIBUTE,Cost of revenues: 39039.0 USD_MILLIONS,AttributeObservation,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+ATTR:15e1eeb92e1aa42c3680,ATTRIBUTE,Research and development: 13808.0 USD_MILLIONS,AttributeObservation,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+ATTR:bfa4879413f5c67e0f76,ATTRIBUTE,Sales and marketing expense: 7101.0 USD_MILLIONS,AttributeObservation,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+ATTR:fe4ce4a0eef3991a4f65,ATTRIBUTE,General and administrative expense: 5209.0 USD_MILLIONS,AttributeObservation,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+ATTR:3006580a25c4364cd8b2,ATTRIBUTE,Total costs and expenses: 65157.0 USD_MILLIONS,AttributeObservation,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+ATTR:38558136e3e8f126505d,ATTRIBUTE,Income from operations: 31271.0 USD_MILLIONS,AttributeObservation,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+ATTR:bdaac29e5a4f5359dbc3,ATTRIBUTE,"Other income (expense), net: 2662.0 USD_MILLIONS",AttributeObservation,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+ATTR:78fa996497941e82480d,ATTRIBUTE,Income before income taxes: 33933.0 USD_MILLIONS,AttributeObservation,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+ATTR:c21b59e19b6c8333adf5,ATTRIBUTE,Provision for income taxes: 5737.0 USD_MILLIONS,AttributeObservation,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+ATTR:44a33a3532de57061193,ATTRIBUTE,Net income: 28196.0 USD_MILLIONS,AttributeObservation,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+ATTR:0f00008ba9cb91997c54,ATTRIBUTE,Basic net income per share: 2.33 USD_PER_SHARE,AttributeObservation,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+ATTR:67c9ec60bb0db2abba60,ATTRIBUTE,Diluted net income per share: 2.31 USD_PER_SHARE,AttributeObservation,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+ATTR:5452a4b5f4bba551ad23,ATTRIBUTE,Cash and cash equivalents: 21036.0 USD_MILLIONS,AttributeObservation,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+ATTR:ef2673f41f3ab1a8c821,ATTRIBUTE,Marketable securities: 74112.0 USD_MILLIONS,AttributeObservation,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+ATTR:cc1d2e96e4f7a6f49bc3,ATTRIBUTE,"Total cash, cash equivalents, and marketable securities: 95148.0 USD_MILLIONS",AttributeObservation,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+ATTR:699e59ee2136aefa5d76,ATTRIBUTE,"Accounts receivable, net: 55048.0 USD_MILLIONS",AttributeObservation,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+ATTR:3d596b95d29eb88681ec,ATTRIBUTE,Total current assets: 166216.0 USD_MILLIONS,AttributeObservation,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+ATTR:0b5a3a80187fe3c10112,ATTRIBUTE,"Property and equipment, net: 203231.0 USD_MILLIONS",AttributeObservation,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+ATTR:f885ce5108e48072c4d1,ATTRIBUTE,Total assets: 502053.0 USD_MILLIONS,AttributeObservation,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+ATTR:9526d31db81f94414e11,ATTRIBUTE,Accounts payable: 8347.0 USD_MILLIONS,AttributeObservation,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+ATTR:048f2535e089f0fbe835,ATTRIBUTE,Total current liabilities: 87310.0 USD_MILLIONS,AttributeObservation,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2
+ATTR:2dfc8977d630bf59cbd7,ATTRIBUTE,Long-term debt: 23607.0 USD_MILLIONS,AttributeObservation,2025-07-24T00:00:00Z,SOURCE_VERIFIED,ALPHABET_FY2025_Q2

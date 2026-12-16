@@ -1,0 +1,398 @@
+[
+  {
+    "aliases": [
+      "Alphabet Inc.",
+      "Alphabet",
+      "Google",
+      "GOOG",
+      "GOOGL"
+    ],
+    "canonical_name": "Alphabet Inc.",
+    "description": "Target company.",
+    "entity_id": "COMPANY:GOOGL",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Sundar Pichai",
+      "Pichai"
+    ],
+    "canonical_name": "Sundar Pichai",
+    "description": "Chief Executive Officer.",
+    "entity_id": "PERSON:SUNDAR_PICHAI",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "Anat Ashkenazi",
+      "Ashkenazi"
+    ],
+    "canonical_name": "Anat Ashkenazi",
+    "description": "Chief Financial Officer.",
+    "entity_id": "PERSON:ANAT_ASHKENAZI",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "Ruth Porat",
+      "Porat"
+    ],
+    "canonical_name": "Ruth Porat",
+    "description": "President and Chief Investment Officer.",
+    "entity_id": "PERSON:RUTH_PORAT",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "Google Services"
+    ],
+    "canonical_name": "Google Services",
+    "description": "Search, advertising, Android, Chrome, hardware and YouTube.",
+    "entity_id": "SEGMENT:GOOGLE_SERVICES",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Google Cloud",
+      "Cloud segment"
+    ],
+    "canonical_name": "Google Cloud",
+    "description": "Cloud-computing operating segment.",
+    "entity_id": "SEGMENT:GOOGLE_CLOUD",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Other Bets"
+    ],
+    "canonical_name": "Other Bets",
+    "description": "Portfolio of emerging businesses.",
+    "entity_id": "SEGMENT:OTHER_BETS",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Google Search",
+      "Search"
+    ],
+    "canonical_name": "Google Search",
+    "description": "Search product and advertising platform.",
+    "entity_id": "PRODUCT:GOOGLE_SEARCH",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "YouTube",
+      "YouTube Ads",
+      "YouTube Premium"
+    ],
+    "canonical_name": "YouTube",
+    "description": "Video and subscription platform.",
+    "entity_id": "PRODUCT:YOUTUBE",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Gemini",
+      "Gemini AI"
+    ],
+    "canonical_name": "Gemini",
+    "description": "Generative-AI model and assistant.",
+    "entity_id": "PRODUCT:GEMINI",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Android"
+    ],
+    "canonical_name": "Android",
+    "description": "Mobile operating system.",
+    "entity_id": "PRODUCT:ANDROID",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Chrome",
+      "Google Chrome"
+    ],
+    "canonical_name": "Chrome",
+    "description": "Web browser.",
+    "entity_id": "PRODUCT:CHROME",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Google Play",
+      "Play Store"
+    ],
+    "canonical_name": "Google Play",
+    "description": "Application marketplace.",
+    "entity_id": "PRODUCT:GOOGLE_PLAY",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Pixel",
+      "Google Pixel"
+    ],
+    "canonical_name": "Pixel",
+    "description": "Consumer device family.",
+    "entity_id": "PRODUCT:PIXEL",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Waymo"
+    ],
+    "canonical_name": "Waymo",
+    "description": "Autonomous-driving business.",
+    "entity_id": "BUSINESS:WAYMO",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Google DeepMind",
+      "DeepMind"
+    ],
+    "canonical_name": "Google DeepMind",
+    "description": "AI research organization.",
+    "entity_id": "ORG:DEEPMIND",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "artificial intelligence",
+      "generative AI",
+      "AI"
+    ],
+    "canonical_name": "Artificial intelligence",
+    "description": "Artificial intelligence.",
+    "entity_id": "TECH:AI",
+    "entity_type": "PolicyOrTechnology"
+  },
+  {
+    "aliases": [
+      "Tensor Processing Unit",
+      "TPU",
+      "TPUs"
+    ],
+    "canonical_name": "Tensor Processing Unit",
+    "description": "Alphabet AI accelerator.",
+    "entity_id": "TECH:TPU",
+    "entity_type": "PolicyOrTechnology"
+  },
+  {
+    "aliases": [
+      "OpenAI"
+    ],
+    "canonical_name": "OpenAI",
+    "description": "AI competitor.",
+    "entity_id": "ORG:OPENAI",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Microsoft"
+    ],
+    "canonical_name": "Microsoft",
+    "description": "Cloud and AI competitor.",
+    "entity_id": "ORG:MICROSOFT",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Amazon",
+      "AWS"
+    ],
+    "canonical_name": "Amazon",
+    "description": "Cloud competitor.",
+    "entity_id": "ORG:AMAZON",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Meta",
+      "Meta Platforms"
+    ],
+    "canonical_name": "Meta Platforms",
+    "description": "Advertising and AI competitor.",
+    "entity_id": "ORG:META",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Department of Justice",
+      "DOJ"
+    ],
+    "canonical_name": "U.S. Department of Justice",
+    "description": "U.S. antitrust authority.",
+    "entity_id": "ORG:DOJ",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "Federal Trade Commission",
+      "FTC"
+    ],
+    "canonical_name": "Federal Trade Commission",
+    "description": "U.S. competition regulator.",
+    "entity_id": "ORG:FTC",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "Securities and Exchange Commission",
+      "SEC"
+    ],
+    "canonical_name": "SEC",
+    "description": "U.S. securities regulator.",
+    "entity_id": "ORG:SEC",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "European Union",
+      "EU"
+    ],
+    "canonical_name": "European Union",
+    "description": "European Union.",
+    "entity_id": "ORG:EU",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "United States",
+      "U.S.",
+      "US"
+    ],
+    "canonical_name": "United States",
+    "description": "Market and jurisdiction.",
+    "entity_id": "GEO:UNITED_STATES",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "China",
+      "Chinese"
+    ],
+    "canonical_name": "China",
+    "description": "Market geography.",
+    "entity_id": "GEO:CHINA",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "Europe",
+      "European"
+    ],
+    "canonical_name": "Europe",
+    "description": "Market geography.",
+    "entity_id": "GEO:EUROPE",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "India",
+      "Indian"
+    ],
+    "canonical_name": "India",
+    "description": "Market geography.",
+    "entity_id": "GEO:INDIA",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "revenue",
+      "revenues"
+    ],
+    "canonical_name": "Revenues",
+    "description": "Revenue concept.",
+    "entity_id": "FIN:REVENUES",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "advertising revenues",
+      "advertising revenue",
+      "Google advertising"
+    ],
+    "canonical_name": "Advertising revenues",
+    "description": "Advertising-revenue concept.",
+    "entity_id": "FIN:ADVERTISING_REVENUES",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "Google Cloud revenues",
+      "cloud revenue"
+    ],
+    "canonical_name": "Google Cloud revenues",
+    "description": "Cloud-revenue concept.",
+    "entity_id": "FIN:CLOUD_REVENUES",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "operating income",
+      "income from operations"
+    ],
+    "canonical_name": "Operating income",
+    "description": "Operating-income concept.",
+    "entity_id": "FIN:OPERATING_INCOME",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "net income",
+      "profit",
+      "earnings"
+    ],
+    "canonical_name": "Net income",
+    "description": "Net-income concept.",
+    "entity_id": "FIN:NET_INCOME",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "operating cash flow",
+      "cash flow from operations"
+    ],
+    "canonical_name": "Operating cash flow",
+    "description": "Operating-cash-flow concept.",
+    "entity_id": "FIN:OPERATING_CASH_FLOW",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "free cash flow",
+      "FCF"
+    ],
+    "canonical_name": "Free cash flow",
+    "description": "Free-cash-flow concept.",
+    "entity_id": "FIN:FREE_CASH_FLOW",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "capital expenditures",
+      "capital expenditure",
+      "CapEx",
+      "capex"
+    ],
+    "canonical_name": "Capital expenditures",
+    "description": "Capital-expenditure concept.",
+    "entity_id": "FIN:CAPEX",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "tariff",
+      "tariffs",
+      "trade policy"
+    ],
+    "canonical_name": "Tariffs and trade policy",
+    "description": "Tariffs and trade policy.",
+    "entity_id": "POLICY:TARIFFS",
+    "entity_type": "PolicyOrTechnology"
+  }
+]
