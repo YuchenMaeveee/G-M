@@ -1,0 +1,17 @@
+{
+  "all_documents_assigned_exactly_once": true,
+  "chunks_are_nodes": false,
+  "community_nodes": 5,
+  "document_nodes": 29,
+  "documents_assigned": 29,
+  "layers": [
+    "ATTRIBUTE",
+    "COMMUNITY",
+    "DOCUMENT",
+    "KNOWLEDGE"
+  ],
+  "orphan_edge_count": 0,
+  "status": "PASS",
+  "unified_edge_count": 874,
+  "unified_node_count": 180
+}

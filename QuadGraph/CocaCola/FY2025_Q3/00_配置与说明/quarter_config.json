@@ -1,0 +1,47 @@
+{
+  "company": {
+    "company_id": "COMPANY:KO",
+    "name": "The Coca-Cola Company",
+    "ticker": "KO"
+  },
+  "dataset_version": "cocacola_fy2025_q3_quadgraph_v1.0",
+  "policy": {
+    "chunks_are_graph_nodes": false,
+    "document_nodes": "one filing + one earnings call + each selected news article",
+    "formal_attribute_sources": [
+      "SEC filing",
+      "earnings call"
+    ],
+    "news_events_default_status": "CANDIDATE_REVIEW",
+    "raw_sources_are_immutable": true
+  },
+  "quarter": {
+    "filing_date": "2025-10-23",
+    "fiscal_quarter": "Q3",
+    "fiscal_year": 2025,
+    "graph_as_of": "2025-10-23T23:59:59Z",
+    "news_window_end": "2025-10-21",
+    "period_end": "2025-09-26",
+    "period_start": "2025-06-28",
+    "quarter_id": "COCACOLA_FY2025_Q3",
+    "results_date": "2025-10-21"
+  },
+  "schema_version": "1.0.0",
+  "sources": {
+    "ecc": {
+      "available_time": "2025-10-21T16:08:22Z",
+      "event_time": "2025-10-21T12:30:00Z",
+      "keydev_id": 1962423929,
+      "path": "D:\\G-M\\ECC_Transcript.parquet",
+      "transcript_id": 3562851
+    },
+    "news_master": "D:\\G-M\\outputs\\10_Companies_news_2020_2026\\The_Coca_Cola_Company_news.jsonl.gz",
+    "news_master_actual_end": "2026-07-26",
+    "sec": {
+      "accession": "0001628280-25-046054",
+      "form_type": "10-Q",
+      "path": "D:\\G-M\\outputs\\SP100_Selected_Companies_SEC_Financial_Reports_PDF\\The_Coca_Cola_Company\\2025\\2025-10-23_10-Q_report-2025-09-26_0001628280-25-046054.pdf"
+    },
+    "source_policy": "company-title relevance, material-event terms, source quality, deduplication and theme/day caps"
+  }
+}
