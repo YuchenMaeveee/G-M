@@ -1,0 +1,62 @@
+{
+  "attribute_counts_by_category": {
+    "balance_sheet": 40,
+    "capital_return": 14,
+    "cash_flow": 31,
+    "company_scale": 6,
+    "gross_margin": 6,
+    "income_statement": 55,
+    "liquidity_and_debt": 3,
+    "management_guidance": 8,
+    "product_revenue": 19
+  },
+  "attribute_counts_by_status": {
+    "AUTO_VERIFIED_CROSS_SOURCE": 3,
+    "AUTO_VERIFIED_PRIMARY_SOURCE": 170,
+    "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE": 9
+  },
+  "attribute_counts_by_unit": {
+    "PERCENT": 6,
+    "QUALITATIVE": 2,
+    "SHARES_MILLIONS": 7,
+    "USD_MILLIONS": 156,
+    "USD_PER_SHARE": 11
+  },
+  "checks": {
+    "all_metric_ids_defined": true,
+    "every_attribute_has_company_edge": true,
+    "every_attribute_has_evidence": true,
+    "exact_evidence_offsets": true,
+    "no_future_available_time": true,
+    "no_legacy_189_dimension_features": true,
+    "no_news_formal_sources": true,
+    "no_orphan_edge_endpoints": true,
+    "no_unresolved_numeric_conflicts": true,
+    "unique_attribute_ids": true,
+    "unique_edge_ids": true,
+    "unique_evidence_ids": true
+  },
+  "counts": {
+    "attribute_edges": 484,
+    "attribute_evidence_spans": 185,
+    "attribute_nodes": 182,
+    "metric_definitions": 70,
+    "news_sourced_formal_attributes": 0,
+    "raw_attribute_assertions": 185,
+    "reconciliation_rows": 3,
+    "unresolved_conflicts": 0
+  },
+  "dataset_version": "apple_fy2025_q4_attribute_layer_v1.0",
+  "generated_at": "2026-10-21T06:51:04Z",
+  "limitations": [
+    "This is a deterministic, curated Apple-quarter baseline, not a universal XBRL parser.",
+    "Q4 quarter-only results come from the earnings call because the 10-K presents full-year statements."
+  ],
+  "method_notes": [
+    "SEC exact values outrank rounded earnings-call values.",
+    "News numbers are excluded from formal attributes.",
+    "Qualitative guidance is not converted into fabricated numeric ranges.",
+    "Cash outflows are stored as positive magnitudes when explicitly marked."
+  ],
+  "verification_status": "VERIFIED"
+}

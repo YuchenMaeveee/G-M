@@ -1,0 +1,109 @@
+{
+  "algorithm": "TF-IDF weighted graph features + deterministic average-linkage agglomerative clustering",
+  "builder": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\90_可复现代码\\scripts\\build_community_layer.py",
+  "builder_sha256": "f97254ed9095907fb877d142180c37433c102d6045fde15516895eb66cc4070e",
+  "config": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\00_配置与说明\\community_layer_config.json",
+  "config_sha256": "35432ea57bc7accb166aab671e488e43aee4626b77b48532a544c6af8eb37818",
+  "dataset_version": "apple_fy2025_q4_quadgraph_v1.0",
+  "generated_at": "2026-10-21T06:51:06Z",
+  "inputs": [
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\04_统一文档层\\document_nodes.csv",
+      "sha256": "3dc6e56d7dfc1a9828a6a2bd3e548ef4a8e28c14967659b4cd14556dcfe74255"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\04_统一文档层\\document_nodes.jsonl",
+      "sha256": "f85fe5b1f6d3cd605d3f54919092eed7796ac61645a48f5dde8512bc30a03eeb"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\05_知识图谱层\\entity_nodes.csv",
+      "sha256": "b03ae73cf64375ceabc3a62e0fd551eea8d4b2f14fc2789bf698ca3e3e08c1b9"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\05_知识图谱层\\event_nodes.csv",
+      "sha256": "268919ce1f6f4b5928e36ea96f927638e96d1b7da6d931a042a631e44cd68c79"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\05_知识图谱层\\knowledge_edges.csv",
+      "sha256": "7b30da964f49f602b5d23e8f93b76790da25363532cdd08b24bda382f9c0facc"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\05_知识图谱层\\entity_mentions.jsonl",
+      "sha256": "3b28e4aa92bf7b3281ebb70601e7e7faf2defd0caa4c61bb8394a181e2eb6271"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\05_知识图谱层\\evidence_spans.csv",
+      "sha256": "ecc71c2334d4562e05cf4755b771c45340d82f17b53f5979f61d88ec8b634639"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\06_属性层\\attribute_nodes.csv",
+      "sha256": "006ff9e16e21cc55ff47db038b4fe0d1cd209d73d04df097ed1f679f69046ad8"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\06_属性层\\attribute_edges.csv",
+      "sha256": "9ed48ebf8454c8cd4f8282cd5317ee92dedf3c895c59b42cbcc374204633342e"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\06_属性层\\attribute_evidence_spans.csv",
+      "sha256": "f8dbc6027d22861042d2ea4494f6bd4127cf553b91bcf92858f1db3e1a1ab9d8"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\06_属性层\\metric_dictionary.csv",
+      "sha256": "1af15de50ae1e36a102f858d0a25212852f5e36ba02ad920976c665dcd91a6b7"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\07_社区层与四层整合\\community_nodes.csv",
+      "sha256": "fb8f6556a8cdd549cd0c55decb4fc9225b486a854d462d7c8b009bbeb47f3070"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\07_社区层与四层整合\\community_document_edges.csv",
+      "sha256": "ee57d0a6d10f7bf968a74254e874d3e2dd899dae2613a3d9f1a85a1f7bd373e6"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\07_社区层与四层整合\\community_member_edges.csv",
+      "sha256": "e5dc0de3038eb8210af51854f7a5ab6ca5ebec90f5460c1d8ab0edb3f2c351b8"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\07_社区层与四层整合\\community_relation_edges.csv",
+      "sha256": "f542e2973c5cafd17b20b333422ed40eed0247f3f84af04568238f791c474988"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\07_社区层与四层整合\\community_evidence_links.csv",
+      "sha256": "3e3b284fadd63b6bba575a864a4961b282400d278582dc6ca5fcfe164b1fa0d7"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\07_社区层与四层整合\\document_similarity_edges.csv",
+      "sha256": "dd0a2559f89f9b9afa753fcee12f4f76e2149928c8c8ebd8dd5822e988206703"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\07_社区层与四层整合\\document_community_assignments.csv",
+      "sha256": "e4a8d2e8f53035ea72b58347bb099dc38e9a18a271decf39b6c2b614643cde45"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\07_社区层与四层整合\\community_feature_summary.csv",
+      "sha256": "bc7288044a92c6a7a88c3cd3105a576ad0dd272f1d3e8d6e8af50a966c4e02cd"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\07_社区层与四层整合\\unified_node_registry.csv",
+      "sha256": "f187bf14e922a18ba44a2acdac4bc7003fccd1b484487c8de3c4425bf8e7f51f"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\07_社区层与四层整合\\unified_edge_registry.csv",
+      "sha256": "991007b8c5f012860184a0c861714907f6173b15e4ac6f2489d23c87dbbe2cf6"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\07_社区层与四层整合\\community_summaries.jsonl",
+      "sha256": "85b1732dc1e66443dcd1e87187216e47a13edcdb5f2a9987a33fd4217dee37b2"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\07_社区层与四层整合\\feature_catalog.jsonl",
+      "sha256": "d847e6e92a2132709551a98b81ebe05f8238cc15485be8c646c58ecece6d4fee"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q4\\07_社区层与四层整合\\stage4_quality_report.json",
+      "sha256": "e282404bde189ffb7c2088a2ea4953c2359accdcc9c5bdd03882aa079f83fb18"
+    }
+  ]
+}

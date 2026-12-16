@@ -1,0 +1,16 @@
+{"as_of": "2025-10-31T23:59:59Z", "base_id": "Q01_TOTAL_NET_SALES", "candidate_policy": "flag", "language": "en", "query": "What was Apple's total net sales for FY2025 Q4?", "query_id": "Q01_TOTAL_NET_SALES_EN"}
+{"as_of": "2025-10-31T23:59:59Z", "base_id": "Q01_TOTAL_NET_SALES", "candidate_policy": "flag", "language": "zh", "query": "Apple FY2025 Q4 的总净销售额是多少？", "query_id": "Q01_TOTAL_NET_SALES_ZH"}
+{"as_of": "2025-10-31T23:59:59Z", "base_id": "Q02_GROSS_MARGIN_GUIDANCE", "candidate_policy": "flag", "language": "en", "query": "What gross margin guidance did Apple management provide for the next quarter?", "query_id": "Q02_GROSS_MARGIN_GUIDANCE_EN"}
+{"as_of": "2025-10-31T23:59:59Z", "base_id": "Q02_GROSS_MARGIN_GUIDANCE", "candidate_policy": "flag", "language": "zh", "query": "Apple管理层对下一季度给出了什么毛利率指引？", "query_id": "Q02_GROSS_MARGIN_GUIDANCE_ZH"}
+{"as_of": "2025-10-31T23:59:59Z", "base_id": "Q03_OPERATING_EXPENSE_GUIDANCE", "candidate_policy": "flag", "language": "en", "query": "What operating expense guidance did Apple provide?", "query_id": "Q03_OPERATING_EXPENSE_GUIDANCE_EN"}
+{"as_of": "2025-10-31T23:59:59Z", "base_id": "Q03_OPERATING_EXPENSE_GUIDANCE", "candidate_policy": "flag", "language": "zh", "query": "Apple给出了什么营业费用指引？", "query_id": "Q03_OPERATING_EXPENSE_GUIDANCE_ZH"}
+{"as_of": "2025-10-31T23:59:59Z", "base_id": "Q04_AI_DEVELOPMENT", "candidate_policy": "flag", "language": "en", "query": "What did Apple disclose about artificial intelligence product development?", "query_id": "Q04_AI_DEVELOPMENT_EN"}
+{"as_of": "2025-10-31T23:59:59Z", "base_id": "Q04_AI_DEVELOPMENT", "candidate_policy": "flag", "language": "zh", "query": "Apple披露了哪些人工智能产品研发信息？", "query_id": "Q04_AI_DEVELOPMENT_ZH"}
+{"as_of": "2025-10-31T23:59:59Z", "base_id": "Q05_REGULATION", "candidate_policy": "flag", "language": "en", "query": "What regulatory actions involving Apple were reported?", "query_id": "Q05_REGULATION_EN"}
+{"as_of": "2025-10-31T23:59:59Z", "base_id": "Q05_REGULATION", "candidate_policy": "flag", "language": "zh", "query": "图中报告了哪些涉及Apple的监管行动？", "query_id": "Q05_REGULATION_ZH"}
+{"as_of": "2025-10-31T23:59:59Z", "base_id": "Q06_OFFICIAL_RESULTS_DOCUMENTS", "candidate_policy": "flag", "language": "en", "query": "Which official documents reported Apple's FY2025 Q4 results?", "query_id": "Q06_OFFICIAL_RESULTS_DOCUMENTS_EN"}
+{"as_of": "2025-10-31T23:59:59Z", "base_id": "Q06_OFFICIAL_RESULTS_DOCUMENTS", "candidate_policy": "flag", "language": "zh", "query": "哪些官方文档披露了Apple FY2025 Q4 的业绩？", "query_id": "Q06_OFFICIAL_RESULTS_DOCUMENTS_ZH"}
+{"as_of": "2025-10-31T23:59:59Z", "base_id": "Q07_SHARE_REPURCHASE", "candidate_policy": "flag", "language": "en", "query": "How much stock did Apple repurchase in FY2025 Q4?", "query_id": "Q07_SHARE_REPURCHASE_EN"}
+{"as_of": "2025-10-31T23:59:59Z", "base_id": "Q07_SHARE_REPURCHASE", "candidate_policy": "flag", "language": "zh", "query": "Apple在 FY2025 Q4 回购了多少股票？", "query_id": "Q07_SHARE_REPURCHASE_ZH"}
+{"as_of": "2025-10-31T23:59:59Z", "base_id": "Q08_NET_CASH", "candidate_policy": "flag", "language": "en", "query": "What was Apple's net cash position at the period end?", "query_id": "Q08_NET_CASH_EN"}
+{"as_of": "2025-10-31T23:59:59Z", "base_id": "Q08_NET_CASH", "candidate_policy": "flag", "language": "zh", "query": "Apple期末净现金是多少？", "query_id": "Q08_NET_CASH_ZH"}

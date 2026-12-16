@@ -1,0 +1,25 @@
+{
+  "dataset_version": "apple_fy2025_q4_attribute_layer_v1.0",
+  "quarter_id": "APPLE_FY2025_Q4",
+  "company_id": "COMPANY:AAPL",
+  "graph_as_of": "2025-10-31T23:59:59Z",
+  "inputs": {
+    "document_nodes": "04_统一文档层/document_nodes.jsonl",
+    "extraction_units": "04_统一文档层/extraction_units.jsonl",
+    "entity_nodes": "05_知识图谱层/entity_nodes.csv"
+  },
+  "output_directory": "06_属性层",
+  "source_hierarchy": [
+    {"document_type": "SEC_10K", "priority": 100, "use": "精确年度财务数值、期末余额与公司规模"},
+    {"document_type": "EARNINGS_CALL", "priority": 80, "use": "补充Q4季度口径、资本配置和下一季度指引"},
+    {"document_type": "NEWS", "priority": 0, "use": "不生成正式属性节点"}
+  ],
+  "quality_gates": {
+    "require_evidence_for_every_attribute": true,
+    "require_exact_evidence_offsets": true,
+    "require_company_edge_for_every_attribute": true,
+    "reject_future_available_time": true,
+    "reject_news_as_formal_attribute_source": true,
+    "reject_legacy_189_dimension_features": true
+  }
+}

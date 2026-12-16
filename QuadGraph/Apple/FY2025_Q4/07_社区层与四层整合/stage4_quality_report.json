@@ -1,0 +1,146 @@
+{
+  "checks": {
+    "all_communities_marked_candidate": true,
+    "all_unified_edge_endpoints_exist": true,
+    "assignment_matches_document_edges": true,
+    "candidate_review_flags_propagated": true,
+    "community_document_counts_exact": true,
+    "community_evidence_exact_copy": true,
+    "community_member_counts_exact": true,
+    "community_similarity_projection_connected": true,
+    "every_document_assigned_once": true,
+    "every_member_edge_has_provenance": true,
+    "exactly_four_layers": true,
+    "financial_community_has_attributes": true,
+    "minimum_community_size": true,
+    "no_future_nodes": true,
+    "positive_silhouette": true,
+    "primary_sources_share_financial_community": true,
+    "provenance_matches_assignment": true,
+    "selected_cluster_count_matches": true,
+    "similarity_edges_are_thresholded": true,
+    "unified_edge_layers_match_registry": true,
+    "unique_community_evidence_links": true,
+    "unique_community_ids": true,
+    "unique_unified_edge_ids": true,
+    "unique_unified_node_ids": true
+  },
+  "clustering_candidates": [
+    {
+      "adjusted_score": 0.20745723,
+      "cluster_count": 6,
+      "maximum_cluster_size": 19,
+      "minimum_cluster_size": 2,
+      "silhouette": 0.21476492,
+      "undersized_cluster_count": 0
+    },
+    {
+      "adjusted_score": 0.22756639,
+      "cluster_count": 7,
+      "maximum_cluster_size": 17,
+      "minimum_cluster_size": 2,
+      "silhouette": 0.23410485,
+      "undersized_cluster_count": 0
+    },
+    {
+      "adjusted_score": 0.27625502,
+      "cluster_count": 8,
+      "maximum_cluster_size": 17,
+      "minimum_cluster_size": 2,
+      "silhouette": 0.28279348,
+      "undersized_cluster_count": 0
+    },
+    {
+      "adjusted_score": 0.30984169,
+      "cluster_count": 9,
+      "maximum_cluster_size": 17,
+      "minimum_cluster_size": 2,
+      "silhouette": 0.31638015,
+      "undersized_cluster_count": 0
+    },
+    {
+      "adjusted_score": 0.34400294,
+      "cluster_count": 10,
+      "maximum_cluster_size": 9,
+      "minimum_cluster_size": 2,
+      "silhouette": 0.34746448,
+      "undersized_cluster_count": 0
+    },
+    {
+      "adjusted_score": 0.37205279,
+      "cluster_count": 11,
+      "maximum_cluster_size": 9,
+      "minimum_cluster_size": 2,
+      "silhouette": 0.37551433,
+      "undersized_cluster_count": 0
+    },
+    {
+      "adjusted_score": 0.3950458,
+      "cluster_count": 12,
+      "maximum_cluster_size": 9,
+      "minimum_cluster_size": 2,
+      "silhouette": 0.39850734,
+      "undersized_cluster_count": 0
+    }
+  ],
+  "community_sizes": {
+    "COMM:AAPL:103d00f6eb80a499d0db": 3,
+    "COMM:AAPL:237b0e881c9fe2431108": 2,
+    "COMM:AAPL:361ea5cfe707b881f55e": 3,
+    "COMM:AAPL:509e1dd1691d56311a9f": 5,
+    "COMM:AAPL:5e1553e735d23fac0638": 2,
+    "COMM:AAPL:6e413833a0f501306bf6": 3,
+    "COMM:AAPL:abad5040519e7219b00d": 7,
+    "COMM:AAPL:b1a880adb1bc88b1d20b": 2,
+    "COMM:AAPL:b416fce6ad9f670ba426": 3,
+    "COMM:AAPL:cc2fe3811587cdf986b5": 5,
+    "COMM:AAPL:e8c1d50c6c7f2de73ae5": 9,
+    "COMM:AAPL:eb6c1c245db1e633fee1": 8
+  },
+  "counts": {
+    "assigned_documents": 52,
+    "community_document_edges": 52,
+    "community_evidence_links": 3259,
+    "community_member_edges": 499,
+    "community_nodes": 12,
+    "community_relation_edges": 46,
+    "document_similarity_edges": 292,
+    "unassigned_documents": 0,
+    "unified_edges": 1884,
+    "unified_nodes": 385
+  },
+  "dataset_version": "apple_fy2025_q4_quadgraph_v1.0",
+  "generated_at": "2026-10-21T06:51:06Z",
+  "limitations": [
+    "This is a single-company, single-quarter community layer; community stability across firms and time is not yet evaluated.",
+    "Community titles are deterministic summaries of graph features and are not independently verified factual claims.",
+    "The selected number of communities is optimized within the configured range of 6 to 12 only."
+  ],
+  "method_notes": [
+    "Communities represent similarity among disclosures, not causal or business relations.",
+    "Apple itself is excluded as a clustering feature because it occurs in nearly every document.",
+    "Candidate event flags propagate to community review metadata.",
+    "All community member links retain source-document provenance.",
+    "Single-document communities are retained when the optimized partition isolates a disclosure; no document is discarded."
+  ],
+  "runtime": {
+    "numpy": "1.26.4",
+    "python": "3.12.4",
+    "scikit_learn": "1.5.0"
+  },
+  "selected_clustering": {
+    "adjusted_score": 0.3950458,
+    "cluster_count": 12,
+    "maximum_cluster_size": 9,
+    "minimum_cluster_size": 2,
+    "silhouette": 0.39850734,
+    "undersized_cluster_count": 0
+  },
+  "unified_node_counts_by_layer": {
+    "ATTRIBUTE": 182,
+    "COMMUNITY": 12,
+    "DOCUMENT": 52,
+    "KNOWLEDGE": 139
+  },
+  "verification_status": "VERIFIED"
+}
