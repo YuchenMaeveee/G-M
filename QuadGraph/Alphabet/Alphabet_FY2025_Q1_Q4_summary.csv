@@ -1,0 +1,5 @@
+﻿quarter_id,status,graph_as_of,financial_report_nodes,earnings_call_nodes,news_nodes,community_nodes,document_nodes,entity_nodes,event_nodes,attribute_nodes,unified_nodes,unified_edges,retrieval_smoke_hit_rate,evidence_offset_failures,news_selected_start,news_selected_end,news_candidate_end
+ALPHABET_FY2025_Q1,PASS,2025-04-25T23:59:59Z,1,1,60,10,62,38,120,23,253,1598,1.0,0,2025-01-14,2025-04-24,2025-04-24
+ALPHABET_FY2025_Q2,PASS,2025-07-24T23:59:59Z,1,1,60,10,62,39,141,23,275,1748,1.0,0,2025-04-04,2025-07-23,2025-07-23
+ALPHABET_FY2025_Q3,PASS,2025-10-30T23:59:59Z,1,1,60,9,62,39,143,23,276,1765,1.0,0,2025-07-01,2025-10-28,2025-10-28
+ALPHABET_FY2025_Q4,PASS,2026-02-05T23:59:59Z,1,1,60,10,62,38,136,23,269,1607,1.0,0,2025-10-24,2026-01-19,2026-01-19

@@ -1,0 +1,18 @@
+{
+  "ecc": {
+    "components": 38,
+    "keydev_id": 1939635616,
+    "path": "D:\\G-M\\ECC_Transcript.parquet",
+    "transcript_id": 3424905
+  },
+  "news": {
+    "documents": 60,
+    "path": "D:\\G-M\\outputs\\Alphabet_QuadGraph\\FY2025_Q1\\01_最终新闻节点\\alphabet_fy2025_q1_news_nodes.jsonl"
+  },
+  "quarter_id": "ALPHABET_FY2025_Q1",
+  "sec": {
+    "pages": 66,
+    "path": "D:\\G-M\\outputs\\SP100_Selected_Companies_SEC_Financial_Reports_PDF\\Alphabet_Inc\\2025\\2025-04-25_10-Q_report-2025-03-31_0001652044-25-000043.pdf",
+    "sha256": "5ae1230f198e2d5fa7475d1ab60f5622f09bf15840426ec7b5ddcbdfbc756621"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "as_of_filter_field": "available_time",
+  "retrieval_method": "deterministic token-overlap smoke index",
+  "source_graph": "07_社区层与四层整合"
+}

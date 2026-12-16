@@ -1,0 +1,24 @@
+﻿metric_id,metric_name,category,canonical_unit,description,source_priority,dataset_version
+METRIC:REVENUES,Revenues,revenue,USD_MILLIONS,Alphabet Revenues,SEC filing > earnings call > news,alphabet_fy2025_q1_attribute_layer_v1.0
+METRIC:COST_OF_REVENUES,Cost of revenues,cost,USD_MILLIONS,Alphabet Cost of revenues,SEC filing > earnings call > news,alphabet_fy2025_q1_attribute_layer_v1.0
+METRIC:R_AND_D_EXPENSE,Research and development,operating_expense,USD_MILLIONS,Alphabet Research and development,SEC filing > earnings call > news,alphabet_fy2025_q1_attribute_layer_v1.0
+METRIC:SALES_MARKETING_EXPENSE,Sales and marketing expense,operating_expense,USD_MILLIONS,Alphabet Sales and marketing expense,SEC filing > earnings call > news,alphabet_fy2025_q1_attribute_layer_v1.0
+METRIC:G_AND_A_EXPENSE,General and administrative expense,operating_expense,USD_MILLIONS,Alphabet General and administrative expense,SEC filing > earnings call > news,alphabet_fy2025_q1_attribute_layer_v1.0
+METRIC:TOTAL_COSTS_AND_EXPENSES,Total costs and expenses,operating_expense,USD_MILLIONS,Alphabet Total costs and expenses,SEC filing > earnings call > news,alphabet_fy2025_q1_attribute_layer_v1.0
+METRIC:OPERATING_INCOME,Income from operations,profitability,USD_MILLIONS,Alphabet Income from operations,SEC filing > earnings call > news,alphabet_fy2025_q1_attribute_layer_v1.0
+METRIC:OTHER_INCOME_EXPENSE_NET,"Other income (expense), net",non_operating,USD_MILLIONS,"Alphabet Other income (expense), net",SEC filing > earnings call > news,alphabet_fy2025_q1_attribute_layer_v1.0
+METRIC:INCOME_BEFORE_TAXES,Income before income taxes,profitability,USD_MILLIONS,Alphabet Income before income taxes,SEC filing > earnings call > news,alphabet_fy2025_q1_attribute_layer_v1.0
+METRIC:PROVISION_FOR_INCOME_TAXES,Provision for income taxes,tax,USD_MILLIONS,Alphabet Provision for income taxes,SEC filing > earnings call > news,alphabet_fy2025_q1_attribute_layer_v1.0
+METRIC:NET_INCOME,Net income,profitability,USD_MILLIONS,Alphabet Net income,SEC filing > earnings call > news,alphabet_fy2025_q1_attribute_layer_v1.0
+METRIC:BASIC_EPS,Basic net income per share,per_share,USD_PER_SHARE,Alphabet Basic net income per share,SEC filing > earnings call > news,alphabet_fy2025_q1_attribute_layer_v1.0
+METRIC:DILUTED_EPS,Diluted net income per share,per_share,USD_PER_SHARE,Alphabet Diluted net income per share,SEC filing > earnings call > news,alphabet_fy2025_q1_attribute_layer_v1.0
+METRIC:CASH_AND_CASH_EQUIVALENTS,Cash and cash equivalents,balance_sheet,USD_MILLIONS,Alphabet Cash and cash equivalents,SEC filing > earnings call > news,alphabet_fy2025_q1_attribute_layer_v1.0
+METRIC:MARKETABLE_SECURITIES,Marketable securities,balance_sheet,USD_MILLIONS,Alphabet Marketable securities,SEC filing > earnings call > news,alphabet_fy2025_q1_attribute_layer_v1.0
+METRIC:CASH_AND_MARKETABLE_SECURITIES,"Total cash, cash equivalents, and marketable securities",balance_sheet,USD_MILLIONS,"Alphabet Total cash, cash equivalents, and marketable securities",SEC filing > earnings call > news,alphabet_fy2025_q1_attribute_layer_v1.0
+METRIC:ACCOUNTS_RECEIVABLE_NET,"Accounts receivable, net",balance_sheet,USD_MILLIONS,"Alphabet Accounts receivable, net",SEC filing > earnings call > news,alphabet_fy2025_q1_attribute_layer_v1.0
+METRIC:TOTAL_CURRENT_ASSETS,Total current assets,balance_sheet,USD_MILLIONS,Alphabet Total current assets,SEC filing > earnings call > news,alphabet_fy2025_q1_attribute_layer_v1.0
+METRIC:PROPERTY_EQUIPMENT_NET,"Property and equipment, net",balance_sheet,USD_MILLIONS,"Alphabet Property and equipment, net",SEC filing > earnings call > news,alphabet_fy2025_q1_attribute_layer_v1.0
+METRIC:TOTAL_ASSETS,Total assets,balance_sheet,USD_MILLIONS,Alphabet Total assets,SEC filing > earnings call > news,alphabet_fy2025_q1_attribute_layer_v1.0
+METRIC:ACCOUNTS_PAYABLE,Accounts payable,balance_sheet,USD_MILLIONS,Alphabet Accounts payable,SEC filing > earnings call > news,alphabet_fy2025_q1_attribute_layer_v1.0
+METRIC:TOTAL_CURRENT_LIABILITIES,Total current liabilities,balance_sheet,USD_MILLIONS,Alphabet Total current liabilities,SEC filing > earnings call > news,alphabet_fy2025_q1_attribute_layer_v1.0
+METRIC:LONG_TERM_DEBT,Long-term debt,balance_sheet,USD_MILLIONS,Alphabet Long-term debt,SEC filing > earnings call > news,alphabet_fy2025_q1_attribute_layer_v1.0

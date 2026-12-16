@@ -1,0 +1,9 @@
+﻿query_id,query,expected_layers,expected_terms,passed,top_node_id,top_score
+Q01,Alphabet revenues and net income,"[""ATTRIBUTE""]","[""revenues"", ""net income""]",1,DOC:GOOGL:FY2025Q1:ECC,3.115904
+Q02,Alphabet Google Cloud growth,"[""COMMUNITY"", ""DOCUMENT"", ""KNOWLEDGE""]","[""google cloud"", ""cloud""]",1,COMM:GOOGL:Q1:CLOUD,4.06066
+Q03,Alphabet Gemini DeepMind TPU AI,"[""DOCUMENT"", ""KNOWLEDGE""]","[""gemini"", ""deepmind"", ""tpu""]",1,COMM:GOOGL:Q1:AI,5.654701
+Q04,Alphabet Google Search advertising,"[""COMMUNITY"", ""DOCUMENT"", ""KNOWLEDGE""]","[""search"", ""advertising""]",1,PRODUCT:GOOGLE_SEARCH,4.224745
+Q05,Alphabet cash marketable securities,"[""ATTRIBUTE""]","[""cash"", ""marketable securities""]",1,ATTR:cd939add16b5e7989d4f,3.904534
+Q06,Alphabet YouTube subscriptions,"[""COMMUNITY"", ""DOCUMENT"", ""KNOWLEDGE""]","[""youtube"", ""subscription""]",1,COMM:GOOGL:Q1:YOUTUBE,3.894427
+Q07,Alphabet Waymo robotaxi,"[""DOCUMENT"", ""KNOWLEDGE""]","[""waymo"", ""robotaxi""]",1,COMM:GOOGL:Q1:WAYMO_OTHERBETS,3.755929
+Q08,Alphabet antitrust DOJ FTC policy,"[""DOCUMENT"", ""KNOWLEDGE""]","[""antitrust"", ""doj"", ""ftc""]",1,COMM:GOOGL:Q1:LEGAL,5.301784

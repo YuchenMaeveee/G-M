@@ -1,0 +1,127 @@
+{
+  "advertising_search": {
+    "keywords": [
+      "google search",
+      "search",
+      "advertising",
+      "ads",
+      "ad revenue",
+      "traffic acquisition"
+    ],
+    "title": "Search and advertising"
+  },
+  "ai": {
+    "keywords": [
+      "artificial intelligence",
+      "generative ai",
+      "gemini",
+      "deepmind",
+      "llm",
+      "tpu"
+    ],
+    "title": "AI models, products and infrastructure"
+  },
+  "cloud": {
+    "keywords": [
+      "google cloud",
+      "cloud",
+      "cloud revenue",
+      "cloud contract",
+      "workspace"
+    ],
+    "title": "Google Cloud growth and customers"
+  },
+  "financial": {
+    "keywords": [
+      "revenue",
+      "earnings",
+      "margin",
+      "profit",
+      "cash flow",
+      "capex",
+      "capital expenditure"
+    ],
+    "title": "Financial performance and capital"
+  },
+  "infrastructure": {
+    "keywords": [
+      "data center",
+      "server",
+      "technical infrastructure",
+      "capital expenditure",
+      "energy"
+    ],
+    "title": "Data centers and technical infrastructure"
+  },
+  "legal": {
+    "keywords": [
+      "lawsuit",
+      "court",
+      "legal",
+      "judge",
+      "antitrust",
+      "doj",
+      "ftc",
+      "regulator",
+      "privacy",
+      "copyright"
+    ],
+    "title": "Regulation, litigation and governance"
+  },
+  "markets": {
+    "keywords": [
+      "china",
+      "europe",
+      "india",
+      "microsoft",
+      "amazon",
+      "meta",
+      "openai",
+      "competition",
+      "eu"
+    ],
+    "title": "Markets and competition"
+  },
+  "products_platforms": {
+    "keywords": [
+      "android",
+      "chrome",
+      "google play",
+      "pixel",
+      "maps",
+      "workspace"
+    ],
+    "title": "Consumer platforms and devices"
+  },
+  "waymo_otherbets": {
+    "keywords": [
+      "waymo",
+      "robotaxi",
+      "other bets",
+      "autonomous driving"
+    ],
+    "title": "Waymo and Other Bets"
+  },
+  "workforce": {
+    "keywords": [
+      "executive",
+      "chief",
+      "layoff",
+      "job",
+      "employee",
+      "workforce",
+      "departure",
+      "hiring"
+    ],
+    "title": "Leadership and workforce"
+  },
+  "youtube": {
+    "keywords": [
+      "youtube",
+      "youtube ads",
+      "youtube premium",
+      "subscriptions"
+    ],
+    "title": "YouTube and subscriptions"
+  }
+}
