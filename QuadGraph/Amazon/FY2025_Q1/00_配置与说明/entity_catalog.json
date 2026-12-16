@@ -1,0 +1,377 @@
+[
+  {
+    "aliases": [
+      "Amazon.com, Inc.",
+      "Amazon.com",
+      "Amazon",
+      "AMZN"
+    ],
+    "canonical_name": "Amazon.com, Inc.",
+    "description": "Target company.",
+    "entity_id": "COMPANY:AMZN",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Andy Jassy",
+      "Jassy"
+    ],
+    "canonical_name": "Andy Jassy",
+    "description": "President and Chief Executive Officer.",
+    "entity_id": "PERSON:ANDY_JASSY",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "Brian Olsavsky",
+      "Olsavsky"
+    ],
+    "canonical_name": "Brian Olsavsky",
+    "description": "Chief Financial Officer.",
+    "entity_id": "PERSON:BRIAN_OLSAVSKY",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "Jeff Bezos",
+      "Bezos"
+    ],
+    "canonical_name": "Jeff Bezos",
+    "description": "Founder and Executive Chair.",
+    "entity_id": "PERSON:JEFF_BEZOS",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "North America segment",
+      "North America"
+    ],
+    "canonical_name": "North America",
+    "description": "North America operating segment.",
+    "entity_id": "SEGMENT:NORTH_AMERICA",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "International segment",
+      "International"
+    ],
+    "canonical_name": "International",
+    "description": "International operating segment.",
+    "entity_id": "SEGMENT:INTERNATIONAL",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Amazon Web Services",
+      "AWS"
+    ],
+    "canonical_name": "Amazon Web Services",
+    "description": "Cloud-computing operating segment.",
+    "entity_id": "SEGMENT:AWS",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Amazon Prime",
+      "Prime membership",
+      "Prime members"
+    ],
+    "canonical_name": "Amazon Prime",
+    "description": "Membership program.",
+    "entity_id": "PRODUCT:PRIME",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Prime Video"
+    ],
+    "canonical_name": "Prime Video",
+    "description": "Video service.",
+    "entity_id": "PRODUCT:PRIME_VIDEO",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Alexa",
+      "Alexa+"
+    ],
+    "canonical_name": "Alexa",
+    "description": "Voice assistant and device service.",
+    "entity_id": "PRODUCT:ALEXA",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Kindle"
+    ],
+    "canonical_name": "Kindle",
+    "description": "Digital reading product.",
+    "entity_id": "PRODUCT:KINDLE",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Rufus"
+    ],
+    "canonical_name": "Rufus",
+    "description": "AI shopping assistant.",
+    "entity_id": "PRODUCT:RUFUS",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Whole Foods",
+      "Whole Foods Market"
+    ],
+    "canonical_name": "Whole Foods Market",
+    "description": "Grocery business.",
+    "entity_id": "BUSINESS:WHOLE_FOODS",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "advertising services",
+      "advertising business",
+      "Amazon Ads"
+    ],
+    "canonical_name": "Advertising services",
+    "description": "Advertising business.",
+    "entity_id": "BUSINESS:ADVERTISING",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Project Kuiper",
+      "Kuiper"
+    ],
+    "canonical_name": "Project Kuiper",
+    "description": "Satellite broadband initiative.",
+    "entity_id": "BUSINESS:KUIPER",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Zoox"
+    ],
+    "canonical_name": "Zoox",
+    "description": "Autonomous mobility subsidiary.",
+    "entity_id": "BUSINESS:ZOOX",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "artificial intelligence",
+      "generative AI",
+      "AI"
+    ],
+    "canonical_name": "Artificial intelligence",
+    "description": "Artificial intelligence.",
+    "entity_id": "TECH:AI",
+    "entity_type": "PolicyOrTechnology"
+  },
+  {
+    "aliases": [
+      "Amazon Bedrock",
+      "Bedrock"
+    ],
+    "canonical_name": "Amazon Bedrock",
+    "description": "AWS generative-AI platform.",
+    "entity_id": "TECH:BEDROCK",
+    "entity_type": "PolicyOrTechnology"
+  },
+  {
+    "aliases": [
+      "Trainium",
+      "Trainium2",
+      "Trainium3"
+    ],
+    "canonical_name": "AWS Trainium",
+    "description": "AWS AI accelerator.",
+    "entity_id": "TECH:TRAINIUM",
+    "entity_type": "PolicyOrTechnology"
+  },
+  {
+    "aliases": [
+      "Inferentia",
+      "Inferentia2"
+    ],
+    "canonical_name": "AWS Inferentia",
+    "description": "AWS inference accelerator.",
+    "entity_id": "TECH:INFERENTIA",
+    "entity_type": "PolicyOrTechnology"
+  },
+  {
+    "aliases": [
+      "Anthropic"
+    ],
+    "canonical_name": "Anthropic",
+    "description": "AI company and Amazon investee/partner.",
+    "entity_id": "ORG:ANTHROPIC",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Microsoft"
+    ],
+    "canonical_name": "Microsoft",
+    "description": "Cloud and AI competitor.",
+    "entity_id": "ORG:MICROSOFT",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Google",
+      "Alphabet"
+    ],
+    "canonical_name": "Google",
+    "description": "Cloud, advertising, and retail competitor.",
+    "entity_id": "ORG:GOOGLE",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Walmart"
+    ],
+    "canonical_name": "Walmart",
+    "description": "Retail competitor.",
+    "entity_id": "ORG:WALMART",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Federal Trade Commission",
+      "FTC"
+    ],
+    "canonical_name": "Federal Trade Commission",
+    "description": "U.S. competition regulator.",
+    "entity_id": "ORG:FTC",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "Securities and Exchange Commission",
+      "SEC"
+    ],
+    "canonical_name": "SEC",
+    "description": "U.S. securities regulator.",
+    "entity_id": "ORG:SEC",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "European Union",
+      "EU"
+    ],
+    "canonical_name": "European Union",
+    "description": "European Union.",
+    "entity_id": "ORG:EU",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "United States",
+      "U.S.",
+      "US"
+    ],
+    "canonical_name": "United States",
+    "description": "Market and jurisdiction.",
+    "entity_id": "GEO:UNITED_STATES",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "China",
+      "Chinese"
+    ],
+    "canonical_name": "China",
+    "description": "Market and sourcing geography.",
+    "entity_id": "GEO:CHINA",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "Europe",
+      "European"
+    ],
+    "canonical_name": "Europe",
+    "description": "Market geography.",
+    "entity_id": "GEO:EUROPE",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "net sales",
+      "revenue",
+      "revenues"
+    ],
+    "canonical_name": "Net sales",
+    "description": "Net-sales concept.",
+    "entity_id": "FIN:NET_SALES",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "operating income",
+      "income from operations"
+    ],
+    "canonical_name": "Operating income",
+    "description": "Operating-income concept.",
+    "entity_id": "FIN:OPERATING_INCOME",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "net income",
+      "profit",
+      "earnings"
+    ],
+    "canonical_name": "Net income",
+    "description": "Net-income concept.",
+    "entity_id": "FIN:NET_INCOME",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "operating cash flow",
+      "cash flow from operations"
+    ],
+    "canonical_name": "Operating cash flow",
+    "description": "Operating-cash-flow concept.",
+    "entity_id": "FIN:OPERATING_CASH_FLOW",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "free cash flow",
+      "FCF"
+    ],
+    "canonical_name": "Free cash flow",
+    "description": "Free-cash-flow concept.",
+    "entity_id": "FIN:FREE_CASH_FLOW",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "capital expenditures",
+      "capital expenditure",
+      "CapEx",
+      "capex"
+    ],
+    "canonical_name": "Capital expenditures",
+    "description": "Capital-expenditure concept.",
+    "entity_id": "FIN:CAPEX",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "tariff",
+      "tariffs",
+      "trade policy"
+    ],
+    "canonical_name": "Tariffs and trade policy",
+    "description": "Tariffs and trade policy.",
+    "entity_id": "POLICY:TARIFFS",
+    "entity_type": "PolicyOrTechnology"
+  }
+]

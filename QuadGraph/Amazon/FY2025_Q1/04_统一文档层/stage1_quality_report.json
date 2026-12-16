@@ -1,0 +1,10 @@
+{
+  "all_sources_within_graph_as_of": true,
+  "chunks_are_graph_nodes": false,
+  "document_nodes": 62,
+  "earnings_call_nodes": 1,
+  "extraction_units": 305,
+  "financial_report_nodes": 1,
+  "news_nodes": 60,
+  "status": "PASS"
+}

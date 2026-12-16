@@ -1,0 +1,9 @@
+﻿query_id,query,expected_layers,expected_terms,passed,top_node_id,top_score
+Q01,Amazon net sales and net income,"[""ATTRIBUTE""]","[""net sales"", ""net income""]",1,NEWS:AMZN:20250206:298e1d1b613f,3.468165
+Q02,Amazon AWS cloud growth,"[""COMMUNITY"", ""DOCUMENT"", ""KNOWLEDGE""]","[""aws"", ""cloud""]",1,COMM:AMZN:Q1:AWS_CLOUD,4.264911
+Q03,Amazon AI Bedrock Trainium Anthropic,"[""DOCUMENT"", ""KNOWLEDGE""]","[""bedrock"", ""trainium"", ""anthropic""]",1,NEWS:AMZN:20250420:4359f4931155,4.756495
+Q04,Amazon retail marketplace sellers,"[""COMMUNITY"", ""DOCUMENT"", ""KNOWLEDGE""]","[""retail"", ""marketplace"", ""seller""]",1,COMM:AMZN:Q1:RETAIL,5.166667
+Q05,Amazon capital expenditures cash,"[""ATTRIBUTE""]","[""capital expenditure"", ""cash""]",1,COMM:AMZN:Q1:FINANCIAL,3.534522
+Q06,Amazon advertising services,"[""COMMUNITY"", ""DOCUMENT"", ""KNOWLEDGE""]","[""advertising"", ""ads""]",1,BUSINESS:ADVERTISING,4.224745
+Q07,Amazon Prime Alexa Kuiper products,"[""DOCUMENT"", ""KNOWLEDGE""]","[""prime"", ""alexa"", ""kuiper""]",1,DOC:AMZN:FY2025Q1:ECC,4.6165
+Q08,Amazon tariffs antitrust FTC policy,"[""DOCUMENT"", ""KNOWLEDGE""]","[""tariff"", ""antitrust"", ""ftc""]",1,COMM:AMZN:Q1:LEGAL,3.603023
