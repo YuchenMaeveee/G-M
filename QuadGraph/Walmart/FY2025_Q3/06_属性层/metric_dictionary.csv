@@ -1,0 +1,23 @@
+﻿metric_id,metric_name,category,canonical_unit,description,source_priority,dataset_version
+METRIC:NET_SALES,Net sales,revenue,USD_MILLIONS,Walmart Net sales,SEC filing > earnings call > news,walmart_fy2025_q3_attribute_layer_v1.0
+METRIC:MEMBERSHIP_INCOME,Membership and other income,revenue,USD_MILLIONS,Walmart Membership and other income,SEC filing > earnings call > news,walmart_fy2025_q3_attribute_layer_v1.0
+METRIC:TOTAL_REVENUES,Total revenues,revenue,USD_MILLIONS,Walmart Total revenues,SEC filing > earnings call > news,walmart_fy2025_q3_attribute_layer_v1.0
+METRIC:COST_OF_SALES,Cost of sales,cost,USD_MILLIONS,Walmart Cost of sales,SEC filing > earnings call > news,walmart_fy2025_q3_attribute_layer_v1.0
+METRIC:OPERATING_SG_AND_A_EXPENSE,"Operating, selling, general and administrative expenses",operating_expense,USD_MILLIONS,"Walmart Operating, selling, general and administrative expenses",SEC filing > earnings call > news,walmart_fy2025_q3_attribute_layer_v1.0
+METRIC:OPERATING_INCOME,Operating income,profitability,USD_MILLIONS,Walmart Operating income,SEC filing > earnings call > news,walmart_fy2025_q3_attribute_layer_v1.0
+METRIC:INTEREST_NET,"Interest, net",financing_cost,USD_MILLIONS,"Walmart Interest, net",SEC filing > earnings call > news,walmart_fy2025_q3_attribute_layer_v1.0
+METRIC:INCOME_BEFORE_TAXES,Income before income taxes,profitability,USD_MILLIONS,Walmart Income before income taxes,SEC filing > earnings call > news,walmart_fy2025_q3_attribute_layer_v1.0
+METRIC:PROVISION_FOR_INCOME_TAXES,Provision for income taxes,tax,USD_MILLIONS,Walmart Provision for income taxes,SEC filing > earnings call > news,walmart_fy2025_q3_attribute_layer_v1.0
+METRIC:NET_INCOME,Consolidated net income,profitability,USD_MILLIONS,Walmart Consolidated net income,SEC filing > earnings call > news,walmart_fy2025_q3_attribute_layer_v1.0
+METRIC:NET_INCOME_ATTRIBUTABLE_TO_WALMART,Net income attributable to Walmart,profitability,USD_MILLIONS,Walmart Net income attributable to Walmart,SEC filing > earnings call > news,walmart_fy2025_q3_attribute_layer_v1.0
+METRIC:BASIC_EPS,Basic net income per common share attributable to Walmart,per_share,USD_PER_SHARE,Walmart Basic net income per common share attributable to Walmart,SEC filing > earnings call > news,walmart_fy2025_q3_attribute_layer_v1.0
+METRIC:DILUTED_EPS,Diluted net income per common share attributable to Walmart,per_share,USD_PER_SHARE,Walmart Diluted net income per common share attributable to Walmart,SEC filing > earnings call > news,walmart_fy2025_q3_attribute_layer_v1.0
+METRIC:CASH_AND_CASH_EQUIVALENTS,Cash and cash equivalents,balance_sheet,USD_MILLIONS,Walmart Cash and cash equivalents,SEC filing > earnings call > news,walmart_fy2025_q3_attribute_layer_v1.0
+METRIC:RECEIVABLES_NET,"Receivables, net",balance_sheet,USD_MILLIONS,"Walmart Receivables, net",SEC filing > earnings call > news,walmart_fy2025_q3_attribute_layer_v1.0
+METRIC:INVENTORY,Inventories,balance_sheet,USD_MILLIONS,Walmart Inventories,SEC filing > earnings call > news,walmart_fy2025_q3_attribute_layer_v1.0
+METRIC:TOTAL_CURRENT_ASSETS,Total current assets,balance_sheet,USD_MILLIONS,Walmart Total current assets,SEC filing > earnings call > news,walmart_fy2025_q3_attribute_layer_v1.0
+METRIC:PROPERTY_EQUIPMENT_NET,"Property and equipment, net",balance_sheet,USD_MILLIONS,"Walmart Property and equipment, net",SEC filing > earnings call > news,walmart_fy2025_q3_attribute_layer_v1.0
+METRIC:TOTAL_ASSETS,Total assets,balance_sheet,USD_MILLIONS,Walmart Total assets,SEC filing > earnings call > news,walmart_fy2025_q3_attribute_layer_v1.0
+METRIC:ACCOUNTS_PAYABLE,Accounts payable,balance_sheet,USD_MILLIONS,Walmart Accounts payable,SEC filing > earnings call > news,walmart_fy2025_q3_attribute_layer_v1.0
+METRIC:TOTAL_CURRENT_LIABILITIES,Total current liabilities,balance_sheet,USD_MILLIONS,Walmart Total current liabilities,SEC filing > earnings call > news,walmart_fy2025_q3_attribute_layer_v1.0
+METRIC:LONG_TERM_DEBT,Long-term debt,balance_sheet,USD_MILLIONS,Walmart Long-term debt,SEC filing > earnings call > news,walmart_fy2025_q3_attribute_layer_v1.0

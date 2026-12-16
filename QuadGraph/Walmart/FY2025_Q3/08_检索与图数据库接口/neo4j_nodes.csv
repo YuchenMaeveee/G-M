@@ -1,0 +1,187 @@
+﻿node_id:ID,:LABEL,name,node_type,available_time,status,quarter_id
+COMM:WMT:Q3:ECOMMERCE_ADS,COMMUNITY,"E-commerce, marketplace and advertising",DisclosureCommunity,2024-08-27T21:35:00Z,DETERMINISTIC_TOPIC_COMMUNITY,WALMART_FY2025_Q3
+COMM:WMT:Q3:FINANCIAL,COMMUNITY,Financial performance and capital,DisclosureCommunity,2024-12-06T00:00:00Z,DETERMINISTIC_TOPIC_COMMUNITY,WALMART_FY2025_Q3
+COMM:WMT:Q3:INTERNATIONAL,COMMUNITY,"Walmart International, Flipkart and PhonePe",DisclosureCommunity,2024-08-21T18:56:00Z,DETERMINISTIC_TOPIC_COMMUNITY,WALMART_FY2025_Q3
+COMM:WMT:Q3:LEGAL,COMMUNITY,"Regulation, litigation and governance",DisclosureCommunity,2024-10-18T20:56:00Z,DETERMINISTIC_TOPIC_COMMUNITY,WALMART_FY2025_Q3
+COMM:WMT:Q3:LOGISTICS,COMMUNITY,"Fulfillment, delivery and supply chain",DisclosureCommunity,2024-10-22T18:04:00Z,DETERMINISTIC_TOPIC_COMMUNITY,WALMART_FY2025_Q3
+COMM:WMT:Q3:MARKETS,COMMUNITY,"Trade, tariffs and competition",DisclosureCommunity,2024-10-22T20:06:00Z,DETERMINISTIC_TOPIC_COMMUNITY,WALMART_FY2025_Q3
+COMM:WMT:Q3:SAMS_CLUB,COMMUNITY,Sam's Club membership and operations,DisclosureCommunity,2024-09-17T16:32:00Z,DETERMINISTIC_TOPIC_COMMUNITY,WALMART_FY2025_Q3
+COMM:WMT:Q3:US_RETAIL,COMMUNITY,Walmart U.S. stores and omnichannel retail,DisclosureCommunity,2024-10-24T15:40:57Z,DETERMINISTIC_TOPIC_COMMUNITY,WALMART_FY2025_Q3
+COMM:WMT:Q3:WORKFORCE,COMMUNITY,Leadership and workforce,DisclosureCommunity,2024-09-07T05:41:24Z,DETERMINISTIC_TOPIC_COMMUNITY,WALMART_FY2025_Q3
+DOC:WMT:FY2025Q3:10Q,DOCUMENT,Walmart 10-Q for FY2025 Q3,FinancialReportDocument,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+DOC:WMT:FY2025Q3:ECC,DOCUMENT,Walmart FY2025 Q3 Earnings Call,EarningsCallDocument,2024-11-19T18:01:28Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+NEWS:WMT:20240810:a2eb0147befd,DOCUMENT,"Walmart, Home Depot, And Alibaba Earnings Put Retail On The Hot Seat",NewsDocument,2024-08-10T14:30:00Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20240810:b480cde6e83c,DOCUMENT,Flipkart Minutes & The Quick Commerce Olympics,NewsDocument,2024-08-10T23:51:11Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20240811:7cdbbfff1054,DOCUMENT,"Earnings Week Ahead: Walmart, Home Depot, Alibaba, Cisco and more",NewsDocument,2024-08-11T12:01:00Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20240815:2ae935862388,DOCUMENT,Walmart lifts annual profit forecast as consumers seek bargains,NewsDocument,2024-08-15T11:08:00Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20240819:1817b78677cd,DOCUMENT,How Walmart became an advertising powerhouse,NewsDocument,2024-08-19T04:00:00Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20240821:7d90d5d36459,DOCUMENT,JD.com Shares Fall as Walmart Plans Up to $3.7 Billion Stake Sale,NewsDocument,2024-08-21T06:40:00Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20240821:5fc34158a31b,DOCUMENT,Why Walmart’s JD.com investment had waning strategic value,NewsDocument,2024-08-21T10:07:00Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20240821:bbc79d5fdcb8,DOCUMENT,Walmart sells stake in Chinese ecommerce giant JD.com for $3.6bn,NewsDocument,2024-08-21T11:38:00Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20240822:1bf70aaa0f5a,DOCUMENT,"Walmart unwinds JD.com investment, to focus on own China ops",NewsDocument,2024-08-21T18:55:00Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20240822:7bbc3f1126f6,DOCUMENT,Walmart tears up China online strategy with JD.com stake sale,NewsDocument,2024-08-21T18:56:00Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20240823:07ad4010582e,DOCUMENT,Walmart partners with Burger King to offer discounted deals to members,NewsDocument,2024-08-22T17:18:00Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20240827:9f0f5aa85a03,DOCUMENT,Walmart to Offer Logistics Outside Its Own Marketplace Sales,NewsDocument,2024-08-27T17:07:00Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20240828:3b957d5b14f2,DOCUMENT,Walmart unveils new marketplace seller services for holiday boost,NewsDocument,2024-08-27T21:35:00Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20240830:7408d675f741,DOCUMENT,Dollar General Market Share Loss To Walmart Is 'Opposite Of What Historically Happens' When Consumers Stress: Analyst,NewsDocument,2024-08-30T16:13:43Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20240907:791f73682567,DOCUMENT,Companies like Walmart and even the US Police department start using VR for workforce training,NewsDocument,2024-09-07T05:41:24Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20240918:90f36c57235b,DOCUMENT,"Walmart's Sam's Club to raise hourly pay for 100,000 workers from November",NewsDocument,2024-09-17T16:32:00Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20240925:f23697609ee6,DOCUMENT,"Walmart Canada raises hourly store wages for about 40,000 workers",NewsDocument,2024-09-25T14:43:00Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20241001:de1c60533e18,DOCUMENT,"Mexico antitrust regulator to rule on Walmart unit in coming days, firm says",NewsDocument,2024-09-30T23:20:00Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20241001:009a34a93b6e,DOCUMENT,"3,887 Shares in Walmart Inc. (NYSE:WMT) Acquired by Silver Lake Advisory LLC",NewsDocument,2024-10-01T01:45:43Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20241001:4c681ab24879,DOCUMENT,"Walmart Inc. (NYSE:WMT) EVP John R. Furner Sells 13,125 Shares of Stock",NewsDocument,2024-10-01T08:50:12Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20241010:17f5f7dc5376,DOCUMENT,"Why Shrinking Price Differences Between Walmart, Kroger, And Albertsons Matter To Investors",NewsDocument,2024-10-10T13:50:00Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20241018:18ceee49d9e7,DOCUMENT,Walmart Reaches Settlement Agreement for Opioid-Related Lawsuits,NewsDocument,2024-10-18T20:56:00Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20241023:a7b6bad29430,DOCUMENT,Walmart to deliver US prescription medications in as soon as 30 minutes,NewsDocument,2024-10-22T18:04:00Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20241022:e1ed1c00e783,DOCUMENT,Walmart and Amazon threaten US drugstores in prescription delivery,NewsDocument,2024-10-22T20:06:00Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20241024:5225df77750b,DOCUMENT,"Commerzbank Aktiengesellschaft FI Sells 44,688 Shares of Walmart Inc. (NYSE:WMT)",NewsDocument,2024-10-24T13:45:08Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20241024:c9f27ffd729f,DOCUMENT,Courier Capital LLC Increases Stake in Walmart Inc. (NYSE:WMT),NewsDocument,2024-10-24T15:40:57Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20241119:601941398eeb,DOCUMENT,Stock market today: Wall Street drifts in mixed trading as Walmart's profit impresses,NewsDocument,2024-11-19T16:17:51Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20241119:f3e60440a50c,DOCUMENT,Walmart raises guidance as it beats third-quarter forecasts,NewsDocument,2024-11-19T17:29:00Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+NEWS:WMT:20241119:b4b109c864f1,DOCUMENT,Walmart Earnings: Holiday Shopping Is Off to a Strong Start,NewsDocument,2024-11-20T02:55:00Z,FINAL_HIGH_PRECISION_SELECTED,WALMART_FY2025_Q3
+COMPANY:WMT,KNOWLEDGE,Walmart Inc.,Company,2024-08-10T14:30:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+PERSON:DOUG_MCMILLON,KNOWLEDGE,Doug McMillon,Person,2024-08-15T11:08:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+PERSON:JOHN_DAVID_RAINEY,KNOWLEDGE,John David Rainey,Person,2024-08-19T04:00:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+PERSON:JOHN_FURNER,KNOWLEDGE,John Furner,Person,2024-10-01T08:50:12Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+PERSON:KATHRYN_MCLAY,KNOWLEDGE,Kathryn McLay,Person,2024-08-21T18:56:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+SEGMENT:WALMART_US,KNOWLEDGE,Walmart U.S.,BusinessSegment,2024-08-19T04:00:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+SEGMENT:WALMART_INTERNATIONAL,KNOWLEDGE,Walmart International,BusinessSegment,2024-08-21T18:56:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+SEGMENT:SAMS_CLUB,KNOWLEDGE,Sam's Club U.S.,BusinessSegment,2024-08-21T18:55:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+BUSINESS:ECOMMERCE,KNOWLEDGE,E-commerce,BusinessSegment,2024-08-10T23:51:11Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+BUSINESS:MARKETPLACE,KNOWLEDGE,Walmart Marketplace,BusinessSegment,2024-08-27T21:35:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+BUSINESS:ADVERTISING,KNOWLEDGE,Walmart Connect,BusinessSegment,2024-08-19T04:00:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+BUSINESS:FLIPKART,KNOWLEDGE,Flipkart,BusinessSegment,2024-08-10T23:51:11Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+BUSINESS:PHONEPE,KNOWLEDGE,PhonePe,BusinessSegment,2024-08-21T18:56:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+BUSINESS:VIZIO,KNOWLEDGE,Vizio,BusinessSegment,2024-08-19T04:00:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+PRODUCT:WALMART_PLUS,KNOWLEDGE,Walmart+,Product,2024-08-22T17:18:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+PRODUCT:SPARK,KNOWLEDGE,Spark Driver,Product,2024-10-22T18:04:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+TECH:AI,KNOWLEDGE,Artificial intelligence,PolicyOrTechnology,2024-08-10T14:30:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+TECH:AUTOMATION,KNOWLEDGE,Retail automation,PolicyOrTechnology,2024-08-10T14:30:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+ORG:AMAZON,KNOWLEDGE,Amazon,Company,2024-08-10T14:30:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+ORG:TARGET,KNOWLEDGE,Target,Company,2024-08-11T12:01:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+ORG:COSTCO,KNOWLEDGE,Costco,Company,2024-09-17T16:32:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+ORG:FTC,KNOWLEDGE,Federal Trade Commission,Organization,2024-10-10T13:50:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+ORG:DOJ,KNOWLEDGE,U.S. Department of Justice,Organization,2024-12-06T00:00:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+ORG:SEC,KNOWLEDGE,SEC,Organization,2024-08-21T11:38:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+GEO:UNITED_STATES,KNOWLEDGE,United States,Geography,2024-08-10T14:30:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+GEO:INDIA,KNOWLEDGE,India,Geography,2024-08-10T14:30:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+GEO:MEXICO,KNOWLEDGE,Mexico,Geography,2024-09-30T23:20:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+GEO:CHINA,KNOWLEDGE,China,Geography,2024-08-10T14:30:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+FIN:NET_SALES,KNOWLEDGE,Net sales,FinancialConcept,2024-08-10T23:51:11Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+FIN:MEMBERSHIP_INCOME,KNOWLEDGE,Membership and other income,FinancialConcept,2024-08-21T18:55:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+FIN:GROSS_MARGIN,KNOWLEDGE,Gross margin,FinancialConcept,2024-08-30T16:13:43Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+FIN:OPERATING_INCOME,KNOWLEDGE,Operating income,FinancialConcept,2024-11-19T17:29:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+FIN:NET_INCOME,KNOWLEDGE,Net income,FinancialConcept,2024-08-10T14:30:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+FIN:INVENTORY,KNOWLEDGE,Inventory,FinancialConcept,2024-08-10T23:51:11Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+FIN:CAPEX,KNOWLEDGE,Capital expenditures,FinancialConcept,2024-12-06T00:00:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+POLICY:TARIFFS,KNOWLEDGE,Tariffs and trade policy,PolicyOrTechnology,2024-11-20T02:55:00Z,CANONICAL_LINKED_ENTITY,WALMART_FY2025_Q3
+EVENT:WMT:7cd857aa53a6751fd174,KNOWLEDGE,Financial Results: Basic net income per common share attributable to Walmart $ 0.,Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:d384714e851a333713a3,KNOWLEDGE,"Financial Results: Consolidated net income attributable to Walmart $ 4,577 $ 453 $ 14,182 $ 10,017",Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:c200bddc4ec8764f9597,KNOWLEDGE,"Financial Results: Consolidated net income $ 4,714 $ 643 $ 14,732 $ 10,592",Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:809af02c97deedd38695,KNOWLEDGE,"Financial Results: Consolidated net income $ 14,732 $ 10,592",Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:d384714e851a333713a3,KNOWLEDGE,"Financial Results: Consolidated net income attributable to Walmart $ 4,577 $ 453 $ 14,182 $ 10,017",Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:ed64585c0801f7e269c3,KNOWLEDGE,Financial Results: calculation of diluted net income per common share attributable to Walmart for the three and ni,Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:90dcccd236c347c93a80,KNOWLEDGE,Capital Allocation Or Financing: The following table provides the changes in the Company's long-term debt for the nine months en,Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:bc8f7aad634738387ab5,KNOWLEDGE,"Capital Allocation Or Financing: Information on significant long-term debt repayments during the nine months ended October 31, 2",Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:3c01106e1d35687263de,KNOWLEDGE,"Capital Allocation Or Financing: Long-term debt, including amounts due within one year $ 36,891 $ 35,088 $ 39,579 $ 38,431",Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:95cf0a7595cd1f654757,KNOWLEDGE,Litigation Or Legal Dispute: believes settlement is in the best interest of the Company and its shareholders.,Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:f18b0f445a29c0410c50,KNOWLEDGE,Litigation Or Legal Dispute: any action filed by a political subdivision or Native American tribe that elects not to join th,Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:a4d89907a22489b60764,KNOWLEDGE,"Litigation Or Legal Dispute: The Company entered into settlement agreements with all 50 states, the District of Columbia, Pu",Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:c1747151063b7992f243,KNOWLEDGE,Litigation Or Legal Dispute: filed an appeal with the Sixth Circuit Court of Appeals.,Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:238b247c9aafe3738a41,KNOWLEDGE,Litigation Or Legal Dispute: District Court for the Northern District of Ohio.,Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:b2d5bbe3e22e47ec54e3,KNOWLEDGE,Ecommerce Marketplace Or Ads Change: 1 billion related to eCommerce for the nine months ended,Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:961e4253ef57b2b5aeb0,KNOWLEDGE,Ecommerce Marketplace Or Ads Change: 4 billion related to eCommerce for the three months ended October,Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:6bcfc87fdd28768ce2f4,KNOWLEDGE,"Us Retail Or Store Change: As a result, our calculation of comparable sales is not necessarily comparable to similarly tit",Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:f97f80ea836f209ee9ec,KNOWLEDGE,Guidance Outlook: We expect continued uncertainty in our business and the global economy due to inflationary tren,Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:df86aa18f69ac729ad64,KNOWLEDGE,"Us Retail Or Store Change: 8% to comparable sales for both the three and nine months ended October 31, 2024, which was pri",Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:82eec25a6d22c2da28de,KNOWLEDGE,Us Retail Or Store Change: 1% to comparable sales for the three and nine,Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:607813c261707b4d4ae2,KNOWLEDGE,"Fulfillment Or Logistics Change: Supply chain, customer-facing initiatives, technology and other $ 9,652 $ 8,014",Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:df86aa18f69ac729ad64,KNOWLEDGE,"Us Retail Or Store Change: 8% to comparable sales for both the three and nine months ended October 31, 2024, which was pri",Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:d10ede8dda905eb33965,KNOWLEDGE,"Us Retail Or Store Change: 1% to comparable sales for the three and nine months ended October 31, 2024,",Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:31af90d1374fe6b11098,KNOWLEDGE,Acquisition Or Divestiture: 6 billion related to the sale of our JD.,Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:2920786d0e3897808265,KNOWLEDGE,Capital Allocation Or Financing: The following table provides the changes in our long-term debt for the nine months ended Octobe,Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:beeac0184934407f3df6,KNOWLEDGE,Capital Allocation Or Financing: Net cash used in financing activities was $9.,Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:1a8dabf2e3c9eb3e0b6d,KNOWLEDGE,"Guidance Outlook: and other general operating expenses, which we expect to be primarily satisfied by our cash fro",Event,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:cf7519d05f7d53a3be90,KNOWLEDGE,"Financial Results: Advertising grew 28%, and membership income was up 22%.",Event,2024-11-19T18:01:28Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:00a8775d2de6b98fd59d,KNOWLEDGE,"Ecommerce Marketplace Or Ads Change: Globally, we drove strong growth in e-commerce, up 27%.",Event,2024-11-19T18:01:28Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:c3656862ce1e7b9dde57,KNOWLEDGE,Sams Club Or Membership Change: Our customers and members contributed an additional $14.,Event,2024-11-19T18:01:28Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:55888936fc975803393c,KNOWLEDGE,"Product Or Service Launch: Since launch, 50,000 associates have used My Assistant to ask 1.",Event,2024-11-19T18:01:28Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:495cb62edc7bd1fb9f40,KNOWLEDGE,"Financial Results: Enterprise net sales growth was over 6% on a constant currency basis, with all 3 operating segm",Event,2024-11-19T18:01:28Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:b4baaf63104807f790c3,KNOWLEDGE,"International Business Change: 4%, reflecting strength in Flipkart, Walmex in China.",Event,2024-11-19T18:01:28Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:e7bb2329edd9e93188ca,KNOWLEDGE,"Us Retail Or Store Change: comp sales ex fuel increased 7%, including e-commerce growth of 26% with increased transactions",Event,2024-11-19T18:01:28Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:276b875c59f1e582e690,KNOWLEDGE,International Business Change: PhonePe also had a good order with monthly transactions surpassing $8.,Event,2024-11-19T18:01:28Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:866858abdcda383ca342,KNOWLEDGE,Guidance Outlook: Our frictionless approach to serving members by leveraging technology is on full display at our,Event,2024-11-19T18:01:28Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:a9a867514167d99555c9,KNOWLEDGE,Sams Club Or Membership Change: And the nearly completed rollout of our Just Go exit technology across all 600 clubs is enablin,Event,2024-11-19T18:01:28Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:2bcb07cfd1bebba8a0d4,KNOWLEDGE,"International Business Change: Our global advertising business increased 28% in Q3, driven by 50% growth in international, led",Event,2024-11-19T18:01:28Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:2f9122e67952bb2407d8,KNOWLEDGE,"Sams Club Or Membership Change: In addition, the popularity of expedited delivery has resulted in more than 30% of orders comin",Event,2024-11-19T18:01:28Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:b24320e65f5e96b2428e,KNOWLEDGE,"Financial Results: Within International, membership income in China from our Sam's Club business grew more than 30",Event,2024-11-19T18:01:28Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:4aae2727c7ff48764be6,KNOWLEDGE,"Financial Results: , Sam's Club continued to grow membership count and increase its penetration of Plus members, r",Event,2024-11-19T18:01:28Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:60b94c6ebc96780e24d9,KNOWLEDGE,Guidance Outlook: 25% versus prior guidance of growth of 3.,Event,2024-11-19T18:01:28Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:2d74c03735b0d0b0c3c8,KNOWLEDGE,"Guidance Outlook: On a constant currency basis, we now expect full year sales growth of 4.",Event,2024-11-19T18:01:28Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:b482fd62922900a9e185,KNOWLEDGE,Financial Results: This full year guidance implies fourth quarter constant currency growth in sales of around 3% t,Event,2024-11-19T18:01:28Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:14cf03382957989975b5,KNOWLEDGE,Guidance Outlook: This guidance is slightly above our prior implied Q4 range and contemplates a series of wage in,Event,2024-11-19T18:01:28Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:496710d4c17d466edaf6,KNOWLEDGE,Guidance Outlook: And if you look at our performance last year and our performance year-to-date along with our gu,Event,2024-11-19T18:01:28Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:52383081bd0be53510ed,KNOWLEDGE,"Ecommerce Marketplace Or Ads Change: It is worth noting that this quarter, we're 18 -- our business is 18% e-commerce.",Event,2024-11-19T18:01:28Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:a05fe3d89b1fa3e7952c,KNOWLEDGE,"Sams Club Or Membership Change: And then if you look at it in Mexico, we've just launched Beneficios, which has allowed us to g",Event,2024-11-19T18:01:28Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+EVENT:WMT:c54dae37f6492bcc8539,KNOWLEDGE,"Guidance Outlook: He thinks that if the retail giant is conservative with its guidance, Walmart's ( WMT ) stock w",Event,2024-08-10T14:30:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:4e11f001a9e2287fa8ba,KNOWLEDGE,"International Business Change: What could work in Flipkart’s favour is its large existing user base, plus its strong brand rec",Event,2024-08-10T23:51:11Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:1203447d09a635770d05,KNOWLEDGE,Guidance Outlook: com with a Neutral rating and $250 price target.,Event,2024-08-11T12:01:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:0da46939b91024264795,KNOWLEDGE,Financial Results: 22B Earnings Insight: Walmart has exceeded EPS and revenue expectations in 100% of the past 8 q,Event,2024-08-11T12:01:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:66ebb74d127b9a5e12a3,KNOWLEDGE,"Guidance Outlook: 8 per cent year on year, faster than Walmart’s previous guidance.",Event,2024-08-15T11:08:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:50e5675bb7ddf1786e0b,KNOWLEDGE,"Guidance Outlook: Even as analysts expect retail media to grow, they see the potential for new flashpoints in the",Event,2024-08-19T04:00:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:ec11f7d17a2e83cbc1cb,KNOWLEDGE,Ecommerce Marketplace Or Ads Change: 16%increase; green up pointing triangle moved to sell its stake in the e-commerce giant worth u,Event,2024-08-21T06:40:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:6d82db80a9a639aed4bd,KNOWLEDGE,Acquisition Or Divestiture: com separately said it had spent $390mn repurchasing its own shares in a transaction on Wednesd,Event,2024-08-21T11:38:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:80bb801d2aa6b36c5974,KNOWLEDGE,International Business Change: The group’s China business sales grew 16 per cent to $17bn in its latest financial year ended J,Event,2024-08-21T11:38:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:db6be9b74e6f464d83b3,KNOWLEDGE,Financial Results: Its membership income in China from its Sam's Club business grew 26% as member count continues ,Event,2024-08-21T18:55:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:3a252bdaa587d573ee6a,KNOWLEDGE,International Business Change: 5 billion deal as a move to improve Walmart's competitiveness in China's cutthroat retail secto,Event,2024-08-21T18:56:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:9021e977ad374064958a,KNOWLEDGE,"Sams Club Or Membership Change: This trend has continued even post-pandemic, Walmart executives have said, with memberships at ",Event,2024-08-21T18:56:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:3b10469d005d6f40f73f,KNOWLEDGE,"Sams Club Or Membership Change: Walmart's members can avail discounts at Burger King, including 25% off on any digital order ev",Event,2024-08-22T17:18:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:32751b642709ad87fdd4,KNOWLEDGE,"Product Or Service Launch: The new services, part of its Walmart Fulfillment Services division, will launch Sept.",Event,2024-08-27T17:07:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:f683bf9b495a71a76a21,KNOWLEDGE,"Ecommerce Marketplace Or Ads Change: marketplace sales jumped 32% in the quarter ended July 26 compared with the previous year, the ",Event,2024-08-27T17:07:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:9b1c07785354596b3b18,KNOWLEDGE,"Ecommerce Marketplace Or Ads Change: Sales via Walmart's marketplace have increased by over 30% in each of its past four quarters, t",Event,2024-08-27T21:35:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:21ae2ea76de6766cdb94,KNOWLEDGE,"International Business Change: Walmart has over 420 million products on its marketplace and more than 100,000 active sellers, ",Event,2024-08-27T21:35:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:0c29bebea255603e3450,KNOWLEDGE,Financial Results: Management lowered their full-year earnings guidance by around 18% to $5.,Event,2024-08-30T16:13:43Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:4cb0d7a398bdb9bd0d7e,KNOWLEDGE,"Fulfillment Or Logistics Change: While inventory was down 7% year-on-year, it needs to decline by 17% to reach historical invent",Event,2024-08-30T16:13:43Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:b0b83e10f8d1f73b2d3d,KNOWLEDGE,Guidance Outlook: The reduction was on account of a cut in the sales growth outlook to 4.,Event,2024-08-30T16:13:43Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:7c9dea63cd07ea8520c7,KNOWLEDGE,"Guidance Outlook: As a result, Sam's Club expects the average hourly rate for its workers to be above $19, exclud",Event,2024-09-17T16:32:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:3fa08a54c91e44e6a57a,KNOWLEDGE,Guidance Outlook: Barclays raised their price target on shares of Walmart from $66.,Event,2024-10-01T01:45:43Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:5cbfc3b4edfe89d9dabf,KNOWLEDGE,"Financial Results: 29 billion, a price-to-earnings ratio of 34.",Event,2024-10-01T01:45:43Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:0f4b593e9d372d1fb277,KNOWLEDGE,"Acquisition Or Divestiture: Following the transaction, the executive vice president now directly owns 387,165 shares of the",Event,2024-10-01T01:45:43Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:556a9a3b88613ae4bab4,KNOWLEDGE,"Financial Results: 67 earnings per share for the quarter, beating analysts’ consensus estimates of $0.",Event,2024-10-01T08:50:12Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:53d4dd9a9ce1a7bb268b,KNOWLEDGE,Guidance Outlook: TD Cowen boosted their price target on shares of Walmart from $80.,Event,2024-10-01T08:50:12Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:361fb96f97ecaa44928d,KNOWLEDGE,"Litigation Or Legal Dispute: If approved, the settlement would resolve certain shareholder derivative actions and release ot",Event,2024-10-18T20:56:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:7fa98950cb80da6a9ef9,KNOWLEDGE,"Sams Club Or Membership Change: pharmacies and 3,000 vision centers across the country, said its pharmacy delivery service woul",Event,2024-10-22T18:04:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:d04602da40ddf56c39dd,KNOWLEDGE,Fulfillment Or Logistics Change: Retail giant Walmart on Tuesday said it would launch same-day delivery nationwide by the end of,Event,2024-10-22T20:06:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:ac1fe9c79f0443f10668,KNOWLEDGE,"Litigation Or Legal Dispute: Meanwhile, the Federal Trade Commission has sued to block what would be the nation’s largest su",Event,2024-10-22T20:06:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:6fe0e1bb47ead5e20b7f,KNOWLEDGE,"Acquisition Or Divestiture: 37, for a total transaction of $209,607,941.",Event,2024-10-24T13:45:08Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:264feeb3e2daef0bae4b,KNOWLEDGE,Guidance Outlook: Equities analysts expect that Walmart Inc.,Event,2024-10-24T13:45:08Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:00d50e0c4f14612b9f4d,KNOWLEDGE,"Financial Results: 26 billion, a price-to-earnings ratio of 43.",Event,2024-10-24T15:40:57Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:73653f62077ca1adc87f,KNOWLEDGE,"Guidance Outlook: com, the company presently has an average rating of “Buy” and a consensus price target of $83.",Event,2024-10-24T15:40:57Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:6dd0ea52f34421abcef6,KNOWLEDGE,"Executive Or Governance Change: , the executive vice president now directly owns 457,493 shares in the company, valued at appro",Event,2024-10-24T15:40:57Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:bc5503bc4e440be8e7c8,KNOWLEDGE,"Partnership Or Commercial Agreement: 7% after Amcor said it would buy the maker of prescription vials, bags and other products in an",Event,2024-11-19T16:17:51Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:d488240ec8f7958bfd10,KNOWLEDGE,Guidance Outlook: Walmart raised its guidance for the year after beating third-quarter revenue and profit forecas,Event,2024-11-19T17:29:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:f5ec0383a29ad19a85af,KNOWLEDGE,"Financial Results: Walmart’s international division, which includes operations in Mexico, Canada, China and India,",Event,2024-11-19T17:29:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:eae83131039949eec3c5,KNOWLEDGE,"Guidance Outlook: The results were better than analysts expected, and Walmart shares rose about 3% in Tuesday’s t",Event,2024-11-20T02:55:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+EVENT:WMT:07f9fc033fb3c71dd424,KNOWLEDGE,Ecommerce Marketplace Or Ads Change: E-commerce: Global e-commerce sales rose 27% from the same period last year and now account for,Event,2024-11-20T02:55:00Z,CANDIDATE_REVIEW,WALMART_FY2025_Q3
+ATTR:2daae4b375817cc40742,ATTRIBUTE,Net sales: 168003.0 USD_MILLIONS,AttributeObservation,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+ATTR:086d56e95a5dd54b36a2,ATTRIBUTE,Membership and other income: 1585.0 USD_MILLIONS,AttributeObservation,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+ATTR:226c616468325e1b073d,ATTRIBUTE,Total revenues: 169588.0 USD_MILLIONS,AttributeObservation,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+ATTR:b4881d4c09f40896504f,ATTRIBUTE,Cost of sales: 127340.0 USD_MILLIONS,AttributeObservation,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+ATTR:c10a5d9aefbcac3196a2,ATTRIBUTE,"Operating, selling, general and administrative expenses: 35540.0 USD_MILLIONS",AttributeObservation,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+ATTR:e043d61fc09f1949cc9f,ATTRIBUTE,Operating income: 6708.0 USD_MILLIONS,AttributeObservation,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+ATTR:848722281e80410d467a,ATTRIBUTE,"Interest, net: 478.0 USD_MILLIONS",AttributeObservation,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+ATTR:b9824072117d1fbd0059,ATTRIBUTE,Income before income taxes: 6098.0 USD_MILLIONS,AttributeObservation,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+ATTR:f48b7844b3adb0db2d87,ATTRIBUTE,Provision for income taxes: 1384.0 USD_MILLIONS,AttributeObservation,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+ATTR:364e661d4123fa539f8d,ATTRIBUTE,Consolidated net income: 4714.0 USD_MILLIONS,AttributeObservation,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+ATTR:7d6eab50269d1f4ca263,ATTRIBUTE,Net income attributable to Walmart: 4577.0 USD_MILLIONS,AttributeObservation,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+ATTR:14965d10b0a225cdeac9,ATTRIBUTE,Basic net income per common share attributable to Walmart: 0.57 USD_PER_SHARE,AttributeObservation,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+ATTR:53ae01b838d2546c1161,ATTRIBUTE,Diluted net income per common share attributable to Walmart: 0.57 USD_PER_SHARE,AttributeObservation,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+ATTR:0158a54ad8917397ac58,ATTRIBUTE,Cash and cash equivalents: 10049.0 USD_MILLIONS,AttributeObservation,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+ATTR:eac19cce8a7378d38224,ATTRIBUTE,"Receivables, net: 10039.0 USD_MILLIONS",AttributeObservation,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+ATTR:eb75fee52235c6741573,ATTRIBUTE,Inventories: 63302.0 USD_MILLIONS,AttributeObservation,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+ATTR:4a90e11c8b12fe2f6c26,ATTRIBUTE,Total current assets: 86938.0 USD_MILLIONS,AttributeObservation,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+ATTR:7d9073038c5ec587ae2a,ATTRIBUTE,"Property and equipment, net: 116598.0 USD_MILLIONS",AttributeObservation,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+ATTR:25bec5ec6a87fb6d8bcd,ATTRIBUTE,Total assets: 263399.0 USD_MILLIONS,AttributeObservation,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+ATTR:9b9d580555316d40442b,ATTRIBUTE,Accounts payable: 62863.0 USD_MILLIONS,AttributeObservation,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+ATTR:7acc44a88839705cf06f,ATTRIBUTE,Total current liabilities: 102558.0 USD_MILLIONS,AttributeObservation,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
+ATTR:6cff2f6d9da31fa591c6,ATTRIBUTE,Long-term debt: 33645.0 USD_MILLIONS,AttributeObservation,2024-12-06T00:00:00Z,SOURCE_VERIFIED,WALMART_FY2025_Q3
