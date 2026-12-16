@@ -1,0 +1,146 @@
+{
+  "ecommerce_ads": {
+    "keywords": [
+      "e-commerce",
+      "ecommerce",
+      "marketplace",
+      "walmart connect",
+      "advertising",
+      "digital sales"
+    ],
+    "title": "E-commerce, marketplace and advertising"
+  },
+  "financial": {
+    "keywords": [
+      "revenue",
+      "net sales",
+      "earnings",
+      "margin",
+      "profit",
+      "cash flow",
+      "capex",
+      "capital expenditure",
+      "guidance"
+    ],
+    "title": "Financial performance and capital"
+  },
+  "healthcare": {
+    "keywords": [
+      "walmart health",
+      "pharmacy",
+      "healthcare",
+      "clinic",
+      "health and wellness"
+    ],
+    "title": "Health and wellness"
+  },
+  "international": {
+    "keywords": [
+      "walmart international",
+      "flipkart",
+      "phonepe",
+      "india",
+      "mexico",
+      "china",
+      "canada"
+    ],
+    "title": "Walmart International, Flipkart and PhonePe"
+  },
+  "legal": {
+    "keywords": [
+      "lawsuit",
+      "court",
+      "legal",
+      "judge",
+      "antitrust",
+      "ftc",
+      "doj",
+      "regulator",
+      "governance"
+    ],
+    "title": "Regulation, litigation and governance"
+  },
+  "logistics": {
+    "keywords": [
+      "fulfillment",
+      "warehouse",
+      "distribution center",
+      "delivery",
+      "spark",
+      "logistics",
+      "supply chain",
+      "inventory"
+    ],
+    "title": "Fulfillment, delivery and supply chain"
+  },
+  "markets": {
+    "keywords": [
+      "tariff",
+      "trade",
+      "inflation",
+      "consumer",
+      "competition",
+      "amazon",
+      "target",
+      "costco"
+    ],
+    "title": "Trade, tariffs and competition"
+  },
+  "sams_club": {
+    "keywords": [
+      "sam's club",
+      "sams club",
+      "membership income",
+      "member"
+    ],
+    "title": "Sam's Club membership and operations"
+  },
+  "technology": {
+    "keywords": [
+      "artificial intelligence",
+      "generative ai",
+      "automation",
+      "robotics",
+      "technology",
+      "digital"
+    ],
+    "title": "Technology, AI and automation"
+  },
+  "transactions": {
+    "keywords": [
+      "acquisition",
+      "acquire",
+      "vizio",
+      "divest",
+      "joint venture",
+      "partnership",
+      "deal"
+    ],
+    "title": "Acquisitions, divestitures and partnerships"
+  },
+  "us_retail": {
+    "keywords": [
+      "walmart u.s.",
+      "u.s. stores",
+      "store",
+      "supercenter",
+      "pickup",
+      "omnichannel",
+      "retail sales"
+    ],
+    "title": "Walmart U.S. stores and omnichannel retail"
+  },
+  "workforce": {
+    "keywords": [
+      "executive",
+      "chief",
+      "layoff",
+      "job",
+      "employee",
+      "workforce",
+      "departure",
+      "hiring"
+    ],
+    "title": "Leadership and workforce"
+  }
+}

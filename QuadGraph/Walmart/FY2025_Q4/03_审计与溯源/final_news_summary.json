@@ -1,0 +1,32 @@
+{
+  "candidate_count": 29,
+  "candidate_date_end": "2025-02-20",
+  "candidate_date_start": "2024-11-19",
+  "includes_2026_news": false,
+  "quarter_id": "WALMART_FY2025_Q4",
+  "selected_by_source": {
+    "Financial Times": 4,
+    "The Wall Street Journal": 6,
+    "capjournal.com": 2,
+    "cnbc.com": 1,
+    "columbian.com": 1,
+    "ivpressonline.com": 1,
+    "pasadenastarnews.com": 1,
+    "the-sun.com": 1,
+    "timesnownews.com": 1
+  },
+  "selected_by_theme": {
+    "financial": 4,
+    "international": 2,
+    "legal": 1,
+    "logistics": 2,
+    "markets": 4,
+    "us_retail": 3,
+    "workforce": 2
+  },
+  "selected_count": 18,
+  "selected_date_end": "2025-02-20",
+  "selected_date_start": "2024-11-19",
+  "window_end": "2025-02-20",
+  "window_start": "2024-11-01"
+}
