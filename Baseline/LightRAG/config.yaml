@@ -1,0 +1,94 @@
+project:
+  gm_root: "F:/G-M"
+  shared_corpus_root: "F:/G-M/outputs/Baselines/BM25/01_corpus"
+  questions_root: "D:/G-M/Questions/02_Data_and_Audit"
+  output_root: "F:/G-M/outputs/Baselines/LightRAG"
+
+companies:
+  - "Alphabet"
+  - "Amazon"
+  - "Apple"
+  - "CocaCola"
+  - "JPMorgan"
+  - "Meta"
+  - "Microsoft"
+  - "NVIDIA"
+  - "Tesla"
+  - "Walmart"
+
+quarters:
+  - "FY2025_Q1"
+  - "FY2025_Q2"
+  - "FY2025_Q3"
+  - "FY2025_Q4"
+
+input:
+  chunks_filename: "chunks.jsonl"
+  corpus_audit_filename: "corpus_audit.json"
+  text_field: "content"
+  require_available_time: true
+  require_graph_as_of: true
+
+lightrag:
+  implementation: "official_hkuds_v1_0_6_provider_adapted"
+  official_repository: "https://github.com/HKUDS/LightRAG"
+  official_version: "1.0.6"
+  official_commit: "b7a2d336e680861fb52552bbca15f467b6a20751"
+  storage:
+    kv: "JsonKVStorage"
+    vector: "NanoVectorDBStorage"
+    graph: "NetworkXStorage"
+  chunk_token_size: 1200
+  chunk_overlap_token_size: 100
+  entity_extract_max_gleaning: 1
+  entity_summary_to_max_tokens: 500
+  language: "English"
+  query_mode: "hybrid"
+  top_k: 60
+  max_token_for_text_unit: 4000
+  max_token_for_global_context: 4000
+  max_token_for_local_context: 4000
+
+llm:
+  provider: "openai"
+  model_id: "gpt-4o-mini-2024-07-18"
+  api_key_env: "OPENAI_API_KEY"
+  temperature: 0
+  indexing_max_output_tokens: 4096
+  answer_max_output_tokens: 512
+  max_async: 8
+  store: false
+  tools_enabled: false
+  pricing_per_million_tokens:
+    input: 0.15
+    cached_input: 0.075
+    output: 0.60
+
+embedding:
+  provider: "openai"
+  model_id: "text-embedding-3-small"
+  dimensions: 1536
+  max_input_tokens: 8192
+  batch_size: 32
+  max_async: 8
+  pricing_per_million_tokens:
+    input: 0.02
+
+questions:
+  model_input_relative: "model_input/questions_30_en.jsonl"
+  evaluation_relative: "evaluation/questions_labels_sources_30.jsonl"
+
+experiment:
+  baseline: "LightRAG"
+  method_family: "graph_enhanced"
+  expected_company_quarters: 40
+  expected_questions_per_company_quarter: 30
+  expected_total_questions: 1200
+  prompt_version: "lightrag_hybrid_forecast_v1"
+  evaluation_contract: "same_as_bm25_colbert_none_raptor_graphragms"
+
+evaluation:
+  numeric_relative_error_threshold: 0.10
+  prediction_relative: "05_predictions/parsed_predictions.jsonl"
+  per_question_relative: "06_evaluation/per_question_results.csv"
+  summary_relative: "06_evaluation/summary.json"

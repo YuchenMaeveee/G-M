@@ -1,0 +1,9 @@
+openai==2.54.0
+nano-vectordb==0.0.4.3
+networkx==3.7
+numpy==2.5.4
+tiktoken==0.14.0
+tqdm==4.70.1
+tenacity==9.2.1
+PyYAML==6.0.3
+pytest==8.4.2
