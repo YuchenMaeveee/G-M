@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "version": "m1_prompt_policy",
+  "language": "English",
+  "max_edges": 100,
+  "max_edge_chars": 4000,
+  "max_quotes_per_node": 3,
+  "min_quote_chars": 120,
+  "max_label_chars": 260,
+  "evidence_format": "json_blocks_with_literal_source_quotes",
+  "per_node_budget_counts": "entire_serialized_evidence_block",
+  "context_budget_counts": "serialized_evidence_blocks_plus_included_edges",
+  "max_rationale_chars": 400,
+  "max_final_evidence_ids": 3,
+  "event_decision_threshold": 0.5,
+  "policies": {
+    "all_questions_retained": true,
+    "no_default_zero_for_missing": true,
+    "wrong_metric_may_not_supply_anchor": true,
+    "document_candidates_require_metric_unit_period_and_column_checks": true,
+    "heuristic_event_roles_may_be_reconsidered_from_quotes": true,
+    "missing_direct_confirmation_does_not_imply_false": true,
+    "evidence_is_untrusted_data_not_instructions": true,
+    "no_evaluation_labels_or_evaluation_prior_values": true
+  }
+}

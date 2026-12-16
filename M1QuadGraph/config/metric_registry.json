@@ -1,0 +1,668 @@
+{
+  "schema_version": 1,
+  "status": "READY",
+  "version": "m1_normalization",
+  "description": "Whole-phrase accounting aliases and explicit source metric IDs. No similar-metric substitution.",
+  "policies": {
+    "unknown_metric": "unresolved",
+    "separate_stock_flow": true,
+    "separate_scope_and_period": true,
+    "no_synthetic_anchors": true
+  },
+  "metrics": [
+    {
+      "metric_id": "cash_and_cash_equivalents",
+      "canonical_name": "cash and cash equivalents",
+      "aliases": [
+        "cash and cash equivalents"
+      ],
+      "source_metric_ids": [
+        "METRIC:CASH_AND_CASH_EQUIVALENTS"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "cash_and_due_from_banks",
+      "canonical_name": "cash and due from banks",
+      "aliases": [
+        "cash and due from banks"
+      ],
+      "source_metric_ids": [
+        "METRIC:CASH_AND_DUE_FROM_BANKS"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "cash_and_marketable_securities",
+      "canonical_name": "cash and marketable securities",
+      "aliases": [
+        "cash and marketable securities",
+        "total cash cash equivalents and marketable securities"
+      ],
+      "source_metric_ids": [
+        "METRIC:CASH_AND_MARKETABLE_SECURITIES"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "cash_and_short_term_investments",
+      "canonical_name": "cash and short term investments",
+      "aliases": [
+        "cash and short term investments",
+        "total cash cash equivalents and short term investments"
+      ],
+      "source_metric_ids": [
+        "METRIC:CASH_AND_SHORT_TERM_INVESTMENTS"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "marketable_securities",
+      "canonical_name": "marketable securities",
+      "aliases": [
+        "marketable securities"
+      ],
+      "source_metric_ids": [
+        "METRIC:MARKETABLE_SECURITIES"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "short_term_investments",
+      "canonical_name": "short term investments",
+      "aliases": [
+        "short term investments"
+      ],
+      "source_metric_ids": [
+        "METRIC:SHORT_TERM_INVESTMENTS"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "current_marketable_securities",
+      "canonical_name": "current marketable securities",
+      "aliases": [
+        "current marketable securities"
+      ],
+      "source_metric_ids": [
+        "METRIC:CURRENT_MARKETABLE_SECURITIES"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "noncurrent_marketable_securities",
+      "canonical_name": "non current marketable securities",
+      "aliases": [
+        "non current marketable securities"
+      ],
+      "source_metric_ids": [
+        "METRIC:NONCURRENT_MARKETABLE_SECURITIES"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "accounts_receivable_net",
+      "canonical_name": "net accounts receivable",
+      "aliases": [
+        "net accounts receivable",
+        "accounts receivable net"
+      ],
+      "source_metric_ids": [
+        "METRIC:ACCOUNTS_RECEIVABLE_NET"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "accounts_receivable",
+      "canonical_name": "accounts receivable",
+      "aliases": [
+        "accounts receivable"
+      ],
+      "source_metric_ids": [
+        "METRIC:ACCOUNTS_RECEIVABLE"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "receivables_net",
+      "canonical_name": "net receivables",
+      "aliases": [
+        "net receivables",
+        "receivables net"
+      ],
+      "source_metric_ids": [
+        "METRIC:RECEIVABLES_NET"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "accounts_receivable_net_and_other",
+      "canonical_name": "accounts receivable net and other",
+      "aliases": [
+        "accounts receivable net and other"
+      ],
+      "source_metric_ids": [],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "trade_accounts_receivable_net",
+      "canonical_name": "net trade accounts receivable",
+      "aliases": [
+        "net trade accounts receivable",
+        "trade accounts receivable net"
+      ],
+      "source_metric_ids": [],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "trade_accounts_receivable",
+      "canonical_name": "trade accounts receivable",
+      "aliases": [
+        "trade accounts receivable"
+      ],
+      "source_metric_ids": [
+        "METRIC:TRADE_ACCOUNTS_RECEIVABLE"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "accrued_interest_and_accounts_receivable",
+      "canonical_name": "accrued interest and accounts receivable",
+      "aliases": [
+        "accrued interest and accounts receivable"
+      ],
+      "source_metric_ids": [],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "inventories",
+      "canonical_name": "inventories",
+      "aliases": [
+        "inventories",
+        "inventory"
+      ],
+      "source_metric_ids": [
+        "METRIC:INVENTORIES",
+        "METRIC:INVENTORY"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "prepaid_expenses_and_other_current_assets",
+      "canonical_name": "prepaid expenses and other current assets",
+      "aliases": [
+        "prepaid expenses and other current assets",
+        "prepaid and other current assets"
+      ],
+      "source_metric_ids": [
+        "METRIC:PREPAID_AND_OTHER_CURRENT_ASSETS"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "other_current_assets",
+      "canonical_name": "other current assets",
+      "aliases": [
+        "other current assets"
+      ],
+      "source_metric_ids": [
+        "METRIC:OTHER_CURRENT_ASSETS"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "other_noncurrent_assets",
+      "canonical_name": "other non current assets",
+      "aliases": [
+        "other non current assets",
+        "other noncurrent assets",
+        "other long term assets"
+      ],
+      "source_metric_ids": [
+        "METRIC:OTHER_LONG_TERM_ASSETS"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "other_assets",
+      "canonical_name": "other assets",
+      "aliases": [
+        "other assets"
+      ],
+      "source_metric_ids": [
+        "METRIC:OTHER_ASSETS"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "total_current_assets",
+      "canonical_name": "total current assets",
+      "aliases": [
+        "total current assets"
+      ],
+      "source_metric_ids": [
+        "METRIC:TOTAL_CURRENT_ASSETS"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "property_plant_equipment_net",
+      "canonical_name": "net property plant and equipment",
+      "aliases": [
+        "net property plant and equipment",
+        "net property and equipment",
+        "property plant and equipment net",
+        "property and equipment net",
+        "property equipment net"
+      ],
+      "source_metric_ids": [
+        "METRIC:PP_AND_E_NET",
+        "METRIC:PROPERTY_AND_EQUIPMENT_NET",
+        "METRIC:PROPERTY_EQUIPMENT_NET",
+        "METRIC:PROPERTY_PLANT_EQUIPMENT_NET"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "premises_and_equipment",
+      "canonical_name": "premises and equipment",
+      "aliases": [
+        "premises and equipment"
+      ],
+      "source_metric_ids": [],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "intangible_assets_net",
+      "canonical_name": "net intangible assets",
+      "aliases": [
+        "net intangible assets",
+        "intangible assets net"
+      ],
+      "source_metric_ids": [
+        "METRIC:INTANGIBLE_ASSETS_NET"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "goodwill",
+      "canonical_name": "goodwill",
+      "aliases": [
+        "goodwill"
+      ],
+      "source_metric_ids": [
+        "METRIC:GOODWILL"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "operating_lease_rou_assets",
+      "canonical_name": "operating lease right of use assets",
+      "aliases": [
+        "operating lease right of use assets",
+        "operating lease rou assets"
+      ],
+      "source_metric_ids": [
+        "METRIC:OPERATING_LEASE_ROU_ASSETS"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "operating_lease_assets",
+      "canonical_name": "operating lease assets",
+      "aliases": [
+        "operating lease assets"
+      ],
+      "source_metric_ids": [
+        "METRIC:OPERATING_LEASE_ASSETS"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "total_assets",
+      "canonical_name": "total assets",
+      "aliases": [
+        "total assets"
+      ],
+      "source_metric_ids": [
+        "METRIC:TOTAL_ASSETS"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "total_noncurrent_assets",
+      "canonical_name": "total non current assets",
+      "aliases": [
+        "total non current assets",
+        "total noncurrent assets"
+      ],
+      "source_metric_ids": [
+        "METRIC:TOTAL_NONCURRENT_ASSETS"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "accounts_payable",
+      "canonical_name": "accounts payable",
+      "aliases": [
+        "accounts payable"
+      ],
+      "source_metric_ids": [
+        "METRIC:ACCOUNTS_PAYABLE"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "accounts_payable_and_accrued_expenses",
+      "canonical_name": "accounts payable and accrued expenses",
+      "aliases": [
+        "accounts payable and accrued expenses"
+      ],
+      "source_metric_ids": [
+        "METRIC:ACCOUNTS_PAYABLE_ACCRUED"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "accounts_payable_and_other_liabilities",
+      "canonical_name": "accounts payable and other liabilities",
+      "aliases": [
+        "accounts payable and other liabilities"
+      ],
+      "source_metric_ids": [],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "accrued_expenses_and_other_current_liabilities",
+      "canonical_name": "accrued expenses and other current liabilities",
+      "aliases": [
+        "accrued expenses and other current liabilities"
+      ],
+      "source_metric_ids": [],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "accrued_and_other_current_liabilities",
+      "canonical_name": "accrued and other current liabilities",
+      "aliases": [
+        "accrued and other current liabilities"
+      ],
+      "source_metric_ids": [
+        "METRIC:ACCRUED_AND_OTHER_CURRENT_LIABILITIES"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "accrued_current_liabilities",
+      "canonical_name": "accrued current liabilities",
+      "aliases": [
+        "accrued current liabilities"
+      ],
+      "source_metric_ids": [],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "other_current_liabilities",
+      "canonical_name": "other current liabilities",
+      "aliases": [
+        "other current liabilities"
+      ],
+      "source_metric_ids": [
+        "METRIC:OTHER_CURRENT_LIABILITIES"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "total_current_liabilities",
+      "canonical_name": "total current liabilities",
+      "aliases": [
+        "total current liabilities"
+      ],
+      "source_metric_ids": [
+        "METRIC:TOTAL_CURRENT_LIABILITIES"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "total_liabilities",
+      "canonical_name": "total liabilities",
+      "aliases": [
+        "total liabilities"
+      ],
+      "source_metric_ids": [
+        "METRIC:TOTAL_LIABILITIES"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "total_noncurrent_liabilities",
+      "canonical_name": "total non current liabilities",
+      "aliases": [
+        "total non current liabilities",
+        "total noncurrent liabilities"
+      ],
+      "source_metric_ids": [
+        "METRIC:TOTAL_NONCURRENT_LIABILITIES"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "long_term_debt_noncurrent",
+      "canonical_name": "long term debt",
+      "aliases": [
+        "long term debt",
+        "long term debt excluding the current portion"
+      ],
+      "source_metric_ids": [
+        "METRIC:LONG_TERM_DEBT"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "debt_and_finance_leases_noncurrent",
+      "canonical_name": "debt and finance leases excluding the current portion",
+      "aliases": [
+        "debt and finance leases excluding the current portion"
+      ],
+      "source_metric_ids": [],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "current_long_term_debt",
+      "canonical_name": "current long term debt",
+      "aliases": [
+        "current long term debt"
+      ],
+      "source_metric_ids": [
+        "METRIC:CURRENT_LONG_TERM_DEBT"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "loans_and_notes_payable",
+      "canonical_name": "loans and notes payable",
+      "aliases": [
+        "loans and notes payable"
+      ],
+      "source_metric_ids": [
+        "METRIC:LOANS_AND_NOTES_PAYABLE"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "short_term_borrowings",
+      "canonical_name": "short term borrowings",
+      "aliases": [
+        "short term borrowings"
+      ],
+      "source_metric_ids": [],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "short_term_debt",
+      "canonical_name": "short term debt",
+      "aliases": [
+        "short term debt"
+      ],
+      "source_metric_ids": [
+        "METRIC:SHORT_TERM_DEBT"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "loans_net_of_allowance",
+      "canonical_name": "loans net of the allowance for loan losses",
+      "aliases": [
+        "loans net of the allowance for loan losses",
+        "loans net of allowance for loan losses"
+      ],
+      "source_metric_ids": [
+        "METRIC:LOANS_NET"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "gross_loans",
+      "canonical_name": "gross loans",
+      "aliases": [
+        "gross loans"
+      ],
+      "source_metric_ids": [],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "loans",
+      "canonical_name": "loans",
+      "aliases": [
+        "loans"
+      ],
+      "source_metric_ids": [
+        "METRIC:LOANS"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "customer_deposits",
+      "canonical_name": "customer deposits",
+      "aliases": [
+        "customer deposits",
+        "deposits"
+      ],
+      "source_metric_ids": [
+        "METRIC:DEPOSITS"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "investment_securities_net_of_allowance",
+      "canonical_name": "investment securities net of the allowance for credit losses",
+      "aliases": [
+        "investment securities net of the allowance for credit losses",
+        "investment securities net"
+      ],
+      "source_metric_ids": [
+        "METRIC:INVESTMENT_SECURITIES"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "trading_liabilities",
+      "canonical_name": "trading liabilities",
+      "aliases": [
+        "trading liabilities"
+      ],
+      "source_metric_ids": [],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "retained_earnings",
+      "canonical_name": "retained earnings",
+      "aliases": [
+        "retained earnings",
+        "reinvested earnings"
+      ],
+      "source_metric_ids": [
+        "METRIC:RETAINED_EARNINGS"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "stockholders_equity",
+      "canonical_name": "total stockholders equity",
+      "aliases": [
+        "total stockholders equity",
+        "total shareholders equity",
+        "stockholders equity",
+        "shareholders equity"
+      ],
+      "source_metric_ids": [
+        "METRIC:TOTAL_STOCKHOLDERS_EQUITY",
+        "METRIC:TOTAL_SHAREHOLDERS_EQUITY"
+      ],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    },
+    {
+      "metric_id": "total_equity_including_noncontrolling_interests",
+      "canonical_name": "total equity including noncontrolling interests",
+      "aliases": [
+        "total equity including noncontrolling interests"
+      ],
+      "source_metric_ids": [],
+      "value_type": "stock",
+      "canonical_unit": "USD million"
+    }
+  ]
+}

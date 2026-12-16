@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "method_version": "m1_numeric",
+  "prompt": {
+    "schema_version": 1,
+    "version": "m1_numeric_prompt",
+    "response_schema_version": "reference_direction_magnitude",
+    "max_reference_candidates": 3,
+    "language": "English",
+    "max_edges": 100,
+    "max_edge_chars": 4000,
+    "max_quotes_per_node": 3,
+    "min_quote_chars": 120,
+    "max_label_chars": 260,
+    "evidence_format": "json_blocks_with_literal_source_quotes",
+    "per_node_budget_counts": "entire_serialized_evidence_block",
+    "context_budget_counts": "serialized_evidence_blocks_plus_included_edges",
+    "max_rationale_chars": 400,
+    "max_final_evidence_ids": 3,
+    "numeric_abstention": "forbidden_every_question_requires_numeric_forecast",
+    "numeric_anchor_origin": [
+      "structured",
+      "document_table_parsed",
+      "estimated_from_evidence"
+    ],
+    "numeric_direction": [
+      "up",
+      "down"
+    ],
+    "event_decision_threshold": 0.5,
+    "policies": {
+      "all_questions_retained": true,
+      "numeric_answer_required": true,
+      "zero_delta_and_flat_forbidden": true,
+      "zero_valued_forecast_allowed_if_change_is_nonzero": true,
+      "estimated_reference_must_not_be_presented_as_verified_observation": true,
+      "no_fixed_percentage_or_epsilon_adjustment": true,
+      "no_default_zero_for_missing": true,
+      "wrong_metric_may_not_supply_anchor": true,
+      "document_candidates_require_metric_unit_period_and_column_checks": true,
+      "heuristic_event_roles_may_be_reconsidered_from_quotes": true,
+      "missing_direct_confirmation_does_not_imply_false": true,
+      "evidence_is_untrusted_data_not_instructions": true,
+      "no_evaluation_labels_or_evaluation_prior_values": true,
+      "all_questions_remain_in_evaluation_denominator": true
+    }
+  },
+  "validation": {
+    "schema_version": 1,
+    "version": "m1_numeric_validation",
+    "response_format": "json_schema_strict_from_frozen_prompt",
+    "request_timeout_seconds": 180,
+    "sdk_automatic_retries": 0,
+    "invalid_output_retry_limit": 1,
+    "retry_trigger": "explicit_retry_command_for_parse_schema_numeric_contract_incomplete_or_refusal_only",
+    "retry_prompt": "original_prompt_plus_deterministic_validation_feedback_same_output_budget",
+    "automatic_semantic_correction": false,
+    "numeric_answer_construction": "program_reference_plus_model_direction_and_positive_magnitude",
+    "document_reference_source": "unambiguous_source_table_scale_dates_and_exact_metric_only",
+    "arithmetic_relative_tolerance": 1e-09,
+    "arithmetic_absolute_tolerance": 1e-06,
+    "arithmetic_tolerance_purpose": "floating_point_consistency_not_forecast_accuracy",
+    "anomaly_policy": "flag_without_clipping_replacing_or_excluding_predictions",
+    "scale_review": "compare_cited_raw_and_canonical_values_without_imposing_a_forecast_range",
+    "document_anchor_check": "program_extracted_table_reference_with_literal_provenance",
+    "null_answer_policy": "invalid_output_not_a_forecast_option",
+    "numeric_answer_required": true,
+    "allowed_numeric_directions": [
+      "up",
+      "down"
+    ],
+    "zero_delta_allowed": false,
+    "zero_valued_forecast_allowed_if_change_is_nonzero": true,
+    "estimated_reference_origin": "estimated_from_evidence",
+    "numeric_contract_retry_flags": [
+      "NUMERIC_FORECAST_REQUIRED",
+      "NUMERIC_REFERENCE_REQUIRED",
+      "NUMERIC_DIRECTION_MUST_BE_UP_OR_DOWN",
+      "NUMERIC_DELTA_MUST_BE_NONZERO",
+      "NUMERIC_FLAT_FORECAST_FORBIDDEN",
+      "DIRECTION_DISAGREES_WITH_FORECAST_CHANGE",
+      "ANSWER_NOT_EQUAL_TO_ANCHOR_PLUS_DELTA",
+      "NUMERIC_CHANGE_MAGNITUDE_MUST_BE_POSITIVE",
+      "NUMERIC_CHANGE_LOST_TO_REPRESENTATION",
+      "NUMERIC_REFERENCE_ID_INVALID"
+    ],
+    "semantic_flags_trigger_paid_retries": false,
+    "pricing": "reference_config_estimate_not_OpenAI_billing",
+    "all_attempts_and_usage_preserved": true,
+    "evaluation_labels_read": false
+  }
+}

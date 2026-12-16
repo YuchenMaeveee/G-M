@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "version": "m1_answer_policy",
+  "response_format": "json_schema_strict_from_frozen_prompt",
+  "request_timeout_seconds": 180,
+  "sdk_automatic_retries": 0,
+  "invalid_output_retry_limit": 1,
+  "retry_trigger": "explicit_retry_command_for_parse_schema_incomplete_or_refusal_only",
+  "retry_prompt": "original_prompt; numeric retries append deterministic contract feedback",
+  "automatic_semantic_correction": false,
+  "arithmetic_relative_tolerance": 1e-09,
+  "arithmetic_absolute_tolerance": 1e-06,
+  "arithmetic_tolerance_purpose": "floating_point_consistency_not_forecast_accuracy",
+  "anomaly_policy": "flag_without_clipping_replacing_or_excluding_predictions",
+  "scale_review": "compare_cited_raw_and_canonical_values_without_imposing_a_forecast_range",
+  "event_decision_threshold": 0.5,
+  "semantic_flags_trigger_paid_retries": false,
+  "pricing": "reference_config_estimate_not_OpenAI_billing",
+  "all_attempts_and_usage_preserved": true,
+  "evaluation_labels_read": false
+}

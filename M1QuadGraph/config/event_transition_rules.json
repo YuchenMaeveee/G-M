@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "status": "READY",
+  "version": "m1_event_metadata",
+  "description": "Descriptive historical signals only. No target prediction or weighting is performed by 02.",
+  "source_event_type_map": {
+    "PRODUCT_LAUNCH_OR_UPDATE": "product_launch",
+    "AI_MODEL_OR_PRODUCT_LAUNCH": "product_launch",
+    "PRODUCT_OR_SERVICE_LAUNCH": "product_launch",
+    "BRAND_OR_PRODUCT_LAUNCH": "product_launch",
+    "AUTONOMOUS_DRIVING_ROLLOUT": "product_launch",
+    "LITIGATION_OR_LEGAL_DISPUTE": "legal_proceeding",
+    "REGULATORY_OR_POLICY_ACTION": "regulatory_action",
+    "REGULATORY_ACTION": "regulatory_action",
+    "PARTNERSHIP_OR_INTEGRATION": "partnership",
+    "PARTNERSHIP_OR_COMMERCIAL_AGREEMENT": "partnership",
+    "PARTNERSHIP_OR_ACQUISITION": "partnership_or_acquisition",
+    "ACQUISITION_OR_DIVESTITURE": "acquisition_divestiture",
+    "EXECUTIVE_OR_GOVERNANCE_CHANGE": "executive_governance",
+    "WORKFORCE_CHANGE": "workforce",
+    "CAPITAL_ALLOCATION_OR_FINANCING": "capital_financing",
+    "SHARE_REPURCHASE_OR_CAPITAL_RETURN": "capital_financing",
+    "CAPACITY_OR_DATACENTER_INVESTMENT": "capacity_investment",
+    "INVESTMENT_OR_CAPEX": "capacity_investment",
+    "CAPACITY_OR_MANUFACTURING_CHANGE": "capacity_investment",
+    "CYBERSECURITY_OR_PRIVACY": "privacy_security",
+    "RECALL_OR_SAFETY": "product_safety",
+    "MARKET_EXPANSION_OR_EXIT": "market_expansion_exit",
+    "SUPPLY_CHAIN_CHANGE": "trade_supply_chain",
+    "SUPPLY_CHAIN_OR_TARIFF": "trade_supply_chain",
+    "SUPPLY_CHAIN_OR_PACKAGING_CHANGE": "trade_supply_chain",
+    "TARIFF_OR_TRADE_IMPACT": "trade_supply_chain",
+    "FINANCIAL_RESULTS": "financial_results",
+    "GUIDANCE_OUTLOOK": "guidance_outlook"
+  },
+  "family_patterns": [
+    {
+      "event_family": "legal_settlement",
+      "pattern": "\\b(settl(?:e|es|ed|ement|ements|ing)|consent decree)\\b"
+    },
+    {
+      "event_family": "legal_proceeding",
+      "pattern": "\\b(lawsuit|sue|sues|sued|trial|appeal|court|litigation|judge|ruling|injunction|antitrust)\\b"
+    },
+    {
+      "event_family": "acquisition_divestiture",
+      "pattern": "\\b(acquir\\w*|acquisition|merger|merge|divest\\w*|takeover|buyout)\\b"
+    },
+    {
+      "event_family": "partnership",
+      "pattern": "\\b(partner\\w*|agreement|collaborat\\w*|computing supplier|contract|joint venture|licens\\w*)\\b"
+    },
+    {
+      "event_family": "product_launch",
+      "pattern": "\\b(launch\\w*|releas\\w*|introduc\\w*|unveil\\w*|rollout|roll out|ship\\w*|debut|test\\w*|pilot|beta|upgrade)\\b"
+    },
+    {
+      "event_family": "executive_governance",
+      "pattern": "\\b(ceo|cfo|executive|board|director|leadership|chairman|resign\\w*|appoint\\w*)\\b"
+    },
+    {
+      "event_family": "workforce",
+      "pattern": "\\b(layoff\\w*|lay off|headcount|hiring|hire\\w*|workforce|union|labor|labour|employees|jobs|job cuts)\\b"
+    },
+    {
+      "event_family": "regulatory_action",
+      "pattern": "\\b(regulator\\w*|regulat\\w*|fine\\w*|ban|banned|investigat\\w*|approval|approve\\w*|compliance|policy|law|tariff\\w*)\\b"
+    },
+    {
+      "event_family": "capital_financing",
+      "pattern": "\\b(dividend\\w*|buyback\\w*|repurchas\\w*|bonds?|debt|financ\\w*|funding|stock split|capital return)\\b"
+    },
+    {
+      "event_family": "capacity_investment",
+      "pattern": "\\b(data.?cent(?:er|re)|capex|capital expenditure|factory|factories|plant|capacity|infrastructure|invest\\w*|build\\w*)\\b"
+    },
+    {
+      "event_family": "privacy_security",
+      "pattern": "\\b(privacy|cyber\\w*|breach\\w*|scam|security|data.?protection)\\b"
+    },
+    {
+      "event_family": "product_safety",
+      "pattern": "\\b(recall\\w*|safety|defect\\w*|crash\\w*)\\b"
+    },
+    {
+      "event_family": "trade_supply_chain",
+      "pattern": "\\b(tariff\\w*|export\\w*|import\\w*|trade restriction\\w*|supply.?chain|supplier\\w*)\\b"
+    },
+    {
+      "event_family": "market_expansion_exit",
+      "pattern": "\\b(expand\\w*|expansion|enter\\w*|exit\\w*|clos\\w*|open\\w*|store\\w*|new market)\\b"
+    },
+    {
+      "event_family": "financial_results",
+      "pattern": "\\b(revenue|net income|profit|margin|earnings|growth|sales|results?|demand|price\\w*)\\b"
+    },
+    {
+      "event_family": "sustainability",
+      "pattern": "\\b(renewable|emission\\w*|carbon|sustainab\\w*|water|energy)\\b"
+    }
+  ],
+  "stage_patterns": [
+    {
+      "event_stage": "cancelled",
+      "pattern": "\\b(cancelled|canceled|scrapped|abandoned|terminated)\\b"
+    },
+    {
+      "event_stage": "rejected",
+      "pattern": "\\b(rejected|denied|blocked|refused)\\b"
+    },
+    {
+      "event_stage": "delayed",
+      "pattern": "\\b(delayed|postponed|deferred|paused|suspended)\\b"
+    },
+    {
+      "event_stage": "testing",
+      "pattern": "\\b(testing|in beta|pilot program|pilot programme|trial phase|being tested)\\b"
+    },
+    {
+      "event_stage": "application",
+      "pattern": "\\b(applied for|filed an application|submitted an application|seeking approval)\\b"
+    },
+    {
+      "event_stage": "approved",
+      "pattern": "\\b(approved|authorized|authorised|cleared|received approval)\\b"
+    },
+    {
+      "event_stage": "completed",
+      "pattern": "\\b(has launched|have launched|has released|have released|completed|has acquired|have acquired|closed the deal)\\b"
+    },
+    {
+      "event_stage": "execution",
+      "pattern": "\\b(under construction|construction began|construction started|began shipping|started shipping|now available|signed an agreement)\\b"
+    },
+    {
+      "event_stage": "planning",
+      "pattern": "\\b(plans? to|planned|planning|intends? to|expects? to|scheduled to|will|would|may|could|aims? to)\\b"
+    },
+    {
+      "event_stage": "discussion",
+      "pattern": "\\b(in talks|in discussions|considering|reportedly|rumou?r|exploring)\\b"
+    }
+  ],
+  "policies": {
+    "unmatched_family": "unresolved",
+    "unmatched_stage": "unknown",
+    "multiple_stage_matches": "unknown_with_signals_preserved",
+    "negated_cues": "preserve_not_assert",
+    "stage_text_source": "historical_evidence_spans_only",
+    "question_stage_inference": false,
+    "absence_is_not_counterevidence": true,
+    "weights": null,
+    "decision_threshold": null
+  }
+}

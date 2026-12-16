@@ -1,0 +1,107 @@
+schema_version: 1
+project:
+  quadgraph_root: data/graphs
+  questions_root: data/questions
+  output_root: outputs/run
+companies:
+- Alphabet
+- Amazon
+- Apple
+- CocaCola
+- JPMorgan
+- Meta
+- Microsoft
+- NVIDIA
+- Tesla
+- Walmart
+quarters:
+- FY2025_Q1
+- FY2025_Q2
+- FY2025_Q3
+- FY2025_Q4
+questions:
+  model_input_relative: model_input/questions_30_en.jsonl
+  evaluation_relative: evaluation/questions_labels_sources_30.jsonl
+adapter:
+  data_policy: exact_quadgraph_reuse_no_method_specific_filtering
+  source_graph_write_policy: read_only
+  added_metadata_policy: m1_sidecars_with_source_provenance
+retrieval:
+  retrieval_method: M1_TARGET_ALIGNED_TRANSITION_AWARE_TOP12_TWO_HOP
+  base_method: TFIDF_TOP12_TWO_HOP
+  method_config_policy: predeclared_collection_settings
+  top_k_seeds: 12
+  max_hops: 2
+  max_neighbors_per_node: 12
+  candidate_policy: flag
+  resume_existing: true
+  policy_file: config/retrieval_policy.json
+normalization:
+  metric_registry: config/metric_registry.json
+  event_transition_rules: config/event_transition_rules.json
+  prior_value_source: historical_graph_evidence_only
+  evaluation_prior_value_access: false
+  unresolved_metadata_policy: report_explicitly_no_fabrication
+prompt:
+  version: m1_final
+  numeric_policy_file: config/numeric_policy.json
+  max_chars_per_node: 5000
+  max_context_chars: 50000
+  numeric_reasoning: grounded_reference_model_direction_positive_magnitude_program_arithmetic
+  event_reasoning: current_stage_precursors_blockers_target_period
+  policy_file: config/prompt_policy.json
+answer:
+  provider: openai
+  model_id: gpt-4o-mini-2024-07-18
+  api_key_env: OPENAI_API_KEY
+  temperature: 0
+  max_output_tokens: 512
+  store: false
+  tools_enabled: false
+  pricing_source: reference estimate for the recorded experiment; not a billing record
+  pricing_per_million_tokens:
+    input: 0.15
+    cached_input: 0.075
+    output: 0.6
+  validation:
+    status: IMPLEMENTED
+    policy_file: config/answer_policy.json
+    allow_zero_delta: false
+    allow_abstention: false
+    allowed_numeric_directions:
+    - up
+    - down
+    numeric_policy_file: config/numeric_policy.json
+    anomaly_policy: flag_and_review_no_clipping
+    event_policy: no_forced_true_or_false
+    max_retries: 1
+experiment:
+  baseline: M1QuadGraph
+  method_family: quadgraph_question_subgraph
+  expected_company_quarters: 40
+  expected_questions_per_company_quarter: 30
+  expected_total_questions: 1200
+  expected_numeric_questions: 600
+  expected_event_questions: 600
+  answer_contract: numeric_or_boolean_forecast_with_evidence_and_diagnostics
+  implementation_status: COMPLETE
+  runnable_stages:
+  - '00'
+  - '01'
+  - '02'
+  - '03'
+  - '04'
+  - '05'
+  - '06'
+  - '07'
+evaluation:
+  numeric_relative_error_threshold: 0.1
+  numeric_success_rule: same_direction_and_relative_error_at_most_0.10
+  label_access_stage: 06_only
+recorded_results:
+  predictions: results/predictions.jsonl
+  prompts: results/prompts.jsonl
+  responses: results/responses.jsonl
+  expected_summary: results/reference_summary.json
+  output_root: outputs/recorded_evaluation
+  retrievals: results/retrievals.jsonl

@@ -1,0 +1,3297 @@
+{
+  "project": "M1QuadGraph",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 66,
+      "sha256": "2589cf069b550c9b5b55434fcd58c60ef91f7a5e670b06b0e11d2b0b07239e8d"
+    },
+    {
+      "path": "config/answer_policy.json",
+      "bytes": 1032,
+      "sha256": "8558c2a9c3da3e2939416bb74ce6b3cc1fdd01a60bbd6a2dcc5307ea35cffffb"
+    },
+    {
+      "path": "config/event_transition_rules.json",
+      "bytes": 6391,
+      "sha256": "3cd45509254525fe0e4e7f9b4f7e797830c96457996e8cc8ec8c99d83bd4e5b2"
+    },
+    {
+      "path": "config/metric_registry.json",
+      "bytes": 19079,
+      "sha256": "0397884a84e772cb596660e6e22a84ca77f9867ec81cff8afd640640954123f9"
+    },
+    {
+      "path": "config/numeric_policy.json",
+      "bytes": 4046,
+      "sha256": "4b9e11caddb7329fc084bf72eb0d980b4ecf49afcf4ba481e6140dfc4d0bd44c"
+    },
+    {
+      "path": "config/prompt_policy.json",
+      "bytes": 1004,
+      "sha256": "b6434b078b41dc420d2cff68cc51750fde0ba9bdaa9018d8d13eb7d7a21ce73c"
+    },
+    {
+      "path": "config/retrieval_policy.json",
+      "bytes": 5057,
+      "sha256": "01c40afff60bf98af81e85dde14e515034123f4137448aacf34fd0bb6eff36c5"
+    },
+    {
+      "path": "config.yaml",
+      "bytes": 3206,
+      "sha256": "0d5e494d71305226b3bd2a9b9d4f66c2d15ceddcfb78afc7608db790319f2331"
+    },
+    {
+      "path": "data/collections.json",
+      "bytes": 7611,
+      "sha256": "6137ce076edabd675c140bda63026d2ccf1f620e6695b53a5c0a05e6f3545a07"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q1/acceptance.json",
+      "bytes": 3790,
+      "sha256": "942a9dd3a349acb1103f2eec1ccefc5c98fb966ec48cfecc2195d90dba6755c9"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q1/attribute_evidence.csv",
+      "bytes": 9819,
+      "sha256": "2751332da9bb2e00dbbb41aaf2647e27a851c04043ef41c4e002c6a1fedc6e13"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q1/attributes.csv",
+      "bytes": 12360,
+      "sha256": "6d061afb461695ea714d1c26472130461cc5cdbe84405b8d8f9238b029082edc"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q1/documents.csv",
+      "bytes": 64304,
+      "sha256": "1eb9f8c27c7ba3a65a6284d5a16252490750089a9fd4e7400cf2411837ff679e"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q1/edge_query_index.csv",
+      "bytes": 545251,
+      "sha256": "a3d30e2a71993c09ba27359267f304eff829cab17788a819ecf471fd0c31f063"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q1/edges.csv",
+      "bytes": 337171,
+      "sha256": "543cdc616d19d120edfefaa5983e1fae2c85165652810086c6d619d72f225ed3"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q1/entities.csv",
+      "bytes": 10268,
+      "sha256": "4dd55a1919e470bf9b097c8b6b55215bc67608d1e685611a19fa63f515c4333f"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q1/event_evidence.csv",
+      "bytes": 51872,
+      "sha256": "8184ba7b42a119d7afc20746df5b5332ac3c64b14c807a7d19456f41a6c6133d"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q1/events.csv",
+      "bytes": 70682,
+      "sha256": "cbd959bc62ac8a1f6fce0ff1a056359b3edf881acd98b3f55f260e3f7a3c4d5b"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q1/metrics.csv",
+      "bytes": 4376,
+      "sha256": "a37f0d200b2df134fc06b88c98161118342a2276e0724c0fc17732e1755a95f4"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q1/node_search_index.csv",
+      "bytes": 546023,
+      "sha256": "55bbea46d9d88969d137519c20255df6a4ef44aa4d3f0951e80febccf9da3206"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q1/nodes.csv",
+      "bytes": 69871,
+      "sha256": "ed7059d4145eb39d7a306e8bcec14a3a19d1641b8c4bece7e98f8f5d25bf51c1"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q1/retrieval_settings.json",
+      "bytes": 3399,
+      "sha256": "e81e989514eeac87b3b8c17a3b1aa319229daba2519c631c86aa6cbd82a95e69"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q2/acceptance.json",
+      "bytes": 3790,
+      "sha256": "21e58e28397bfb727a8f42afcc60911e42510dffe771b5564d425a24459d6b29"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q2/attribute_evidence.csv",
+      "bytes": 10005,
+      "sha256": "2b0d4d845fda5b11c80c5ff8056a097456812b608980cdcdfed427ebc1c90309"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q2/attributes.csv",
+      "bytes": 12358,
+      "sha256": "2c7b64a1d19146ece4bd7878896eb3a6cae6f6b4b69f38ded5da90b72f466862"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q2/documents.csv",
+      "bytes": 64917,
+      "sha256": "949ca42e2794a744995acd41a3abca4ecee3d324af7eeabbfb1eb08b705c324b"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q2/edge_query_index.csv",
+      "bytes": 600948,
+      "sha256": "884d877cce912c99cc2314a40b92b9731867300ab1abfb8ac39d1613df84b64b"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q2/edges.csv",
+      "bytes": 369369,
+      "sha256": "c3a8ca6501576821aa6646a1ac407e73b2474c2a99bb851d32a75171912d7fa6"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q2/entities.csv",
+      "bytes": 10526,
+      "sha256": "6f821c3b8737db503983d26d92cbe42d78895da22fc823c59cc149bbe21addb3"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q2/event_evidence.csv",
+      "bytes": 60958,
+      "sha256": "dcf8ebe107b19c008b0af7157a270c3cf32e2657e2ef3389dc65d4a2480ca552"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q2/events.csv",
+      "bytes": 82082,
+      "sha256": "70fcc24c218526f6e6d129cc512bc9bd5ba8c69ddb0468ba55b8dc840ddc878f"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q2/metrics.csv",
+      "bytes": 4376,
+      "sha256": "fba036b45ab1dcb8f1063d15f8a141cf8cc055215f18d649a8aa96f7881d27f8"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q2/node_search_index.csv",
+      "bytes": 584919,
+      "sha256": "c8ceb4f37001577eff205a922733634da587b37479f6759e79f584d45399d69e"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q2/nodes.csv",
+      "bytes": 76842,
+      "sha256": "2e2881589a0497d5e4e3aaf593128dc4ecc3a141ad739d73366df0d43b2abbe3"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q2/retrieval_settings.json",
+      "bytes": 3399,
+      "sha256": "c4845bf8f284e9e742c0df990894aa7e7cd0b0b89fc6730767ed28a2b4ce1f54"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q3/acceptance.json",
+      "bytes": 3789,
+      "sha256": "5bf6c0cecfd15211efd6581eafe4c93e792b8eb06a828689edf778b965305557"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q3/attribute_evidence.csv",
+      "bytes": 10018,
+      "sha256": "bc439fa8791d914c36ec30d50c56b4b9123c159de970782660903e1d902a1997"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q3/attributes.csv",
+      "bytes": 12364,
+      "sha256": "8aeef566bb84d590b46c65637cde0946576bf0b49c75507e7e5eb246fb1ac654"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q3/documents.csv",
+      "bytes": 64230,
+      "sha256": "c6312352b9d11d9a5ac511dcdd1160e0c9770451571ad755631ccea77fc72625"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q3/edge_query_index.csv",
+      "bytes": 607249,
+      "sha256": "36e2a9d1fbce21a503e1998c87fe3ffdad5c5db80e05ce66f79c00402d1909fc"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q3/edges.csv",
+      "bytes": 372868,
+      "sha256": "e47cdcb92966967b442536a63602b299328f9ca1a0739aea64defd42c3fc4d8f"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q3/entities.csv",
+      "bytes": 10532,
+      "sha256": "f551af07efb9ce99291a9db5efe79dcb9a69e737c6f8f55fc3a6db9ebaa51232"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q3/event_evidence.csv",
+      "bytes": 64655,
+      "sha256": "18f8f4505fb3b509da3e6756cd151f6fa0c990eba370434c4948e154e81b8b4f"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q3/events.csv",
+      "bytes": 83280,
+      "sha256": "3bd9bd58873b257b006a6466bd6248d095c8872dd8a17b1322d74470b25b3fc9"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q3/metrics.csv",
+      "bytes": 4376,
+      "sha256": "83d639ae7e4bcc23e1325ea6610ecf94b44c21fd8f1e9160787b89c2d97f615e"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q3/node_search_index.csv",
+      "bytes": 585514,
+      "sha256": "c649d81b4a84a6ae4e7e13cdf19dbb977a2b82699407a0f2d957b8010bb5afd4"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q3/nodes.csv",
+      "bytes": 77053,
+      "sha256": "553eecacab2a134e34bcbc0cbb0a2386cae569b28eeb43447980fe51a8dac47f"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q3/retrieval_settings.json",
+      "bytes": 3399,
+      "sha256": "38cf8bb879bd17637a7a38830c9a9d5c3d0ba7e27775b3be705087c557ab2554"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q4/acceptance.json",
+      "bytes": 3790,
+      "sha256": "66ddb49ac7923d82c16e79019e64ce0ef664dfd8488f1e5ffb021b46cb9caebc"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q4/attribute_evidence.csv",
+      "bytes": 10019,
+      "sha256": "a75f751099e4c8e7ad4e9e4fbdde3c7bdc2577a130514e74ee411f11145b9be1"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q4/attributes.csv",
+      "bytes": 12440,
+      "sha256": "4886d761a3fc999b1f096bbc769377ac9031e3338d53c43a4230d54243c74b7f"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q4/documents.csv",
+      "bytes": 63875,
+      "sha256": "6d14f678af76fdbd1ba9bce99fe0a147b5ec18c2802cfb580e8eae5020f40427"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q4/edge_query_index.csv",
+      "bytes": 558934,
+      "sha256": "4ac4ade77f769ee1e82dcb8759dea6fa6093f0b9be7f370b7309155713e20139"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q4/edges.csv",
+      "bytes": 340237,
+      "sha256": "d324235e82d783cd1dbd59208a83a444cf6e5c7ace11e4d19258896c069deecc"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q4/entities.csv",
+      "bytes": 10251,
+      "sha256": "52e30c25b8bda0cbdb7cacdfaf738cfebf144ea934f5b5f8cb9b8eb2c4b0ab87"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q4/event_evidence.csv",
+      "bytes": 58610,
+      "sha256": "278b30ed7d15840a384be1c0c55bf4a3f0e96da499749a546074bd896399aad0"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q4/events.csv",
+      "bytes": 78106,
+      "sha256": "521a6750decf98f4e5af79aee7409ee5d03cfaba25178e1a63af1e37adf6734b"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q4/metrics.csv",
+      "bytes": 4376,
+      "sha256": "2e9fdd8d2a590e9c7c0c39fcd6c3d4a5070362146234fd508540387a3108903e"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q4/node_search_index.csv",
+      "bytes": 857117,
+      "sha256": "1bbf6fddeb498cb6eb3d556db4787c15928da19a3bb987de3bd90051a3b1e1c0"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q4/nodes.csv",
+      "bytes": 75765,
+      "sha256": "9f79e1a2b02a8051c5238e9cae2a39e83c228f104117c4a560d8229a9e02a29f"
+    },
+    {
+      "path": "data/graphs/Alphabet/FY2025_Q4/retrieval_settings.json",
+      "bytes": 3399,
+      "sha256": "15ce7fe061d8b0fad23b4f6c245ff8f2083c4ee91cbab4fc81b4e27711a9ff72"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q1/acceptance.json",
+      "bytes": 3788,
+      "sha256": "00a16d23347308644022151c097773d9bf6c1bde8d3d9c3c0ee14f7518e5ce4a"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q1/attribute_evidence.csv",
+      "bytes": 9198,
+      "sha256": "9597c32c96ed14e9885d5ff151e3efdf8a978f7951a7457d8f2e2302209c43cd"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q1/attributes.csv",
+      "bytes": 11651,
+      "sha256": "9c225f5dfe35367d28269a5210a0f0ca6327851b7a5358e14f789bcc8f7c5071"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q1/documents.csv",
+      "bytes": 63947,
+      "sha256": "c99d027c10d5146073df753a8e03bfee72e3f5e754fd00bf644a10d440f55368"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q1/edge_query_index.csv",
+      "bytes": 458165,
+      "sha256": "4b7345d999f2323b3be2a8f9684e85c2a5e05ddce51efaf91b0f31f158f7b9af"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q1/edges.csv",
+      "bytes": 279987,
+      "sha256": "ae960f373b1b7175af375a34a2af2020c9aa0fe6c489728d712330fd59e1ec61"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q1/entities.csv",
+      "bytes": 9400,
+      "sha256": "84298be4f0dd80ca1e2760f13a6ef70fe8c8a1f317cafb7e692b52ad26ae82e9"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q1/event_evidence.csv",
+      "bytes": 55364,
+      "sha256": "e09957116a8c947ce9d8ba67515cbbbd5da3741e26bc833a5f40d0de03381d47"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q1/events.csv",
+      "bytes": 69861,
+      "sha256": "0304cc9f34ad491291566873950c9d774d9c845b0f51dfc8421ddef8686a81ef"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q1/metrics.csv",
+      "bytes": 3947,
+      "sha256": "09da45169da37f160f4e8fa080be8ee0ed27fb17a2c86154261cc2a28efb3793"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q1/node_search_index.csv",
+      "bytes": 580252,
+      "sha256": "5cd25f2351932c1be5f937a16dccd72e6c195e79601c3844115ccefa19be11a7"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q1/nodes.csv",
+      "bytes": 70574,
+      "sha256": "7e0fc8b01f6bf4a3acdc68e5a6287b68cee403ee4ae1624defb72a5baddf9cb5"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q1/retrieval_settings.json",
+      "bytes": 3397,
+      "sha256": "3f6a14d21a3b66c0434f13246c0c44bf6abd11221cc7ae6926ce4f11a5e944e0"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q2/acceptance.json",
+      "bytes": 3788,
+      "sha256": "babe5296b99177badf33865e88e98b751f9e7261cbc92742d969ae530ff5dba1"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q2/attribute_evidence.csv",
+      "bytes": 9405,
+      "sha256": "f1ac01ff8478212b4080fcc5d608e30182677feca3139dda58b12b20ac836640"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q2/attributes.csv",
+      "bytes": 11653,
+      "sha256": "58785bd0f1a6539d051c016088626622d8ce12577ddf139c8fbd86a20d700a72"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q2/documents.csv",
+      "bytes": 63700,
+      "sha256": "92bedee9b97aaf8e72e1cd38adf472a2c8c8adcba692b00ccce1e99c70389d10"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q2/edge_query_index.csv",
+      "bytes": 457434,
+      "sha256": "c0baf7f62ccb077b059f959b47945d639123bf7e29a06b1b066d81c3a092531a"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q2/edges.csv",
+      "bytes": 278965,
+      "sha256": "1404d5c278589c3a43c34b4dc2bab0a1489e34efdf329a59f4d9876c2afd1353"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q2/entities.csv",
+      "bytes": 9410,
+      "sha256": "92e6ee240c29bfa5cd3497f694b38b4721c22fcd30ec81a7597718cd86f4e6b1"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q2/event_evidence.csv",
+      "bytes": 55400,
+      "sha256": "8f2b38d8fdf11f6503aa58f4789ccfd7192a88d5e92c81226b2aa716b51dfce3"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q2/events.csv",
+      "bytes": 68402,
+      "sha256": "23121e1aa3664157bfcdfbf3e6e1411d3b89644a2571bf62de2601bf54063fa1"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q2/metrics.csv",
+      "bytes": 3947,
+      "sha256": "3eba853c6865483c31f2530e2cc52bcc57f4b954da937b52a0596aae0418b3ff"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q2/node_search_index.csv",
+      "bytes": 648450,
+      "sha256": "bca8e96554419efa86ca5adb7422073b7290663cb52b70778857e1fc8971cf3f"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q2/nodes.csv",
+      "bytes": 69411,
+      "sha256": "977485a11edb1ba60acdb57200bad8bf02dafda3751c8eb84634123557b5c46a"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q2/retrieval_settings.json",
+      "bytes": 3397,
+      "sha256": "429670ed09e79dee3c641618c0676082c82487512d336968dea1c9078b79e94e"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q3/acceptance.json",
+      "bytes": 3788,
+      "sha256": "8a468a7e178a333bb9e35ade0b9ea42db8b4d4aa1f0a3c2e4661fa157d25d51e"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q3/attribute_evidence.csv",
+      "bytes": 9411,
+      "sha256": "87b427a0c83980526b194b7f4952f99383d5061bfe704d22dd7db5e86bd38a4f"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q3/attributes.csv",
+      "bytes": 11657,
+      "sha256": "a5d595cb1733a1d04aef5eabfa2f9d2e05fe7e11ced6530b509e087906fe2bab"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q3/documents.csv",
+      "bytes": 63512,
+      "sha256": "7cd7a2f4c00b204b5b1efbfbeea2edad33cf384b1482bca800cf2b8dc3edfc90"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q3/edge_query_index.csv",
+      "bytes": 472223,
+      "sha256": "19aeab5d633100f61a69d0b92078868c1d517667e70db173aa4abacdbd28593f"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q3/edges.csv",
+      "bytes": 289085,
+      "sha256": "738c5109c22f7174e37950f4c5583cbeaec4696f453dc4d9187cb0d1de2f6130"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q3/entities.csv",
+      "bytes": 9584,
+      "sha256": "42a17998b6a2877f52ad36d4e8edc02a08702826290281be4105d0bfc8364240"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q3/event_evidence.csv",
+      "bytes": 56903,
+      "sha256": "af1cf883637ec2642918163eaaf6e15aae693dbc154185f8bb3357575c172062"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q3/events.csv",
+      "bytes": 71045,
+      "sha256": "8def519a3cf9d9c48fa9fdb49296ad3d2860c8d15cb14fff50d70d543106e77f"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q3/metrics.csv",
+      "bytes": 3947,
+      "sha256": "f2602a3530815710372053d51935815d0e46aa09113bf36d1a9942cd93090574"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q3/node_search_index.csv",
+      "bytes": 680001,
+      "sha256": "2978d2d8851fec8f6bca3cdabf4e3b2c57b3ecf2ec5c062548e459a06df5e3f2"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q3/nodes.csv",
+      "bytes": 71078,
+      "sha256": "6f0eca6ac9d914952eaf0c0e68e598db3ebe7e994fd0f623fda47423bb15bf94"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q3/retrieval_settings.json",
+      "bytes": 3397,
+      "sha256": "37e94cb9967c374d71ff5ed9ad153461e15de6c827c423a9b547b80894d4f2d9"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q4/acceptance.json",
+      "bytes": 3787,
+      "sha256": "3bc03c6615353f5498595fec313425e634204565385bd7cd9394805436ecb2f4"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q4/attribute_evidence.csv",
+      "bytes": 9434,
+      "sha256": "2da30a30f58af6ebcf13de7faf85b5bbe787957c51e86a645ba3884fff8bf003"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q4/attributes.csv",
+      "bytes": 11719,
+      "sha256": "194658ab4ef06c9f66cf32f9fc08d9e27974e0b66c850ba4597aa5a5fa17c084"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q4/documents.csv",
+      "bytes": 64736,
+      "sha256": "4e910e7bfa6c370e190daedbce3b1716cd692f8bec3bb5ddbc119ede82fdf87e"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q4/edge_query_index.csv",
+      "bytes": 533564,
+      "sha256": "f11eee6179503af96aece0e80a4e5b8d0cd44afa5076995ba6c3d880cce767fc"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q4/edges.csv",
+      "bytes": 315780,
+      "sha256": "0dd150cfecd019fce9adec63a3ed852dde2353220b269a0cf81851548a0137ed"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q4/entities.csv",
+      "bytes": 9352,
+      "sha256": "5a601f76c4ca82c4045fd7bfdb9103f19a0e061efe3c0422fde34c976c1731b6"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q4/event_evidence.csv",
+      "bytes": 68462,
+      "sha256": "a79daac1f7ca857126f7f390d72d8fd147a0ef6af3d25433d4f94132516a5130"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q4/events.csv",
+      "bytes": 82519,
+      "sha256": "1778bc1166b98b7c6d66068254e5c632c8a4f5d9394f3ab8015253320e1e3d4d"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q4/metrics.csv",
+      "bytes": 3947,
+      "sha256": "50059e937b6f88e2c5f1adfd72bd3c9413fea050f9b462542f16531a34a977a6"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q4/node_search_index.csv",
+      "bytes": 905272,
+      "sha256": "260d5c6ebac77c29abcd17234b8b54b0860c096217664c30fdd82877e99912f5"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q4/nodes.csv",
+      "bytes": 78460,
+      "sha256": "5b133bf60225b8965edebb642b59868263b4afa48664578361b942efb35e9990"
+    },
+    {
+      "path": "data/graphs/Amazon/FY2025_Q4/retrieval_settings.json",
+      "bytes": 3397,
+      "sha256": "37af9c698a63996f546129140698372508327b0d11b3cf5936001e9adbd8a737"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q1/acceptance.json",
+      "bytes": 1867,
+      "sha256": "4f7d840af728538dbb28f3d2c035bea2c1135ad9fdd7a684135b2394537f1c53"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q1/attribute_evidence.csv",
+      "bytes": 68479,
+      "sha256": "b956aa21b7f15ddcfd99e8419e801729ecd7321d31b3cac67eb1fab02f766900"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q1/attributes.csv",
+      "bytes": 75628,
+      "sha256": "4761759ebdc28b38c4e6421a0e6822b30a7cc324294b88059f8bd4e93a6a4bec"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q1/documents.csv",
+      "bytes": 61908,
+      "sha256": "11f8b27c050abc13e1b0265f183b80894f16b768427cd32f0429a352345b2d9a"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q1/edge_query_index.csv",
+      "bytes": 677817,
+      "sha256": "532a82982ad20c18a93c9eeb3a35b2ae1271d356606f43ffadccffa581f7375d"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q1/edges.csv",
+      "bytes": 380499,
+      "sha256": "db4d73fba89fe7a8b213f27d1e622799270fa9cbc24ad0e8380a2456b9b421cb"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q1/entities.csv",
+      "bytes": 17337,
+      "sha256": "720e6764c9204332c4ea547f4ef8bf9fdd009cc954f83c739dd507941c2ca651"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q1/event_evidence.csv",
+      "bytes": 68810,
+      "sha256": "d263b62b5466eb2a72a8e131f16096669266ecd157dc0acf7acce5b5bfb01723"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q1/events.csv",
+      "bytes": 30205,
+      "sha256": "dff79c21ffb6c92e7dcc6ed310ae47ca66634d7de115e0bf10b6dc9fecd09731"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q1/metrics.csv",
+      "bytes": 19905,
+      "sha256": "0669be461ba20601504fc0886177c9b0c6497ebee3ffb4aec37f657f5f3a6504"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q1/node_search_index.csv",
+      "bytes": 564662,
+      "sha256": "e25e712687d7b357281456fe035fb3e21de210b24d392fe461d5523c73382e00"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q1/nodes.csv",
+      "bytes": 84139,
+      "sha256": "edeaa496bb3a551fe660f08f0429bb763ce338371b89c138c7ed3b9e21b8ee28"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q1/retrieval_settings.json",
+      "bytes": 4528,
+      "sha256": "e9f596b2f1e418322a4dd5c308ab929ede4055de7322114230862a6611ff721b"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q2/acceptance.json",
+      "bytes": 1711,
+      "sha256": "fddb0fea865cc7d36f115c282a96115ec9505e9a1f917235975320341aa5eba3"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q2/attribute_evidence.csv",
+      "bytes": 109952,
+      "sha256": "aa557a42aaaaa2bb457514b2fcb46776ad62c8da049b5423a215f88f57fb2dc3"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q2/attributes.csv",
+      "bytes": 124023,
+      "sha256": "3f2859ae8f5226b83045aa71a0191670773fe723241577d8c285b2303fbbe843"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q2/documents.csv",
+      "bytes": 96700,
+      "sha256": "8bbea6126e01af2e1657a905a048eb66700a13d52cdc293948700c2475221186"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q2/edge_query_index.csv",
+      "bytes": 1025751,
+      "sha256": "90a11ae8b6a690e41c8444eec507ff03a957339d405c8142579776992198c966"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q2/edges.csv",
+      "bytes": 591854,
+      "sha256": "81c906b9bf91d286e2be8f488b155574e12077de2df0d37931db29a36c62bb11"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q2/entities.csv",
+      "bytes": 18165,
+      "sha256": "3c7d8780915026979ea7baf0fe43cbf8ecb5c92533e55bb438e7d0b16fc3ace2"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q2/event_evidence.csv",
+      "bytes": 89139,
+      "sha256": "21226ec1269b8f5a3768b5683eacff8da1291791b02db901b2b164d43cda3535"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q2/events.csv",
+      "bytes": 36923,
+      "sha256": "7b28d165033d9ce232ed2b83876a66454e84b0db09402a199b962b6f1bfeb17a"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q2/metrics.csv",
+      "bytes": 21287,
+      "sha256": "6362ceb79c949291620668b573d570d3bf79b6b3f502f601b6b015917633f397"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q2/node_search_index.csv",
+      "bytes": 777595,
+      "sha256": "b2acfe623eb412266c073d7c85fe97b3aabc36b5cdcbf35998a55362b9a77d98"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q2/nodes.csv",
+      "bytes": 119569,
+      "sha256": "adbc02e171a09acac7703755b4dd4ee651124d5773e3f96ff37b28b737f808ed"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q2/retrieval_settings.json",
+      "bytes": 4450,
+      "sha256": "448ea96fe1ac86ceed0d6dd17c1173be9d9708e7f2621cdbce7cefeb6789abc0"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q3/acceptance.json",
+      "bytes": 1868,
+      "sha256": "b1810b3254d2f21f41e85d2ad6c40edb4ebd24bc8b9643acfac72e493ff1e450"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q3/attribute_evidence.csv",
+      "bytes": 110470,
+      "sha256": "3b0eff3786e6d7ac650c1353a822c236ea26c573b4bae6ec71ff526fb5be1dbb"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q3/attributes.csv",
+      "bytes": 124646,
+      "sha256": "ab6faa36f21f98ae1d4d0b1bb22c134f8c3b3095ffac876cc3332f49eb1b040d"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q3/documents.csv",
+      "bytes": 88097,
+      "sha256": "c076c2b240476c8c3562a474f4c5e10786131793eeec4a18d7b6ee61ca0bb359"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q3/edge_query_index.csv",
+      "bytes": 996965,
+      "sha256": "1bca55b7169ed3012b782f6cb0e73f773b1dfc5dcee2c78818526c7458f94d55"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q3/edges.csv",
+      "bytes": 581536,
+      "sha256": "291986dfd40d580b1230dccc1db39316552e9c7b5430f9fd05c46534f24427f9"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q3/entities.csv",
+      "bytes": 18669,
+      "sha256": "3a28f5cbb24c1ff5bc5c87506eeeadeece062c29b8b0e923577e4aa2673eda22"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q3/event_evidence.csv",
+      "bytes": 84257,
+      "sha256": "941756a1d77ac074b870afb328b2594f8f1bceba59aa62e0f0265903edde6e75"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q3/events.csv",
+      "bytes": 33902,
+      "sha256": "6a46432c71abfb87c3d1dafd108ca82ae86a2a2229e16e828e3e665e5d3c1924"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q3/metrics.csv",
+      "bytes": 21558,
+      "sha256": "178bf7414604b59010513b6d2ccb46e3c3766daf66156c16b0a7d1e9255fcd39"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q3/node_search_index.csv",
+      "bytes": 746449,
+      "sha256": "b6a5809b41934dfda970a6db8d9f75d381e1166a70e89d867a1130295143b4d4"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q3/nodes.csv",
+      "bytes": 117530,
+      "sha256": "ec57b0b3154b1914ab9a5b94d5ccda23b184bcabd9728c767280712f7dc0137b"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q3/retrieval_settings.json",
+      "bytes": 4450,
+      "sha256": "6c03eb50e75c836f2b16ccaa7050a0c26d85fc401520d4ae1cf0c3f91b98bd97"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q4/acceptance.json",
+      "bytes": 1868,
+      "sha256": "48bfbed0d36f2d3570cbdb1aafa9caa5702c9d23538ce1f3816e04366d17000a"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q4/attribute_evidence.csv",
+      "bytes": 82231,
+      "sha256": "f8dbc6027d22861042d2ea4494f6bd4127cf553b91bcf92858f1db3e1a1ab9d8"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q4/attributes.csv",
+      "bytes": 96097,
+      "sha256": "006ff9e16e21cc55ff47db038b4fe0d1cd209d73d04df097ed1f679f69046ad8"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q4/documents.csv",
+      "bytes": 62502,
+      "sha256": "3dc6e56d7dfc1a9828a6a2bd3e548ef4a8e28c14967659b4cd14556dcfe74255"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q4/edge_query_index.csv",
+      "bytes": 767422,
+      "sha256": "db895d7906dc3355a5f7836e982ebea5185b6ebb695a7770a98ecc99f0d65efe"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q4/edges.csv",
+      "bytes": 417474,
+      "sha256": "991007b8c5f012860184a0c861714907f6173b15e4ac6f2489d23c87dbbe2cf6"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q4/entities.csv",
+      "bytes": 17145,
+      "sha256": "b03ae73cf64375ceabc3a62e0fd551eea8d4b2f14fc2789bf698ca3e3e08c1b9"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q4/event_evidence.csv",
+      "bytes": 71210,
+      "sha256": "ecc71c2334d4562e05cf4755b771c45340d82f17b53f5979f61d88ec8b634639"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q4/events.csv",
+      "bytes": 36607,
+      "sha256": "268919ce1f6f4b5928e36ea96f927638e96d1b7da6d931a042a631e44cd68c79"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q4/metrics.csv",
+      "bytes": 20175,
+      "sha256": "1af15de50ae1e36a102f858d0a25212852f5e36ba02ad920976c665dcd91a6b7"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q4/node_search_index.csv",
+      "bytes": 631412,
+      "sha256": "c6d0c4779cf0dc91227f192c3a2bea82dec80e992241d94e6a8139d347d2f8a2"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q4/nodes.csv",
+      "bytes": 98213,
+      "sha256": "f187bf14e922a18ba44a2acdac4bc7003fccd1b484487c8de3c4425bf8e7f51f"
+    },
+    {
+      "path": "data/graphs/Apple/FY2025_Q4/retrieval_settings.json",
+      "bytes": 4528,
+      "sha256": "18c44a5082675e6cb205ec4293e182afe620cfc5803d5c5888ec8a0c968d8cd0"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q1/acceptance.json",
+      "bytes": 3811,
+      "sha256": "95c5f392d05b17d120c5fc9ba378a616ede214a1a3fdc0b2e5dffae870ef6633"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q1/attribute_evidence.csv",
+      "bytes": 11282,
+      "sha256": "9e9e8aca595458a35b07e3249f585380291d8fb3e0e52ebdc3e8d99c1da8575d"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q1/attributes.csv",
+      "bytes": 14101,
+      "sha256": "7ddcb89bea40ba52e4605ef55857c030db0ce48845e8fd81c650c2827b369d2b"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q1/documents.csv",
+      "bytes": 12654,
+      "sha256": "36d4c1e72734b1849b3f2dc391488a391aae1801cd2cc55e4d93cd209ee72881"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q1/edge_query_index.csv",
+      "bytes": 244997,
+      "sha256": "22a97a7908163da6363721eb9c71b551788b0d5d568b3560693c8079631b921f"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q1/edges.csv",
+      "bytes": 147640,
+      "sha256": "c30566e8d292d66527d65befa853547fb6ed92b04291983f13a78606707ff138"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q1/entities.csv",
+      "bytes": 10463,
+      "sha256": "d019d5091ce75f99742f268b40daa4a6ab0049ac03ead3eb724735439731da07"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q1/event_evidence.csv",
+      "bytes": 31124,
+      "sha256": "a531bf32a9cdf817d0c5a3f7877acaafb8ab2ff16ff3a61ca54ebcf9cfc8b261"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q1/events.csv",
+      "bytes": 40889,
+      "sha256": "436c089f61801a8301f802a2bde7e38af11482662487d1aa4140da47ee473c23"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q1/metrics.csv",
+      "bytes": 5157,
+      "sha256": "cd212f1ae59b69317674c357799184d0bf0551f2b07e6f5a1244bbf1c79ef55a"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q1/node_search_index.csv",
+      "bytes": 346183,
+      "sha256": "9cf05512fff51f6ddfe0dd4a6d54567a0734b2868fa2bee01bd2b8ef58014b91"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q1/nodes.csv",
+      "bytes": 41284,
+      "sha256": "e87244b092d5495722d9ecde4a19b97be3d21d47471801f2f211109cfd93b1db"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q1/retrieval_settings.json",
+      "bytes": 3369,
+      "sha256": "323c242d837c2d0e794eb390ad605466decbea7d8dce6302ec32a7df8f392664"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q2/acceptance.json",
+      "bytes": 3811,
+      "sha256": "116670cd52f2200459a134cea895b706ad70b09d537b8ed37c50d168df6a50e4"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q2/attribute_evidence.csv",
+      "bytes": 11446,
+      "sha256": "ab179f0120131b1e56cfaf8d962a46632af540c4aa626418469e3c447fa158f2"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q2/attributes.csv",
+      "bytes": 14101,
+      "sha256": "216aa672d4228afb43bbb1537015eda85801586ff8c9d79e6de0e1e8b5bfff69"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q2/documents.csv",
+      "bytes": 25779,
+      "sha256": "dc37facd4b91391d42219416582ea7f82ed8e32c3f11f963158c7e058a55e860"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q2/edge_query_index.csv",
+      "bytes": 272496,
+      "sha256": "25f2f2e530bf897d41bde78606c2e8088fb421676e9a570168ec8c90c36fd142"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q2/edges.csv",
+      "bytes": 166328,
+      "sha256": "a6cd65ae4c358efb4d40b6138cd837a81f7516488fa6d7ec52b7b0578938c23b"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q2/entities.csv",
+      "bytes": 10489,
+      "sha256": "b134655bb18deea7efbd8bcfe8f8f9e0b089b7800c33052aa33a61ea75669e7e"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q2/event_evidence.csv",
+      "bytes": 30207,
+      "sha256": "92a394919936100813b9bc07b4f35f629ae3f324847a21ae594f847f9cfe1e75"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q2/events.csv",
+      "bytes": 40327,
+      "sha256": "6b8b0747e3d3173baa340d66dbb24ccf9357077c4020bedb74dbedbf56feb389"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q2/metrics.csv",
+      "bytes": 5157,
+      "sha256": "fb20713bf461348a7d3b1862aa646b5a24790f5a1fd82b017ced9b6a30dc0d42"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q2/node_search_index.csv",
+      "bytes": 417923,
+      "sha256": "be8cecab20e242ec6f859fab318d2ae6edebf898d068c563b972c2acb4db4e16"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q2/nodes.csv",
+      "bytes": 44330,
+      "sha256": "7ffa932c3b8a473e9a2a16802baf76555b445b407294849f61789e1b7e677ca5"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q2/retrieval_settings.json",
+      "bytes": 3369,
+      "sha256": "f468e823c98576baed5ef15c11423c4be3609ccc458c9d2078d940c6f185c806"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q3/acceptance.json",
+      "bytes": 3811,
+      "sha256": "f07fe8c4405873395429cdc95b20345b3ecc4dbd99d217ac55cc01abf299a2cf"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q3/attribute_evidence.csv",
+      "bytes": 11477,
+      "sha256": "55913e8d05d7d6be3b7d81d32e8aef7f443841e84a7513522fed9f4b397c1d14"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q3/attributes.csv",
+      "bytes": 14106,
+      "sha256": "fe635ea9ff99e11663a4fb7d238a45181cbbaacb8540eb60b0b0ef8fffaaffe0"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q3/documents.csv",
+      "bytes": 29823,
+      "sha256": "6628ab954529aaed7b0399e61b3463dc0b471ed32921025c17892cd66ef3e64e"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q3/edge_query_index.csv",
+      "bytes": 297512,
+      "sha256": "0fa792efa4400c780c5818a130291a9d16b35a448dd1e9a488bc87c3aefdc1bb"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q3/edges.csv",
+      "bytes": 181899,
+      "sha256": "0549ec133ac005381d577675e4e478d76411d3d843eb90b6c1b34905d8ac7092"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q3/entities.csv",
+      "bytes": 10945,
+      "sha256": "40c249d74dd30b765ddf570c007a4a5425088a290ed1dc26c5699d2bbd2594e6"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q3/event_evidence.csv",
+      "bytes": 34176,
+      "sha256": "e585501ec7fcb46031b112a47b13ffdc329b70a49c687b27e5dd62db416926f2"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q3/events.csv",
+      "bytes": 43472,
+      "sha256": "4dd1c0d62c3de1b6f9e6bda759b8cdfa8a3d100b2809e82b8f11250ce21fd859"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q3/metrics.csv",
+      "bytes": 5157,
+      "sha256": "58d518fb3366001a2e57357a253bb1f49e049332e14d60f859af93bc468b9813"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q3/node_search_index.csv",
+      "bytes": 461792,
+      "sha256": "a98726fea73f605b2619b863633dc007cd968b27e492c0727fd232a07c5a6a22"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q3/nodes.csv",
+      "bytes": 47082,
+      "sha256": "3f04dd6219ab8da88a894aded8286c8cf564f78055d0de340d234248b2c6d1b6"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q3/retrieval_settings.json",
+      "bytes": 3369,
+      "sha256": "761d0460de74aecfa60bc5b9c50edfa568dc53732c5ed8fea108304e3057bbfd"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q4/acceptance.json",
+      "bytes": 3810,
+      "sha256": "a36af83d8582188515469d026c780e812b828e6f1c5c25b817b5a01ae18254be"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q4/attribute_evidence.csv",
+      "bytes": 11537,
+      "sha256": "e1a49cce871dee664eeeba24ffc53fab459b0bfefd8f0526fe6301932be03269"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q4/attributes.csv",
+      "bytes": 14196,
+      "sha256": "50c2980fad0444a8366160dbcdcc50d95e1a2198bf2db645c5cfd3478cc79067"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q4/documents.csv",
+      "bytes": 10464,
+      "sha256": "99225e6eafcd51cfbec8d6c3d38bc6b507090b662161fb7d23a39ecaeedb9851"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q4/edge_query_index.csv",
+      "bytes": 254496,
+      "sha256": "f902f8d0941c837f02a9969853538f5f4061f59d952798c59ae982520c6c10db"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q4/edges.csv",
+      "bytes": 154143,
+      "sha256": "c3bae815a5fbf182d88a8e618dbdc0882b6055f30e9da9a9040e70dee23c015d"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q4/entities.csv",
+      "bytes": 12087,
+      "sha256": "8b188e5856ac97e4fc770bffd0cac83dc939b4c0fd8460b260e2eb509c938b7c"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q4/event_evidence.csv",
+      "bytes": 32979,
+      "sha256": "619bcf80ef91878deea384d19287f85b5197d23bdaf79dfb1fa1f9896b29291f"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q4/events.csv",
+      "bytes": 42344,
+      "sha256": "54f8e733b7160e2affa01abb264799d98975147f098a0ab4df2d501950485316"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q4/metrics.csv",
+      "bytes": 5157,
+      "sha256": "4c1d6e723c5dfc6715eee40586a6f314279ad2ed01f74adc8962fa26ca26a2cf"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q4/node_search_index.csv",
+      "bytes": 767090,
+      "sha256": "2b634f2c97b263edc4f75a84ce362a0b82c23dd64f2c6420f71c09fe9fcfacdc"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q4/nodes.csv",
+      "bytes": 42917,
+      "sha256": "5758641111d786e579645bffad0b350a1672e68de4f6c0f8f293278d96ba9a1c"
+    },
+    {
+      "path": "data/graphs/CocaCola/FY2025_Q4/retrieval_settings.json",
+      "bytes": 3369,
+      "sha256": "465931519aa492b0fe5cc4f5dd32e48814cb16d451ba189c72dc73cf85764fce"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q1/acceptance.json",
+      "bytes": 4099,
+      "sha256": "d13a94b2ddb844d72c24067dc15f82ae24efafd136bf9125db737a32972c23cf"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q1/attribute_evidence.csv",
+      "bytes": 10045,
+      "sha256": "1853521491c3e6c144bee778dad6fc52aa90c499490e68696b421000ccdc123f"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q1/attributes.csv",
+      "bytes": 12318,
+      "sha256": "67312c4ba67df9387daa6e8cbb44002be437f74e798e8621738df1e06afa97ee"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q1/documents.csv",
+      "bytes": 54819,
+      "sha256": "2e2760e1985fb495a4d20d6d058aafd56f05811f4a01ed57ead89029452378db"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q1/edge_query_index.csv",
+      "bytes": 599652,
+      "sha256": "1e35f30f124b5cb68c8262e977fa7c022e440442fbdde772c3b7445a457234ed"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q1/edges.csv",
+      "bytes": 366607,
+      "sha256": "5e6feacb21fa1cf0da1cf9b7d4b30d6e408aab0c05cf85972fc1f60b4a5fb07a"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q1/entities.csv",
+      "bytes": 13533,
+      "sha256": "a094afc83a4077a5dac409df950432c918769a64fe8a800dad7e12a2fd2658f7"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q1/event_evidence.csv",
+      "bytes": 69979,
+      "sha256": "743485dc99bd5da45d79a6bcd4bd1cdb0e9f77fcee0480c8500b2a379ba67c01"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q1/events.csv",
+      "bytes": 95235,
+      "sha256": "513dbd2692853494542ac010e5a7e56960eb0bf7e77bfa567b31dcbf57b8e952"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q1/metrics.csv",
+      "bytes": 4202,
+      "sha256": "8c38abbccf5beb1d3a2651044fbba24e559812705c3018d794ea8bf4cfbc8258"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q1/node_search_index.csv",
+      "bytes": 984000,
+      "sha256": "6fd669c03ef225e52098af65f9fba630d8035d5485692a864d5ca3ee1353c4db"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q1/nodes.csv",
+      "bytes": 81803,
+      "sha256": "ab04d1bf3225224ef883bffc4cae175e41e519ad0c3dead1e99b4252c6194550"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q1/retrieval_settings.json",
+      "bytes": 3342,
+      "sha256": "43b02f642076d0752884010356e67e5f9c19532221557a91bf6eecc490695d68"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q2/acceptance.json",
+      "bytes": 4099,
+      "sha256": "b2c358ed98237cf8b9749683d3e54dd027f0ebe3edf6d24ae86f6b3468253ef4"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q2/attribute_evidence.csv",
+      "bytes": 10218,
+      "sha256": "a3b156b82d7914baf32fa6ce7ffc8d20b5ab832a9fa84a2d803be437b33f1be6"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q2/attributes.csv",
+      "bytes": 12318,
+      "sha256": "6a9e08b6fd48fe6b79a53e07299c9e58252598b545e40755bf303b16b343f0f5"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q2/documents.csv",
+      "bytes": 56103,
+      "sha256": "1f7cf2c4092e350020d845189938abace4cbdbdf4209cdd5f2338aec121efe4f"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q2/edge_query_index.csv",
+      "bytes": 560678,
+      "sha256": "7fe7833f4c63617253e490484f033809aaf52a1c105350058d48e52f822d92c6"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q2/edges.csv",
+      "bytes": 347794,
+      "sha256": "228993e5e158db5e8e7c57cb3db94e3a8c91e437c7fe9c4250eca8b48e35b63f"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q2/entities.csv",
+      "bytes": 13554,
+      "sha256": "a0a5d600f50988d04ff1f4f118c490b3685914490399ba7ef56e2cae5c2e284f"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q2/event_evidence.csv",
+      "bytes": 56232,
+      "sha256": "8736fedfac1393583f6623fc23d62b5e63d81d8232ba2d00c45369481442c1b8"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q2/events.csv",
+      "bytes": 78921,
+      "sha256": "3190999e1513415cca746dd847338a029563a6e14992e6279f91077f1a4c46b0"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q2/metrics.csv",
+      "bytes": 4202,
+      "sha256": "80097830a1bbe7f47f14b61342f56c6a7a7589e07edc2af733e1a4a319ea7b82"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q2/node_search_index.csv",
+      "bytes": 1016877,
+      "sha256": "edb69b1339025b46635c418bd368acd7bc4a6392233e096aeb8d398788361dda"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q2/nodes.csv",
+      "bytes": 72853,
+      "sha256": "c2f85f4976fdbed490f2912be9bb2703d2ce3e90973839222dcad986063cd874"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q2/retrieval_settings.json",
+      "bytes": 3342,
+      "sha256": "7593057344bf774a43e6a5c4655cde82f87c2a4c91cc9a0c760e81fd9d3e46f7"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q3/acceptance.json",
+      "bytes": 4099,
+      "sha256": "d2a36aadbd4a06ec35685dfb95e449a9accdd2b1c0714a74eece3dca528f1f5e"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q3/attribute_evidence.csv",
+      "bytes": 10222,
+      "sha256": "07a021068742871001adc61b7d8588c99fa319cbf33eaddf245cd489ab3f5307"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q3/attributes.csv",
+      "bytes": 12318,
+      "sha256": "800f6167cf5237bcbad56b5cfffecb8a09026fb86b2346ddeed02c3da1e41903"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q3/documents.csv",
+      "bytes": 54502,
+      "sha256": "947a32a5c0874cd446060356b2416861599867ea13f8341407dc5070ac9fefba"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q3/edge_query_index.csv",
+      "bytes": 496107,
+      "sha256": "a6bc0493e53defdd922d1f897b9d05611ed74e0e25415de7e6baea83bae764bc"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q3/edges.csv",
+      "bytes": 308009,
+      "sha256": "4d0b0b93046241945508bd7f129629c358f51b76239fd6b1b4bd60d553ea4e4f"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q3/entities.csv",
+      "bytes": 13549,
+      "sha256": "93cdec0979d335ef315cec1d2278573ce3fe8444a5957ec1a672aa05ff6812d5"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q3/event_evidence.csv",
+      "bytes": 51592,
+      "sha256": "391637633d0b22a6d2cb25c92c16e08e7f358b0a131c629ab228a332dd17f267"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q3/events.csv",
+      "bytes": 71885,
+      "sha256": "a415362def0d9ae9e04ce4f426387d3aae0d47c64f51ed60c7b42be9df60a1ca"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q3/metrics.csv",
+      "bytes": 4202,
+      "sha256": "6201b45b07b0471429073f3f7775718835fd5dafbae06f6c11def9273ba783b0"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q3/node_search_index.csv",
+      "bytes": 984988,
+      "sha256": "1ce8ad51e674b820a467372ebc48037a7ce90f98658c74407b1af8d8aa357fb2"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q3/nodes.csv",
+      "bytes": 69652,
+      "sha256": "2f6b3831868934c143158563ca939234ab1c05a903796818baff25b0e90de08a"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q3/retrieval_settings.json",
+      "bytes": 3342,
+      "sha256": "9613ba027311460386ebabe1cc3f7803be2c5c6b2fe4ff134f6433d643c4b9c2"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q4/acceptance.json",
+      "bytes": 4099,
+      "sha256": "66e5ecd38e35f05f0ab1e075bca567753acf1cdae55ec2495581e8e798bc1354"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q4/attribute_evidence.csv",
+      "bytes": 10153,
+      "sha256": "5a305faa973a210c79dde9edaf4c1eb327dc5ef8ae299b9ee76aaaab67ce6916"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q4/attributes.csv",
+      "bytes": 12378,
+      "sha256": "8728dc4bc9a8918daae1b6157f06ad9c41fa7abee26eb56339685a29c226b1f2"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q4/documents.csv",
+      "bytes": 65058,
+      "sha256": "4e616ab63c04f5ef75957c50a8591a6ead44792ae26b4b0161f1ea74e9cb56ea"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q4/edge_query_index.csv",
+      "bytes": 581474,
+      "sha256": "ebab48d79e55501624770ddf19ece8d08a9586f703fc596ccf8e40e5bb4c7ec0"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q4/edges.csv",
+      "bytes": 358881,
+      "sha256": "d95cf75c18b5661a641ce57d5e2d7f9ba273d203cb9f523cad4517aed0eb750c"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q4/entities.csv",
+      "bytes": 13279,
+      "sha256": "41d838d561b91bf6ebc8c39fa8477ce175ac2ba6982019f995e42c668f659e33"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q4/event_evidence.csv",
+      "bytes": 66996,
+      "sha256": "094bd7868757aaab2227f8d03e8b37f8f630a75d5f0a29e37b4df23362837e4a"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q4/events.csv",
+      "bytes": 87832,
+      "sha256": "c70df3f3f2f9611289f28767ea811a5c3fc9321724ae6cbbae85b6d3c2ff1a2e"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q4/metrics.csv",
+      "bytes": 4202,
+      "sha256": "5c0c0f06ea75f7772ddb27b74f4d4753572754fd133293e7fcecb561397ffab4"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q4/node_search_index.csv",
+      "bytes": 1687237,
+      "sha256": "29d5d9be321a3720ff7c41cc34c2e08083eb566729d4e2104e05e0a2db9f139f"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q4/nodes.csv",
+      "bytes": 81541,
+      "sha256": "7026a229e7746918c3488a043e0e8189558553b403d5a827fe6f98c95f5e9fc7"
+    },
+    {
+      "path": "data/graphs/JPMorgan/FY2025_Q4/retrieval_settings.json",
+      "bytes": 3342,
+      "sha256": "4fffdc0f86f62ed3552968fe5cc9b57c12415b662b4e42904874290b590553cc"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q1/acceptance.json",
+      "bytes": 3786,
+      "sha256": "ed53b24ac22e0f714809e50285778422e112313cc7cf39fd53bef174e0c2ea0c"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q1/attribute_evidence.csv",
+      "bytes": 9175,
+      "sha256": "6254e7d31e8788dc96f3023fa61f687d0a36e3d11e5f426120bb2c764f2135c8"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q1/attributes.csv",
+      "bytes": 11691,
+      "sha256": "fa48965e15d4e9a65c3c51c9911d84dddcd95e6486132f6895269f29c5e06f91"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q1/documents.csv",
+      "bytes": 63427,
+      "sha256": "8cb1e1b8b010a7b755ce36c7e89861954a70f710a1277fddff64d32fe207c1ae"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q1/edge_query_index.csv",
+      "bytes": 565641,
+      "sha256": "2775a0608917cb26bf389b9274df5218d26969fde34252a786c54a9c751a16cf"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q1/edges.csv",
+      "bytes": 342504,
+      "sha256": "da37b4d9eaadcbea0ecf1f8a34c7fa1d37913987f6e96bbb11b5923555fa2ad2"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q1/entities.csv",
+      "bytes": 9383,
+      "sha256": "42119ec6e61344b1d88a25cf98761dd3e50754a66e146171aa89212409b62d6e"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q1/event_evidence.csv",
+      "bytes": 57066,
+      "sha256": "bc36c73fe715ee5e2ea14ed1d1a3790e5120f84f7592044f3b650d43a7c26b2e"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q1/events.csv",
+      "bytes": 74104,
+      "sha256": "49ce47aae4641143808071c0063f672f3111fb17d9f387750b3a0b2e3f339a2b"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q1/metrics.csv",
+      "bytes": 3948,
+      "sha256": "4cc4ae9cca622b26632992a56fe9cba24c4e86299513a0aab8807baea771d6ec"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q1/node_search_index.csv",
+      "bytes": 768273,
+      "sha256": "76c228f637f290a4df65bae1810cb22c37c9021f937a1d3e557fd3b53953f759"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q1/nodes.csv",
+      "bytes": 69807,
+      "sha256": "70329a6a367e09d8f58d025dbcb03e6f778462c75ec4431b03189c900ecce87f"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q1/retrieval_settings.json",
+      "bytes": 3341,
+      "sha256": "65efe1369be67d936fe787adfbfb30d980b6cf5900aed9b80cbffc8968513578"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q2/acceptance.json",
+      "bytes": 3786,
+      "sha256": "456ee18324ce52981ff247d5dcd8a0cbb3e34b91bda4354bedc301d825e89d16"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q2/attribute_evidence.csv",
+      "bytes": 9370,
+      "sha256": "b2a2967577382e7192fa2d55667fe153a81f181a50e6a6736e687fb955b07675"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q2/attributes.csv",
+      "bytes": 11691,
+      "sha256": "424d0c14abf76f44eae7bab1c40e9567256d0c2c5aac8cf99aa412263898466e"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q2/documents.csv",
+      "bytes": 63982,
+      "sha256": "6467c1fa1e1ac82f068aa2b22a7597be5783b1a0b92daf512ec9f71be60e1135"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q2/edge_query_index.csv",
+      "bytes": 666970,
+      "sha256": "86a3ca31ef20e9e7b33912c2575bfedfd15450de5fb7cebeeeefd6afa016530a"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q2/edges.csv",
+      "bytes": 400453,
+      "sha256": "4ba7a5f32a980722135566fb261d14cc9806ce868304ec3dd9cf41ad7da99d2d"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q2/entities.csv",
+      "bytes": 9612,
+      "sha256": "b57cbf3e98e78da7d5e5df082dd0ef6917b8ae58ca3941a3b46e4d2c1769ff46"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q2/event_evidence.csv",
+      "bytes": 66563,
+      "sha256": "e61d9405d446cc8f1d33c14355f3ffc77c6378de867573ef30f1ba71976b1142"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q2/events.csv",
+      "bytes": 88245,
+      "sha256": "f5ae8e2fe4caa2d0bfe1f5478045cb59f9a5a5e4dbea1744afb04e6f834c815f"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q2/metrics.csv",
+      "bytes": 3948,
+      "sha256": "eb2063e3e694780d57759aa503f99ecc831d8895ff17a68ff7d6ad6f095e5e7b"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q2/node_search_index.csv",
+      "bytes": 822590,
+      "sha256": "50cc6bd2653188168539043035190e40411296e81e875eb9b5d21490f38c6e89"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q2/nodes.csv",
+      "bytes": 76913,
+      "sha256": "ddf4743353c7573388363d943af7e3f85a8fa3c7302493731f74ec07826b0bb8"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q2/retrieval_settings.json",
+      "bytes": 3341,
+      "sha256": "8b0cfb183d64abf9cadb6e7365bbca01b79dd1ccbe869158f344380f40833006"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q3/acceptance.json",
+      "bytes": 3785,
+      "sha256": "da3cdf4ff5f00b856503adfdbe2cdc112f2600394f6484fc6fd4503b08680d72"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q3/attribute_evidence.csv",
+      "bytes": 9384,
+      "sha256": "dc878263448e3577bd77765f269d7a3289a0404a445406e4c56e10057089b750"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q3/attributes.csv",
+      "bytes": 11696,
+      "sha256": "5e8368c4a634ffb7bf9f3d4d106a9c50f531c652c25ec2b652a0063ebb76326c"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q3/documents.csv",
+      "bytes": 63420,
+      "sha256": "9bea96b9c055e739a843ab8667b83914c1baf5dbc60e15b972f1f67a45004fca"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q3/edge_query_index.csv",
+      "bytes": 612374,
+      "sha256": "2382bc360a55e59d3d687949f010912c7ff269bae757e8e4b5f022cd6f0caa77"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q3/edges.csv",
+      "bytes": 369373,
+      "sha256": "a61ea1948d68925878ab7f62a188463371bfc398dd32b3867184bd5eb9342391"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q3/entities.csv",
+      "bytes": 9363,
+      "sha256": "7f0eebd2e38733d67bb10924fb44ccbd34d53a7bcc23cb73ec56eaab14dc23d6"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q3/event_evidence.csv",
+      "bytes": 63990,
+      "sha256": "3f78bdb37d42fbf58ef588d9aaaaf32cb276c81685108d75dbcb263c78b4229c"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q3/events.csv",
+      "bytes": 84175,
+      "sha256": "cd3465415aafedd065022ab094929bfa722d37ec6f7e258f4b306e5e13de2e9d"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q3/metrics.csv",
+      "bytes": 3948,
+      "sha256": "9f9aa874dbc0afbbea82b1acd7e670e45972ce60a026f4d5ae5fc6cbfc4f8801"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q3/node_search_index.csv",
+      "bytes": 872662,
+      "sha256": "414631de60e1f41b15cd63c13c3e1899a645a07c441fc8b9e487288d02b46316"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q3/nodes.csv",
+      "bytes": 74966,
+      "sha256": "4988a7a8c2962fc3f2dd7df427a68ad90f8ad0dd800e4e15cf93d073ba37cd5b"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q3/retrieval_settings.json",
+      "bytes": 3341,
+      "sha256": "0ab1fe78e1beb0c8a2d3a57de3c3e4a318e2bbea203f10d75c3027a2e2fc953e"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q4/acceptance.json",
+      "bytes": 3785,
+      "sha256": "dff53f38da56bc4785726db04811c5be21625d6e3586e8f87bbc1d396f278d62"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q4/attribute_evidence.csv",
+      "bytes": 9388,
+      "sha256": "6990c6cf9c15097b580878ea9d439108809a87ad77bc3dceecd1011dd5155d13"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q4/attributes.csv",
+      "bytes": 11766,
+      "sha256": "a9aabe9b26a8e1a7f865635c9324839adec47187091c3b24b36ed3442f529617"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q4/documents.csv",
+      "bytes": 57148,
+      "sha256": "5653ecc7405946b0bbf8ef7ca9de6ce9f10ac13e9d041666edc452462891b461"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q4/edge_query_index.csv",
+      "bytes": 506279,
+      "sha256": "f13cc596d251cbed642b20567660db7e038b69a911d87d9b23ae140005f93627"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q4/edges.csv",
+      "bytes": 305117,
+      "sha256": "7df6e4e3666aaa5af7182a9cf7fed6b291b7094728eb7c50e3cb64c8610c9140"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q4/entities.csv",
+      "bytes": 9607,
+      "sha256": "684a42c80f2a4cf793ea8c1aea09ba7adefb36ee23f3b68c3af9a07355857321"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q4/event_evidence.csv",
+      "bytes": 55573,
+      "sha256": "e5f4e7249c83f7d5a7d1cd89608eda3a7388dd83e5c717a33146eca1804e2d55"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q4/events.csv",
+      "bytes": 70714,
+      "sha256": "9eed1aa9bbfe6ce64e45b183ceeb59b26187f1a6746fdabb98b34e39b4284425"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q4/metrics.csv",
+      "bytes": 3948,
+      "sha256": "c73d35d00256936bb1a56743cee3e12e3f67756968cdc84648c65b13c12109e1"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q4/node_search_index.csv",
+      "bytes": 962551,
+      "sha256": "c674cb3fdac05f695c8f367c2664f3e228728e592b2693d2763c31cded9c22a1"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q4/nodes.csv",
+      "bytes": 67593,
+      "sha256": "00a645248f80024a6a9eddea7e294fbaaf11cd150aae14d706c671101cd53fd8"
+    },
+    {
+      "path": "data/graphs/Meta/FY2025_Q4/retrieval_settings.json",
+      "bytes": 3341,
+      "sha256": "516b8fe2b18a4a09de08a29663f4a9ba433aa6e7bd8765b097d0dd629f4e87be"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q1/acceptance.json",
+      "bytes": 1876,
+      "sha256": "a79d1aaabba8e3e5e9ef409006401e4b68d6a4b6e45a797dec83df10f1bd6796"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q1/attribute_evidence.csv",
+      "bytes": 18504,
+      "sha256": "7c4cfa80bd2aa9832f193d9b41a70f0f461364596c4a6d2a04fbb22c142e6c7c"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q1/attributes.csv",
+      "bytes": 22062,
+      "sha256": "604d258422ab60c4b658402742dacf74e04ef490cb595c4cfabcfa6ec8ecb5cc"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q1/documents.csv",
+      "bytes": 49932,
+      "sha256": "4eb8b78a62474caa7afbe18dec108f275fd5a5efb5c7333cf551366a61b83e4a"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q1/edge_query_index.csv",
+      "bytes": 653401,
+      "sha256": "fa1f425c686882ae9ed56c29000615ecf3faf65053b00acf3791d6c9a365924d"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q1/edges.csv",
+      "bytes": 325812,
+      "sha256": "4ef9c0a735ba9918ecc73afe6077f2c76204378a44ae4279a9a28ec279ec3aa2"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q1/entities.csv",
+      "bytes": 22775,
+      "sha256": "2b9f4b8ae7d8f8e1e5063af8ad7b2ca1322fde8398e0a096124115719cf0b45b"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q1/event_evidence.csv",
+      "bytes": 89926,
+      "sha256": "a603d61b99fef6272d0826c8ad352dcce29f04cc10a1b0ef7a140aba7b8740fe"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q1/events.csv",
+      "bytes": 41252,
+      "sha256": "c6bd9e5aaf097896bf3039884be684bf840ab757d7f195e979191d89214b0459"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q1/metrics.csv",
+      "bytes": 7508,
+      "sha256": "0a1ef2eb213d5dd0891caee1b512a7634a05430ee70f5fa2aec0541380901a3f"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q1/node_search_index.csv",
+      "bytes": 520939,
+      "sha256": "ed52cf76d713578590adea8e61639faecfda5f4ce894568455e668cdc5bb8747"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q1/nodes.csv",
+      "bytes": 63826,
+      "sha256": "5662697a9c993bb1854bce69ffadcb18ffcaf422c07924d05dd32b3c956f6141"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q1/retrieval_settings.json",
+      "bytes": 4153,
+      "sha256": "6de42f592bf2946852e1c2470714f00be6568937b9787c0b66c1ad1f4aa874ec"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q2/acceptance.json",
+      "bytes": 1877,
+      "sha256": "c1e2e766fb6441e720ce1cd24999aaa7cce2fbd5a848b6f76f3aed896e5c6413"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q2/attribute_evidence.csv",
+      "bytes": 88630,
+      "sha256": "134573111c4eb56593f8ff72b17281e6daa57a8ab2bea4cb73ab1135da4a1bf2"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q2/attributes.csv",
+      "bytes": 108558,
+      "sha256": "1e3076622df484a0cb51fd56b89d392c91569aef97ef9299f4c4c85f213c7d91"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q2/documents.csv",
+      "bytes": 40185,
+      "sha256": "bbc9749c537a821ba56d0fdfdeafae694ad6ec950357be63ff093119e360c594"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q2/edge_query_index.csv",
+      "bytes": 770400,
+      "sha256": "c776fd8b465acd43eddf1df0c23fde737a351e7d5e69c2a50f52e8df1be0002d"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q2/edges.csv",
+      "bytes": 418300,
+      "sha256": "093203f613be92059f9c759f2736937a6bca84e13ffb0e022f83cad5eea8ec61"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q2/entities.csv",
+      "bytes": 24051,
+      "sha256": "25a4dacf192eb48b0ec11f4928b90cceaabcb8c51aebf4b027e90d3462bf9247"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q2/event_evidence.csv",
+      "bytes": 88827,
+      "sha256": "c1a71093dc6f85e4a1088047c6ad0960697e375022ba0d6be9a80cb45cf19aa2"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q2/events.csv",
+      "bytes": 38089,
+      "sha256": "07380782321a0d2baa96b6952235d9984a428af11f0a59e73f29039eac9761ea"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q2/metrics.csv",
+      "bytes": 22966,
+      "sha256": "a120e21744d91fd61b5b9133bf1c0594a3b268fe09e1a4eb69e04cec3d136f81"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q2/node_search_index.csv",
+      "bytes": 649035,
+      "sha256": "6bc6ab8d3316beae910749edec1b18cac9838bbd4cbf1189c368fd1069900176"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q2/nodes.csv",
+      "bytes": 105825,
+      "sha256": "052e8aa4d2104ea7d3d15fd2d6b24bd9aae599e6ac916f1d892f7d8aba252c6e"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q2/retrieval_settings.json",
+      "bytes": 4153,
+      "sha256": "38f6a6fd078c2743eef12468e1121671c6d73431170bcc161117589d8aa3715d"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q3/acceptance.json",
+      "bytes": 1877,
+      "sha256": "613602f474a712e210df95801983a4e168e0cd7dd6500e6c2a5c2fb492da11b5"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q3/attribute_evidence.csv",
+      "bytes": 88000,
+      "sha256": "8fbba19efa72c1eb53596cedc864c4b215296a1958e9fea3aee458b3059106d8"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q3/attributes.csv",
+      "bytes": 108118,
+      "sha256": "162d86a3fc71df34ceb1bf741cb42f73864ff2e5782005952fb8159953342131"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q3/documents.csv",
+      "bytes": 47874,
+      "sha256": "5dd4427fd3a4ef07ac0699ec26ac8177b4419a148970661988ae10102032119b"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q3/edge_query_index.csv",
+      "bytes": 731768,
+      "sha256": "996e93f29f4b4ed2801a4dfc3a204ee561f723fe986ab806478fe0f4e3629d72"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q3/edges.csv",
+      "bytes": 394113,
+      "sha256": "42183ea7445b4e661ebaa7f0af9a865950c01598433d025a9db5a337218189da"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q3/entities.csv",
+      "bytes": 24217,
+      "sha256": "fd02c0c9d82a7c65dca12ed62315ad700f8321f4cabba8c26f2a8ae2814f2d9f"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q3/event_evidence.csv",
+      "bytes": 95642,
+      "sha256": "e62c77b3ac5c88b4694713232411a08faf2f927985c60a2ac61101eb40ee5ece"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q3/events.csv",
+      "bytes": 38907,
+      "sha256": "e689e82cc3532aa2dccbb94dd28218e1c23a054c90604fc8f145a8910ba088f2"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q3/metrics.csv",
+      "bytes": 22706,
+      "sha256": "a5b9ccb65b27de0c07d270d507c23a5e005fc01445c179c40d9c1dc2c1a0cf9a"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q3/node_search_index.csv",
+      "bytes": 645073,
+      "sha256": "3868b55061282cd82196b4ec6b87dc969ad30732c97c04faec9ed802f30f1610"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q3/nodes.csv",
+      "bytes": 108023,
+      "sha256": "39422a72fd0f321aeab3dcc5dd98ef939a666dadba36a32f8cb28a61787cc719"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q3/retrieval_settings.json",
+      "bytes": 4153,
+      "sha256": "765665dc70bd73211a248ebd7b862651bc61697057b5281b55f6f54286887ca0"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q4/acceptance.json",
+      "bytes": 1874,
+      "sha256": "616a2cf5139c615a9bdf8cc53069035d28c9818e3a1130dd29ac49ca9ff6ba94"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q4/attribute_evidence.csv",
+      "bytes": 22565,
+      "sha256": "ee5094cf6bb04613bdce6d5d03c459d049fa3914464e9acf254e28a4389b1bb7"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q4/attributes.csv",
+      "bytes": 28604,
+      "sha256": "b311d22e81c1201c71ddbd2d752ca896fc0350dd46ceba035527f4b3bf44985e"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q4/documents.csv",
+      "bytes": 48949,
+      "sha256": "d8713bf698ffd02b5dd54da8475b99565169ce37b9f79d25aa749d64c033692f"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q4/edge_query_index.csv",
+      "bytes": 706068,
+      "sha256": "17b6571ff8c7c3b2f36eec0db4ae1296113787f6db58f06d0fe2c554126d0028"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q4/edges.csv",
+      "bytes": 329489,
+      "sha256": "f590fa72fa3223d7903318164d770ff4ee6db2d84885d617f23991e1ed1f85a1"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q4/entities.csv",
+      "bytes": 22714,
+      "sha256": "1d3349b44105786c4d07bf5b1747ac6a1b2ecd877e93032a03fe546c6556ed64"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q4/event_evidence.csv",
+      "bytes": 106039,
+      "sha256": "35e9db9cd63955a8056fc83e7cf9a438cd99a9643b668cedb2f2d5fe3a5cef63"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q4/events.csv",
+      "bytes": 48719,
+      "sha256": "889ce03677643cbda373b85286f51193657b68ddd61b679c35c1de5254f93cd3"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q4/metrics.csv",
+      "bytes": 8089,
+      "sha256": "ff19feb1e99d1b9595b4ce673235c6ec6ca94cedbd97bd826cf7129112467fee"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q4/node_search_index.csv",
+      "bytes": 546572,
+      "sha256": "42789db5c5170a49deb3825fee9d7566b8e345ca4a80f08a4362b4cccb8053e4"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q4/nodes.csv",
+      "bytes": 71878,
+      "sha256": "ca5284f77f3ca5969fffc0eb343a46030ab25801898f991ea7d8fb7c951df11e"
+    },
+    {
+      "path": "data/graphs/Microsoft/FY2025_Q4/retrieval_settings.json",
+      "bytes": 4153,
+      "sha256": "20d86a5d447719e72ec15334402a274b56757d66888058b0f53c021bdc50c28f"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q1/acceptance.json",
+      "bytes": 1873,
+      "sha256": "517af32141b6bcf5f3b0d25b2c44af16003ed77ff2e904a3466c56e13271db70"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q1/attribute_evidence.csv",
+      "bytes": 31729,
+      "sha256": "18ea5370f53397e6267bf5e1ab5e2cb1eda1d3a95af0b6efefd539067c705f49"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q1/attributes.csv",
+      "bytes": 39861,
+      "sha256": "18a8cce79ebd057c0ad28e66aae4abea1fb49a121742eae68dc7e5327483689d"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q1/documents.csv",
+      "bytes": 57348,
+      "sha256": "edb14731d091e603050dcdf8f1c83e94aaa8b94c2a03e659e281153908ff06a0"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q1/edge_query_index.csv",
+      "bytes": 803168,
+      "sha256": "582f8efa5fcbfa1ff7270a820d3b1e4fb639f67e5915969afe025cee23f53cbd"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q1/edges.csv",
+      "bytes": 383090,
+      "sha256": "12699576fc797cafcfca31b07027b52e64e7ee56731bb24ecb4d8e21f07845ec"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q1/entities.csv",
+      "bytes": 19107,
+      "sha256": "81b5ea1e780459d68c7dab8ac8345c10b8cd1e2028184e960f0bb02eb144828b"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q1/event_evidence.csv",
+      "bytes": 67327,
+      "sha256": "c5827a4fdbc06f93048895acef21b0d9f57f24b7a2dd7ed9bfd0d2887a407796"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q1/events.csv",
+      "bytes": 31913,
+      "sha256": "9061a1ecef4f3232cd7cfba2d440dc85c925dffb0df4670bfe374ce7332e11b1"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q1/metrics.csv",
+      "bytes": 12044,
+      "sha256": "2fdffb8f4887233e10995137bf8c3a604a1c42b548e1c706d0cff2eb15abf418"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q1/node_search_index.csv",
+      "bytes": 592704,
+      "sha256": "109a94379a2cc72ed2b2966792a18bcbf5710f1f5b123f4956fe1a7df88dc80e"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q1/nodes.csv",
+      "bytes": 64836,
+      "sha256": "6daed6d969b67f31b2ef52459ddd96d5990007d6a9899f2a66aef46d2b40601e"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q1/retrieval_settings.json",
+      "bytes": 4420,
+      "sha256": "46cdaaf7898b776f755ca0f407581ec25de5dcc2e626c2a9a512146dd2898feb"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q2/acceptance.json",
+      "bytes": 1877,
+      "sha256": "f4aee6df0d87f8edc7d2ad8a379e7402c1061937b9c019ed95e0ac0b703bdb06"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q2/attribute_evidence.csv",
+      "bytes": 82778,
+      "sha256": "e5cae4f477c2ba90de7e1a9a56ffc61b344871863639bf8bf9202bd19c771235"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q2/attributes.csv",
+      "bytes": 103145,
+      "sha256": "1e4dea5845945597b459278a4df0cf5e1b83c029a6cd79b4767ab7683db8e7ba"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q2/documents.csv",
+      "bytes": 51383,
+      "sha256": "3c3fd448d9d46e2c7d9b82583aa39d756552633036c5f9caf8105aa88245aeae"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q2/edge_query_index.csv",
+      "bytes": 839446,
+      "sha256": "a072055c25283d80574815722319921faa44e7246bb548708d2598906c9faa38"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q2/edges.csv",
+      "bytes": 431442,
+      "sha256": "3d03c7263e5b6ecaa4cea6ba3d30051c542c37cb4541218b66f05c17d7c094b7"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q2/entities.csv",
+      "bytes": 20000,
+      "sha256": "3fe72dd0b9612606a597ad03f1445830e616f15dd5d6abe367c0b23dbcc53071"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q2/event_evidence.csv",
+      "bytes": 68131,
+      "sha256": "d239e876cd271908473462a08f7cbc2be3989e8ede1ef7cc154029dfbf520df8"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q2/events.csv",
+      "bytes": 26828,
+      "sha256": "913594cddcfdf03373d9fd9ebf6d709ae5e5c4024cedacbf9956d89f4aea6aa1"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q2/metrics.csv",
+      "bytes": 19915,
+      "sha256": "c11f414ce7fe14e6382ee6179854b752305cea921aad2b52ba5902e31206e4c4"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q2/node_search_index.csv",
+      "bytes": 652811,
+      "sha256": "6044041190960b780b80b26ae11969dabb7fca1f8708476a3fee6ba874838fc3"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q2/nodes.csv",
+      "bytes": 94365,
+      "sha256": "71109a9a6cbb3610823f384efc4fbba5dce2234862c36ad3bcab9d1c33ed964f"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q2/retrieval_settings.json",
+      "bytes": 4182,
+      "sha256": "7135242f7b772daec3c4a1c1a351ac751cb9c1c9455f6c128c6eaea72ab0fe51"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q3/acceptance.json",
+      "bytes": 1876,
+      "sha256": "f37e317680bb155afe37d8bdb42f2c8405440177193ffac46bfe0894a5b422ba"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q3/attribute_evidence.csv",
+      "bytes": 82049,
+      "sha256": "fd692a6784b6c1f4e7d97b3180543529f28e2ea9113e18886f2add039d1a5dff"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q3/attributes.csv",
+      "bytes": 102015,
+      "sha256": "cdab67d25458bf5f84d4f1118fb2d507f671ecec7bcf321c83cd3f56362d06aa"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q3/documents.csv",
+      "bytes": 67759,
+      "sha256": "2414968fda0a126021bc5a6a1c76653a6833a9e610886dbbd3f4815be46623c3"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q3/edge_query_index.csv",
+      "bytes": 910723,
+      "sha256": "9f25abd011303d0d9b847134200d7b7ea89bb8423ea7c85793245688fad2a4f3"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q3/edges.csv",
+      "bytes": 468305,
+      "sha256": "16d42f1f35ad13c6b04a7ce7cea73af59e3af3a433a46acc7970682796226c30"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q3/entities.csv",
+      "bytes": 19631,
+      "sha256": "6015d4da8cc5ae72110613959d2ceb1fba8658e655bc4e6e7e6b697f6d8aec17"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q3/event_evidence.csv",
+      "bytes": 81403,
+      "sha256": "915aa63ef813fdb89aaab645470a0df01a4ce5ddccebb7828555b3f2ee05d8c9"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q3/events.csv",
+      "bytes": 31610,
+      "sha256": "06aa24766178ba75c3517d32a864e204400c30ccaa1296cb54022de85c74b666"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q3/metrics.csv",
+      "bytes": 19272,
+      "sha256": "784846688e2f8a970c08b8972bac74e12a393e4a403143d06a20d5b20e2e4cfc"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q3/node_search_index.csv",
+      "bytes": 715321,
+      "sha256": "32fefca09decafc1cea360518cfdad25fa380b462cffe1cc4944e5c93972ddee"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q3/nodes.csv",
+      "bytes": 99376,
+      "sha256": "9b9d1cd4fc05b60e77b6f33bdcda930aa25a1ce37b52dab5e3a5f6fc67bab30d"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q3/retrieval_settings.json",
+      "bytes": 4182,
+      "sha256": "d6f256eadc3f1da6d6017692bd9388ca95838144115ab30f4a2e1b33fa283c5b"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q4/acceptance.json",
+      "bytes": 1872,
+      "sha256": "1f39f5a038ae28f4aa8a5302589d03dd9208ca7461d21bad71d7a0725f498349"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q4/attribute_evidence.csv",
+      "bytes": 39308,
+      "sha256": "e3221ed89dd4ab3177ad7082de2176ec8fdcf507ccb635c56081f0330f322862"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q4/attributes.csv",
+      "bytes": 48894,
+      "sha256": "dfc3c3fce3ad9676c0532f9bea6fb199054e2297ae09cb97417d345f176ba143"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q4/documents.csv",
+      "bytes": 33297,
+      "sha256": "6ec9a3692a703db1cd5a34440a46f2a352e4acb7cb68c3177eff0e2b65d871df"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q4/edge_query_index.csv",
+      "bytes": 726077,
+      "sha256": "3e22c0420f09234559dee6fe16c18fe2c241f80260b37c4679a7ac60ac09e006"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q4/edges.csv",
+      "bytes": 350144,
+      "sha256": "b445fc8301d0e6a0b1a855027b53e6029d2a2584e708e3be2b848f6990c0fd7b"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q4/entities.csv",
+      "bytes": 19419,
+      "sha256": "85ea6156969d7db2c8fc413de67680dd7a105e79afb6a419655a0202037bf0e4"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q4/event_evidence.csv",
+      "bytes": 113993,
+      "sha256": "047a79d1a26eea384cbc0e5ede2c7354db6a2ed015acd249a3db329f056ed30e"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q4/events.csv",
+      "bytes": 48521,
+      "sha256": "1163c7766e66a3b9e71ff2a5a5efd03604aa62285a047c79e313ec39a43338e6"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q4/metrics.csv",
+      "bytes": 12077,
+      "sha256": "18192f0f6130112a6e2662b9c4081587f8d2991565f0054982b0f5256220e493"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q4/node_search_index.csv",
+      "bytes": 580742,
+      "sha256": "cbf7a15792e5fac7fd9742d5cf296adce8ffdb60875a37adb6c90e1d72884c24"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q4/nodes.csv",
+      "bytes": 73985,
+      "sha256": "4481e6bb003e62debcfa3fcbc4f681f596ab37e237457eb2e3a54990d432c951"
+    },
+    {
+      "path": "data/graphs/NVIDIA/FY2025_Q4/retrieval_settings.json",
+      "bytes": 4420,
+      "sha256": "1a288083e7b5263da732eb23f68b87f35df0f83d02ef8dead4cb98dbfccb9950"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q1/acceptance.json",
+      "bytes": 3793,
+      "sha256": "5dc24c099f356fbc44e91090d355e58af2b22c71ff78b0c4eada3f05b5a426ab"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q1/attribute_evidence.csv",
+      "bytes": 10409,
+      "sha256": "4a2286b96bcc7b6cd7ae408648395ec5b7e00accea906e5f2122dabd036e403c"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q1/attributes.csv",
+      "bytes": 13166,
+      "sha256": "5b7546a2f0cc4a7a7f96b88da98c3e437b03e148d73e88554327686a8d6e3ab3"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q1/documents.csv",
+      "bytes": 64023,
+      "sha256": "72ebb32f702c32972a5661eec4b66bc1f84fe6244fed4a241b9a4a7d53c132e5"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q1/edge_query_index.csv",
+      "bytes": 592880,
+      "sha256": "e1aebd2efdefa0326a43fb68017144185dbd4382094aec821cc35af6af7c85eb"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q1/edges.csv",
+      "bytes": 361817,
+      "sha256": "01c0a3c2751bb1f0d3311580bbb4245ee824dbe55311ecff3194e276fe3c8fe7"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q1/entities.csv",
+      "bytes": 10435,
+      "sha256": "27e4a1b761b1910d1191d63688caf169063446a825e6653235a5e35e4791c1da"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q1/event_evidence.csv",
+      "bytes": 62060,
+      "sha256": "5f931b9113b8529bbb9687b4a4bf4f0d5792b6c8c150b9c4ab60cb2c12fc887a"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q1/events.csv",
+      "bytes": 77937,
+      "sha256": "a40f5c2c17d668dbf1aca7b3cb3b2ccfdf7987073162907589edc6f155041030"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q1/metrics.csv",
+      "bytes": 4676,
+      "sha256": "de583110dfd04c3379ab80875b3bfea818fc7eb97dab411dcb6961860555b893"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q1/node_search_index.csv",
+      "bytes": 496777,
+      "sha256": "71a0f8b3fcefb7d5a5220a078a55bd694e1126121742af600ad3e09b20ce18a6"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q1/nodes.csv",
+      "bytes": 74939,
+      "sha256": "104c43af1d87d4081b5cf84f8ed26cc11d10774e18330369c1096ac268199e71"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q1/retrieval_settings.json",
+      "bytes": 3374,
+      "sha256": "72cf84a69a613705dc15c767313ac6ce53bcb96410a17c69efa74539181dad2b"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q2/acceptance.json",
+      "bytes": 3793,
+      "sha256": "b486a7198c18746b06daba14f85061c7a7d1254c9b1dbe90af7ddaa5aa98c67b"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q2/attribute_evidence.csv",
+      "bytes": 10427,
+      "sha256": "69b6360d303afe952b49888091cbea9fd59309523d9a2120e10e8e5424da8732"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q2/attributes.csv",
+      "bytes": 13174,
+      "sha256": "0988e8c20b2717276678d207d13726bc42b04059137911a7d344bb92af9ebb58"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q2/documents.csv",
+      "bytes": 63022,
+      "sha256": "7f6c6555669754398abfab1911e23ad731a6d7aa8af1aacd300b812a15f17483"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q2/edge_query_index.csv",
+      "bytes": 601021,
+      "sha256": "e4e3217a1569420a43970ef42432f3268cc7be535bd756ae763375a372161da1"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q2/edges.csv",
+      "bytes": 369654,
+      "sha256": "7ed02a9bb8f6dcb04600450217e1738e6cc57b64a6900a87937933bf8649db9f"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q2/entities.csv",
+      "bytes": 10484,
+      "sha256": "da3e9bb141f9724c5236c302acf8b4a4532403b7634f4125827bc5a777c91f82"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q2/event_evidence.csv",
+      "bytes": 58561,
+      "sha256": "a85c63d0fec72cd90cfcb626fa84dbac7a97e1e4d1b1a187ecc26ebe321ea6aa"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q2/events.csv",
+      "bytes": 74875,
+      "sha256": "e356f6ab4ebf375e4627b53d42f54f65d856d639be65f516b72ac46a78d2c964"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q2/metrics.csv",
+      "bytes": 4676,
+      "sha256": "7d5d9d80dda8caaae84a3da8359294dd107467bcbd4fbd43eb267aaa1ce603a3"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q2/node_search_index.csv",
+      "bytes": 499166,
+      "sha256": "f1a1bc0a9d39451547de32440e425f4d28d92e107e6da98d2957cb89f5448b94"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q2/nodes.csv",
+      "bytes": 72092,
+      "sha256": "f240867ab82fc1266e07fc780b8d03852a9063d292c197293f0b637b83fb1b91"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q2/retrieval_settings.json",
+      "bytes": 3374,
+      "sha256": "2ba8dccd2f0fc7aef848984d4380d779c49d49871ef0c29e57f4a063f576ea86"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q3/acceptance.json",
+      "bytes": 3792,
+      "sha256": "f0939f782f2db5de66779a57a5a5076652a8450510b0d2774473287600a65bdf"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q3/attribute_evidence.csv",
+      "bytes": 10453,
+      "sha256": "387c2e356dfba189fd77c8c652357037b0737c810fd339fd2138800905eec2be"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q3/attributes.csv",
+      "bytes": 13189,
+      "sha256": "951fd7af47062a17aac6073cc7ab937b7309ecd954ca6b63593ca776b776a3d2"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q3/documents.csv",
+      "bytes": 62894,
+      "sha256": "eb1d6567ff7990bf5098b823309a09d3a6c89198a171843c9a4f2ca52f42603c"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q3/edge_query_index.csv",
+      "bytes": 674160,
+      "sha256": "2c0b7df26ef3ceb433918524c126d529ba7ed6b84b77ed59ec1cd1d227efe189"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q3/edges.csv",
+      "bytes": 409245,
+      "sha256": "0b2627b41291b228c6189713c2ac5f0f60ae699a53238fc1e5df5eaac3e112a9"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q3/entities.csv",
+      "bytes": 10497,
+      "sha256": "a148dfbb0dc409cfe1544e1bb89548bc3f1ab512d5a3ff11211b1c05fd3fc8d3"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q3/event_evidence.csv",
+      "bytes": 74713,
+      "sha256": "c43e8804312d60748d0456815d0fa71cd341de28ef64c2cee4e7ca47e3401160"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q3/events.csv",
+      "bytes": 94355,
+      "sha256": "0228518c580bf51f8f17f50042dd9fe4c8b72f1ae67a1a613e6ed194d236bf47"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q3/metrics.csv",
+      "bytes": 4676,
+      "sha256": "d5d089f860ef2af5250a85b4edeecf943f2c302a02ca440c2eaeb9888a0ce3f0"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q3/node_search_index.csv",
+      "bytes": 582774,
+      "sha256": "edfde55c254d65fcd49afeb38246e40aa162f9f9cc2be0aab4b01d2f33cb11e8"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q3/nodes.csv",
+      "bytes": 82398,
+      "sha256": "0f16faf4183eaf43b640f7389764aa5845f8a847fd7bcaf70b29e7e737a24591"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q3/retrieval_settings.json",
+      "bytes": 3374,
+      "sha256": "928fb8cd0e1fad0730e989f9813590bec4c12d8ee480e1c332047e92cec74134"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q4/acceptance.json",
+      "bytes": 4080,
+      "sha256": "6767f3a5bb57abc0ed187c34a3eb1715888a635aee18fc408b51505c309ffb64"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q4/attribute_evidence.csv",
+      "bytes": 13110,
+      "sha256": "305753f88c5e485f0cef0d5c3505c91a5ff597fb35d6d24615fc63f152daa42b"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q4/attributes.csv",
+      "bytes": 16042,
+      "sha256": "d8140cb3d10203d0cbc1f290df2b14d16ec717e14d8a34e049f504600f110899"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q4/documents.csv",
+      "bytes": 63043,
+      "sha256": "f962fdad277e62c15c681d04aaabcf5756092827dbceb35e098bb2eb2fc97e07"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q4/edge_query_index.csv",
+      "bytes": 729449,
+      "sha256": "2c7857d7986b3af5d280df8d9318956aa40a35d6460e59cb31d549a76cce82bb"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q4/edges.csv",
+      "bytes": 443422,
+      "sha256": "b598a15df88e2647ed657768c21db1f6d80b3e33cabcc72a3240f3cca8de2546"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q4/entities.csv",
+      "bytes": 11276,
+      "sha256": "4401588800d218ea44086d2fbd9171cfaa9eb03e1122455de3be1ae8853b1aeb"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q4/event_evidence.csv",
+      "bytes": 75832,
+      "sha256": "fc2f728411f952941c903ff159046e901791ca1766ce7575253aa4d72eedb051"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q4/events.csv",
+      "bytes": 98344,
+      "sha256": "668000e373508e8429d5c24a341b3e3b6fc1abafa6befa16e44046481435dbca"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q4/metrics.csv",
+      "bytes": 5588,
+      "sha256": "55af167338bc7aa5d459010e9d119344d8ff59753f3140b8655721c4815365b3"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q4/node_search_index.csv",
+      "bytes": 899581,
+      "sha256": "9dd6c7dcff76ab3b8be35c7153b92796ead39202cf0d168d6dceaad9507e60dd"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q4/nodes.csv",
+      "bytes": 86740,
+      "sha256": "9d8bef303163976697ab596741c159b6774bbf2e2acf6eb9e21da254e8eeae99"
+    },
+    {
+      "path": "data/graphs/Tesla/FY2025_Q4/retrieval_settings.json",
+      "bytes": 3374,
+      "sha256": "98d3279dd541cb64702cf01fb1b070fa9c1f62b15dd502f1b5ab10783f2463e5"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q1/acceptance.json",
+      "bytes": 3810,
+      "sha256": "e3c8c05af4efd9b6967291b805443d33c8f5d1396288a41bcb2800a0c27146f9"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q1/attribute_evidence.csv",
+      "bytes": 9340,
+      "sha256": "63e13e2f906b8aa5deea4c868cc8fc2331e12badc7ddaa4e772e5e15230b6e37"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q1/attributes.csv",
+      "bytes": 11512,
+      "sha256": "59afd13f09835b5d2c76b8413b2ebe43c09879214e1e1168a7ed8130b0d0eccf"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q1/documents.csv",
+      "bytes": 23920,
+      "sha256": "493d824b152477c061b878a9d78964b670c58819aa26efaf9a836d6a7444abfc"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q1/edge_query_index.csv",
+      "bytes": 321561,
+      "sha256": "755a781b0b0069e8f1d99d50c91562c7995c76e0a09e480b5bb1112687bac167"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q1/edges.csv",
+      "bytes": 199713,
+      "sha256": "1d04a2542719fdeb0d7d209ed52f95d2415f6ccedba22f521c908c7dfa7d4086"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q1/entities.csv",
+      "bytes": 10136,
+      "sha256": "c1bd3164ed8948a9d1c9a83dd5bfe9881d4364b754996ca4f70fcdebcc55398f"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q1/event_evidence.csv",
+      "bytes": 33049,
+      "sha256": "d8d5b9937842b2fae013bb85e3d64977cda6a22c9bc783d0e7a23f23474beb0a"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q1/events.csv",
+      "bytes": 45933,
+      "sha256": "b7259ca32980d811772a287f88c2962861c65870e40785680995ceb2feaafb23"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q1/metrics.csv",
+      "bytes": 4140,
+      "sha256": "b0311b31d762af5fb0cee2e72d5025bfb84de8327ac3d4bd21af69f38e38dc9d"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q1/node_search_index.csv",
+      "bytes": 347011,
+      "sha256": "3ce7b210552e2da96d2627ecc0911b9cd652ee42089eed35498cc8d714f30f53"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q1/nodes.csv",
+      "bytes": 44410,
+      "sha256": "2d5de7159b2b0c12d2641a520028c2241cb344d459a44d9c117fbbf16e40acae"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q1/retrieval_settings.json",
+      "bytes": 3369,
+      "sha256": "db7ef12ecc69c54a4cd42df73c3f88230255531a1871034aa77f8b8bfd7fc6c5"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q2/acceptance.json",
+      "bytes": 3810,
+      "sha256": "50b4a886461535d3f664c70260be821813254528fbc70dafa8b2fe6df64d1201"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q2/attribute_evidence.csv",
+      "bytes": 9531,
+      "sha256": "4502ab214be0c56a38121b6659fc0b16a27c5e210b010172fdc604b6ef5ba7c1"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q2/attributes.csv",
+      "bytes": 11512,
+      "sha256": "90c4f844cf8a4b93e6528af46c1ad02e8753471a98354f4a5d302c380d88a5b8"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q2/documents.csv",
+      "bytes": 15027,
+      "sha256": "e31366643c0411d8df3b9baf0087a718d175364cc56474aee26d35cbd568d323"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q2/edge_query_index.csv",
+      "bytes": 255706,
+      "sha256": "8909ea8b8b9543055599983e218c28226061390b02a8d36c8a6b05181b6b5fe1"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q2/edges.csv",
+      "bytes": 159338,
+      "sha256": "b3510f00b96fa0fd27f68d276552da62a4510385f41507b839a7ceb2bd19f9ea"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q2/entities.csv",
+      "bytes": 10137,
+      "sha256": "469cae8424db5369f62cb45cd5d622d1ac7a8538424885391e3fbdaf70b4089e"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q2/event_evidence.csv",
+      "bytes": 29773,
+      "sha256": "0a2dd759c5528745033e5bf678679366543c9b3f5f59aae2e6b3a54452d59475"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q2/events.csv",
+      "bytes": 40200,
+      "sha256": "70520bfcaae32bd4ae16596be7a5c706630bec94ae4e4c601af871a1b93a6b9d"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q2/metrics.csv",
+      "bytes": 4140,
+      "sha256": "8509afb25340f0ad9fd06fea58148ef19cc9760e139f52981b7540c71d392a1b"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q2/node_search_index.csv",
+      "bytes": 325520,
+      "sha256": "59b172c99c6d849d4eebc722b93234fb12655700c8cae1d48f2e6fe0efe4985f"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q2/nodes.csv",
+      "bytes": 39320,
+      "sha256": "d7416509d05a237a089e11de3e23159957ddf455391298612ec358540009820d"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q2/retrieval_settings.json",
+      "bytes": 3369,
+      "sha256": "89b92e09e963004edb95db0560de8ec6765d0ab4b2e96a98697330edddfbf4fe"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q3/acceptance.json",
+      "bytes": 3811,
+      "sha256": "fbe79e6510f75be8c23759f070f06ac14a8ef5523bd57542c77ca0d1a95f4cb5"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q3/attribute_evidence.csv",
+      "bytes": 9533,
+      "sha256": "336b0ac903d06d0530b3268130e8ab68d836bfa424d1a203a580d9540606417c"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q3/attributes.csv",
+      "bytes": 11518,
+      "sha256": "efc3d287054ae582d03b60a24334672daaa3ee6322832953d122e4cc5057753a"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q3/documents.csv",
+      "bytes": 31421,
+      "sha256": "1e77743d41866aac534b3c74efb2c598f8afd6fc72921d6859e97668e2aac819"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q3/edge_query_index.csv",
+      "bytes": 354690,
+      "sha256": "1f93031aeae06493194e50bdbeb7ec23d1153424ab3a4cf9ded76b4cc920cdd0"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q3/edges.csv",
+      "bytes": 221355,
+      "sha256": "b60099a3606264d8c422219f7bded714811fa973ba0a09f8ccd767c8679f484b"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q3/entities.csv",
+      "bytes": 10143,
+      "sha256": "aaa18475cdca6123c9476104c44c40fa880f3cab79f37334c56460a24be05bda"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q3/event_evidence.csv",
+      "bytes": 36484,
+      "sha256": "5089b4e3e7e78f60f3c294da81f886fc234b080e118409ba2fbd6ac5e21d3785"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q3/events.csv",
+      "bytes": 49891,
+      "sha256": "d0066933f7d0a6ac049e9d8af08aad66ee764c5d071b4a8d27033807be71bd7f"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q3/metrics.csv",
+      "bytes": 4140,
+      "sha256": "8613b61b5549852091adf907df9cf323f708159e35ce854091c77ef12145ea10"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q3/node_search_index.csv",
+      "bytes": 400872,
+      "sha256": "c874e8ffb6bab9841a8a86ef68cf883a4839d22255dbdb2a0e15844f56f7fe1a"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q3/nodes.csv",
+      "bytes": 48979,
+      "sha256": "614b63cff395b83c532d3f12e6414205581416a6e5808da0846db759730e72b9"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q3/retrieval_settings.json",
+      "bytes": 3369,
+      "sha256": "47518949a1b48966a948d7ce0e61a16536caf4fa08b49226dbdcb042442afdbd"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q4/acceptance.json",
+      "bytes": 3810,
+      "sha256": "6706c2c564e82f09163580cc6de0f375f965c41ec0a876426dd8f49f46e3b91d"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q4/attribute_evidence.csv",
+      "bytes": 9499,
+      "sha256": "17ef681c4d2df1699bd1accf824466b4c04608495f30718fd4141466d18888d0"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q4/attributes.csv",
+      "bytes": 11579,
+      "sha256": "6fd52c91a4e3874f831fd132ee2c741cfd0576f119004bb6eda22f71fb19462c"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q4/documents.csv",
+      "bytes": 20336,
+      "sha256": "994701df87679f876e0f3a9922a198e2c96697c56fb1e59ad2b24033a96d3831"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q4/edge_query_index.csv",
+      "bytes": 322274,
+      "sha256": "7564f4cd98aff9c9fd2da2d67e2804e750171a056ccc4b46dd9dccff4e72d4fe"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q4/edges.csv",
+      "bytes": 197107,
+      "sha256": "c846929bef2ec1542e30a26e0348ce8ee5964d55403ca049bbaeedff1d6d9717"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q4/entities.csv",
+      "bytes": 10144,
+      "sha256": "dcfeb960cd7b50a3360eca3ca6db0581a31d32ce993721ca14c82d1b30009d9a"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q4/event_evidence.csv",
+      "bytes": 36672,
+      "sha256": "6fa217d1b3a5bef1c414fca1bc4d634ad22f0ee35207f7511e1f5095f2b6c39d"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q4/events.csv",
+      "bytes": 50853,
+      "sha256": "76888962a7be85c71f9062c75123c00118415a6985922e0924631cf12a079165"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q4/metrics.csv",
+      "bytes": 4140,
+      "sha256": "b49aaa36ce4c4ca9b0fad5c52a0fd88be0b605f11a1e2f1fb1cb365f8507b267"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q4/node_search_index.csv",
+      "bytes": 573167,
+      "sha256": "9cec28856774e4eb9d5a0d334549056999c8d1d24f69d9ce14782ff7dc2a79e8"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q4/nodes.csv",
+      "bytes": 45860,
+      "sha256": "33cdc56033dcc31c1235440d8d62dff4ea236cfc2e80bd4f259f7411431b7801"
+    },
+    {
+      "path": "data/graphs/Walmart/FY2025_Q4/retrieval_settings.json",
+      "bytes": 3369,
+      "sha256": "36dd6bc3bcb5a790f8b9f786493d524105f7692d10129d1ed61e06197e7e7948"
+    },
+    {
+      "path": "data/manifest.json",
+      "bytes": 128649,
+      "sha256": "263d8afa90d61792bf986fc037a94466bbd905abcf40e8c806031b00d6a895c6"
+    },
+    {
+      "path": "data/questions/FY2025Q1/Alphabet/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 70012,
+      "sha256": "5428fdc96e7dad0cefe41d014e7dd3c121804e6075474103863ec0308e1782e4"
+    },
+    {
+      "path": "data/questions/FY2025Q1/Alphabet/model_input/questions_30_en.jsonl",
+      "bytes": 7941,
+      "sha256": "4157ec3b795196ebf26611f157aa504f980fba103fc40b873389843f644f4847"
+    },
+    {
+      "path": "data/questions/FY2025Q1/Amazon/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 69675,
+      "sha256": "43b831fc9dba50799a6304c9b490bc97945a3eb726c7f78dd43c6dd212901b94"
+    },
+    {
+      "path": "data/questions/FY2025Q1/Amazon/model_input/questions_30_en.jsonl",
+      "bytes": 8059,
+      "sha256": "c9820f6d1f79d17754400b53d468f3e6960951244f4d00f79c91b9f1e2b637ba"
+    },
+    {
+      "path": "data/questions/FY2025Q1/Apple/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 55898,
+      "sha256": "79883f5e4d623ba53ebc5b5a84945b711467f25730d1844d91b07909794aa494"
+    },
+    {
+      "path": "data/questions/FY2025Q1/Apple/model_input/questions_30_en.jsonl",
+      "bytes": 7711,
+      "sha256": "2f012da7b4790ea538946bef28944270cd72572c73f67836c4d7cdaa659a4394"
+    },
+    {
+      "path": "data/questions/FY2025Q1/CocaCola/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 75828,
+      "sha256": "bde0f1535323e3e1f2dbdb732dde1a5bd071029242a94070e15e166a0b8ff19e"
+    },
+    {
+      "path": "data/questions/FY2025Q1/CocaCola/model_input/questions_30_en.jsonl",
+      "bytes": 8033,
+      "sha256": "20ea85794ec76758d2b568ef3dc181a55f2fca780bbb42862c945363789da30c"
+    },
+    {
+      "path": "data/questions/FY2025Q1/JPMorgan/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 73770,
+      "sha256": "19203301365ce8ba1af63ba0f23c36e0bc79a738693c5b6ddb121a5afe9ebc17"
+    },
+    {
+      "path": "data/questions/FY2025Q1/JPMorgan/model_input/questions_30_en.jsonl",
+      "bytes": 8043,
+      "sha256": "52f09613bba5c902cc6dfbc860342b92a8fcb355604b2e73c50fd3a3fc3a9685"
+    },
+    {
+      "path": "data/questions/FY2025Q1/Meta/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 67724,
+      "sha256": "7d24ba282e003284b0d557ec2baa67699455796dd442d56f16feb91baf6aac6e"
+    },
+    {
+      "path": "data/questions/FY2025Q1/Meta/model_input/questions_30_en.jsonl",
+      "bytes": 7953,
+      "sha256": "fb1e55827d2be77cebbdfa78fedd91027c6527efb1da0d2d2383d487492a8a28"
+    },
+    {
+      "path": "data/questions/FY2025Q1/Microsoft/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 56844,
+      "sha256": "63b9beeb8400b6304889c1f9d2534933d6a9dc365ffc890cd8ae49c5a754f1a1"
+    },
+    {
+      "path": "data/questions/FY2025Q1/Microsoft/model_input/questions_30_en.jsonl",
+      "bytes": 7927,
+      "sha256": "11d412ff3a2f53568072cab6cf2a34f011ad982ae50b97d5ca527ecc90844885"
+    },
+    {
+      "path": "data/questions/FY2025Q1/NVIDIA/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 55697,
+      "sha256": "b508bc99475a36be2d169b09345018a2dd5148dafd52d128489aed638a746677"
+    },
+    {
+      "path": "data/questions/FY2025Q1/NVIDIA/model_input/questions_30_en.jsonl",
+      "bytes": 7675,
+      "sha256": "eb77ba7d504f603ba6d9802e9ebcdbd630b4e4725612e27a044a085b3b38f75b"
+    },
+    {
+      "path": "data/questions/FY2025Q1/Tesla/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 67145,
+      "sha256": "7f3d5b50aff180c7f93fb168ae00154b73c26155ab1792338dbf018b8102b8b4"
+    },
+    {
+      "path": "data/questions/FY2025Q1/Tesla/model_input/questions_30_en.jsonl",
+      "bytes": 8007,
+      "sha256": "1cd1735f9a4e11efbe9f887ae269350168b78212a5e3d07a02506c025e45a81f"
+    },
+    {
+      "path": "data/questions/FY2025Q1/Walmart/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 71087,
+      "sha256": "64b1bee79e4dc45f3b1e00aa2d02ee0f1bd88a1aa99100ee7f1e9b4a03dad90a"
+    },
+    {
+      "path": "data/questions/FY2025Q1/Walmart/model_input/questions_30_en.jsonl",
+      "bytes": 7836,
+      "sha256": "5aa02da2b9a715e36ab4c494cea0cbc867d1b7b4dec6e96a4f5fc74c2e56f600"
+    },
+    {
+      "path": "data/questions/FY2025Q2/Alphabet/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 69041,
+      "sha256": "1a9285cc7533fbc24d6300096253f18ed63694fab2299501154b6691f9aab292"
+    },
+    {
+      "path": "data/questions/FY2025Q2/Alphabet/model_input/questions_30_en.jsonl",
+      "bytes": 7978,
+      "sha256": "9c77a44ebc1f3689867bfe29c33f8ae33b6221d0af96d10fb6b17ce2311acaa8"
+    },
+    {
+      "path": "data/questions/FY2025Q2/Amazon/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 69872,
+      "sha256": "f0d9a93096a8bc2774f370a5f604809e90b03b8cff91e0a4f3b1246643f33466"
+    },
+    {
+      "path": "data/questions/FY2025Q2/Amazon/model_input/questions_30_en.jsonl",
+      "bytes": 8129,
+      "sha256": "c84ca942bee1ce298b1aa6a47af38099c8180912f786cadc27ad676eaf115a6b"
+    },
+    {
+      "path": "data/questions/FY2025Q2/Apple/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 47236,
+      "sha256": "6704272c5f1cd2335d9ff52bf6af79a2d12e3d4a3c84a4af52c2d5f82bb40f66"
+    },
+    {
+      "path": "data/questions/FY2025Q2/Apple/model_input/questions_30_en.jsonl",
+      "bytes": 14046,
+      "sha256": "9de26f77545537a8419cccfee64fab27cad7e0f719d31cf2958aad3192023790"
+    },
+    {
+      "path": "data/questions/FY2025Q2/CocaCola/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 75179,
+      "sha256": "5e525bf85ccbd6cdccd59f082c168d9df8c5b6150b10633fcd28d92c02b47337"
+    },
+    {
+      "path": "data/questions/FY2025Q2/CocaCola/model_input/questions_30_en.jsonl",
+      "bytes": 8048,
+      "sha256": "de625dcf68ae566c83f94a40c8c6e68fa100b34d2018b2757355d5f43883fc7d"
+    },
+    {
+      "path": "data/questions/FY2025Q2/JPMorgan/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 75463,
+      "sha256": "041595e58111671467ea9c407614308c8ce4d97ef2f46c238c1ea8cd9533504a"
+    },
+    {
+      "path": "data/questions/FY2025Q2/JPMorgan/model_input/questions_30_en.jsonl",
+      "bytes": 8192,
+      "sha256": "6277ecf0319191025ea9ec737cc677946be58b5519dd1558cf2b1f5995ed8cf7"
+    },
+    {
+      "path": "data/questions/FY2025Q2/Meta/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 68317,
+      "sha256": "9b33c713ea18dfb3b117101302967197dd21d720f8ad351627e70f36c1b8b7c7"
+    },
+    {
+      "path": "data/questions/FY2025Q2/Meta/model_input/questions_30_en.jsonl",
+      "bytes": 8025,
+      "sha256": "70c9da4f8ce1c78773b1d6b365e0a079ae2bc912ec2736ce9e13e381fe654fc6"
+    },
+    {
+      "path": "data/questions/FY2025Q2/Microsoft/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 31730,
+      "sha256": "3f5a5bd48927c7f00b4e83e0887fcce68a56eb67809062c5c987c278ad7fe0ca"
+    },
+    {
+      "path": "data/questions/FY2025Q2/Microsoft/model_input/questions_30_en.jsonl",
+      "bytes": 12431,
+      "sha256": "acf95a460653813e5775105fdcd81bada0f0e799431ba11c5270e58219a8af02"
+    },
+    {
+      "path": "data/questions/FY2025Q2/NVIDIA/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 33113,
+      "sha256": "a64e08da9b326296fd09764040f18d85b8aa96fc5c151ba5ee6ea5645a085a63"
+    },
+    {
+      "path": "data/questions/FY2025Q2/NVIDIA/model_input/questions_30_en.jsonl",
+      "bytes": 12272,
+      "sha256": "81ff04bb6b534c3573b2cfdffb2279a550064d239231a9704b2fd52b4ada9075"
+    },
+    {
+      "path": "data/questions/FY2025Q2/Tesla/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 68023,
+      "sha256": "06ce0f440cca1125a08343dd3eef60ab5a569fd8ce4607a1b7ae9df919d09f15"
+    },
+    {
+      "path": "data/questions/FY2025Q2/Tesla/model_input/questions_30_en.jsonl",
+      "bytes": 7845,
+      "sha256": "6f24597a4f483757acc845faef1f91b5bde350c331de4b9204e213e87a6c90df"
+    },
+    {
+      "path": "data/questions/FY2025Q2/Walmart/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 73382,
+      "sha256": "bf6a21d9535605026f9e3f4f3571b180b73bb230cb81e4e162f6e56d96e39f97"
+    },
+    {
+      "path": "data/questions/FY2025Q2/Walmart/model_input/questions_30_en.jsonl",
+      "bytes": 7974,
+      "sha256": "2f7671d23203ae23a4accddd9465dd6460be9216cd5efc4d496c50727a873ad8"
+    },
+    {
+      "path": "data/questions/FY2025Q3/Alphabet/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 71090,
+      "sha256": "31f027577323cd9740d897bdce8bea3c4f7ece3dd4ec9b4c597b1602ebb5877d"
+    },
+    {
+      "path": "data/questions/FY2025Q3/Alphabet/model_input/questions_30_en.jsonl",
+      "bytes": 8010,
+      "sha256": "258b27599f72cbe99d8e5500a309cf5404127dafeffa98a29d100a026c41cc9e"
+    },
+    {
+      "path": "data/questions/FY2025Q3/Amazon/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 70189,
+      "sha256": "a692bcf9f05703d1505a838159a0c9d0a7ee58353e363f56d3565c4cfd4445fb"
+    },
+    {
+      "path": "data/questions/FY2025Q3/Amazon/model_input/questions_30_en.jsonl",
+      "bytes": 8036,
+      "sha256": "f4ef39b26e1bcef02cee9dccf58e3ca71801633612ea40fe413e4d6ffbe9e469"
+    },
+    {
+      "path": "data/questions/FY2025Q3/Apple/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 41530,
+      "sha256": "79fe2a1a29fda1ff8d98f58a0fa42978b290993b0c2ce86107a293ccf0c8cab2"
+    },
+    {
+      "path": "data/questions/FY2025Q3/Apple/model_input/questions_30_en.jsonl",
+      "bytes": 7366,
+      "sha256": "f196dde32ecda47c442a2368cf3cd475168d9e570574dc2c190a5d1ebed482ab"
+    },
+    {
+      "path": "data/questions/FY2025Q3/CocaCola/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 76179,
+      "sha256": "e0167894864b3dd17f1966a8fe2ac08096f69bdbc2cb11974663f5e3d1d9bf29"
+    },
+    {
+      "path": "data/questions/FY2025Q3/CocaCola/model_input/questions_30_en.jsonl",
+      "bytes": 8088,
+      "sha256": "47398a131926460c23c993077617714315b55e84ec19fb5f31962c539dbb15a6"
+    },
+    {
+      "path": "data/questions/FY2025Q3/JPMorgan/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 74327,
+      "sha256": "fb7642c7379c375d5fdd6286a2475e66beacbca306114079472b3c9f719a8667"
+    },
+    {
+      "path": "data/questions/FY2025Q3/JPMorgan/model_input/questions_30_en.jsonl",
+      "bytes": 8252,
+      "sha256": "a2c4bcc9616e992027f131e4313c7531d2134fa6f9cf05e8888ec2e6110aeac4"
+    },
+    {
+      "path": "data/questions/FY2025Q3/Meta/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 70379,
+      "sha256": "6ceedf719103bb3417d43d7d5a54393e957b7c079075003126abab8882b9cf78"
+    },
+    {
+      "path": "data/questions/FY2025Q3/Meta/model_input/questions_30_en.jsonl",
+      "bytes": 8150,
+      "sha256": "44fdf3a8683f09b116713c3d461e4e768f6b2faa0746f2bcc7f7d83a1eaea42b"
+    },
+    {
+      "path": "data/questions/FY2025Q3/Microsoft/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 44504,
+      "sha256": "75cfed5048471c70432fe6495b90057d633469be6e8d9baed1e9f37d0e8ca054"
+    },
+    {
+      "path": "data/questions/FY2025Q3/Microsoft/model_input/questions_30_en.jsonl",
+      "bytes": 7371,
+      "sha256": "027d1363b625493beb92fe7a6d7c4fb18384e5d00da75757cac1e1c854a376c2"
+    },
+    {
+      "path": "data/questions/FY2025Q3/NVIDIA/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 42478,
+      "sha256": "a56c4756e4f0936c6ccc83cb1ae2a21b9642051b84fd4758973245db04a4f5a5"
+    },
+    {
+      "path": "data/questions/FY2025Q3/NVIDIA/model_input/questions_30_en.jsonl",
+      "bytes": 7537,
+      "sha256": "ca02f382ed8aa8763753fc9fd11e9fc6c0c71eda61ade6bb4f7b152152d560ef"
+    },
+    {
+      "path": "data/questions/FY2025Q3/Tesla/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 69529,
+      "sha256": "7ee778639dfdb8af3b20b66ed112f486c6db81ed4b7ff2162ea7344b6c56ae6b"
+    },
+    {
+      "path": "data/questions/FY2025Q3/Tesla/model_input/questions_30_en.jsonl",
+      "bytes": 8112,
+      "sha256": "058ce844300b4918c7fe3f5170b58e58e6e7b36f4bfc609d2ed91b6c27eae94d"
+    },
+    {
+      "path": "data/questions/FY2025Q3/Walmart/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 72251,
+      "sha256": "d58f6117e524e13a2c667d9888400a92d8884fdff4e37ca609cd3ae619f83c22"
+    },
+    {
+      "path": "data/questions/FY2025Q3/Walmart/model_input/questions_30_en.jsonl",
+      "bytes": 7778,
+      "sha256": "0feba856da8fb0cef0898cd15116fe862e0093d57b52e362e92fc2994bb838af"
+    },
+    {
+      "path": "data/questions/FY2025Q4/Alphabet/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 71508,
+      "sha256": "5a8de8859ef25f0c58afd9eb5914de6ff325f3253dac8216a2c1a29b7b4d8acc"
+    },
+    {
+      "path": "data/questions/FY2025Q4/Alphabet/model_input/questions_30_en.jsonl",
+      "bytes": 8018,
+      "sha256": "7c7600468a59a083028fed429e0c3c5eb9969cffa3fc68987b2d3433b6d85dd4"
+    },
+    {
+      "path": "data/questions/FY2025Q4/Amazon/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 70302,
+      "sha256": "8d071ac8d7c314f71404fac155368f9a7dc2c540cfb34951679867023cb0b054"
+    },
+    {
+      "path": "data/questions/FY2025Q4/Amazon/model_input/questions_30_en.jsonl",
+      "bytes": 7937,
+      "sha256": "00c082d4c4a5f7e037942de8b96a51887b313611216569af19e3b0726ba9f94b"
+    },
+    {
+      "path": "data/questions/FY2025Q4/Apple/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 55736,
+      "sha256": "1614aa015e28c6de59602bd46e3ba5da912009c89c2fca8a4791f1e9f08bab6d"
+    },
+    {
+      "path": "data/questions/FY2025Q4/Apple/model_input/questions_30_en.jsonl",
+      "bytes": 7676,
+      "sha256": "6393e2f0651ecf5d964515aa1efe1e765bf9e5ee15fd0ddea6818e1e572f535c"
+    },
+    {
+      "path": "data/questions/FY2025Q4/CocaCola/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 76583,
+      "sha256": "27c1a080ca0fb90cb087efa4ef2843b9c2ba016d3ec2ba695b2d13fd2e097f31"
+    },
+    {
+      "path": "data/questions/FY2025Q4/CocaCola/model_input/questions_30_en.jsonl",
+      "bytes": 8261,
+      "sha256": "a550f4a9fd9ff62d0ded7c436714db814d15fd2886f0c1e021b43f301af57e12"
+    },
+    {
+      "path": "data/questions/FY2025Q4/JPMorgan/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 74914,
+      "sha256": "9d6533bf1ad1638e77caa7a7915d8607082d624ab3fac541865b4c6f7b6cad1d"
+    },
+    {
+      "path": "data/questions/FY2025Q4/JPMorgan/model_input/questions_30_en.jsonl",
+      "bytes": 8116,
+      "sha256": "e41101be50b713f385919f68214e7d3ce6c731578c6627e1d0a830762ee0ca2c"
+    },
+    {
+      "path": "data/questions/FY2025Q4/Meta/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 69450,
+      "sha256": "9375e0246997b38ba7d29efe4d2aadfa7397fe50651aa44193cea857758e1487"
+    },
+    {
+      "path": "data/questions/FY2025Q4/Meta/model_input/questions_30_en.jsonl",
+      "bytes": 8205,
+      "sha256": "5e872474cd2eef17d9512537a07eadadb1048aa9f69dca9e4f1eb616e5b9c929"
+    },
+    {
+      "path": "data/questions/FY2025Q4/Microsoft/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 54263,
+      "sha256": "78a1a8bd8688b55a4b9455f5f438fef3c4e5d12d302dca9a33934077e221b884"
+    },
+    {
+      "path": "data/questions/FY2025Q4/Microsoft/model_input/questions_30_en.jsonl",
+      "bytes": 8017,
+      "sha256": "64ad4778ce81a75405cdcb75f95ef9c1ee9abddc7a63d4561b2101b47f03c1b4"
+    },
+    {
+      "path": "data/questions/FY2025Q4/NVIDIA/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 55808,
+      "sha256": "955e746fa8b3368322c3deb1d8ed1d2d4d803dc09ae8a7eb80913cb6f0b6659b"
+    },
+    {
+      "path": "data/questions/FY2025Q4/NVIDIA/model_input/questions_30_en.jsonl",
+      "bytes": 7683,
+      "sha256": "8eea5b22d57728f4c1dc4de47f7eb564844e0264a6cfaeccb14bf92d3f2cab25"
+    },
+    {
+      "path": "data/questions/FY2025Q4/Tesla/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 68809,
+      "sha256": "4ef08fbb6d65958843df213879bbb3ef82266b8cd3b18bda810c200ff5613a5a"
+    },
+    {
+      "path": "data/questions/FY2025Q4/Tesla/model_input/questions_30_en.jsonl",
+      "bytes": 8008,
+      "sha256": "84648849f61b77d4f708b809fd986ea1b738251f5497519712f13ac837350871"
+    },
+    {
+      "path": "data/questions/FY2025Q4/Walmart/evaluation/questions_labels_sources_30.jsonl",
+      "bytes": 74789,
+      "sha256": "c0db03884a5596a8b8aa4d5d12f7fd2462211a94052f21a3ca124e02f76b11c0"
+    },
+    {
+      "path": "data/questions/FY2025Q4/Walmart/model_input/questions_30_en.jsonl",
+      "bytes": 7909,
+      "sha256": "a573cc510109c1beead93853f1d2cdae7bc376b304cb1340b4def7fab8e7346c"
+    },
+    {
+      "path": "docs/FILES.md",
+      "bytes": 3241,
+      "sha256": "fd32f09de103f5ae5f4fabd823f006f4d7b495ad59fcd0fd4e00bb3022e37f34"
+    },
+    {
+      "path": "docs/METHOD.md",
+      "bytes": 7372,
+      "sha256": "89cfc6bce72a3da50f24a6ae2cb0723210e1c74451e78bcea9c84204d05a1809"
+    },
+    {
+      "path": "docs/VERIFICATION.md",
+      "bytes": 2879,
+      "sha256": "93f2ef5363274f651a53216df9a1c7f960adef50182327e717b4f19611ab5c9e"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 415,
+      "sha256": "728934b00a35485d0c8284b83ae1363c4a02c4a16c8a5018648a244729ab9b6c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8103,
+      "sha256": "ec0ef39c7c3dbbe458bca08c49b317188f772c6f360407d7732d72416aae2d43"
+    },
+    {
+      "path": "requirements-lock.txt",
+      "bytes": 491,
+      "sha256": "103f061c02303ef5061eba92406753b1e7d8ad8b9135506b9a0c7e5c2c83f54d"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 90,
+      "sha256": "7c8158907d3071d316edd66fa81c1244f0db7ddfc9564d1f63aae2c0e881dce5"
+    },
+    {
+      "path": "results/audit_report.json",
+      "bytes": 1950,
+      "sha256": "80717a25166e3bf777f60a3798ab4c288c2ebafa581ea4154c8bb8cf1a3807d5"
+    },
+    {
+      "path": "results/integration_checks.json",
+      "bytes": 364,
+      "sha256": "11f3661c4451388912fef1b15f4ecb63e2de6c514486304c5470eba231036ab4"
+    },
+    {
+      "path": "results/manifest.json",
+      "bytes": 1672,
+      "sha256": "b4738bf253e56153f7407c035be75d1796c92c877a4a49c107a34a26f676644a"
+    },
+    {
+      "path": "results/per_question_results.csv",
+      "bytes": 303750,
+      "sha256": "ff6102f5acb0298140d477addefc16cd26dd636ca5ca504c9821235fe65f716b"
+    },
+    {
+      "path": "results/predictions.jsonl",
+      "bytes": 1788133,
+      "sha256": "c8641dbf5886e305b2f370a219f433caedb80b3e918a755bb62ecefc9c29ca59"
+    },
+    {
+      "path": "results/prompts.jsonl",
+      "bytes": 82142149,
+      "sha256": "f8c610348667c063d2d316497b8957eb461935711e8457d3e53463d82abb4029"
+    },
+    {
+      "path": "results/reference_summary.json",
+      "bytes": 947,
+      "sha256": "bf0e41ab3f35fd8dfaeb78c66b7d6cec47589a412cd889e4dda7faa7dba1a44c"
+    },
+    {
+      "path": "results/reproduction_checks.json",
+      "bytes": 824,
+      "sha256": "cfb7335759d0fe41ebbdd2428bb007e5d801c9c1f368587731da3d649a7cddc5"
+    },
+    {
+      "path": "results/responses.jsonl",
+      "bytes": 8537489,
+      "sha256": "e71ba0233417fbb5ba103491ed01c0ec6f6c81a9700319a3b41515bf3cedbdef"
+    },
+    {
+      "path": "results/retrievals.jsonl",
+      "bytes": 535860832,
+      "sha256": "c801d6f668714f9b853ac1ead3d5d0032a5c27c1b21f2e243156d6dc9e1c422d"
+    },
+    {
+      "path": "scripts/00_check_environment.py",
+      "bytes": 584,
+      "sha256": "a697c6bee647e936451e16c7908a86e58dd3264a3ecbe4a1c2d1a5218465725d"
+    },
+    {
+      "path": "scripts/01_validate_inputs.py",
+      "bytes": 578,
+      "sha256": "6c66a626b669f94b2628deb561410134cc6685fbd15dacc448d6047ef4d66f5c"
+    },
+    {
+      "path": "scripts/02_prepare_indexes.py",
+      "bytes": 574,
+      "sha256": "17982ac3e091f67c907a4fd74c4b0779aa32800e30a44894434109abb16f8c36"
+    },
+    {
+      "path": "scripts/03_retrieve_subgraphs.py",
+      "bytes": 731,
+      "sha256": "13680f2553a4f2fba700e78a83a5c083e0f21d0f1d6b2a05372cb1a5eb74d13a"
+    },
+    {
+      "path": "scripts/04_build_prompts.py",
+      "bytes": 568,
+      "sha256": "e4105a8d92539e76a5a8e0fdd4528b2720caca59e5f50f3a8e123edda82c53cb"
+    },
+    {
+      "path": "scripts/05_run_predictions.py",
+      "bytes": 1137,
+      "sha256": "10d540256333dbe4bdf4889d363374b211dcf436fa7d33fc46b404ddc7caa02f"
+    },
+    {
+      "path": "scripts/06_evaluate.py",
+      "bytes": 703,
+      "sha256": "c26119306744b4f4de909a14bb7659989bd8f23d83893e6ce26a0cc68784e455"
+    },
+    {
+      "path": "scripts/07_audit_results.py",
+      "bytes": 687,
+      "sha256": "56824ae4bd8e378ee8dad3752eae03dba04c7d8efbdc7907d29fd9529246d789"
+    },
+    {
+      "path": "scripts/_bootstrap.py",
+      "bytes": 248,
+      "sha256": "dd1320658f794bc1da465ab79e54f4e81d09fecd0cbc8d5b5b42380509ee59f1"
+    },
+    {
+      "path": "src/m1_quadgraph/__init__.py",
+      "bytes": 82,
+      "sha256": "6c0dac7555119b1b67da49fc2af3b717457f280f87dfc2cc725498ba0a2b39b7"
+    },
+    {
+      "path": "src/m1_quadgraph/audit.py",
+      "bytes": 7500,
+      "sha256": "1a445b11bd79b6865b3ef7ecedb0b4e6c7dadced38518451bcb331b7ba58f518"
+    },
+    {
+      "path": "src/m1_quadgraph/candidate_search.py",
+      "bytes": 18273,
+      "sha256": "312c0c5b1a93599e1cba1f6620f53782218cc039f84b2262f8609532872bf1cb"
+    },
+    {
+      "path": "src/m1_quadgraph/common.py",
+      "bytes": 9128,
+      "sha256": "de338e95bcb46a5244caab5aa2abbacbf6231c531fff6cb65731ef68da83dd28"
+    },
+    {
+      "path": "src/m1_quadgraph/environment.py",
+      "bytes": 1600,
+      "sha256": "8994a3a1a4c7dfec74192ac7f4ace8d8e8bd3cc956cdb93a3dbd6d3c40cb2af1"
+    },
+    {
+      "path": "src/m1_quadgraph/evaluation.py",
+      "bytes": 3598,
+      "sha256": "6241fe4a438a2e834a6d09c23abf459dcd243608834540fb4cea75ffe30c3bdd"
+    },
+    {
+      "path": "src/m1_quadgraph/events.py",
+      "bytes": 6668,
+      "sha256": "8f7eafdc08e8b2742952798c98cc743de104b7682c8f083662c4558cfbf035a5"
+    },
+    {
+      "path": "src/m1_quadgraph/evidence_roles.py",
+      "bytes": 13764,
+      "sha256": "27985549c2a47dedac37015939837392c2ceaacc81982d009df539ea22ad9af4"
+    },
+    {
+      "path": "src/m1_quadgraph/indexing.py",
+      "bytes": 28383,
+      "sha256": "a56839cbcfe727e222f5d1a42f6fd43b631e8c663f7ea63d95e45949bdc5dfa6"
+    },
+    {
+      "path": "src/m1_quadgraph/metrics.py",
+      "bytes": 9295,
+      "sha256": "b42211dd6332864e638799370d23e3ac473cca2c58edd117ab4a87df5a70d905"
+    },
+    {
+      "path": "src/m1_quadgraph/normalization.py",
+      "bytes": 9095,
+      "sha256": "4c44810767f01b548198ef297dab900bb21013fcfb9a8534e2c14d147d495496"
+    },
+    {
+      "path": "src/m1_quadgraph/numeric.py",
+      "bytes": 24355,
+      "sha256": "3709ce15513294622083b0640da0a0a6e3c0a8baf036b5d89b05ab96f28d5f5e"
+    },
+    {
+      "path": "src/m1_quadgraph/prediction.py",
+      "bytes": 26526,
+      "sha256": "e72c0757f4849642d6ea5521ed1d0dea87cc0b88c92a8af4625ab3886244b199"
+    },
+    {
+      "path": "src/m1_quadgraph/prompts.py",
+      "bytes": 21338,
+      "sha256": "3d542c35dc06aec4f6bbaa2e2324b1ded410e9f705e76b151c60b9592fd503da"
+    },
+    {
+      "path": "src/m1_quadgraph/response_schema.py",
+      "bytes": 4019,
+      "sha256": "2df4e1af06c60d7cc3deea0bb060787524485fba06adb17d74e560af4aa8b057"
+    },
+    {
+      "path": "src/m1_quadgraph/retrieval.py",
+      "bytes": 12258,
+      "sha256": "af49837121af6e8743c48118b28d3fd03c643da8ae0ec5c25144d8b1894300be"
+    },
+    {
+      "path": "src/m1_quadgraph/validation.py",
+      "bytes": 13332,
+      "sha256": "f11fb6214ec554a2e0a2b7201d6a1ce08320baaf9a88ff702ef77aafcbbfe6c1"
+    },
+    {
+      "path": "tests/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/test_contracts.py",
+      "bytes": 5607,
+      "sha256": "2397a0b2dec55a6f668e8cf587fb0bf27e03dd52cc5b999204ac8f6f3ffd0935"
+    },
+    {
+      "path": "tests/test_normalization.py",
+      "bytes": 6742,
+      "sha256": "8e7a6298278a568b79b3b89beeb195360077f4408629a0ef81ec9941ce0681c9"
+    },
+    {
+      "path": "tests/test_offline_pipeline.py",
+      "bytes": 2552,
+      "sha256": "e7602073f8aa500fa86f38773d701d6784f02c99441a6d50bd212acecd46897d"
+    },
+    {
+      "path": "tests/test_prediction.py",
+      "bytes": 15327,
+      "sha256": "8afb7937b6beac78539359c9b4bcea519689fad0731f951a05a01b312ae2e09b"
+    }
+  ],
+  "file_count": 658,
+  "total_bytes": 709626398
+}

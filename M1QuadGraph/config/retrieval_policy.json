@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "version": "m1_retrieval",
+  "candidate_source": "frozen_m0_subgraphs",
+  "candidate_policy": {
+    "preserve_seed_nodes": true,
+    "preserve_candidate_node_set": true,
+    "preserve_subgraph_edges": true,
+    "top_k_seeds": 12,
+    "max_hops": 2,
+    "max_neighbors_per_node": 12
+  },
+  "ranking": "role_priority_then_alignment_then_original_m0_score",
+  "role_priority": {
+    "anchor": 5,
+    "anchor_candidate": 4,
+    "precursor": 3,
+    "support": 3,
+    "counter": 3,
+    "driver": 2,
+    "related": 2,
+    "background": 1,
+    "unrelated": 0
+  },
+  "min_specific_term_matches": 2,
+  "max_passages_per_node": 3,
+  "event_window_chars": 700,
+  "numeric_context_before": 1600,
+  "numeric_context_after": 900,
+  "negative_or_complex_question_pattern": "\\b(without|never|not|no|cancel\\w*|reject\\w*|delay\\w*|cease\\w*|stop\\w*|abandon\\w*)\\b",
+  "family_compatibility": {
+    "legal_settlement": [
+      "legal_proceeding"
+    ],
+    "legal_proceeding": [
+      "legal_settlement"
+    ],
+    "partnership": [
+      "partnership_or_acquisition"
+    ],
+    "acquisition_divestiture": [
+      "partnership_or_acquisition"
+    ],
+    "product_launch": [
+      "product_service_change"
+    ]
+  },
+  "jurisdictions": {
+    "United States": [
+      "United States",
+      "US",
+      "USA",
+      "U.S."
+    ],
+    "European Union": [
+      "European Union",
+      "EU"
+    ],
+    "Texas": [
+      "Texas"
+    ],
+    "California": [
+      "California"
+    ],
+    "China": [
+      "China",
+      "Chinese"
+    ],
+    "United Kingdom": [
+      "United Kingdom",
+      "UK",
+      "Britain"
+    ],
+    "India": [
+      "India",
+      "Indian"
+    ],
+    "Japan": [
+      "Japan",
+      "Japanese"
+    ],
+    "Korea": [
+      "Korea",
+      "Korean"
+    ],
+    "Germany": [
+      "Germany",
+      "German"
+    ],
+    "Brazil": [
+      "Brazil",
+      "Brazilian"
+    ],
+    "France": [
+      "France",
+      "French"
+    ]
+  },
+  "numeric_driver_source_ids": {
+    "cash_and_cash_equivalents": [
+      "METRIC:OPERATING_CASH_FLOW",
+      "METRIC:NET_CASH_FROM_OPERATIONS",
+      "METRIC:CAPEX_CASH_PAYMENTS",
+      "METRIC:COMMON_STOCK_REPURCHASED",
+      "METRIC:SHARE_REPURCHASE_CASH_PAYMENTS",
+      "METRIC:DIVIDENDS_PAID",
+      "METRIC:DIVIDEND_CASH_PAYMENTS",
+      "METRIC:CASH_DIVIDENDS_PAID"
+    ],
+    "retained_earnings": [
+      "METRIC:NET_INCOME",
+      "METRIC:DIVIDENDS_DECLARED",
+      "METRIC:DIVIDENDS_PAID",
+      "METRIC:DIVIDEND_CASH_PAYMENTS"
+    ],
+    "stockholders_equity": [
+      "METRIC:NET_INCOME",
+      "METRIC:COMMON_STOCK_REPURCHASED",
+      "METRIC:DIVIDENDS_DECLARED"
+    ],
+    "property_plant_equipment_net": [
+      "METRIC:CAPEX_CASH_PAYMENTS",
+      "METRIC:DEPRECIATION_AND_AMORTIZATION"
+    ],
+    "long_term_debt_noncurrent": [
+      "METRIC:CURRENT_LONG_TERM_DEBT",
+      "METRIC:TOTAL_DEBT",
+      "METRIC:NET_CASH_FINANCING"
+    ]
+  },
+  "stopwords": [
+    "a",
+    "an",
+    "the",
+    "and",
+    "or",
+    "of",
+    "to",
+    "in",
+    "on",
+    "at",
+    "for",
+    "from",
+    "by",
+    "with",
+    "as",
+    "into",
+    "its",
+    "it",
+    "is",
+    "are",
+    "be",
+    "been",
+    "being",
+    "will",
+    "would",
+    "could",
+    "should",
+    "may",
+    "might",
+    "can",
+    "do",
+    "does",
+    "did",
+    "has",
+    "have",
+    "had",
+    "this",
+    "that",
+    "these",
+    "those",
+    "what",
+    "when",
+    "where",
+    "why",
+    "how",
+    "which",
+    "who",
+    "whose",
+    "during",
+    "within",
+    "after",
+    "before",
+    "already",
+    "newly",
+    "new",
+    "next",
+    "quarter",
+    "fiscal",
+    "financial",
+    "report",
+    "reporting",
+    "call",
+    "earnings",
+    "end",
+    "balance",
+    "company",
+    "corporation",
+    "inc",
+    "incorporated",
+    "corp",
+    "plc",
+    "llc",
+    "ltd",
+    "co",
+    "also",
+    "including",
+    "through",
+    "against",
+    "their",
+    "our",
+    "your",
+    "they",
+    "them",
+    "we",
+    "you",
+    "say",
+    "says",
+    "said",
+    "announce",
+    "announces",
+    "announced",
+    "announcement",
+    "event",
+    "action",
+    "agree",
+    "agreed",
+    "agreement",
+    "proceed",
+    "expected",
+    "expect",
+    "previously",
+    "prior",
+    "current",
+    "year",
+    "january",
+    "february",
+    "march",
+    "april",
+    "june",
+    "july",
+    "august",
+    "september",
+    "october",
+    "november",
+    "december"
+  ],
+  "limitations": [
+    "No probabilities or answers are produced.",
+    "Event roles are conservative rule-based diagnostics, not human-verified entailment.",
+    "Document metric mentions are candidates only: table column, unit and reporting-period interpretation remains unverified.",
+    "Missing anchors stay missing when no exact validated attribute is in the frozen candidate set."
+  ]
+}
