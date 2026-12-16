@@ -1,0 +1,8 @@
+{"expected_layers": ["ATTRIBUTE"], "expected_terms": ["total net revenue", "net income"], "query": "JPMorgan total net revenue and net income", "query_id": "Q01"}
+{"expected_layers": ["ATTRIBUTE", "DOCUMENT", "KNOWLEDGE"], "expected_terms": ["net interest income"], "query": "JPMorgan net interest income", "query_id": "Q02"}
+{"expected_layers": ["ATTRIBUTE", "COMMUNITY", "DOCUMENT", "KNOWLEDGE"], "expected_terms": ["loans", "deposits", "credit"], "query": "JPMorgan loans deposits and credit quality", "query_id": "Q03"}
+{"expected_layers": ["COMMUNITY", "DOCUMENT", "KNOWLEDGE"], "expected_terms": ["investment banking", "markets"], "query": "JPMorgan investment banking and markets", "query_id": "Q04"}
+{"expected_layers": ["COMMUNITY", "DOCUMENT", "KNOWLEDGE"], "expected_terms": ["consumer banking", "credit card"], "query": "JPMorgan consumer banking and cards", "query_id": "Q05"}
+{"expected_layers": ["ATTRIBUTE", "DOCUMENT", "KNOWLEDGE"], "expected_terms": ["cet1", "capital", "liquidity"], "query": "JPMorgan CET1 capital and liquidity", "query_id": "Q06"}
+{"expected_layers": ["DOCUMENT", "KNOWLEDGE"], "expected_terms": ["artificial intelligence", "kinexys"], "query": "JPMorgan AI and Kinexys digital finance", "query_id": "Q07"}
+{"expected_layers": ["DOCUMENT", "KNOWLEDGE"], "expected_terms": ["federal reserve", "regulation"], "query": "JPMorgan Federal Reserve regulation", "query_id": "Q08"}

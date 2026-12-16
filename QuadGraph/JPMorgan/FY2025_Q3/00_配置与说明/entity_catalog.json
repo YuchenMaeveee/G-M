@@ -1,0 +1,500 @@
+[
+  {
+    "aliases": [
+      "JPMorgan Chase & Co.",
+      "JPMorgan Chase",
+      "JPMorgan",
+      "JPM"
+    ],
+    "canonical_name": "JPMorgan Chase & Co.",
+    "description": "Target company.",
+    "entity_id": "COMPANY:JPM",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Jamie Dimon",
+      "Dimon"
+    ],
+    "canonical_name": "Jamie Dimon",
+    "description": "Chairman and Chief Executive Officer.",
+    "entity_id": "PERSON:JAMIE_DIMON",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "Jeremy Barnum",
+      "Barnum"
+    ],
+    "canonical_name": "Jeremy Barnum",
+    "description": "Chief Financial Officer.",
+    "entity_id": "PERSON:JEREMY_BARNUM",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "Marianne Lake",
+      "Lake"
+    ],
+    "canonical_name": "Marianne Lake",
+    "description": "Chief Executive Officer of Consumer & Community Banking.",
+    "entity_id": "PERSON:MARIANNE_LAKE",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "Daniel Pinto",
+      "Pinto"
+    ],
+    "canonical_name": "Daniel Pinto",
+    "description": "Senior JPMorgan executive during FY2025.",
+    "entity_id": "PERSON:DANIEL_PINTO",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "Mary Erdoes",
+      "Erdoes"
+    ],
+    "canonical_name": "Mary Erdoes",
+    "description": "Chief Executive Officer of Asset & Wealth Management.",
+    "entity_id": "PERSON:MARY_ERDOES",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "Consumer & Community Banking",
+      "Consumer and Community Banking",
+      "CCB"
+    ],
+    "canonical_name": "Consumer & Community Banking",
+    "description": "Consumer banking segment.",
+    "entity_id": "SEGMENT:CCB",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Commercial & Investment Bank",
+      "Commercial and Investment Bank",
+      "CIB"
+    ],
+    "canonical_name": "Commercial & Investment Bank",
+    "description": "Commercial and investment banking segment.",
+    "entity_id": "SEGMENT:CIB",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Asset & Wealth Management",
+      "Asset and Wealth Management",
+      "AWM"
+    ],
+    "canonical_name": "Asset & Wealth Management",
+    "description": "Asset and wealth management segment.",
+    "entity_id": "SEGMENT:AWM",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Corporate segment",
+      "Corporate"
+    ],
+    "canonical_name": "Corporate",
+    "description": "Corporate activities.",
+    "entity_id": "SEGMENT:CORPORATE",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Chase card",
+      "Chase credit card",
+      "Card Services"
+    ],
+    "canonical_name": "Chase credit cards",
+    "description": "Consumer credit-card business.",
+    "entity_id": "PRODUCT:CHASE_CARD",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Chase Bank",
+      "Chase banking",
+      "consumer banking"
+    ],
+    "canonical_name": "Chase banking",
+    "description": "Consumer deposit and banking products.",
+    "entity_id": "PRODUCT:CHASE_BANKING",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "investment banking",
+      "advisory",
+      "underwriting"
+    ],
+    "canonical_name": "Investment banking",
+    "description": "Investment-banking services.",
+    "entity_id": "PRODUCT:INVESTMENT_BANKING",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "payments",
+      "payment services",
+      "treasury services",
+      "merchant services"
+    ],
+    "canonical_name": "Payments",
+    "description": "Payments and transaction-processing services.",
+    "entity_id": "PRODUCT:PAYMENTS",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "asset management",
+      "assets under management",
+      "AUM"
+    ],
+    "canonical_name": "Asset management",
+    "description": "Asset-management services.",
+    "entity_id": "PRODUCT:ASSET_MANAGEMENT",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Private Bank",
+      "private banking"
+    ],
+    "canonical_name": "Private Bank",
+    "description": "Private-banking services.",
+    "entity_id": "PRODUCT:PRIVATE_BANK",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "artificial intelligence",
+      "generative AI",
+      "AI"
+    ],
+    "canonical_name": "Artificial intelligence",
+    "description": "Artificial intelligence.",
+    "entity_id": "TECH:AI",
+    "entity_type": "PolicyOrTechnology"
+  },
+  {
+    "aliases": [
+      "Kinexys",
+      "Onyx",
+      "JPM Coin"
+    ],
+    "canonical_name": "Kinexys",
+    "description": "JPMorgan blockchain and digital-payments platform.",
+    "entity_id": "TECH:KINEXYS",
+    "entity_type": "PolicyOrTechnology"
+  },
+  {
+    "aliases": [
+      "Federal Reserve",
+      "the Fed"
+    ],
+    "canonical_name": "Federal Reserve",
+    "description": "U.S. central bank and prudential regulator.",
+    "entity_id": "ORG:FED",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "Office of the Comptroller of the Currency",
+      "OCC"
+    ],
+    "canonical_name": "Office of the Comptroller of the Currency",
+    "description": "U.S. national-bank regulator.",
+    "entity_id": "ORG:OCC",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "Federal Deposit Insurance Corporation",
+      "FDIC"
+    ],
+    "canonical_name": "Federal Deposit Insurance Corporation",
+    "description": "U.S. deposit insurer and banking regulator.",
+    "entity_id": "ORG:FDIC",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "Consumer Financial Protection Bureau",
+      "CFPB"
+    ],
+    "canonical_name": "Consumer Financial Protection Bureau",
+    "description": "U.S. consumer-finance regulator.",
+    "entity_id": "ORG:CFPB",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "Securities and Exchange Commission",
+      "SEC"
+    ],
+    "canonical_name": "SEC",
+    "description": "U.S. securities regulator.",
+    "entity_id": "ORG:SEC",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "Department of Justice",
+      "DOJ"
+    ],
+    "canonical_name": "U.S. Department of Justice",
+    "description": "U.S. justice authority.",
+    "entity_id": "ORG:DOJ",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "Bank of America",
+      "BofA"
+    ],
+    "canonical_name": "Bank of America",
+    "description": "Banking competitor.",
+    "entity_id": "ORG:BANK_OF_AMERICA",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Citigroup",
+      "Citi"
+    ],
+    "canonical_name": "Citigroup",
+    "description": "Banking competitor.",
+    "entity_id": "ORG:CITIGROUP",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Goldman Sachs",
+      "Goldman"
+    ],
+    "canonical_name": "Goldman Sachs",
+    "description": "Investment-banking competitor.",
+    "entity_id": "ORG:GOLDMAN_SACHS",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Morgan Stanley"
+    ],
+    "canonical_name": "Morgan Stanley",
+    "description": "Investment-banking and wealth-management competitor.",
+    "entity_id": "ORG:MORGAN_STANLEY",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Wells Fargo"
+    ],
+    "canonical_name": "Wells Fargo",
+    "description": "Banking competitor.",
+    "entity_id": "ORG:WELLS_FARGO",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "United States",
+      "U.S."
+    ],
+    "canonical_name": "United States",
+    "description": "Market and jurisdiction.",
+    "entity_id": "GEO:UNITED_STATES",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "Europe",
+      "European Union",
+      "European"
+    ],
+    "canonical_name": "Europe",
+    "description": "Market and jurisdiction.",
+    "entity_id": "GEO:EUROPE",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "China",
+      "Chinese"
+    ],
+    "canonical_name": "China",
+    "description": "Market and jurisdiction.",
+    "entity_id": "GEO:CHINA",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "total net revenue",
+      "net revenue",
+      "revenue"
+    ],
+    "canonical_name": "Total net revenue",
+    "description": "Total net revenue.",
+    "entity_id": "FIN:TOTAL_NET_REVENUE",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "net interest income",
+      "NII"
+    ],
+    "canonical_name": "Net interest income",
+    "description": "Net interest income.",
+    "entity_id": "FIN:NET_INTEREST_INCOME",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "noninterest revenue",
+      "non-interest revenue"
+    ],
+    "canonical_name": "Noninterest revenue",
+    "description": "Noninterest revenue.",
+    "entity_id": "FIN:NONINTEREST_REVENUE",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "net income",
+      "profit",
+      "earnings"
+    ],
+    "canonical_name": "Net income",
+    "description": "Net-income concept.",
+    "entity_id": "FIN:NET_INCOME",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "provision for credit losses",
+      "credit-loss provision"
+    ],
+    "canonical_name": "Provision for credit losses",
+    "description": "Provision for credit losses.",
+    "entity_id": "FIN:PROVISION_FOR_CREDIT_LOSSES",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "noninterest expense",
+      "non-interest expense"
+    ],
+    "canonical_name": "Noninterest expense",
+    "description": "Noninterest expense.",
+    "entity_id": "FIN:NONINTEREST_EXPENSE",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "loans",
+      "loan balances"
+    ],
+    "canonical_name": "Loans",
+    "description": "Loans and lending balances.",
+    "entity_id": "FIN:LOANS",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "deposits",
+      "deposit balances"
+    ],
+    "canonical_name": "Deposits",
+    "description": "Customer deposits.",
+    "entity_id": "FIN:DEPOSITS",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "total assets"
+    ],
+    "canonical_name": "Total assets",
+    "description": "Total assets.",
+    "entity_id": "FIN:TOTAL_ASSETS",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "allowance for loan losses",
+      "allowance for credit losses"
+    ],
+    "canonical_name": "Allowance for loan losses",
+    "description": "Credit-loss allowance.",
+    "entity_id": "FIN:ALLOWANCE_FOR_LOAN_LOSSES",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "CET1 ratio",
+      "Common equity Tier 1"
+    ],
+    "canonical_name": "CET1 ratio",
+    "description": "Common Equity Tier 1 capital ratio.",
+    "entity_id": "FIN:CET1_RATIO",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "ROTCE",
+      "return on tangible common equity"
+    ],
+    "canonical_name": "Return on tangible common equity",
+    "description": "Return on tangible common equity.",
+    "entity_id": "FIN:ROTCE",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "net charge-offs",
+      "net charge off"
+    ],
+    "canonical_name": "Net charge-offs",
+    "description": "Net credit charge-offs.",
+    "entity_id": "FIN:NET_CHARGE_OFFS",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "tariff",
+      "tariffs",
+      "trade policy"
+    ],
+    "canonical_name": "Tariffs and trade policy",
+    "description": "Tariffs and trade policy.",
+    "entity_id": "POLICY:TARIFFS",
+    "entity_type": "PolicyOrTechnology"
+  },
+  {
+    "aliases": [
+      "interest rate",
+      "interest rates",
+      "rate cuts",
+      "rate hike"
+    ],
+    "canonical_name": "Interest-rate policy",
+    "description": "Interest-rate and monetary policy.",
+    "entity_id": "POLICY:INTEREST_RATES",
+    "entity_type": "PolicyOrTechnology"
+  },
+  {
+    "aliases": [
+      "capital rules",
+      "Basel III",
+      "endgame proposal",
+      "stress capital buffer"
+    ],
+    "canonical_name": "Bank capital rules",
+    "description": "Bank capital regulation.",
+    "entity_id": "POLICY:CAPITAL_RULES",
+    "entity_type": "PolicyOrTechnology"
+  }
+]

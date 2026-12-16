@@ -1,0 +1,9 @@
+﻿query_id,query,expected_layers,expected_terms,passed,top_node_id,top_score
+Q01,JPMorgan total net revenue and net income,"[""ATTRIBUTE""]","[""total net revenue"", ""net income""]",1,DOC:JPM:FY2025Q3:10Q,3.075883
+Q02,JPMorgan net interest income,"[""ATTRIBUTE"", ""DOCUMENT"", ""KNOWLEDGE""]","[""net interest income""]",1,FIN:NET_INTEREST_INCOME,2.841641
+Q03,JPMorgan loans deposits and credit quality,"[""ATTRIBUTE"", ""COMMUNITY"", ""DOCUMENT"", ""KNOWLEDGE""]","[""loans"", ""deposits"", ""credit""]",1,DOC:JPM:FY2025Q3:ECC,4.61547
+Q04,JPMorgan investment banking and markets,"[""COMMUNITY"", ""DOCUMENT"", ""KNOWLEDGE""]","[""investment banking"", ""markets""]",1,COMM:JPM:Q3:INVESTMENT_BANKING,4.264911
+Q05,JPMorgan consumer banking and cards,"[""COMMUNITY"", ""DOCUMENT"", ""KNOWLEDGE""]","[""consumer banking"", ""credit card""]",1,COMM:JPM:Q3:CONSUMER,4.154701
+Q06,JPMorgan CET1 capital and liquidity,"[""ATTRIBUTE"", ""DOCUMENT"", ""KNOWLEDGE""]","[""cet1"", ""capital"", ""liquidity""]",1,EVENT:JPM:8942010a549022bf7419,5.706045
+Q07,JPMorgan AI and Kinexys digital finance,"[""DOCUMENT"", ""KNOWLEDGE""]","[""artificial intelligence"", ""kinexys""]",1,COMM:JPM:Q3:TECHNOLOGY,4.443376
+Q08,JPMorgan Federal Reserve regulation,"[""DOCUMENT"", ""KNOWLEDGE""]","[""federal reserve"", ""regulation""]",1,NEWS:JPM:20250723:5cb8d2c3f3e2,3.155334

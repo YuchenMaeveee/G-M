@@ -1,0 +1,24 @@
+﻿metric_id,metric_name,category,canonical_unit,description,source_priority,dataset_version
+METRIC:INVESTMENT_BANKING_FEES,Investment banking fees,fee_revenue,USD_MILLIONS,JPMorgan Investment banking fees,SEC filing > earnings call > news,jpmorgan_fy2025_q3_attribute_layer_v1.0
+METRIC:PRINCIPAL_TRANSACTIONS,Principal transactions,markets_revenue,USD_MILLIONS,JPMorgan Principal transactions,SEC filing > earnings call > news,jpmorgan_fy2025_q3_attribute_layer_v1.0
+METRIC:ASSET_MANAGEMENT_FEES,Asset management fees,fee_revenue,USD_MILLIONS,JPMorgan Asset management fees,SEC filing > earnings call > news,jpmorgan_fy2025_q3_attribute_layer_v1.0
+METRIC:NONINTEREST_REVENUE,Noninterest revenue,revenue,USD_MILLIONS,JPMorgan Noninterest revenue,SEC filing > earnings call > news,jpmorgan_fy2025_q3_attribute_layer_v1.0
+METRIC:NET_INTEREST_INCOME,Net interest income,revenue,USD_MILLIONS,JPMorgan Net interest income,SEC filing > earnings call > news,jpmorgan_fy2025_q3_attribute_layer_v1.0
+METRIC:TOTAL_NET_REVENUE,Total net revenue,revenue,USD_MILLIONS,JPMorgan Total net revenue,SEC filing > earnings call > news,jpmorgan_fy2025_q3_attribute_layer_v1.0
+METRIC:PROVISION_FOR_CREDIT_LOSSES,Provision for credit losses,credit_cost,USD_MILLIONS,JPMorgan Provision for credit losses,SEC filing > earnings call > news,jpmorgan_fy2025_q3_attribute_layer_v1.0
+METRIC:NONINTEREST_EXPENSE,Total noninterest expense,operating_expense,USD_MILLIONS,JPMorgan Total noninterest expense,SEC filing > earnings call > news,jpmorgan_fy2025_q3_attribute_layer_v1.0
+METRIC:INCOME_BEFORE_TAX,Income before income tax expense,profitability,USD_MILLIONS,JPMorgan Income before income tax expense,SEC filing > earnings call > news,jpmorgan_fy2025_q3_attribute_layer_v1.0
+METRIC:NET_INCOME,Net income,profitability,USD_MILLIONS,JPMorgan Net income,SEC filing > earnings call > news,jpmorgan_fy2025_q3_attribute_layer_v1.0
+METRIC:BASIC_EPS,Basic earnings per share,per_share,USD_PER_SHARE,JPMorgan Basic earnings per share,SEC filing > earnings call > news,jpmorgan_fy2025_q3_attribute_layer_v1.0
+METRIC:DILUTED_EPS,Diluted earnings per share,per_share,USD_PER_SHARE,JPMorgan Diluted earnings per share,SEC filing > earnings call > news,jpmorgan_fy2025_q3_attribute_layer_v1.0
+METRIC:CASH_AND_DUE_FROM_BANKS,Cash and due from banks,balance_sheet,USD_MILLIONS,JPMorgan Cash and due from banks,SEC filing > earnings call > news,jpmorgan_fy2025_q3_attribute_layer_v1.0
+METRIC:DEPOSITS_WITH_BANKS,Deposits with banks,balance_sheet,USD_MILLIONS,JPMorgan Deposits with banks,SEC filing > earnings call > news,jpmorgan_fy2025_q3_attribute_layer_v1.0
+METRIC:TRADING_ASSETS,Trading assets,balance_sheet,USD_MILLIONS,JPMorgan Trading assets,SEC filing > earnings call > news,jpmorgan_fy2025_q3_attribute_layer_v1.0
+METRIC:INVESTMENT_SECURITIES,"Investment securities, net",balance_sheet,USD_MILLIONS,"JPMorgan Investment securities, net",SEC filing > earnings call > news,jpmorgan_fy2025_q3_attribute_layer_v1.0
+METRIC:LOANS,Loans,balance_sheet,USD_MILLIONS,JPMorgan Loans,SEC filing > earnings call > news,jpmorgan_fy2025_q3_attribute_layer_v1.0
+METRIC:ALLOWANCE_FOR_LOAN_LOSSES,Allowance for loan losses,balance_sheet,USD_MILLIONS,JPMorgan Allowance for loan losses,SEC filing > earnings call > news,jpmorgan_fy2025_q3_attribute_layer_v1.0
+METRIC:LOANS_NET,"Loans, net of allowance for loan losses",balance_sheet,USD_MILLIONS,"JPMorgan Loans, net of allowance for loan losses",SEC filing > earnings call > news,jpmorgan_fy2025_q3_attribute_layer_v1.0
+METRIC:TOTAL_ASSETS,Total assets,balance_sheet,USD_MILLIONS,JPMorgan Total assets,SEC filing > earnings call > news,jpmorgan_fy2025_q3_attribute_layer_v1.0
+METRIC:DEPOSITS,Deposits,balance_sheet,USD_MILLIONS,JPMorgan Deposits,SEC filing > earnings call > news,jpmorgan_fy2025_q3_attribute_layer_v1.0
+METRIC:LONG_TERM_DEBT,Long-term debt,balance_sheet,USD_MILLIONS,JPMorgan Long-term debt,SEC filing > earnings call > news,jpmorgan_fy2025_q3_attribute_layer_v1.0
+METRIC:TOTAL_STOCKHOLDERS_EQUITY,Total stockholders' equity,balance_sheet,USD_MILLIONS,JPMorgan Total stockholders' equity,SEC filing > earnings call > news,jpmorgan_fy2025_q3_attribute_layer_v1.0
