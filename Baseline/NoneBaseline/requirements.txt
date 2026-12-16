@@ -1,0 +1,4 @@
+PyYAML>=6.0,<7
+pytest>=8.0
+openai==3.37.0
+

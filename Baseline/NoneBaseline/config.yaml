@@ -1,0 +1,68 @@
+project:
+  gm_root: "F:/G-M"
+  quadgraph_root: "D:/G-M/outputs"
+  cutoff_metadata_fallback_root: "F:/G-M/outputs/Baselines/BM25/01_corpus"
+  questions_root: "D:/G-M/Questions/02_Data_and_Audit"
+  output_root: "F:/G-M/outputs/Baselines/None"
+
+companies:
+  - name: "Alphabet"
+    graph_folder: "Alphabet_QuadGraph"
+  - name: "Amazon"
+    graph_folder: "Amazon_QuadGraph"
+  - name: "Apple"
+    graph_folder: "Apple_QuadGraph"
+  - name: "CocaCola"
+    graph_folder: "CocaCola_QuadGraph"
+  - name: "JPMorgan"
+    graph_folder: "JPMorgan_QuadGraph"
+  - name: "Meta"
+    graph_folder: "Meta_QuadGraph"
+  - name: "Microsoft"
+    graph_folder: "Microsoft_QuadGraph"
+  - name: "NVIDIA"
+    graph_folder: "NVIDIA_QuadGraph"
+  - name: "Tesla"
+    graph_folder: "Tesla_QuadGraph"
+  - name: "Walmart"
+    graph_folder: "Walmart_QuadGraph"
+
+quarters:
+  - "FY2025_Q1"
+  - "FY2025_Q2"
+  - "FY2025_Q3"
+  - "FY2025_Q4"
+
+questions:
+  model_input_relative: "model_input/questions_30_en.jsonl"
+  evaluation_relative: "evaluation/questions_labels_sources_30.jsonl"
+
+none_baseline:
+  retrieval_enabled: false
+  graph_context_enabled: false
+  corpus_context_enabled: false
+  external_tools_enabled: false
+  evidence_marker: "[NO RETRIEVED EVIDENCE — NONE BASELINE]"
+
+model:
+  provider: "openai"
+  model_id: "gpt-4o-mini-2024-07-18"
+  endpoint: "/v1/responses"
+  execution_mode: "direct"
+  api_key_env: "OPENAI_API_KEY"
+  temperature: 0
+  max_output_tokens: 512
+  structured_outputs: true
+  store: false
+  tools_enabled: false
+
+experiment:
+  expected_company_quarters: 40
+  expected_questions_per_company_quarter: 30
+  expected_total_questions: 1200
+  prompt_version: "none_v1"
+  answer_schema_version: "financial_forecast_v1"
+
+evaluation:
+  numeric_relative_error_threshold: 0.10
+
