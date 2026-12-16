@@ -1,0 +1,146 @@
+{
+  "capital": {
+    "keywords": [
+      "cet1",
+      "capital ratio",
+      "dividend",
+      "repurchase",
+      "buyback",
+      "stress test",
+      "ccar"
+    ],
+    "title": "Capital, dividends and repurchases"
+  },
+  "commercial_payments": {
+    "keywords": [
+      "commercial banking",
+      "payments",
+      "treasury services",
+      "merchant services",
+      "wholesale banking"
+    ],
+    "title": "Commercial banking and payments"
+  },
+  "consumer": {
+    "keywords": [
+      "consumer banking",
+      "credit card",
+      "card services",
+      "chase card",
+      "mortgage",
+      "auto lending",
+      "branch"
+    ],
+    "title": "Consumer banking and cards"
+  },
+  "credit": {
+    "keywords": [
+      "loan",
+      "credit",
+      "provision",
+      "charge-off",
+      "delinquency",
+      "allowance",
+      "default"
+    ],
+    "title": "Credit quality, loans and provisions"
+  },
+  "deposits_liquidity": {
+    "keywords": [
+      "deposit",
+      "liquidity",
+      "funding",
+      "lcr",
+      "cash",
+      "borrowings"
+    ],
+    "title": "Deposits, funding and liquidity"
+  },
+  "financial": {
+    "keywords": [
+      "revenue",
+      "earnings",
+      "profit",
+      "net income",
+      "net interest income",
+      "nii",
+      "expense",
+      "guidance"
+    ],
+    "title": "Financial performance and profitability"
+  },
+  "investment_banking": {
+    "keywords": [
+      "investment banking",
+      "advisory",
+      "underwriting",
+      "trading",
+      "markets revenue",
+      "principal transactions"
+    ],
+    "title": "Investment banking and markets"
+  },
+  "legal": {
+    "keywords": [
+      "lawsuit",
+      "court",
+      "legal",
+      "settlement",
+      "cfpb",
+      "occ",
+      "fdic",
+      "sec",
+      "doj",
+      "regulator",
+      "governance"
+    ],
+    "title": "Regulation, litigation and governance"
+  },
+  "macro": {
+    "keywords": [
+      "federal reserve",
+      "interest rate",
+      "inflation",
+      "recession",
+      "tariff",
+      "economy",
+      "market volatility"
+    ],
+    "title": "Rates, economy and market conditions"
+  },
+  "technology": {
+    "keywords": [
+      "artificial intelligence",
+      "generative ai",
+      "technology",
+      "blockchain",
+      "kinexys",
+      "onyx",
+      "digital banking"
+    ],
+    "title": "Technology, AI and digital finance"
+  },
+  "wealth": {
+    "keywords": [
+      "asset management",
+      "wealth management",
+      "aum",
+      "client assets",
+      "private bank"
+    ],
+    "title": "Asset and wealth management"
+  },
+  "workforce": {
+    "keywords": [
+      "executive",
+      "chief",
+      "appoint",
+      "resign",
+      "employee",
+      "workforce",
+      "layoff",
+      "hiring"
+    ],
+    "title": "Leadership and workforce"
+  }
+}

@@ -1,0 +1,5 @@
+﻿quarter_id,status,graph_as_of,financial_report_nodes,earnings_call_nodes,news_nodes,community_nodes,document_nodes,entity_nodes,event_nodes,attribute_nodes,unified_nodes,unified_edges,retrieval_smoke_hit_rate,evidence_offset_failures,news_selected_start,news_selected_end,news_candidate_end
+JPMORGAN_FY2025_Q1,PASS,2025-05-01T23:59:59Z,1,1,50,10,52,47,169,23,301,1742,1.0,0,2025-01-14,2025-04-11,2025-04-11
+JPMORGAN_FY2025_Q2,PASS,2025-08-05T23:59:59Z,1,1,52,10,54,47,138,23,272,1653,1.0,0,2025-04-03,2025-07-15,2025-07-15
+JPMORGAN_FY2025_Q3,PASS,2025-11-04T23:59:59Z,1,1,50,11,52,47,128,23,261,1462,1.0,0,2025-07-01,2025-07-30,2025-07-30
+JPMORGAN_FY2025_Q4,PASS,2026-02-13T23:59:59Z,1,1,60,12,62,46,158,23,301,1702,1.0,0,2025-10-25,2026-01-13,2026-01-13
