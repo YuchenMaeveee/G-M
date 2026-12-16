@@ -1,0 +1,76 @@
+{
+  "all_noise_type_counts": {
+    "BUYING_GUIDE_OR_EXPLAINER": 2,
+    "DEAL_OR_DISCOUNT": 11,
+    "HOW_TO": 24,
+    "INSTITUTIONAL_HOLDINGS": 42,
+    "LISTICLE": 13,
+    "NEWS_ROUNDUP": 9,
+    "OTHER_APPLE_ENTITY": 6,
+    "PRODUCT_REVIEW": 26,
+    "RUMOR": 83,
+    "STOCK_COMMENTARY": 13
+  },
+  "completed_at_utc": "2026-10-21T06:37:43.247016+00:00",
+  "config": {
+    "disclosure_start": "2024-12-29",
+    "graph_as_of": "2025-01-31",
+    "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q1\\00_配置与说明\\news_filter_config.json",
+    "period_end": "2024-12-28",
+    "period_start": "2024-09-29",
+    "quarter_id": "APPLE_FY2025_Q1",
+    "sha256": "989eb7080da8235879e03205580881f4db5fb44c789ae7b80211cf778b5f4ed0"
+  },
+  "counts": {
+    "audit_sample": 168,
+    "candidate_edges": 234,
+    "duplicate_clusters": 816,
+    "formal_news_nodes": 84,
+    "review_queue": 18,
+    "scoped_rows": 838,
+    "selection_status": {
+      "AUTO_KEEP": 84,
+      "DUPLICATE": 22,
+      "REJECT": 714,
+      "REVIEW": 18
+    },
+    "temporal_roles": {
+      "EARNINGS_DISCLOSURE": 95,
+      "IN_FISCAL_QUARTER": 743
+    }
+  },
+  "formal_event_type_counts": {
+    "ACQUISITION_OR_DIVESTITURE": 21,
+    "FINANCIAL_PERFORMANCE_CHANGE": 20,
+    "GUIDANCE_CHANGE": 2,
+    "LITIGATION_OR_LEGAL_DISPUTE": 15,
+    "MARKET_EXPANSION_OR_EXIT": 6,
+    "PARTNERSHIP_OR_AGREEMENT": 19,
+    "PRODUCT_CHANGE_OR_DISCONTINUATION": 5,
+    "PRODUCT_OR_SERVICE_LAUNCH": 5,
+    "REGULATORY_ACTION": 2,
+    "TARIFF_OR_TRADE_IMPACT": 3
+  },
+  "input": {
+    "invalid_json_rows": 0,
+    "path": "D:\\G-M\\outputs\\Apple_Microsoft_news_2020_2025\\Apple_Inc_news.jsonl.gz",
+    "rows": 23536,
+    "sha256": "d1f3da18dae57b8e2657cc5a7e21d665bce5d836494bf8ad26fb763088c66ff1"
+  },
+  "interpretation": {
+    "AUTO_KEEP": "Formal local-filter NewsDocument node, pending sample audit.",
+    "DUPLICATE": "Near-duplicate non-representative; retained outside the formal graph.",
+    "REJECT": "Not selected for the formal graph; retained in the audit ledger.",
+    "REVIEW": "Borderline candidate; not part of the formal graph yet.",
+    "candidate_edges": "These are local relation candidates, not canonical KG edges."
+  },
+  "quality_checks": {
+    "all_scoped_rows_have_one_disposition": true,
+    "formal_node_ids_unique": true,
+    "formal_nodes_have_meaningful_edge_candidate": true,
+    "no_formal_node_after_graph_as_of": true
+  },
+  "schema_version": "1.0.0",
+  "started_at_utc": "2026-10-21T06:37:34.450951+00:00",
+  "warnings": []
+}

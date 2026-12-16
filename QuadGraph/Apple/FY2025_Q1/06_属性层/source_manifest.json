@@ -1,0 +1,28 @@
+{
+  "dataset_version": "apple_fy2025_q1_attribute_layer_v1.0",
+  "generated_at": "2026-10-21T06:50:48Z",
+  "inputs": {
+    "document_nodes": {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q1\\04_统一文档层\\document_nodes.jsonl",
+      "sha256": "048c8619e8ebc308d4769e772c00bccc002facdf2fa86c2d663de2b03cdc7fb5"
+    },
+    "entity_nodes": {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q1\\05_知识图谱层\\entity_nodes.csv",
+      "sha256": "720e6764c9204332c4ea547f4ef8bf9fdd009cc954f83c739dd507941c2ca651"
+    },
+    "extraction_units": {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q1\\04_统一文档层\\extraction_units.jsonl",
+      "sha256": "2cd0c4b0317d616f67fd085d83523f49f61aaeb8fd7ae57c98e2b452bc2d9a5d"
+    }
+  },
+  "outputs": {
+    "README.md": "6d2794208dbd75c64eebae628a150d8054788fb7aaf89c7d1508b6829e2525da",
+    "attribute_assertions.jsonl": "4fa4af21ce1f65575e46e459884f9613022c2308d4bdea062b36d43f67f02886",
+    "attribute_edges.csv": "38e98e2ff643d11d8e6f498dfba44f5fb5cf9d8ea0553c0dcb6fcca362c241a1",
+    "attribute_evidence_spans.csv": "b956aa21b7f15ddcfd99e8419e801729ecd7321d31b3cac67eb1fab02f766900",
+    "attribute_nodes.csv": "4761759ebdc28b38c4e6421a0e6822b30a7cc324294b88059f8bd4e93a6a4bec",
+    "metric_dictionary.csv": "0669be461ba20601504fc0886177c9b0c6497ebee3ffb4aec37f657f5f3a6504",
+    "reconciliation_report.csv": "d66ec84485059c7a6b901cd46e838f0dde97535e03f8d335511df0a87dbf90d6",
+    "stage3_quality_report.json": "a8c25dff9b6f28286b84d425400e5b4a6c8ec1871f0afe6b0f3d3902e948ecf0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0.0",
+  "quarter_id": "APPLE_FY2025_Q1",
+  "period_start": "2024-09-29",
+  "period_end": "2024-12-28",
+  "graph_as_of": "2025-01-31",
+  "news_temporal_scope": "FISCAL_START_TO_DISCLOSURE_DATE",
+  "selected_count": 50,
+  "candidate_edge_count": 138,
+  "temporal_role_counts": {
+    "DISCLOSURE_DAY": 2,
+    "IN_FISCAL_QUARTER": 39,
+    "POST_QUARTER_PRE_DISCLOSURE": 9
+  },
+  "source_counts": {
+    "Financial Times": 14,
+    "Reuters": 8,
+    "The Wall Street Journal": 20,
+    "benzinga.com": 1,
+    "cadillacnews.com": 1,
+    "ffnews.com": 1,
+    "mercurynews.com": 1,
+    "newsghana.com.gh": 1,
+    "pymnts.com": 1,
+    "techcrunch.com": 1,
+    "tomsguide.com": 1
+  },
+  "event_type_counts": {
+    "ACQUISITION_OR_DIVESTITURE": 1,
+    "FINANCIAL_PERFORMANCE_CHANGE": 14,
+    "GUIDANCE_CHANGE": 2,
+    "LITIGATION_OR_LEGAL_DISPUTE": 14,
+    "MARKET_EXPANSION_OR_EXIT": 4,
+    "PARTNERSHIP_OR_AGREEMENT": 9,
+    "PRODUCT_CHANGE_OR_DISCONTINUATION": 4,
+    "PRODUCT_OR_SERVICE_LAUNCH": 5,
+    "REGULATORY_ACTION": 2,
+    "TARIFF_OR_TRADE_IMPACT": 2
+  },
+  "minimum_publication_date": "2024-10-02",
+  "maximum_publication_date": "2025-01-31",
+  "quality_checks": {
+    "selected_count_in_target_range_50_100": true,
+    "node_ids_unique": true,
+    "raw_news_ids_unique": true,
+    "no_future_news": true,
+    "all_nodes_have_candidate_edges": true,
+    "training_eligibility_matches_temporal_role": true
+  },
+  "finalized_at_utc": "2026-10-21T06:40:20.450431+00:00"
+}

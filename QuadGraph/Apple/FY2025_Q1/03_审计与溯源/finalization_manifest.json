@@ -1,0 +1,25 @@
+{
+  "dataset_version": "aapl_fy2025_q1_news_disclosure_aligned_v1.0",
+  "generated_at_utc": "2026-10-21T06:40:20.450431+00:00",
+  "source": {
+    "path": "D:\\G-M\\outputs\\Apple_Microsoft_news_2020_2025\\Apple_Inc_news.jsonl.gz",
+    "sha256": "d1f3da18dae57b8e2657cc5a7e21d665bce5d836494bf8ad26fb763088c66ff1"
+  },
+  "inputs": {
+    "news_filter_config": {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q1\\00_配置与说明\\news_filter_config.json",
+      "sha256": "989eb7080da8235879e03205580881f4db5fb44c789ae7b80211cf778b5f4ed0"
+    },
+    "news_candidates": {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q1\\01_新闻筛选结果\\04_候选筛选\\news_candidates.jsonl",
+      "sha256": "9c43dfbe2062a06d639d5e0692dfe407e3eb4a3ac6ab8ffbb0c5a51c848583a0"
+    }
+  },
+  "outputs": {
+    "01_最终新闻节点\\apple_fy2025_q1_news_nodes.jsonl": "08a22f3ce6cb778edfd37c4daa180c538ba9c033342a6efd28d01333583f1e6d",
+    "01_最终新闻节点\\apple_fy2025_q1_news_nodes.csv": "24045ccf7f21e6970927d3f8f24b9403a80aa3719750d998bc401b430b75a9e1",
+    "02_后续知识抽取\\news_relation_candidates.csv": "c7173e706e7d0cab4ef29da385fbf98d98a9065bb6eadd8e7a97dc7e8487524b",
+    "03_审计与溯源\\high_precision_selection_decisions.csv": "5f32a3f2fd06b49b39018c52f1c89ca2cecfdce84e8897e61e30904dfe9ba4a2",
+    "03_审计与溯源\\final_news_summary.json": "aa0bb71c0e09b62bb674a787e7493f8c67ec8b434018960541abc9ec38e3899a"
+  }
+}

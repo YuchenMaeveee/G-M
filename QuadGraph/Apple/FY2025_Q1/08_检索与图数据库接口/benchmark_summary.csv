@@ -1,0 +1,17 @@
+﻿query_id,base_id,language,query,as_of,candidate_policy,seed_count,context_node_count,context_edge_count,expectation_group_count,passed_group_count,passed,top_seed_node_id,top_seed_label
+Q01_TOTAL_NET_SALES_EN,Q01_TOTAL_NET_SALES,en,What was Apple's total net sales for FY2025 Q1?,2025-01-31T23:59:59Z,flag,12,57,133,1,1,1,ATTR:AAPL:8e8fc44b6010cb5c15db,Total net sales | Apple Inc. | FY2025_Q1
+Q01_TOTAL_NET_SALES_ZH,Q01_TOTAL_NET_SALES,zh,Apple FY2025 Q1 的总净销售额是多少？,2025-01-31T23:59:59Z,flag,12,60,134,1,1,1,ATTR:AAPL:8e8fc44b6010cb5c15db,Total net sales | Apple Inc. | FY2025_Q1
+Q02_GROSS_MARGIN_GUIDANCE_EN,Q02_GROSS_MARGIN_GUIDANCE,en,What gross margin guidance did Apple management provide for the next quarter?,2025-01-31T23:59:59Z,flag,12,60,121,1,1,1,ATTR:AAPL:2086e5d8f2409fdc2535,Gross margin guidance | Apple Inc. | FY2025_Q2_GUIDANCE
+Q02_GROSS_MARGIN_GUIDANCE_ZH,Q02_GROSS_MARGIN_GUIDANCE,zh,Apple管理层对下一季度给出了什么毛利率指引？,2025-01-31T23:59:59Z,flag,12,60,124,1,1,1,ATTR:AAPL:2086e5d8f2409fdc2535,Gross margin guidance | Apple Inc. | FY2025_Q2_GUIDANCE
+Q03_OPERATING_EXPENSE_GUIDANCE_EN,Q03_OPERATING_EXPENSE_GUIDANCE,en,What operating expense guidance did Apple provide?,2025-01-31T23:59:59Z,flag,12,60,114,1,1,1,ATTR:AAPL:d14dc9ca15a6e898b96a,Operating expense guidance | Apple Inc. | FY2025_Q2_GUIDANCE
+Q03_OPERATING_EXPENSE_GUIDANCE_ZH,Q03_OPERATING_EXPENSE_GUIDANCE,zh,Apple给出了什么营业费用指引？,2025-01-31T23:59:59Z,flag,12,60,110,1,1,1,ATTR:AAPL:1d003c29103ebc0de80f,Effective tax rate guidance | Apple Inc. | FY2025_Q2_GUIDANCE
+Q04_AI_DEVELOPMENT_EN,Q04_AI_DEVELOPMENT,en,What did Apple disclose about artificial intelligence product development?,2025-01-31T23:59:59Z,flag,12,60,281,1,1,1,TECH:ARTIFICIAL_INTELLIGENCE,Artificial intelligence
+Q04_AI_DEVELOPMENT_ZH,Q04_AI_DEVELOPMENT,zh,Apple披露了哪些人工智能产品研发信息？,2025-01-31T23:59:59Z,flag,12,60,273,1,1,1,TECH:ARTIFICIAL_INTELLIGENCE,Artificial intelligence
+Q05_REGULATION_EN,Q05_REGULATION,en,What regulatory actions involving Apple were reported?,2025-01-31T23:59:59Z,flag,12,60,177,1,1,1,EVENT:AAPL:09fa4fa65d1ad9fd7290,Apple | Digital Markets Act | regulatory action
+Q05_REGULATION_ZH,Q05_REGULATION,zh,图中报告了哪些涉及Apple的监管行动？,2025-01-31T23:59:59Z,flag,12,60,163,1,1,1,EVENT:AAPL:09fa4fa65d1ad9fd7290,Apple | Digital Markets Act | regulatory action
+Q06_OFFICIAL_RESULTS_DOCUMENTS_EN,Q06_OFFICIAL_RESULTS_DOCUMENTS,en,Which official documents reported Apple's FY2025 Q1 results?,2025-01-31T23:59:59Z,flag,12,60,235,1,1,1,DOC:AAPL:FY2025Q1:ECC,Apple Inc. Q1 FY2025 earnings conference call
+Q06_OFFICIAL_RESULTS_DOCUMENTS_ZH,Q06_OFFICIAL_RESULTS_DOCUMENTS,zh,哪些官方文档披露了Apple FY2025 Q1 的业绩？,2025-01-31T23:59:59Z,flag,12,60,241,1,1,1,DOC:AAPL:FY2025Q1:ECC,Apple Inc. Q1 FY2025 earnings conference call
+Q07_SHARE_REPURCHASE_EN,Q07_SHARE_REPURCHASE,en,How much stock did Apple repurchase in FY2025 Q1?,2025-01-31T23:59:59Z,flag,12,41,89,1,1,1,ATTR:AAPL:123f4228b56207258fef,Common stock repurchased | Apple Inc. | FY2025_Q1
+Q07_SHARE_REPURCHASE_ZH,Q07_SHARE_REPURCHASE,zh,Apple在 FY2025 Q1 回购了多少股票？,2025-01-31T23:59:59Z,flag,12,41,88,1,1,1,ATTR:AAPL:2ab0ea8cb0c8200ded38,Shares repurchased | Apple Inc. | FY2025_Q1
+Q08_NET_CASH_EN,Q08_NET_CASH,en,What was Apple's net cash position at the period end?,2025-01-31T23:59:59Z,flag,12,39,84,1,1,1,ATTR:AAPL:a799fdbd43df3a27ab41,Net cash | Apple Inc. | 2024-12-28_INSTANT
+Q08_NET_CASH_ZH,Q08_NET_CASH,zh,Apple期末净现金是多少？,2025-01-31T23:59:59Z,flag,12,28,57,1,1,1,ATTR:AAPL:e57497facaa12e07f7af,"Cash paid for income taxes, net | Apple Inc. | FY2025_Q1"
