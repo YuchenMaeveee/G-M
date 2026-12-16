@@ -1,0 +1,9 @@
+﻿query_id,query,expected_layers,expected_terms,passed,top_node_id,top_score
+Q01,Meta revenue and net income,"[""ATTRIBUTE""]","[""revenue"", ""net income""]",1,DOC:META:FY2025Q1:10Q,3.076733
+Q02,Meta advertising impressions and price per ad,"[""COMMUNITY"", ""DOCUMENT"", ""KNOWLEDGE""]","[""advertising"", ""ad impressions"", ""price per ad""]",1,BUSINESS:ADVERTISING,6.389822
+Q03,Meta AI Llama models,"[""DOCUMENT"", ""KNOWLEDGE""]","[""meta ai"", ""llama""]",1,COMM:META:Q1:AI,4.0
+Q04,Meta Facebook Instagram WhatsApp Threads,"[""COMMUNITY"", ""DOCUMENT"", ""KNOWLEDGE""]","[""facebook"", ""instagram"", ""whatsapp"", ""threads""]",1,COMM:META:Q1:FAMILY_APPS,7.333333
+Q05,Meta cash and marketable securities,"[""ATTRIBUTE""]","[""cash"", ""marketable securities""]",1,DOC:META:FY2025Q1:ECC,3.117428
+Q06,Meta Reality Labs Quest smart glasses,"[""COMMUNITY"", ""DOCUMENT"", ""KNOWLEDGE""]","[""reality labs"", ""quest"", ""smart glasses""]",1,COMM:META:Q1:REALITY_LABS,6.309068
+Q07,Meta engagement and monetization,"[""DOCUMENT"", ""KNOWLEDGE""]","[""engagement"", ""monetization""]",1,COMM:META:Q1:ENGAGEMENT,4.06066
+Q08,Meta privacy antitrust FTC policy,"[""DOCUMENT"", ""KNOWLEDGE""]","[""privacy"", ""antitrust"", ""ftc""]",1,COMM:META:Q1:LEGAL,5.301784
