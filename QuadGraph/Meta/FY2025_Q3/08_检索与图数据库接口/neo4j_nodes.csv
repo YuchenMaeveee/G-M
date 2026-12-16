@@ -1,0 +1,276 @@
+﻿node_id:ID,:LABEL,name,node_type,available_time,status,quarter_id
+COMM:META:Q3:ADVERTISING,COMMUNITY,Advertising performance,DisclosureCommunity,2025-07-07T18:15:11Z,DETERMINISTIC_TOPIC_COMMUNITY,META_FY2025_Q3
+COMM:META:Q3:AI,COMMUNITY,Meta AI and Llama,DisclosureCommunity,2025-07-29T16:58:00Z,DETERMINISTIC_TOPIC_COMMUNITY,META_FY2025_Q3
+COMM:META:Q3:FAMILY_APPS,COMMUNITY,Family of Apps platforms,DisclosureCommunity,2025-10-24T00:00:00Z,DETERMINISTIC_TOPIC_COMMUNITY,META_FY2025_Q3
+COMM:META:Q3:FINANCIAL,COMMUNITY,Financial performance and capital,DisclosureCommunity,2025-10-30T00:00:00Z,DETERMINISTIC_TOPIC_COMMUNITY,META_FY2025_Q3
+COMM:META:Q3:INFRASTRUCTURE,COMMUNITY,Data centers and AI infrastructure,DisclosureCommunity,2025-07-16T16:45:51Z,DETERMINISTIC_TOPIC_COMMUNITY,META_FY2025_Q3
+COMM:META:Q3:LEGAL,COMMUNITY,"Regulation, privacy and litigation",DisclosureCommunity,2025-07-18T19:34:59Z,DETERMINISTIC_TOPIC_COMMUNITY,META_FY2025_Q3
+COMM:META:Q3:MARKETS,COMMUNITY,Markets and competition,DisclosureCommunity,2025-10-27T00:00:00Z,DETERMINISTIC_TOPIC_COMMUNITY,META_FY2025_Q3
+COMM:META:Q3:REALITY_LABS,COMMUNITY,"Reality Labs, Quest and wearables",DisclosureCommunity,2025-07-28T20:31:11Z,DETERMINISTIC_TOPIC_COMMUNITY,META_FY2025_Q3
+COMM:META:Q3:WORKFORCE,COMMUNITY,Leadership and workforce,DisclosureCommunity,2025-07-24T18:28:35Z,DETERMINISTIC_TOPIC_COMMUNITY,META_FY2025_Q3
+DOC:META:FY2025Q3:10Q,DOCUMENT,Meta 10-Q for FY2025 Q3,FinancialReportDocument,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+DOC:META:FY2025Q3:ECC,DOCUMENT,Meta FY2025 Q3 Earnings Call,EarningsCallDocument,2025-10-29T23:54:47Z,SOURCE_VERIFIED,META_FY2025_Q3
+NEWS:META:20250701:afa43a4ce491,DOCUMENT,'They say I’m the monster': Man accused in 18 Birmingham murders defends himself on Facebook,NewsDocument,2025-07-01T23:12:00Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250702:93591149b64e,DOCUMENT,Asked to think like a paedophile or act suicidal: Workers training Meta's AI in Ireland speak out,NewsDocument,2025-07-02T23:05:00Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250707:445c129e9816,DOCUMENT,"Stocks fall on Trump's new tariff threats, and an update on usage of Meta's Threads",NewsDocument,2025-07-07T18:15:11Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250707:cf6ec0be4525,DOCUMENT,Meta Supports EU Push for New App Access Restrictions for Teens,NewsDocument,2025-07-07T21:04:14Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250707:c144e1cfffb6,DOCUMENT,Meta just hired Apple’s head of foundation models,NewsDocument,2025-07-07T23:23:54Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250708:5770994fe294,DOCUMENT,India News | Harassing Juniors Through Informal WhatsApp Groups to Be Treated as Ragging: UGC,NewsDocument,2025-07-08T17:04:26Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250708:f0d7673c0efe,DOCUMENT,Facebook parent sees price target overhauls after AI poaching hits Apple,NewsDocument,2025-07-08T19:02:15Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250708:35863eb714e5,DOCUMENT,Walmart slashes price on the Meta Quest 3S with Batman: Arkham Shadow - Save $50,NewsDocument,2025-07-08T20:33:00Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250709:d86bee4913ce,DOCUMENT,"Ex-OpenAI Exec Mira Murati's New Startup Offers $500,000 Salaries As Meta And Sam Altman Fight To Keep AI Talent",NewsDocument,2025-07-09T16:30:34Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250709:334d2ada3213,DOCUMENT,"Batman Fans Get Ready, the Meta Quest 3S Bundle Just Hit Its Lowest Price Ever on Amazon",NewsDocument,2025-07-09T17:15:02Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250709:b1877d0122f9,DOCUMENT,"NYC mom whose teen son died subway surfing can sue TikTok, Instagram, judge says",NewsDocument,2025-07-09T19:33:26Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250710:27ae97b10f39,DOCUMENT,"The Latest 20VC + SaaStr: Meta’s $1B Talent Raid, the End of Triple-Triple-Double-Double, and Why AI Laggards Are Getting Left Behind",NewsDocument,2025-07-10T21:57:08Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250710:f9f73fb359fb,DOCUMENT,MSG91 Makes WhatsApp Business Messaging as Simple as Sharing a Phone Number,NewsDocument,2025-07-10T22:30:04Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250710:61e373004666,DOCUMENT,Looking for a last-minute cheap Meta Quest 3 upgrade? You've still got time to grab this Prime Day deal,NewsDocument,2025-07-10T22:46:22Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250711:20c3ae84b133,DOCUMENT,EU could fine Meta $22 million per day – Reuters,NewsDocument,2025-07-11T17:55:24Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250711:1ab05224f6a7,DOCUMENT,Meta Hires Apple AI Exec with $200M Deal,NewsDocument,2025-07-11T18:06:29Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250711:c3e78b33a7c1,DOCUMENT,McDonald's worker's blood-curdling Instagram post shortly before 'MURDERING' her manager,NewsDocument,2025-07-11T19:55:10Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250712:fa86be29ff54,DOCUMENT,CHAUDHRI: Meta employment contract scrutinized in Ontario court,NewsDocument,2025-07-12T16:30:55Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250712:834023da18f3,DOCUMENT,"Meta Acquires Voice AI Startup PlayAI, Expands Talent War in Silicon Valley’s Race for Generative AI Dominance",NewsDocument,2025-07-12T19:53:30Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250713:439b15e1d9ab,DOCUMENT,Instagram Expands Google Access to Public Posts to More Regions,NewsDocument,2025-07-13T23:14:03Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250714:eac5e2e5145b,DOCUMENT,"Meta Faces $8 Billion Trial as Investors, Zuckerberg Clash Over Alleged Privacy Breaches",NewsDocument,2025-07-14T17:33:37Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250714:101154d1e00c,DOCUMENT,Meta Is Building Massive Gigawatt Data Centers as It Pours Billions Into AI,NewsDocument,2025-07-14T17:40:19Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250714:cfc78531581b,DOCUMENT,Meta’s massive data center bet is a direct challenge to OpenAI and Alphabet,NewsDocument,2025-07-14T18:54:31Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250715:9d4d511fd80c,DOCUMENT,Meta pledges billions for AI data centers,NewsDocument,2025-07-15T16:22:00Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250715:1b8e0974b16a,DOCUMENT,Meta Faces New EU Tech Antitrust Clash After $232 Million Fine,NewsDocument,2025-07-15T16:48:11Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250715:5669a9295f16,DOCUMENT,Depraved new scam exposed: Beware Facebook messages saying you can watch a loved one's funeral online for £10,NewsDocument,2025-07-15T21:00:46Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250716:2bbc69f9cb76,DOCUMENT,Mark Zuckerberg Goes On Trial Today In $8 Billion Meta Privacy Lawsuit—What To Know,NewsDocument,2025-07-16T16:43:52Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250716:410b58b071fb,DOCUMENT,Hearing Examines Meta’s Plan to Power Louisiana Data Center,NewsDocument,2025-07-16T16:45:51Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250716:f1227ae70140,DOCUMENT,"Scale AI cuts 14% of workforce after Meta investment, hiring of founder Wang",NewsDocument,2025-07-16T17:16:04Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250717:b29392937ca5,DOCUMENT,Meta’s leadership settles investor lawsuit over $5B FTC payout,NewsDocument,2025-07-17T17:01:11Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250717:707a1baff452,DOCUMENT,Scale AI Lays Off Hundreds After $14.3B Meta Investment,NewsDocument,2025-07-17T17:06:43Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250717:ffb3fa89b72d,DOCUMENT,Meta Leadership Reach $8 Billion Privacy Lawsuit Settlement on Eve of Testimony,NewsDocument,2025-07-17T19:16:21Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250718:16805decefc1,DOCUMENT,"Meta and Zuckerberg Settle Delaware Investor Lawsuit Over Cambridge Analytica Privacy Scandals, Dodging $8 Billion Trial",NewsDocument,2025-07-18T17:00:00Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250718:fcf0ccb8756a,DOCUMENT,Meta Raids Apple's AI Lab With Big Paychecks—Zuckerberg Bets To Win The AI Race,NewsDocument,2025-07-18T18:36:04Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250718:b8dc1e243e2e,DOCUMENT,"Families of Uvalde school shooting victims attend LA lawsuit hearing against Meta, Activision",NewsDocument,2025-07-18T19:34:59Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250719:045f308a3a39,DOCUMENT,"No Vision Pro, no Meta Quest – ByteDance takes a swipe at the table and develops its own mixed reality glasses backed by TikTok",NewsDocument,2025-07-19T16:15:48Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250719:21c45b306fd1,DOCUMENT,Meta Refuses To Sign EU’s Voluntary AI Code Of Practice,NewsDocument,2025-07-19T18:28:24Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250719:bbed596dc259,DOCUMENT,This was likely the last thing Astronomer CEO Andy Byron's wife Megan Kerrigan did on Facebook just before she deleted her account,NewsDocument,2025-07-19T21:35:24Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250720:e985480683a9,DOCUMENT,WhatsApp for Windows is ditching UWP for a web app,NewsDocument,2025-07-20T17:10:48Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250721:28a0966c4e93,DOCUMENT,"A brief (and incomplete) history. From anti-piracy policing to banning WhatsApp, behold the evolution of Russian Internet censorship",NewsDocument,2025-07-21T17:06:46Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250721:3ea77c2361ab,DOCUMENT,"AWS, Meta Unveil Startup Program as Zuckerberg Pushes AI",NewsDocument,2025-07-21T17:54:51Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250721:cb3a75fc6915,DOCUMENT,"Meta Rejects EU’s Voluntary AI Code of Practice, Citing Overreach and Innovation Risks",NewsDocument,2025-07-21T18:27:22Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250722:1e0259931d9d,DOCUMENT,Meta (META) Price Target Lifted to $750 by Morgan Stanley Ahead of Earnings,NewsDocument,2025-07-22T16:32:33Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250722:4bbd762daa94,DOCUMENT,Facebook is deleting 10 million accounts: Here’s why and what it means for you,NewsDocument,2025-07-22T18:14:13Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250722:9e8f6e5b95e0,DOCUMENT,Facebook to remove 10 million accounts: What happens if your page vanishes?,NewsDocument,2025-07-22T19:25:00Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250723:8ac927d81d4e,DOCUMENT,10 Million Facebook accounts deleted : Is yours at risk?,NewsDocument,2025-07-23T16:16:34Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250723:56740ed367cf,DOCUMENT,"Multimodal Generative AI Systems Market 2025-2031: Transformative Trends, Market Forecast, and Innovation Landscape | Google, Meta, OpenAI, Microsoft, AWS",NewsDocument,2025-07-23T17:47:58Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250724:455d11b7c54f,DOCUMENT,"America 'going to win' AI race against China, Trump declares as Meta executive applauds strategy",NewsDocument,2025-07-24T18:28:35Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250727:e081fc817509,DOCUMENT,Wall Street Bullish on Meta Q2 Earnings with AI Ad Boost,NewsDocument,2025-07-27T16:12:33Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250728:8cf299d54180,DOCUMENT,"Meta Platforms' Upcoming Earnings Report Shines Focus On Direxion's METU, METD ETFs",NewsDocument,2025-07-28T16:23:03Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250728:0df8cf801f2d,DOCUMENT,Alibaba Unveils Quark AI Glasses in Strategic Push to Rival Meta and Expand AI Ecosystem,NewsDocument,2025-07-28T19:31:22Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250728:bd0263dddd12,DOCUMENT,Ray-Ban Meta Sales Triple as Glasses Become ‘Next Computing Platform’,NewsDocument,2025-07-28T20:31:11Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250729:99d1a1054bea,DOCUMENT,PRC Enhances VoicesAITM with Meta's LLaMA to Deliver Predictive Comment Intelligence for Healthcare,NewsDocument,2025-07-29T16:58:00Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250729:7a8fa7a78be0,DOCUMENT,Meta Q2 Earnings: Zuckerberg’s AI Investments Amid $70B Capex,NewsDocument,2025-07-29T17:33:50Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250729:9e34a15e7080,DOCUMENT,Meta Q2 Preview: 11 Straight Revenue Beats On Line With Stock Near All-Time Highs,NewsDocument,2025-07-29T19:35:09Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250730:76d3261f3d89,DOCUMENT,"META Soars 10% To New All Time High After Smashing Estimates, Guiding Revenue, Capex Higher",NewsDocument,2025-07-30T20:29:44Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250730:c652ec792b86,DOCUMENT,"Meta narrows annual capital expenditures outlook for 'superintelligence' push, shares surge",NewsDocument,2025-07-30T20:30:13Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20250730:993e7884353e,DOCUMENT,Meta Q2 2025 Earnings Beat Estimates with 22% Revenue Growth,NewsDocument,2025-07-30T21:13:57Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20251024:76bdb87163ab,DOCUMENT,WhatsApp Fined €225m for GDPR Violations,NewsDocument,2025-10-24T00:00:00Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+NEWS:META:20251027:60b576248159,DOCUMENT,Pwn2Own Offers $1m for Zero-Click WhatsApp Exploit,NewsDocument,2025-10-27T00:00:00Z,FINAL_HIGH_PRECISION_SELECTED,META_FY2025_Q3
+COMPANY:META,KNOWLEDGE,"Meta Platforms, Inc.",Company,2025-07-02T23:05:00Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+PERSON:MARK_ZUCKERBERG,KNOWLEDGE,Mark Zuckerberg,Person,2025-07-07T23:23:54Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+PERSON:SUSAN_LI,KNOWLEDGE,Susan Li,Person,2025-10-29T23:54:47Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+SEGMENT:FAMILY_OF_APPS,KNOWLEDGE,Family of Apps,BusinessSegment,2025-07-27T16:12:33Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+SEGMENT:REALITY_LABS,KNOWLEDGE,Reality Labs,BusinessSegment,2025-07-29T17:33:50Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+PRODUCT:FACEBOOK,KNOWLEDGE,Facebook,Product,2025-07-01T23:12:00Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+PRODUCT:INSTAGRAM,KNOWLEDGE,Instagram,Product,2025-07-07T18:15:11Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+PRODUCT:WHATSAPP,KNOWLEDGE,WhatsApp,Product,2025-07-07T18:15:11Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+PRODUCT:MESSENGER,KNOWLEDGE,Messenger,Product,2025-07-08T19:02:15Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+PRODUCT:THREADS,KNOWLEDGE,Threads,Product,2025-07-07T18:15:11Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+PRODUCT:META_AI,KNOWLEDGE,Meta AI,Product,2025-07-02T23:05:00Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+TECH:LLAMA,KNOWLEDGE,Llama,PolicyOrTechnology,2025-07-02T23:05:00Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+PRODUCT:QUEST,KNOWLEDGE,Meta Quest,Product,2025-07-08T20:33:00Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+PRODUCT:RAYBAN_META,KNOWLEDGE,Ray-Ban Meta smart glasses,Product,2025-07-12T19:53:30Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+BUSINESS:ADVERTISING,KNOWLEDGE,Advertising,BusinessSegment,2025-07-07T18:15:11Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+TECH:AI,KNOWLEDGE,Artificial intelligence,PolicyOrTechnology,2025-07-02T23:05:00Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+ORG:BYTEDANCE,KNOWLEDGE,ByteDance,Company,2025-07-07T21:04:14Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+ORG:ALPHABET,KNOWLEDGE,Alphabet,Company,2025-07-07T21:04:14Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+ORG:APPLE,KNOWLEDGE,Apple,Company,2025-07-07T21:04:14Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+ORG:SNAP,KNOWLEDGE,Snap,Company,2025-07-07T21:04:14Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+ORG:OPENAI,KNOWLEDGE,OpenAI,Company,2025-07-08T19:02:15Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+ORG:FTC,KNOWLEDGE,Federal Trade Commission,Organization,2025-07-14T17:33:37Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+ORG:SEC,KNOWLEDGE,SEC,Organization,2025-07-16T16:43:52Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+ORG:EU,KNOWLEDGE,European Union,Organization,2025-07-07T21:04:14Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+GEO:UNITED_STATES,KNOWLEDGE,United States,Geography,2025-07-01T23:12:00Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+GEO:CHINA,KNOWLEDGE,China,Geography,2025-07-19T16:15:48Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+GEO:EUROPE,KNOWLEDGE,Europe,Geography,2025-07-07T21:04:14Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+GEO:INDIA,KNOWLEDGE,India,Geography,2025-07-08T17:04:26Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+FIN:REVENUE,KNOWLEDGE,Revenue,FinancialConcept,2025-07-07T18:15:11Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+FIN:PRICE_PER_AD,KNOWLEDGE,Average price per ad,FinancialConcept,2025-07-29T17:33:50Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+FIN:OPERATING_INCOME,KNOWLEDGE,Operating income,FinancialConcept,2025-07-30T20:29:44Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+FIN:NET_INCOME,KNOWLEDGE,Net income,FinancialConcept,2025-07-07T18:15:11Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+FIN:OPERATING_CASH_FLOW,KNOWLEDGE,Operating cash flow,FinancialConcept,2025-10-30T00:00:00Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+FIN:FREE_CASH_FLOW,KNOWLEDGE,Free cash flow,FinancialConcept,2025-07-30T21:13:57Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+FIN:CAPEX,KNOWLEDGE,Capital expenditures,FinancialConcept,2025-07-14T18:54:31Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+POLICY:PRIVACY,KNOWLEDGE,Privacy and data protection,PolicyOrTechnology,2025-07-07T18:15:11Z,CANONICAL_LINKED_ENTITY,META_FY2025_Q3
+EVENT:META:612db91cb4600e36be23,KNOWLEDGE,"Guidance Outlook: ""will,"" ""estimate,"" ""continue,"" ""anticipate,"" ""intend,"" ""expect,"" and similar expressions are i",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:aef755b16748fc0d4a50,KNOWLEDGE,"Financial Results: Family metrics to vary from period to period, we estimate that such margin generally will be ap",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:df376b64eee639ee7a57,KNOWLEDGE,Financial Results: While we expect the error margin for our,Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:828e4c56ed379c7d513b,KNOWLEDGE,"Financial Results: Net income $ 2,709 $ 15,688 $ 37,690 $ 41,522",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:a824d880a95b06c2fa55,KNOWLEDGE,"Financial Results: Revenue $ 51,242 $ 40,589 $ 141,073 $ 116,116",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:828e4c56ed379c7d513b,KNOWLEDGE,"Financial Results: Net income $ 2,709 $ 15,688 $ 37,690 $ 41,522",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:e34e1fd1f187df13ef7d,KNOWLEDGE,"Litigation Or Legal Dispute: settlement (20) — (5,880) — (8,248) (14,128) (21) — (4,937) — (4,976) (9,913)",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:671b77f734f225c32837,KNOWLEDGE,"Litigation Or Legal Dispute: settlement (7) — (2,166) — (2,969) (5,135) (7) — (1,776) — (1,768) (3,544)",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:c411172ef081ddd6e8d6,KNOWLEDGE,"Litigation Or Legal Dispute: Taxes paid related to net share settlement of equity awards (14,128) (9,913)",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:31d2d6baf8ded1402c9a,KNOWLEDGE,"Capital Allocation Or Financing: As of September 30, 2025 and December 31, 2024, the gross unrealized gains on our marketable de",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:8850336d0f17d37fc7a9,KNOWLEDGE,"Capacity Or Datacenter Investment: At the beginning of June 2025, we approved a plan to dispose of certain data center assets and ",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:cdedbcef445437af5f7a,KNOWLEDGE,Capital Allocation Or Financing: The carrying amount of our long-term debt in the form of fixed-rate senior unsecured notes (the,Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:00913c7f63893e1edc2d,KNOWLEDGE,"Reality Labs Or Wearables Change: products in Reality Labs, and data centers, with $17.",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:e2e5047249cc62a18109,KNOWLEDGE,"Capacity Or Datacenter Investment: In October 2025, we entered into multi-year third-party cloud capacity arrangements for an aggr",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:e661f98e21b5dd754e41,KNOWLEDGE,"Regulatory Or Policy Action: Among other matters, our settlement with the FTC required us to pay a penalty of $5.",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:046ab23e053139bb5966,KNOWLEDGE,"Litigation Or Legal Dispute: The settlement was approved by the court on October 10, 2023, and the payment was",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:e661f98e21b5dd754e41,KNOWLEDGE,"Regulatory Or Policy Action: Among other matters, our settlement with the FTC required us to pay a penalty of $5.",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:5d7bbeb6bdeee64f0920,KNOWLEDGE,"Litigation Or Legal Dispute: July 20, 2021, other stockholders filed an amended derivative complaint in a related Delaware C",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:49b9f48cd1944398afec,KNOWLEDGE,"Product Or Service Launch: commercial purposes, changes to the composition of our board of directors, and significant limi",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:b36323a0bd33ed5cdad6,KNOWLEDGE,Family Of Apps Change: business practices relating to Facebook Marketplace and imposed a fine of approximately EUR €79,Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:83e7b4e846e919db7b27,KNOWLEDGE,"Executive Or Governance Change: Our board of directors and stockholders approved our 2025 Equity Incentive Plan (2025 Plan), ef",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:81ed640f6cfab85a14eb,KNOWLEDGE,"Executive Or Governance Change: Beginning in the first quarter of 2025, our board of directors increased the cash dividend by 5",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:0c079bd9e544cce341d8,KNOWLEDGE,Executive Or Governance Change: 59 billion of unrecognized share-based compensation expense related to RSU awards.,Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:2e2796a1a635c50586c8,KNOWLEDGE,Guidance Outlook: We expect to continue to accrue unrecognized tax benefits for certain recurring,Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:da05c464763b4b7d6d50,KNOWLEDGE,"Capacity Or Datacenter Investment: value of the data center falls below an agreed-upon threshold, which effectively begins at $28 ",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:74b418ac808300fe0e95,KNOWLEDGE,"Advertising Performance Change: Apps in the third quarter of 2025 increased 14% year-over-year, and our average price per ad in",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:65812ed7d5e5d727c1a6,KNOWLEDGE,Advertising Performance Change: • Ad impressions delivered across our Family of Apps in the third quarter of 2025 increased by ,Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:e0a792ae14870838a70a,KNOWLEDGE,Guidance Outlook: We expect these and other developments will have further impact in the future.,Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:470a33284abdbe32263f,KNOWLEDGE,Advertising Performance Change: • Average price per ad in the third quarter of 2025 increased by 10% year-over-year.,Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:1438646766e1d899fff2,KNOWLEDGE,"Guidance Outlook: and other iOS developers' ability to target and measure advertising, which has negatively impac",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:32e1075185978e9d4f80,KNOWLEDGE,"Guidance Outlook: However, we expect that some of these efforts will be long-term initiatives, and that the legis",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:aba387d27592258b1fe6,KNOWLEDGE,User Engagement Or Monetization: increase or decrease the number or frequency of ads we show as part of our product and monetiza,Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:5c74c7098bf0521e2425,KNOWLEDGE,"Advertising Performance Change: During the three and nine months ended September 30, 2025, the average price per ad increased b",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:217c94b312b5b64fb662,KNOWLEDGE,"Advertising Performance Change: three and nine months ended September 30, 2025, ad impressions delivered increased by 14% and 1",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:ae8d8cfd22079ad3e3b5,KNOWLEDGE,Executive Or Governance Change: The higher employee compensation was primarily from an increase in share-based compensation exp,Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:346e95ea3fd8676c76e8,KNOWLEDGE,"Family Of Apps Change: Family of Apps $ 24,967 $ 21,778 15 % $ 71,702 $ 58,778 22 %",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:cd2c15fcbd5f103ffb2e,KNOWLEDGE,"Executive Or Governance Change: increase in costs and expenses in the nine months ended September 30, 2025 was primarily due to",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:537d7985ec381309fd1d,KNOWLEDGE,"Capital Allocation Or Financing: Net cash used in financing activities $ (45,519) $ (35,316)",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:eb62e3f009972027cb01,KNOWLEDGE,"Capital Allocation Or Financing: Cash used in financing activities during the nine months ended September 30, 2025 mostly consis",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:7f2ef5bf8edfdfb3b4f7,KNOWLEDGE,"Capital Allocation Or Financing: 2025, compared to the same period in 2024, was mostly due to a decrease in net proceeds from ou",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:e2e5047249cc62a18109,KNOWLEDGE,"Capacity Or Datacenter Investment: In October 2025, we entered into multi-year third-party cloud capacity arrangements for an aggr",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:7a5c10e34a3b7f8024b3,KNOWLEDGE,"Capacity Or Datacenter Investment: 19 billion of contractual commitments as of September 30, 2025, mostly related to third-party c",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:57c28496cda7ad4dd216,KNOWLEDGE,Regulatory Or Policy Action: 0 billion and to significantly enhance our practices and processes for privacy compliance and o,Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:49b9f48cd1944398afec,KNOWLEDGE,"Product Or Service Launch: commercial purposes, changes to the composition of our board of directors, and significant limi",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:b36323a0bd33ed5cdad6,KNOWLEDGE,Family Of Apps Change: business practices relating to Facebook Marketplace and imposed a fine of approximately EUR €79,Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:254b427da58046227f99,KNOWLEDGE,User Engagement Or Monetization: achieved early popularity have since seen their active user bases or levels of engagement decli,Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:d91be7dd29fe86b45639,KNOWLEDGE,User Engagement Or Monetization: otherwise maintain or increase the frequency and duration of their engagement.,Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:094aceb5cc81f2f562f2,KNOWLEDGE,User Engagement Or Monetization: • our inability to continue to increase user access to and engagement with our products;,Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:27b7c910ab4955fe9d2f,KNOWLEDGE,"Product Or Service Launch: For example, we continue to launch new AI features on our products, including support for",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:c53f59874a8bd1e750c1,KNOWLEDGE,"User Engagement Or Monetization: event that users increasingly engage with other products and services, we may experience a decl",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:7c390cf8e835bcd1dee3,KNOWLEDGE,Product Or Service Launch: quickly develop and launch new and innovative products.,Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:ca57e06eac292b2f9d11,KNOWLEDGE,"Product Or Service Launch: agency imposes its proposed order in its current form, we would be subject to significant limit",Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:c3f40beb2a2c92f4ecc7,KNOWLEDGE,Family Of Apps Change: have ended the availability of news content for Canadian users on Facebook and Instagram.,Event,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:81282becb1fe6ffb7ca6,KNOWLEDGE,"Family Of Apps Change: Instagram had a major milestone with 3 billion monthly actives, and we're seeing good momentum ",Event,2025-10-29T23:54:47Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:c4cdfa32780b8c15061d,KNOWLEDGE,Guidance Outlook: We're also building what we expect to be an industry-leading amount of compute.,Event,2025-10-29T23:54:47Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:1aad811de3ce9a0d210f,KNOWLEDGE,Family Of Apps Change: Video is a particular bright spot with video time spent on Instagram up more than 30% since las,Event,2025-10-29T23:54:47Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:8fbc17eeea5bce3f1614,KNOWLEDGE,"Family Of Apps Change: Across Facebook, Instagram and Threads, our AI recommendation systems are delivering higher qua",Event,2025-10-29T23:54:47Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:96c64b03913accdd0086,KNOWLEDGE,Ai Model Or Product Launch: More than 1 billion monthly actives already use Meta AI and we see usage increase as we improve,Event,2025-10-29T23:54:47Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:2cabb8607f713ce35d48,KNOWLEDGE,"Family Of Apps Change: Every day, people have more than 1 billion active threads with business accounts across our mes",Event,2025-10-29T23:54:47Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:af2abaa7044e821fbb67,KNOWLEDGE,"Financial Results: Family of Apps other revenue was $690 million, up 59%, driven by WhatsApp paid messaging revenu",Event,2025-10-29T23:54:47Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:2a0b4817f017742b7805,KNOWLEDGE,"Financial Results: Within our Reality Labs segment, Q3 revenue was $470 million, up 74% year-over-year.",Event,2025-10-29T23:54:47Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:992a4e0a13c8fa67b818,KNOWLEDGE,"User Engagement Or Monetization: We ended Q3 with over 78,400 employees, up 8% year-over-year, driven by hiring in priority area",Event,2025-10-29T23:54:47Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:98b7a1d4428d0b43ec4c,KNOWLEDGE,"Financial Results: Excluding the onetime tax charge, our net income and EPS would have been $18.",Event,2025-10-29T23:54:47Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:77d3477844b38da48d69,KNOWLEDGE,"User Engagement Or Monetization: On Facebook, our systems are now surfacing twice as many Reels published that day than at the s",Event,2025-10-29T23:54:47Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:c944c721ca4fff190513,KNOWLEDGE,"Guidance Outlook: Looking to 2026, we expect to advance our recommendation systems across several dimensions.",Event,2025-10-29T23:54:47Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:44096f2e75f0f932d134,KNOWLEDGE,Family Of Apps Change: The ranking optimizations we made in Q3 alone drove a 10% increase in time spent on Threads.,Event,2025-10-29T23:54:47Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:752e15bf44fbd07776e4,KNOWLEDGE,Guidance Outlook: We expect this is going to enable our systems to more precisely label the keywords and topics w,Event,2025-10-29T23:54:47Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:479455dcf8e545e60a19,KNOWLEDGE,"Guidance Outlook: Within WhatsApp status, we're continuing to gradually introduce ads and expect to complete the ",Event,2025-10-29T23:54:47Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:51d0ad08a0c748dc4e87,KNOWLEDGE,Guidance Outlook: We continue to observe performance improvements as we combine models and expect to drive additi,Event,2025-10-29T23:54:47Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:c237a587019ac507d8a5,KNOWLEDGE,Financial Results: The annual run rate of revenue running through our end-to-end automated solutions has now reach,Event,2025-10-29T23:54:47Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:a6f310fdc9bee5cd5313,KNOWLEDGE,"Financial Results: We're seeing strong growth across our portfolio of solutions, including with click-to-WhatsApp ",Event,2025-10-29T23:54:47Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:6424f87da05ac44fb9f9,KNOWLEDGE,"Product Or Service Launch: And then, Mark, as you think about kind of the timing of some of these newer efforts coming out",Event,2025-10-29T23:54:47Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:46accd823da253188f61,KNOWLEDGE,User Engagement Or Monetization: It will help increase the amount of content inventory that can be shown in Instagram and Facebo,Event,2025-10-29T23:54:47Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:ba39e22b7408b7dda995,KNOWLEDGE,"Capacity Or Datacenter Investment: Going forward, the construction cost of the data center will not be recorded in CapEx as the da",Event,2025-10-29T23:54:47Z,SOURCE_VERIFIED,META_FY2025_Q3
+EVENT:META:73f89c9f716ed5cd648b,KNOWLEDGE,"Guidance Outlook: According to a forecast by Adobe Analytics, online spending is expected to increase 28.",Event,2025-07-07T18:15:11Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:082e6d62f31c1fed1948,KNOWLEDGE,"Family Of Apps Change: Threads' experienced 128 % year-over-year growth, while X saw a 15% year-over-year decline.",Event,2025-07-07T18:15:11Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:20ead2943182fb79714f,KNOWLEDGE,"Ai Model Or Product Launch: 1 on Richter Scale Jolts Karbi Anglong District, No Casualties Reported IndiGo Flight 6E784 Fro",Event,2025-07-08T17:04:26Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:19f78d9cb6eb2bef9844,KNOWLEDGE,Guidance Outlook: More AI Stocks:Veteran fund manager raises eyebrows with latest Meta Platforms moveGoogle plans,Event,2025-07-08T19:02:15Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:c13b576fea93dc1c69fe,KNOWLEDGE,Financial Results: Wall Street veteran notes Meta revenue slow downRoth Capital analyst Rohit Kulkarni raised the ,Event,2025-07-08T19:02:15Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:c0ff089f09cdd02a3057,KNOWLEDGE,User Engagement Or Monetization: Related: Google plans major AI shift after Meta’s surprising $14 billion moveThe stock trades a,Event,2025-07-08T19:02:15Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:db8e3df5ec81a1e987e6,KNOWLEDGE,"Reality Labs Or Wearables Change: Right now, shoppers can score a $50 of deal on the Meta Quest 3S .",Event,2025-07-08T20:33:00Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:67f4d2557c910ba026ad,KNOWLEDGE,"Partnership Or Acquisition: 3 billion deal to take a 49% stake in Scale AI , intensifying the race for top researchers.",Event,2025-07-09T16:30:34Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:4810ed3d111cc2216ba3,KNOWLEDGE,Executive Or Governance Change: Invested By Now This wave of departures adds pressure to a talent war already driven by record-,Event,2025-07-09T16:30:34Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:5389771da38e973400da,KNOWLEDGE,"Reality Labs Or Wearables Change: You can now pick up this Meta Quest 3S 256GB Batman bundle for just $329, down from its regular",Event,2025-07-09T17:15:02Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:618da15b52fba670b26d,KNOWLEDGE,"Family Of Apps Change: Norma Nazario sued TikTok parent company ByteDance, Instagram parent company Meta, the MTA and ",Event,2025-07-09T19:33:26Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:dc9ea2f90c03d5067e74,KNOWLEDGE,"Litigation Or Legal Dispute: In Buffalo, a survivor of the Tops grocery store mass shooting and several family members of th",Event,2025-07-09T19:33:26Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:5a8daa7a5fb80949a919,KNOWLEDGE,Financial Results: They’re caught in a valley between:AI-powered companies with explosive growth potentialTraditio,Event,2025-07-10T21:57:08Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:92000bd9f3153fe2d35b,KNOWLEDGE,Guidance Outlook: This creates a “flight to consensus” where:A small number of AI companies receive massive fundi,Event,2025-07-10T21:57:08Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:00efe83a3bfadc436e53,KNOWLEDGE,Family Of Apps Change: Our solution allows any organization to start using WhatsApp for business communication immedia,Event,2025-07-10T22:30:04Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:59c8f7aca3cc9dccf788,KNOWLEDGE,"Reality Labs Or Wearables Change: Amazon Prime Day deal: Meta Quest accessoriesThese controller grips are 43%-off right now, than",Event,2025-07-10T22:46:22Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:4cf8140eab65a80d6e1e,KNOWLEDGE,Regulatory Or Policy Action: READ MORE: EU orders Meta to pay $800mn fine The dispute reflects a broader clash between EU re,Event,2025-07-11T17:55:24Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:afc08760002271bb666b,KNOWLEDGE,Executive Or Governance Change: with a staggering compensation package exceeding $200 million.,Event,2025-07-11T18:06:29Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:a3d4baf87bed55e1b105,KNOWLEDGE,"Litigation Or Legal Dispute: 'There are disturbing facts in this matter, but other facts have not been brought out yet,' the",Event,2025-07-11T19:55:10Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:a8385cc063fe9e099525,KNOWLEDGE,"Partnership Or Acquisition: RECOMMENDED VIDEO As part of the deal, Wigdor was hired at Meta as a Director of Research Scien",Event,2025-07-12T16:30:55Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:99b5db167e6c3cf36aa8,KNOWLEDGE,Family Of Apps Change: The amount covers fines and other expenses Meta incurred following the Cambridge Analytica scan,Event,2025-07-14T17:33:37Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:899c3422b04de2e72e1d,KNOWLEDGE,"Regulatory Or Policy Action: ”Faridah AbdulkadiriThe post Meta Faces $8 Billion Trial as Investors, Zuckerberg Clash Over Al",Event,2025-07-14T17:33:37Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:440c98ab41645d4befdc,KNOWLEDGE,"Guidance Outlook: Earlier this year, Zuckerberg pledged to drop up to $72 billion on AI projects to compete with ",Event,2025-07-14T17:40:19Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:8270b91af6344ccb5427,KNOWLEDGE,"Executive Or Governance Change: Meta has also acquired a 49% stake in Scale AI , bringing its CEO, Alexandr Wang, on board.",Event,2025-07-14T18:54:31Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:48f9cc4c1983e5830723,KNOWLEDGE,"Guidance Outlook: In April, it raised its expected capital expenditure to as high as $72 billion.",Event,2025-07-14T18:54:31Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:e228ca8a82439bf3a088,KNOWLEDGE,"Financial Results: The company, which generated nearly $165 billion in revenue last year, reorganized its AI effor",Event,2025-07-15T16:22:00Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:a4bc3f1b644090f9626d,KNOWLEDGE,"Capacity Or Datacenter Investment: Meta had raised its 2025 capital expenditure to between $64 billion and $72 billion in April, a",Event,2025-07-15T16:22:00Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:5b4249eb19cec84556a5,KNOWLEDGE,"Family Of Apps Change: As well as April’s €200 million fine, in November 2024 it was ordered to pay €798 million for t",Event,2025-07-15T16:48:11Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:7bb0c8dd021391ed93c8,KNOWLEDGE,Guidance Outlook: We provide clear guidance to donors and campaign organisers on staying safe online.,Event,2025-07-15T21:00:46Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:6d3878b7b8961bdf0779,KNOWLEDGE,"Family Of Apps Change: Facebook shareholders sued the company’s leadership in 2018, alleging they knowingly violated a",Event,2025-07-16T16:43:52Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:a6a63ea578189a0f8eb3,KNOWLEDGE,"Litigation Or Legal Dispute: Many of the defendants named in the lawsuit are among the richest people in the world, includin",Event,2025-07-16T16:43:52Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:2013b883e972db7f21c3,KNOWLEDGE,Capacity Or Datacenter Investment: (TNS) — Plans to power Meta's $10 billion AI data center in northeast Louisiana reached a key s,Event,2025-07-16T16:45:51Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:0c94710e56268a21b36b,KNOWLEDGE,"Ai Model Or Product Launch: 3 billion into Scale AI and hired founder Alexandr Wang , the artificial intelligence startup i",Event,2025-07-16T17:16:04Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:0a053d9054d9dba15f92,KNOWLEDGE,Family Of Apps Change: The case The lawsuit stems from Facebook’s now-infamous settlement with the Federal Trade Commi,Event,2025-07-17T17:01:11Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:b459b517985038e73cb0,KNOWLEDGE,"Workforce Change: 3 billion investment from Meta last month, has laid off approximately 200 full-time employees, ",Event,2025-07-17T17:06:43Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:a997c439c2d72c6e143d,KNOWLEDGE,"Executive Or Governance Change: Rumour has it that Zuckerberg also secured Apple’s top AI executive, Ruoming Pang, with a compe",Event,2025-07-17T17:06:43Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:5d0e85cf22cc37326f6d,KNOWLEDGE,Family Of Apps Change: Among the most significant was a $5 billion fine imposed by the US Federal Trade Commission (FT,Event,2025-07-17T19:16:21Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:5628f829cca01726d112,KNOWLEDGE,Regulatory Or Policy Action: Boluwatife EnomeThe post Meta Leadership Reach $8 Billion Privacy Lawsuit Settlement on Eve of ,Event,2025-07-17T19:16:21Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:26e750a0061bc0e329d0,KNOWLEDGE,Family Of Apps Change: and its CEO Mark Zuckerberg have reached a settlement with investor plaintiffs in a Delaware co,Event,2025-07-18T17:00:00Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:33674bee949faa7900a6,KNOWLEDGE,Regulatory Or Policy Action: CNN Business reported that the settlement involves Zuckerberg along with current and former dir,Event,2025-07-18T17:00:00Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:802a282e2887dc64c95a,KNOWLEDGE,"Litigation Or Legal Dispute: What the Settlement Means for Meta’s Future While details remain undisclosed, the agreement lik",Event,2025-07-18T17:00:00Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:a8efc739b154be56e56a,KNOWLEDGE,"Guidance Outlook: Lee recently joined Meta, while Gunter—formerly a distinguished engineer at Apple—is expected t",Event,2025-07-18T18:36:04Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:bdfa4d256820d3ef3292,KNOWLEDGE,"Litigation Or Legal Dispute: They're being sued by the families of children killed in the Uvalde , Texas school shooting, wh",Event,2025-07-18T19:34:59Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:3b8cf7e1e79d00d16ac4,KNOWLEDGE,"Product Or Service Launch: After several market launches such as the Vision Pro and Reality Pro from Apple, the HoloLens f",Event,2025-07-19T16:15:48Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:ce38a050d04a2bf01c68,KNOWLEDGE,"Ai Model Or Product Launch: -based startups to participate in a six-month program that offers $200,000 in AWS credits and h",Event,2025-07-21T17:54:51Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:6e773847522ec07682af,KNOWLEDGE,Guidance Outlook: Bank of America analyst Justin Post projected that Meta’s capital expenditures would top $229 b,Event,2025-07-21T17:54:51Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:db8ea465552a8440a4d8,KNOWLEDGE,"Guidance Outlook: With the AI Act’s deadlines looming, expect more skirmishes as companies like Meta test the lim",Event,2025-07-21T18:27:22Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:fa9d82ca6c348a21d423,KNOWLEDGE,"Financial Results: First, the company needs to give the market the confidence that it can achieve at least $30 of ",Event,2025-07-22T16:32:33Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:ea4d9131975ea715fecb,KNOWLEDGE,"User Engagement Or Monetization: In addition to the 10 million impersonation accounts removed, Facebook has taken action against",Event,2025-07-22T18:14:13Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:fb8687f1c5b94d12b350,KNOWLEDGE,Family Of Apps Change: Facebook has deleted about 10 million profiles since the start of the year.,Event,2025-07-22T19:25:00Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:7526d3ee31d0ffefaac5,KNOWLEDGE,"Family Of Apps Change: Facebook has also slashed these users’ reach, cut off their ability to earn money, and demoted ",Event,2025-07-23T16:16:34Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:479620e397573c8e8b57,KNOWLEDGE,Guidance Outlook: 4% during the forecast period 2025-2031.,Event,2025-07-23T17:47:58Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:d1ecb0e172887024a600,KNOWLEDGE,"Ai Model Or Product Launch: 3 United States Multimodal Generative AI Systems Sales Value by Application, 2024 VS 2031 6.",Event,2025-07-23T17:47:58Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:128fe7a80c1c618c3406,KNOWLEDGE,Financial Results: 4 Meta Multimodal Generative AI Systems Revenue (US$ Million) & (2020-2025) 7.,Event,2025-07-23T17:47:58Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:e47e25f171fcc4b0c692,KNOWLEDGE,"Financial Results: In its first-quarter 2025 results, as detailed by Creative Strategies , Meta reported a 16% yea",Event,2025-07-27T16:12:33Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:c67b9561b2cd3e689d67,KNOWLEDGE,"Guidance Outlook: 5% year-over-year for 2025-2026, with Meta expected to gain share.",Event,2025-07-27T16:12:33Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:05f472ba096da19a86d0,KNOWLEDGE,"Advertising Performance Change: 4 billion, per first-quarter data, supporting higher ad impressions and pricing power.",Event,2025-07-27T16:12:33Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:ab90b46a62a4d7bdbfc9,KNOWLEDGE,Financial Results: META to deliver earnings per share (EPS) of $5.,Event,2025-07-28T16:23:03Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:cf76ea350c2c578be908,KNOWLEDGE,Ai Model Or Product Launch: Alibaba has taken a major step into the consumer hardware market with the launch of its first A,Event,2025-07-28T19:31:22Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:5a52543d237084ba8135,KNOWLEDGE,"Product Or Service Launch: The glasses are scheduled to go on sale in China by late 2025, with no pricing or global launch",Event,2025-07-28T19:31:22Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:6e0b2f44cf74ffd66d92,KNOWLEDGE,"Ai Model Or Product Launch: EssilorLuxottica, which partners with Meta on artificial intelligence (AI) glasses, reported Mo",Event,2025-07-28T20:31:11Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:761c37c76478926771a8,KNOWLEDGE,"Financial Results: 55 billion, a 14% year-over-year increase, with earnings per share at $5.",Event,2025-07-29T17:33:50Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:d0e77978f60219c95f48,KNOWLEDGE,"Guidance Outlook: Guidance for the quarter, initially set at $42.",Event,2025-07-29T17:33:50Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:2ec4ec49bc441497aa7b,KNOWLEDGE,Financial Results: Meta's guidance calls for second-quarter revenue to be in a range of $42.,Event,2025-07-29T19:35:09Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:bf562afbaea078d37d80,KNOWLEDGE,Advertising Performance Change: The company reported a 5% year-over-year increase in the number of ad impressions and a 10% yea,Event,2025-07-29T19:35:09Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:4a62ab1e23cc7900c011,KNOWLEDGE,"Financial Results: And sure enough it did, because moments ago META reported results that blew away expectations f",Event,2025-07-30T20:29:44Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:28e27fda967cdd3d8751,KNOWLEDGE,"User Engagement Or Monetization: 42 billion According to META, its ""family daily active people"" metrics, whatever that is, hit a",Event,2025-07-30T20:29:44Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:ea9c3b8a05acc7d3ca5c,KNOWLEDGE,Guidance Outlook: The Facebook and Instagram parent now expects capital expenditures to be between $66 billion an,Event,2025-07-30T20:30:13Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:254916c0661c53795c70,KNOWLEDGE,"Financial Results: AI Investments Fuel Future Growth Amid Rising Costs Looking ahead, Meta provided optimistic gui",Event,2025-07-30T21:13:57Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:37f55142772a135b66b7,KNOWLEDGE,"Guidance Outlook: Investors should watch fourth-quarter guidance, expected to show continued growth, potentially ",Event,2025-07-30T21:13:57Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:01a770ac210b20aefb83,KNOWLEDGE,"Regulatory Or Policy Action: The European Data Protection Board (EDPB) then adopted a binding decision on the case, instruct",Event,2025-10-24T00:00:00Z,CANDIDATE_REVIEW,META_FY2025_Q3
+EVENT:META:90ff199a0130e25c07cd,KNOWLEDGE,Family Of Apps Change: Security researchers attending the upcoming Pwn2Own competition in Cork have the chance to win ,Event,2025-10-27T00:00:00Z,CANDIDATE_REVIEW,META_FY2025_Q3
+ATTR:d3fee7765f8f62aadc0b,ATTRIBUTE,Revenue: 51242.0 USD_MILLIONS,AttributeObservation,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+ATTR:7c9c6b5e1e17f88eef87,ATTRIBUTE,Cost of revenue: 9206.0 USD_MILLIONS,AttributeObservation,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+ATTR:8691f5f44451efc6d2c4,ATTRIBUTE,Research and development: 15144.0 USD_MILLIONS,AttributeObservation,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+ATTR:f8dc7e74bce12c9f8ac0,ATTRIBUTE,Marketing and sales: 2845.0 USD_MILLIONS,AttributeObservation,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+ATTR:beeae68a095c976f2104,ATTRIBUTE,General and administrative expense: 3512.0 USD_MILLIONS,AttributeObservation,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+ATTR:05ba05f1079b87239a7b,ATTRIBUTE,Total costs and expenses: 30707.0 USD_MILLIONS,AttributeObservation,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+ATTR:417bf0158efc622514dc,ATTRIBUTE,Income from operations: 20535.0 USD_MILLIONS,AttributeObservation,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+ATTR:81f4490ac3eed425e0d3,ATTRIBUTE,"Interest and other income, net: 1128.0 USD_MILLIONS",AttributeObservation,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+ATTR:daabb1f9d01fc80fb1a6,ATTRIBUTE,Income before provision for income taxes: 21663.0 USD_MILLIONS,AttributeObservation,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+ATTR:a69458061418a1772247,ATTRIBUTE,Provision for income taxes: 18954.0 USD_MILLIONS,AttributeObservation,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+ATTR:7f276f45a248cd0fefd6,ATTRIBUTE,Net income: 2709.0 USD_MILLIONS,AttributeObservation,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+ATTR:22bd81bd1fad078a17a7,ATTRIBUTE,Basic earnings per share: 1.08 USD_PER_SHARE,AttributeObservation,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+ATTR:d916fdff907d70385909,ATTRIBUTE,Diluted earnings per share: 1.05 USD_PER_SHARE,AttributeObservation,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+ATTR:c150af7a7a329e5e9d90,ATTRIBUTE,Cash and cash equivalents: 10187.0 USD_MILLIONS,AttributeObservation,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+ATTR:c7fb74e2d93ed681c62c,ATTRIBUTE,Marketable securities: 34261.0 USD_MILLIONS,AttributeObservation,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+ATTR:d232e6e759e5e1391382,ATTRIBUTE,"Accounts receivable, net: 17297.0 USD_MILLIONS",AttributeObservation,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+ATTR:f6f00471f5f3a8f8436c,ATTRIBUTE,Total current assets: 73118.0 USD_MILLIONS,AttributeObservation,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+ATTR:49b7523521f1953d56ee,ATTRIBUTE,"Property and equipment, net: 160270.0 USD_MILLIONS",AttributeObservation,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+ATTR:fee48d139dff5ed0399a,ATTRIBUTE,Total assets: 303844.0 USD_MILLIONS,AttributeObservation,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+ATTR:742ef389ae085dcc16cc,ATTRIBUTE,Accounts payable: 7798.0 USD_MILLIONS,AttributeObservation,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+ATTR:cf06159b5fa678d86369,ATTRIBUTE,Total current liabilities: 36958.0 USD_MILLIONS,AttributeObservation,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3
+ATTR:b147f3e055ecf0f40b58,ATTRIBUTE,Long-term debt: 28834.0 USD_MILLIONS,AttributeObservation,2025-10-30T00:00:00Z,SOURCE_VERIFIED,META_FY2025_Q3

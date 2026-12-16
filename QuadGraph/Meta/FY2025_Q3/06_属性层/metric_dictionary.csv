@@ -1,0 +1,23 @@
+﻿metric_id,metric_name,category,canonical_unit,description,source_priority,dataset_version
+METRIC:REVENUE,Revenue,revenue,USD_MILLIONS,Meta Revenue,SEC filing > earnings call > news,meta_fy2025_q3_attribute_layer_v1.0
+METRIC:COST_OF_REVENUE,Cost of revenue,cost,USD_MILLIONS,Meta Cost of revenue,SEC filing > earnings call > news,meta_fy2025_q3_attribute_layer_v1.0
+METRIC:R_AND_D_EXPENSE,Research and development,operating_expense,USD_MILLIONS,Meta Research and development,SEC filing > earnings call > news,meta_fy2025_q3_attribute_layer_v1.0
+METRIC:MARKETING_AND_SALES_EXPENSE,Marketing and sales,operating_expense,USD_MILLIONS,Meta Marketing and sales,SEC filing > earnings call > news,meta_fy2025_q3_attribute_layer_v1.0
+METRIC:G_AND_A_EXPENSE,General and administrative expense,operating_expense,USD_MILLIONS,Meta General and administrative expense,SEC filing > earnings call > news,meta_fy2025_q3_attribute_layer_v1.0
+METRIC:TOTAL_COSTS_AND_EXPENSES,Total costs and expenses,operating_expense,USD_MILLIONS,Meta Total costs and expenses,SEC filing > earnings call > news,meta_fy2025_q3_attribute_layer_v1.0
+METRIC:OPERATING_INCOME,Income from operations,profitability,USD_MILLIONS,Meta Income from operations,SEC filing > earnings call > news,meta_fy2025_q3_attribute_layer_v1.0
+METRIC:INTEREST_AND_OTHER_INCOME_NET,"Interest and other income, net",non_operating,USD_MILLIONS,"Meta Interest and other income, net",SEC filing > earnings call > news,meta_fy2025_q3_attribute_layer_v1.0
+METRIC:INCOME_BEFORE_TAXES,Income before provision for income taxes,profitability,USD_MILLIONS,Meta Income before provision for income taxes,SEC filing > earnings call > news,meta_fy2025_q3_attribute_layer_v1.0
+METRIC:PROVISION_FOR_INCOME_TAXES,Provision for income taxes,tax,USD_MILLIONS,Meta Provision for income taxes,SEC filing > earnings call > news,meta_fy2025_q3_attribute_layer_v1.0
+METRIC:NET_INCOME,Net income,profitability,USD_MILLIONS,Meta Net income,SEC filing > earnings call > news,meta_fy2025_q3_attribute_layer_v1.0
+METRIC:BASIC_EPS,Basic earnings per share,per_share,USD_PER_SHARE,Meta Basic earnings per share,SEC filing > earnings call > news,meta_fy2025_q3_attribute_layer_v1.0
+METRIC:DILUTED_EPS,Diluted earnings per share,per_share,USD_PER_SHARE,Meta Diluted earnings per share,SEC filing > earnings call > news,meta_fy2025_q3_attribute_layer_v1.0
+METRIC:CASH_AND_CASH_EQUIVALENTS,Cash and cash equivalents,balance_sheet,USD_MILLIONS,Meta Cash and cash equivalents,SEC filing > earnings call > news,meta_fy2025_q3_attribute_layer_v1.0
+METRIC:MARKETABLE_SECURITIES,Marketable securities,balance_sheet,USD_MILLIONS,Meta Marketable securities,SEC filing > earnings call > news,meta_fy2025_q3_attribute_layer_v1.0
+METRIC:ACCOUNTS_RECEIVABLE_NET,"Accounts receivable, net",balance_sheet,USD_MILLIONS,"Meta Accounts receivable, net",SEC filing > earnings call > news,meta_fy2025_q3_attribute_layer_v1.0
+METRIC:TOTAL_CURRENT_ASSETS,Total current assets,balance_sheet,USD_MILLIONS,Meta Total current assets,SEC filing > earnings call > news,meta_fy2025_q3_attribute_layer_v1.0
+METRIC:PROPERTY_EQUIPMENT_NET,"Property and equipment, net",balance_sheet,USD_MILLIONS,"Meta Property and equipment, net",SEC filing > earnings call > news,meta_fy2025_q3_attribute_layer_v1.0
+METRIC:TOTAL_ASSETS,Total assets,balance_sheet,USD_MILLIONS,Meta Total assets,SEC filing > earnings call > news,meta_fy2025_q3_attribute_layer_v1.0
+METRIC:ACCOUNTS_PAYABLE,Accounts payable,balance_sheet,USD_MILLIONS,Meta Accounts payable,SEC filing > earnings call > news,meta_fy2025_q3_attribute_layer_v1.0
+METRIC:TOTAL_CURRENT_LIABILITIES,Total current liabilities,balance_sheet,USD_MILLIONS,Meta Total current liabilities,SEC filing > earnings call > news,meta_fy2025_q3_attribute_layer_v1.0
+METRIC:LONG_TERM_DEBT,Long-term debt,balance_sheet,USD_MILLIONS,Meta Long-term debt,SEC filing > earnings call > news,meta_fy2025_q3_attribute_layer_v1.0
