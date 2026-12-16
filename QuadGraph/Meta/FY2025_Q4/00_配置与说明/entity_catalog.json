@@ -1,0 +1,386 @@
+[
+  {
+    "aliases": [
+      "Meta Platforms, Inc.",
+      "Meta Platforms",
+      "Meta",
+      "META"
+    ],
+    "canonical_name": "Meta Platforms, Inc.",
+    "description": "Target company.",
+    "entity_id": "COMPANY:META",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Mark Zuckerberg",
+      "Zuckerberg"
+    ],
+    "canonical_name": "Mark Zuckerberg",
+    "description": "Founder and Chief Executive Officer.",
+    "entity_id": "PERSON:MARK_ZUCKERBERG",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "Susan Li"
+    ],
+    "canonical_name": "Susan Li",
+    "description": "Chief Financial Officer.",
+    "entity_id": "PERSON:SUSAN_LI",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "Javier Olivan",
+      "Olivan"
+    ],
+    "canonical_name": "Javier Olivan",
+    "description": "Chief Operating Officer.",
+    "entity_id": "PERSON:JAVIER_OLIVAN",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "Family of Apps",
+      "FoA"
+    ],
+    "canonical_name": "Family of Apps",
+    "description": "Facebook, Instagram, Messenger, WhatsApp and other services.",
+    "entity_id": "SEGMENT:FAMILY_OF_APPS",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Reality Labs",
+      "RL"
+    ],
+    "canonical_name": "Reality Labs",
+    "description": "Virtual and augmented-reality segment.",
+    "entity_id": "SEGMENT:REALITY_LABS",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Facebook"
+    ],
+    "canonical_name": "Facebook",
+    "description": "Social-network platform.",
+    "entity_id": "PRODUCT:FACEBOOK",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Instagram",
+      "Reels"
+    ],
+    "canonical_name": "Instagram",
+    "description": "Photo, video and social platform.",
+    "entity_id": "PRODUCT:INSTAGRAM",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "WhatsApp",
+      "WhatsApp Business"
+    ],
+    "canonical_name": "WhatsApp",
+    "description": "Messaging platform.",
+    "entity_id": "PRODUCT:WHATSAPP",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Messenger",
+      "Facebook Messenger"
+    ],
+    "canonical_name": "Messenger",
+    "description": "Messaging platform.",
+    "entity_id": "PRODUCT:MESSENGER",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Threads"
+    ],
+    "canonical_name": "Threads",
+    "description": "Text-based social platform.",
+    "entity_id": "PRODUCT:THREADS",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Meta AI"
+    ],
+    "canonical_name": "Meta AI",
+    "description": "Generative-AI assistant.",
+    "entity_id": "PRODUCT:META_AI",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Llama",
+      "Llama 4"
+    ],
+    "canonical_name": "Llama",
+    "description": "Meta large-language-model family.",
+    "entity_id": "TECH:LLAMA",
+    "entity_type": "PolicyOrTechnology"
+  },
+  {
+    "aliases": [
+      "Meta Quest",
+      "Quest"
+    ],
+    "canonical_name": "Meta Quest",
+    "description": "Virtual-reality headset.",
+    "entity_id": "PRODUCT:QUEST",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Ray-Ban Meta",
+      "smart glasses"
+    ],
+    "canonical_name": "Ray-Ban Meta smart glasses",
+    "description": "AI-enabled wearable device.",
+    "entity_id": "PRODUCT:RAYBAN_META",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "advertising",
+      "ad impressions",
+      "price per ad"
+    ],
+    "canonical_name": "Advertising",
+    "description": "Core advertising business.",
+    "entity_id": "BUSINESS:ADVERTISING",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "artificial intelligence",
+      "generative AI",
+      "AI"
+    ],
+    "canonical_name": "Artificial intelligence",
+    "description": "Artificial intelligence.",
+    "entity_id": "TECH:AI",
+    "entity_type": "PolicyOrTechnology"
+  },
+  {
+    "aliases": [
+      "ByteDance",
+      "TikTok"
+    ],
+    "canonical_name": "ByteDance",
+    "description": "Social-platform competitor.",
+    "entity_id": "ORG:BYTEDANCE",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Alphabet",
+      "Google"
+    ],
+    "canonical_name": "Alphabet",
+    "description": "Advertising and AI competitor.",
+    "entity_id": "ORG:ALPHABET",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Apple",
+      "Apple Inc."
+    ],
+    "canonical_name": "Apple",
+    "description": "Platform and devices competitor.",
+    "entity_id": "ORG:APPLE",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Snap",
+      "Snapchat"
+    ],
+    "canonical_name": "Snap",
+    "description": "Social-platform competitor.",
+    "entity_id": "ORG:SNAP",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "OpenAI"
+    ],
+    "canonical_name": "OpenAI",
+    "description": "AI competitor.",
+    "entity_id": "ORG:OPENAI",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Federal Trade Commission",
+      "FTC"
+    ],
+    "canonical_name": "Federal Trade Commission",
+    "description": "U.S. competition regulator.",
+    "entity_id": "ORG:FTC",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "Securities and Exchange Commission",
+      "SEC"
+    ],
+    "canonical_name": "SEC",
+    "description": "U.S. securities regulator.",
+    "entity_id": "ORG:SEC",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "European Union",
+      "EU"
+    ],
+    "canonical_name": "European Union",
+    "description": "European Union.",
+    "entity_id": "ORG:EU",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "United States",
+      "U.S.",
+      "US"
+    ],
+    "canonical_name": "United States",
+    "description": "Market and jurisdiction.",
+    "entity_id": "GEO:UNITED_STATES",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "China",
+      "Chinese"
+    ],
+    "canonical_name": "China",
+    "description": "Advertising market and supply geography.",
+    "entity_id": "GEO:CHINA",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "Europe",
+      "European"
+    ],
+    "canonical_name": "Europe",
+    "description": "Market geography.",
+    "entity_id": "GEO:EUROPE",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "India",
+      "Indian"
+    ],
+    "canonical_name": "India",
+    "description": "Market geography.",
+    "entity_id": "GEO:INDIA",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "revenue",
+      "revenues"
+    ],
+    "canonical_name": "Revenue",
+    "description": "Revenue concept.",
+    "entity_id": "FIN:REVENUE",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "ad impressions",
+      "advertising impressions"
+    ],
+    "canonical_name": "Ad impressions",
+    "description": "Advertising-volume concept.",
+    "entity_id": "FIN:AD_IMPRESSIONS",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "average price per ad",
+      "price per ad"
+    ],
+    "canonical_name": "Average price per ad",
+    "description": "Advertising-pricing concept.",
+    "entity_id": "FIN:PRICE_PER_AD",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "operating income",
+      "income from operations"
+    ],
+    "canonical_name": "Operating income",
+    "description": "Operating-income concept.",
+    "entity_id": "FIN:OPERATING_INCOME",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "net income",
+      "profit",
+      "earnings"
+    ],
+    "canonical_name": "Net income",
+    "description": "Net-income concept.",
+    "entity_id": "FIN:NET_INCOME",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "operating cash flow",
+      "cash flow from operations"
+    ],
+    "canonical_name": "Operating cash flow",
+    "description": "Operating-cash-flow concept.",
+    "entity_id": "FIN:OPERATING_CASH_FLOW",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "free cash flow",
+      "FCF"
+    ],
+    "canonical_name": "Free cash flow",
+    "description": "Free-cash-flow concept.",
+    "entity_id": "FIN:FREE_CASH_FLOW",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "capital expenditures",
+      "capital expenditure",
+      "CapEx",
+      "capex"
+    ],
+    "canonical_name": "Capital expenditures",
+    "description": "Capital-expenditure concept.",
+    "entity_id": "FIN:CAPEX",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "privacy",
+      "data protection",
+      "GDPR"
+    ],
+    "canonical_name": "Privacy and data protection",
+    "description": "Privacy policy and regulation.",
+    "entity_id": "POLICY:PRIVACY",
+    "entity_type": "PolicyOrTechnology"
+  }
+]

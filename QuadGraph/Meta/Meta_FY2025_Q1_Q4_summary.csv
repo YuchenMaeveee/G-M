@@ -1,0 +1,5 @@
+﻿quarter_id,status,graph_as_of,financial_report_nodes,earnings_call_nodes,news_nodes,community_nodes,document_nodes,entity_nodes,event_nodes,attribute_nodes,unified_nodes,unified_edges,retrieval_smoke_hit_rate,evidence_offset_failures,news_selected_start,news_selected_end,news_candidate_end
+META_FY2025_Q1,PASS,2025-05-01T23:59:59Z,1,1,60,10,62,36,128,22,258,1668,1.0,0,2025-01-07,2025-04-27,2025-04-27
+META_FY2025_Q2,PASS,2025-07-31T23:59:59Z,1,1,60,10,62,37,151,22,282,1951,1.0,0,2025-04-02,2025-07-30,2025-07-30
+META_FY2025_Q3,PASS,2025-10-30T23:59:59Z,1,1,60,9,62,36,146,22,275,1797,1.0,0,2025-07-01,2025-10-27,2025-10-27
+META_FY2025_Q4,PASS,2026-01-29T23:59:59Z,1,1,54,9,56,37,125,22,249,1482,1.0,0,2025-10-24,2026-01-16,2026-01-27
