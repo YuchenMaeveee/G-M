@@ -1,0 +1,8 @@
+{"expected_layers": ["ATTRIBUTE"], "expected_terms": ["net operating revenues", "net income"], "query": "Coca-Cola net operating revenues and net income", "query_id": "Q01"}
+{"expected_layers": ["DOCUMENT", "KNOWLEDGE"], "expected_terms": ["unit case volume", "price/mix", "price mix"], "query": "Coca-Cola unit case volume and price mix", "query_id": "Q02"}
+{"expected_layers": ["COMMUNITY", "DOCUMENT", "KNOWLEDGE"], "expected_terms": ["coke", "sprite", "fanta"], "query": "Coca-Cola brands Coke Sprite Fanta", "query_id": "Q03"}
+{"expected_layers": ["COMMUNITY", "DOCUMENT", "KNOWLEDGE"], "expected_terms": ["bottling", "bottler", "refranchis"], "query": "Coca-Cola bottling and refranchising", "query_id": "Q04"}
+{"expected_layers": ["ATTRIBUTE"], "expected_terms": ["cash", "short-term investments", "debt"], "query": "Coca-Cola cash short-term investments and debt", "query_id": "Q05"}
+{"expected_layers": ["DOCUMENT", "KNOWLEDGE"], "expected_terms": ["north america", "emea", "latin america"], "query": "Coca-Cola North America EMEA Latin America", "query_id": "Q06"}
+{"expected_layers": ["COMMUNITY", "DOCUMENT", "KNOWLEDGE"], "expected_terms": ["sugar", "nutrition"], "query": "Coca-Cola sugar nutrition policy", "query_id": "Q07"}
+{"expected_layers": ["COMMUNITY", "DOCUMENT", "KNOWLEDGE"], "expected_terms": ["packaging", "water", "sustainability"], "query": "Coca-Cola packaging water sustainability", "query_id": "Q08"}

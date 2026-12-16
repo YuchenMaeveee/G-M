@@ -1,0 +1,29 @@
+{
+  "candidate_count": 11,
+  "candidate_date_end": "2025-04-25",
+  "candidate_date_start": "2025-02-14",
+  "includes_2026_news": false,
+  "quarter_id": "COCACOLA_FY2025_Q1",
+  "selected_by_source": {
+    "The Wall Street Journal": 1,
+    "businessinsider.com": 1,
+    "devdiscourse.com": 1,
+    "economictimes.indiatimes.com": 2,
+    "livemint.com": 1,
+    "metro.co.uk": 1,
+    "nypost.com": 1,
+    "seekingalpha.com": 1,
+    "theweek.in": 1
+  },
+  "selected_by_theme": {
+    "bottling": 1,
+    "brands": 6,
+    "legal": 1,
+    "supply_chain": 2
+  },
+  "selected_count": 10,
+  "selected_date_end": "2025-04-25",
+  "selected_date_start": "2025-02-14",
+  "window_end": "2025-04-29",
+  "window_start": "2025-01-01"
+}

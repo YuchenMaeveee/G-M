@@ -1,0 +1,145 @@
+{
+  "checks": [
+    {
+      "check_id": "exactly_one_financial_report",
+      "description": "每季度恰好一份正式财报节点",
+      "passed": 1,
+      "status": "PASS"
+    },
+    {
+      "check_id": "exactly_one_earnings_call",
+      "description": "每季度恰好一份电话会节点",
+      "passed": 1,
+      "status": "PASS"
+    },
+    {
+      "check_id": "news_count_50_to_100",
+      "description": "新闻节点目标范围 50–100",
+      "passed": 0,
+      "status": "FAIL"
+    },
+    {
+      "check_id": "four_layers_present",
+      "description": "统一图含四层",
+      "passed": 1,
+      "status": "PASS"
+    },
+    {
+      "check_id": "chunks_not_nodes",
+      "description": "切块不是节点",
+      "passed": 1,
+      "status": "PASS"
+    },
+    {
+      "check_id": "all_documents_assigned",
+      "description": "每个文档分配到一个社区",
+      "passed": 1,
+      "status": "PASS"
+    },
+    {
+      "check_id": "entities_present",
+      "description": "实体节点数量合理",
+      "passed": 1,
+      "status": "PASS"
+    },
+    {
+      "check_id": "events_present",
+      "description": "事件节点数量合理",
+      "passed": 1,
+      "status": "PASS"
+    },
+    {
+      "check_id": "attributes_present",
+      "description": "属性层保留真实数值",
+      "passed": 1,
+      "status": "PASS"
+    },
+    {
+      "check_id": "event_evidence_complete",
+      "description": "每个原子事件有证据",
+      "passed": 1,
+      "status": "PASS"
+    },
+    {
+      "check_id": "attribute_evidence_complete",
+      "description": "每个属性有证据",
+      "passed": 1,
+      "status": "PASS"
+    },
+    {
+      "check_id": "evidence_offsets_exact",
+      "description": "证据字符偏移可回查",
+      "passed": 1,
+      "status": "PASS"
+    },
+    {
+      "check_id": "no_orphan_edges",
+      "description": "统一边无孤儿端点",
+      "passed": 1,
+      "status": "PASS"
+    },
+    {
+      "check_id": "no_future_nodes",
+      "description": "无晚于 graph_as_of 的节点",
+      "passed": 1,
+      "status": "PASS"
+    },
+    {
+      "check_id": "news_window_respected",
+      "description": "新闻全部位于季度开始日至披露日",
+      "passed": 1,
+      "status": "PASS"
+    },
+    {
+      "check_id": "candidate_flags_preserved",
+      "description": "新闻事件候选标记保留",
+      "passed": 1,
+      "status": "PASS"
+    },
+    {
+      "check_id": "retrieval_index_complete",
+      "description": "所有节点进入检索索引",
+      "passed": 1,
+      "status": "PASS"
+    },
+    {
+      "check_id": "neo4j_counts_match",
+      "description": "Neo4j 节点数一致",
+      "passed": 1,
+      "status": "PASS"
+    },
+    {
+      "check_id": "retrieval_smoke_pass",
+      "description": "检索冒烟测试全部通过",
+      "passed": 1,
+      "status": "PASS"
+    },
+    {
+      "check_id": "q4_has_post_period_news",
+      "description": "Q4 含季度截止日至披露日之间的新闻",
+      "passed": 1,
+      "status": "PASS"
+    }
+  ],
+  "evidence_failures": [],
+  "summary": {
+    "attribute_nodes": 27,
+    "community_nodes": 5,
+    "document_nodes": 12,
+    "earnings_call_nodes": 1,
+    "entity_nodes": 39,
+    "event_nodes": 75,
+    "evidence_offset_failures": 0,
+    "financial_report_nodes": 1,
+    "graph_as_of": "2025-05-01T23:59:59Z",
+    "news_candidate_end": "2025-04-25",
+    "news_nodes": 10,
+    "news_selected_end": "2025-04-25",
+    "news_selected_start": "2025-02-14",
+    "quarter_id": "COCACOLA_FY2025_Q1",
+    "retrieval_smoke_hit_rate": 1.0,
+    "status": "REVIEW",
+    "unified_edges": 709,
+    "unified_nodes": 158
+  }
+}
