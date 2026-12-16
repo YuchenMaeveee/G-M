@@ -1,0 +1,8 @@
+{"expected_layers": ["ATTRIBUTE"], "expected_terms": ["revenues", "net income"], "query": "Alphabet revenues and net income", "query_id": "Q01"}
+{"expected_layers": ["COMMUNITY", "DOCUMENT", "KNOWLEDGE"], "expected_terms": ["google cloud", "cloud"], "query": "Alphabet Google Cloud growth", "query_id": "Q02"}
+{"expected_layers": ["DOCUMENT", "KNOWLEDGE"], "expected_terms": ["gemini", "deepmind", "tpu"], "query": "Alphabet Gemini DeepMind TPU AI", "query_id": "Q03"}
+{"expected_layers": ["COMMUNITY", "DOCUMENT", "KNOWLEDGE"], "expected_terms": ["search", "advertising"], "query": "Alphabet Google Search advertising", "query_id": "Q04"}
+{"expected_layers": ["ATTRIBUTE"], "expected_terms": ["cash", "marketable securities"], "query": "Alphabet cash marketable securities", "query_id": "Q05"}
+{"expected_layers": ["COMMUNITY", "DOCUMENT", "KNOWLEDGE"], "expected_terms": ["youtube", "subscription"], "query": "Alphabet YouTube subscriptions", "query_id": "Q06"}
+{"expected_layers": ["DOCUMENT", "KNOWLEDGE"], "expected_terms": ["waymo", "robotaxi"], "query": "Alphabet Waymo robotaxi", "query_id": "Q07"}
+{"expected_layers": ["DOCUMENT", "KNOWLEDGE"], "expected_terms": ["antitrust", "doj", "ftc"], "query": "Alphabet antitrust DOJ FTC policy", "query_id": "Q08"}
