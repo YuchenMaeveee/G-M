@@ -1,0 +1,64 @@
+{
+  "counts": {
+    "attribute_edges": 484,
+    "attribute_evidence_spans": 185,
+    "attributes": 182,
+    "benchmark_passed": 16,
+    "benchmark_queries": 16,
+    "candidate_events": 36,
+    "communities": 12,
+    "documents": 52,
+    "entities": 68,
+    "event_evidence_spans": 115,
+    "events": 71,
+    "evidence_spans": 300,
+    "extraction_units": 281,
+    "indexed_edges": 1884,
+    "indexed_nodes": 385,
+    "knowledge_edges": 803,
+    "knowledge_nodes": 139,
+    "neo4j_edges": 1884,
+    "neo4j_nodes": 385,
+    "news_documents": 50,
+    "primary_documents": 2,
+    "representative_paths": 4,
+    "unified_edges": 1884,
+    "unified_nodes": 385
+  },
+  "delivery_version": "apple_fy2025_q4_delivery_v1.0",
+  "evidence_audit": {
+    "error_ids": [],
+    "errors": 0,
+    "total": 300
+  },
+  "generated_at": "2026-10-21T06:51:14Z",
+  "layer_counts": {
+    "ATTRIBUTE": 182,
+    "COMMUNITY": 12,
+    "DOCUMENT": 52,
+    "KNOWLEDGE": 139
+  },
+  "limitations": [
+    "Single-company, single-quarter validation only.",
+    "The retrieval benchmark is an in-domain functional smoke test, not a general QA accuracy estimate.",
+    "Community nodes are candidate retrieval structures and are not causal relations.",
+    "No GFM training, downstream G-Reasoner evaluation, or delisting prediction is included.",
+    "News spans the fiscal-period start through the SEC filing date; post-quarter records are context-only and excluded from current-quarter label training."
+  ],
+  "quality_checks": {
+    "passed": 25,
+    "total": 25
+  },
+  "representative_paths": [
+    "P01_FINANCIAL_RESULTS",
+    "P02_MANAGEMENT_GUIDANCE",
+    "P03_AI_DEVELOPMENT",
+    "P04_CAPITAL_RETURN"
+  ],
+  "retrieval_benchmark": {
+    "hit_rate": 1.0,
+    "passed": 16,
+    "total": 16
+  },
+  "verification_status": "VERIFIED"
+}
