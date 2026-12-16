@@ -1,0 +1,47 @@
+{
+  "company": {
+    "company_id": "COMPANY:GOOGL",
+    "name": "Alphabet Inc.",
+    "ticker": "GOOGL"
+  },
+  "dataset_version": "alphabet_fy2025_q3_quadgraph_v1.0",
+  "policy": {
+    "chunks_are_graph_nodes": false,
+    "document_nodes": "one filing + one earnings call + each selected news article",
+    "formal_attribute_sources": [
+      "SEC filing",
+      "earnings call"
+    ],
+    "news_events_default_status": "CANDIDATE_REVIEW",
+    "raw_sources_are_immutable": true
+  },
+  "quarter": {
+    "filing_date": "2025-10-30",
+    "fiscal_quarter": "Q3",
+    "fiscal_year": 2025,
+    "graph_as_of": "2025-10-30T23:59:59Z",
+    "news_window_end": "2025-10-29",
+    "period_end": "2025-09-30",
+    "period_start": "2025-07-01",
+    "quarter_id": "ALPHABET_FY2025_Q3",
+    "results_date": "2025-10-29"
+  },
+  "schema_version": "1.0.0",
+  "sources": {
+    "ecc": {
+      "available_time": "2025-10-30T00:07:05Z",
+      "event_time": "2025-10-29T21:30:00Z",
+      "keydev_id": 1964466554,
+      "path": "D:\\G-M\\ECC_Transcript.parquet",
+      "transcript_id": 3571615
+    },
+    "news_master": "D:\\G-M\\outputs\\10_Companies_news_2020_2026\\Alphabet_Inc_news.jsonl.gz",
+    "news_master_actual_end": "2026-07-26",
+    "q4_2026_source_policy": "trusted-source subset reproducing the audited original Q4 selection",
+    "sec": {
+      "accession": "0001652044-25-000091",
+      "form_type": "10-Q",
+      "path": "D:\\G-M\\outputs\\SP100_Selected_Companies_SEC_Financial_Reports_PDF\\Alphabet_Inc\\2025\\2025-10-30_10-Q_report-2025-09-30_0001652044-25-000091.pdf"
+    }
+  }
+}
