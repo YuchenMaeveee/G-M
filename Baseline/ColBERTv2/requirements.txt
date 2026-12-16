@@ -1,0 +1,9 @@
+PyYAML>=6.0,<7
+torch>=2.2
+pylate==1.5.0
+transformers>=4.43,<5
+accelerate>=0.33
+safetensors>=0.4
+pytest>=8.0
+
+openai==3.37.0

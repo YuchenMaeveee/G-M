@@ -1,0 +1,73 @@
+project:
+  gm_root: "F:/G-M"
+  shared_corpus_root: "F:/G-M/outputs/Baselines/BM25/01_corpus"
+  questions_root: "D:/G-M/Questions/02_Data_and_Audit"
+  output_root: "F:/G-M/outputs/Baselines/ColBERTv2"
+  hf_cache_root: "F:/G-M/model_cache/huggingface"
+
+companies:
+  - name: "Alphabet"
+  - name: "Amazon"
+  - name: "Apple"
+  - name: "CocaCola"
+  - name: "JPMorgan"
+  - name: "Meta"
+  - name: "Microsoft"
+  - name: "NVIDIA"
+  - name: "Tesla"
+  - name: "Walmart"
+
+quarters:
+  - "FY2025_Q1"
+  - "FY2025_Q2"
+  - "FY2025_Q3"
+  - "FY2025_Q4"
+
+corpus:
+  chunks_filename: "chunks.jsonl"
+  text_field: "search_text"
+  require_available_time: true
+  require_graph_as_of: true
+  passage_content_tokens: 160
+  passage_overlap_tokens: 32
+
+questions:
+  model_input_relative: "model_input/questions_30_en.jsonl"
+  evaluation_relative: "evaluation/questions_labels_sources_30.jsonl"
+
+colbertv2:
+  model_id: "colbert-ir/colbertv2.0"
+  revision: "c1e84128e85ef755c096a95bdb06b47793b13acf"
+  local_model_path: "F:/G-M/models/retrievers/colbert-ir_colbertv2.0_c1e84128"
+  local_files_only: true
+  device: "cpu"
+  query_length: 32
+  document_length: 180
+  document_batch_size: 2
+  query_batch_size: 1
+  top_k: 10
+  scoring: "exact_maxsim"
+  implementation: "pylate"
+
+model:
+  provider: "openai"
+  model_id: "gpt-4o-mini-2024-07-18"
+  endpoint: "/v1/responses"
+  execution_mode: "direct"
+  api_key_env: "OPENAI_API_KEY"
+  temperature: 0
+  max_output_tokens: 512
+  structured_outputs: true
+  store: false
+  tools_enabled: false
+
+experiment:
+  expected_company_quarters: 40
+  expected_questions_per_company_quarter: 30
+  expected_total_questions: 1200
+  prompt_version: "colbertv2_v1"
+  corpus_contract: "same_frozen_chunks_as_bm25"
+
+evaluation:
+  numeric_relative_error_threshold: 0.10
+
