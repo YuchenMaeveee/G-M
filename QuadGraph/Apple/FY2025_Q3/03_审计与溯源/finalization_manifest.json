@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "apple_fy2025_q3_news_high_precision_v3.0",
+  "created_at_utc": "2026-10-07T06:04:59.2253298Z",
+  "project_root": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3",
+  "source_corpus": {
+    "invalid_json_rows": 0,
+    "path": "D:\\G-M\\outputs\\Apple_Microsoft_news_2020_2025\\Apple_Inc_news.jsonl.gz",
+    "rows": 23536,
+    "sha256": "d1f3da18dae57b8e2657cc5a7e21d665bce5d836494bf8ad26fb763088c66ff1"
+  },
+  "finalization_basis": "USER_REQUESTED_50_TO_100_EXTREME_RELEVANCE_SUBSET",
+  "final_node_ids_sha256": "8e53889bbe21d5dc49ec3a13a78ad6f40803f123069b69d7972c43a959c3603c",
+  "final_outputs": [
+    {
+      "relative_path": "01_最终新闻节点/apple_fy2025_q3_news_nodes.csv",
+      "bytes": 68958,
+      "sha256": "2781f6c92c4b537e3f68c924d10413717a6cb31ffbd076ff1dbd2759e2872861"
+    },
+    {
+      "relative_path": "01_最终新闻节点/apple_fy2025_q3_news_nodes.jsonl",
+      "bytes": 263417,
+      "sha256": "5e2441afc33e1324fc3bf2f46ca291029e62bd403f5676943e6c1cb903239a38"
+    },
+    {
+      "relative_path": "02_后续知识抽取/news_relation_candidates.csv",
+      "bytes": 83583,
+      "sha256": "fb30ac5894e955a05baababdcb26c8634f9298bd26343fd53e31180a06b29898"
+    },
+    {
+      "relative_path": "03_审计与溯源/final_news_summary.json",
+      "bytes": 5808,
+      "sha256": "0dc5f5131ace44b3ff7c50086b5ad98e23fc4e56e3813e10a4ebed146d1b31ae"
+    },
+    {
+      "relative_path": "03_审计与溯源/high_precision_selection_decisions.csv",
+      "bytes": 46448,
+      "sha256": "4945063d710d13c3b09257f807e624ca4c8b41c9a7df9641b3a3b750ac726b49"
+    },
+    {
+      "relative_path": "00_配置与说明/high_precision_selection_config.json",
+      "bytes": 2802,
+      "sha256": "7688e1b2802fc89f512c42a0389da2861b159d66e6f0b58bd957a3679ed6ca1a"
+    }
+  ],
+  "source_coverage_status": "INCOMPLETE_SOURCE_COVERAGE",
+  "selection_audit": {
+    "pre_high_precision_nodes": 174,
+    "final_high_precision_nodes": 52,
+    "dropped_nodes": 122,
+    "decision_file": "03_审计与溯源/high_precision_selection_decisions.csv",
+    "pre_selection_backups": [
+      "03_审计与溯源/pre_high_precision_news_nodes_v2.csv",
+      "03_审计与溯源/pre_high_precision_news_nodes_v2.jsonl",
+      "03_审计与溯源/pre_high_precision_relation_candidates_v2.csv"
+    ]
+  },
+  "recoverability": "All selections are replayable from the preserved v2 inputs and explicit selected-node configuration."
+}

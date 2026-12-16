@@ -1,0 +1,39 @@
+{
+  "verification_status": "VERIFIED",
+  "retrieval_method": "M0_TFIDF_GLOBAL_TOP12_TWO_HOP",
+  "source_graph_quarter": "FY2025Q3",
+  "target_question_quarter": "FY2025Q4",
+  "questions": 30,
+  "retrieval_as_of": "2025-08-01T23:59:59Z",
+  "inputs": {
+    "project_root": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3",
+    "questions": "D:\\G-M\\Questions\\02_Data_and_Audit\\FY2025Q3\\Apple\\model_input\\questions_30_en.jsonl",
+    "questions_sha256": "f196dde32ecda47c442a2368cf3cd475168d9e570574dc2c190a5d1ebed482ab",
+    "retriever": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\90_可复现代码\\scripts\\quadgraph_retrieval.py",
+    "retriever_sha256": "cdb678bf4b9adb24ab4404f7e65c40c3ed6e45eb3cdf1cf75f84e6203cb09984",
+    "retrieval_config": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\00_配置与说明\\retrieval_layer_config.json",
+    "retrieval_config_sha256": "07b07ea30a1964e2dab229a3350b106cf090228d8fb4ff0c8e1b638bf0190b4f"
+  },
+  "output_files": [
+    "m0_fy2025q4_30_subgraphs.jsonl",
+    "m0_fy2025q4_30_subgraph_summary.csv",
+    "m0_fy2025q4_30_subgraph_nodes.csv",
+    "m0_fy2025q4_30_subgraph_edges.csv",
+    "m0_fy2025q4_30_subgraph_quality_report.json"
+  ],
+  "checks": {
+    "expected_unique_question_count": true,
+    "all_edge_endpoints_inside_each_subgraph": true,
+    "all_layer_counts_sum_to_subgraph_nodes": true,
+    "all_queries_use_configured_graph_cutoff": true,
+    "source_graph_precedes_target_question_quarter": true
+  },
+  "totals": {
+    "question_subgraphs": 30,
+    "node_memberships": 1346,
+    "edge_memberships": 3882
+  },
+  "question_set_quarter": "FY2025Q3",
+  "graph_quarter": "FY2025Q3",
+  "answer_source_quarter": "FY2025Q4"
+}

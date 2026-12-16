@@ -1,0 +1,75 @@
+{
+  "dataset_version": "apple_fy2025_q3_knowledge_layer_v1.0",
+  "generated_at": "2026-10-12T14:46:37.113185+08:00",
+  "method": "DETERMINISTIC_AUDITABLE_ENTITY_LINKING_AND_EVENT_EXTRACTION",
+  "generator": {
+    "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\90_可复现代码\\scripts\\build_knowledge_layer.py",
+    "sha256": "bf30893ff9d9292042087a06e35eb2e4b8f7c02bb10ad0fa3f66c1a29101a3dc"
+  },
+  "inputs": [
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\04_统一文档层\\document_nodes.jsonl",
+      "sha256": "8aa7ede6bb5b8151edb84f812de42e734d7e4cfe3739ea0c10caf2626f8c496b"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\04_统一文档层\\extraction_units.jsonl",
+      "sha256": "e5e4740789552e9f4ac2977d606fba1db175748d43327f821a7e7f1c53b937e9"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\02_后续知识抽取\\news_relation_candidates.csv",
+      "sha256": "e5eadf4ccfdf82568c7cbcf2603d489433f757b1f1ce91786cbbeb7f2c6eb7e5"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\00_配置与说明\\knowledge_layer_config.json",
+      "sha256": "a8351809a542d4518c54bfb70a23254d5dc029fc291282c637231be0bb9d42ae"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\05_知识图谱层\\entity_nodes.csv",
+      "sha256": "3a28f5cbb24c1ff5bc5c87506eeeadeece062c29b8b0e923577e4aa2673eda22",
+      "bytes": 18669
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\05_知识图谱层\\event_nodes.csv",
+      "sha256": "6a46432c71abfb87c3d1dafd108ca82ae86a2a2229e16e828e3e665e5d3c1924",
+      "bytes": 33902
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\05_知识图谱层\\knowledge_edges.csv",
+      "sha256": "ffb5c5d09eabd11b83c760d46f36c500cbe683193c264d6e5e4152772212b315",
+      "bytes": 316430
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\05_知识图谱层\\evidence_spans.csv",
+      "sha256": "941756a1d77ac074b870afb328b2594f8f1bceba59aa62e0f0265903edde6e75",
+      "bytes": 84257
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\05_知识图谱层\\review_queue.csv",
+      "sha256": "3cb5df004be8d62ef9894ab7415cd6db60bca2fafedb23f1519ec9661b4594c8",
+      "bytes": 20312
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\05_知识图谱层\\entity_mentions.jsonl",
+      "sha256": "91aa63329d7e0d8670dcda986d7d67fb9076f87fb6f301c9725a55bb3e00c1ba",
+      "bytes": 1927932
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\05_知识图谱层\\event_mentions.jsonl",
+      "sha256": "8ce268d8524e48050a1f92a7a9c8f0b4d8593cbd8de83e4ffca1d614b14af18c",
+      "bytes": 180479
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\05_知识图谱层\\stage2_quality_report.json",
+      "sha256": "f26b4cb69b6fef08411aa51a24844636738a401d0d524622e2f4057bba43c4b1",
+      "bytes": 2638
+    }
+  ],
+  "important_limitations": [
+    "This release is a high-precision deterministic extraction baseline, not an LLM semantic adjudication run.",
+    "CANDIDATE_REVIEW events must be reviewed before use as gold labels or supervised-training targets.",
+    "Legacy news candidate edges were not directly promoted into the canonical graph.",
+    "Financial values are deferred to the Attribute Layer; FinancialConcept nodes contain no numeric observation values."
+  ]
+}

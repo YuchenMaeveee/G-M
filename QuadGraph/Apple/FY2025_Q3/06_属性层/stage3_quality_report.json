@@ -1,0 +1,72 @@
+{
+  "attribute_counts_by_category": {
+    "balance_sheet": 40,
+    "capital_return": 15,
+    "cash_flow": 21,
+    "company_scale": 1,
+    "geographic_revenue": 20,
+    "gross_margin": 20,
+    "income_statement": 77,
+    "liquidity_and_commitments": 2,
+    "liquidity_and_debt": 3,
+    "management_guidance": 7,
+    "product_revenue": 20,
+    "tax_rate": 8
+  },
+  "attribute_counts_by_status": {
+    "AUTO_VERIFIED_CROSS_SOURCE": 19,
+    "AUTO_VERIFIED_PRIMARY_SOURCE": 203,
+    "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE": 7,
+    "MANAGEMENT_REPORTED_PRIMARY_SOURCE": 5
+  },
+  "attribute_counts_by_unit": {
+    "PERCENT": 22,
+    "QUALITATIVE": 2,
+    "SHARES_MILLIONS": 10,
+    "USD_MILLIONS": 187,
+    "USD_PER_SHARE": 13
+  },
+  "checks": {
+    "all_metric_ids_defined": true,
+    "cross_source_revenue_reconciled": true,
+    "every_attribute_has_company_edge": true,
+    "every_attribute_has_evidence": true,
+    "exact_evidence_offsets": true,
+    "known_guidance_values": true,
+    "known_q3_values": true,
+    "no_future_available_time": true,
+    "no_legacy_189_dimension_features": true,
+    "no_news_formal_sources": true,
+    "no_orphan_edge_endpoints": true,
+    "no_unexplained_unit_or_period": true,
+    "no_unresolved_numeric_conflicts": true,
+    "unique_attribute_ids": true,
+    "unique_edge_ids": true,
+    "unique_evidence_ids": true
+  },
+  "counts": {
+    "attribute_edges": 921,
+    "attribute_evidence_spans": 257,
+    "attribute_nodes": 234,
+    "metric_definitions": 75,
+    "news_sourced_formal_attributes": 0,
+    "raw_attribute_assertions": 257,
+    "reconciliation_rows": 23,
+    "unresolved_conflicts": 0
+  },
+  "dataset_version": "apple_fy2025_q3_attribute_layer_v1.0",
+  "generated_at": "2026-10-12T06:48:58Z",
+  "limitations": [
+    "This is a deterministic, curated Apple-quarter baseline, not a universal XBRL parser.",
+    "Rest of Asia Pacific is retained as a scope_key but has no separate Stage-2 entity node.",
+    "Management guidance is forward-looking and must not be interpreted as realized performance."
+  ],
+  "method_notes": [
+    "10-Q exact values outrank rounded earnings-call values.",
+    "The earliest corroborating public time is retained as available_time_first.",
+    "News numbers are excluded from formal attributes in this release.",
+    "Mid-to-high-single-digit revenue guidance remains qualitative; no fabricated numeric range was introduced.",
+    "Cash outflows selected as prediction features are stored as positive magnitudes with an explicit sign_convention."
+  ],
+  "verification_status": "VERIFIED"
+}

@@ -1,0 +1,2933 @@
+{
+  "query": "Apple FY2025 Q3 total net sales and Q4 gross margin guidance",
+  "expanded_query": "Apple FY2025 Q3 total net sales and Q4 gross margin guidance revenue sales net sales 收入 营收 净销售额 gross margin 毛利率 毛利 guidance outlook 指引 展望",
+  "view": {
+    "requested_as_of": "2025-08-01T23:59:59Z",
+    "effective_as_of": "2025-08-01T23:59:59Z",
+    "graph_as_of_cap_applied": false,
+    "candidate_policy": "flag",
+    "eligible_nodes": 418,
+    "eligible_edges": 2361,
+    "community_nodes_enabled": true,
+    "temporal_rule": "A community is available only at graph_as_of because it was fitted on the complete-quarter graph."
+  },
+  "seed_nodes": [
+    {
+      "rank": 1,
+      "node_id": "ATTR:AAPL:52720dde90d1dd03a387",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Gross margin guidance | Apple Inc. | FY2025_Q4_GUIDANCE",
+      "score": 2.07877059,
+      "hop": 0,
+      "via_edge_id": "",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "46 to 47 PERCENT",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "expect gross margin to be between 46% and 47%"
+      ],
+      "provenance_locators": [
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 4298-6972"
+      ]
+    },
+    {
+      "rank": 2,
+      "node_id": "ATTR:AAPL:00f57889761e8a268369",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Revenue growth guidance | Apple Inc. | FY2025_Q4_GUIDANCE",
+      "score": 1.50538281,
+      "hop": 0,
+      "via_edge_id": "",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "mid- to high single digits year-over-year QUALITATIVE",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "expect our September quarter total company revenue to grow mid- to high single digits year-over-year"
+      ],
+      "provenance_locators": [
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 4298-6972"
+      ]
+    },
+    {
+      "rank": 3,
+      "node_id": "ATTR:AAPL:cf6dec3a49fb31fb7aa8",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Gross margin percentage | Apple Inc. | FY2025_Q3",
+      "score": 1.43500473,
+      "hop": 0,
+      "via_edge_id": "",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "46.5 PERCENT",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q",
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "Total gross margin percentage 46.5% 46.3% 46.8% 46.2%",
+        "Company gross margin was 46.5%"
+      ],
+      "provenance_locators": [
+        "PDF page 21; page-text characters 0-2293",
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 0-2264"
+      ]
+    },
+    {
+      "rank": 4,
+      "node_id": "ATTR:AAPL:6cf7bf43d30d916145d0",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Gross margin percentage | Apple Inc. | FY2025_YTD_Q3",
+      "score": 1.41162435,
+      "hop": 0,
+      "via_edge_id": "",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "46.8 PERCENT",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q"
+      ],
+      "evidence_snippets": [
+        "Total gross margin percentage 46.5% 46.3% 46.8% 46.2%"
+      ],
+      "provenance_locators": [
+        "PDF page 21; page-text characters 0-2293"
+      ]
+    },
+    {
+      "rank": 5,
+      "node_id": "ATTR:AAPL:eddaacf0408c9533f3b5",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Gross margin | Apple Inc. | FY2025_Q3",
+      "score": 1.37377493,
+      "hop": 0,
+      "via_edge_id": "",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "43718 USD_MILLIONS",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q"
+      ],
+      "evidence_snippets": [
+        "Gross margin 43,718 39,678 146,860 136,804",
+        "Total gross margin $ 43,718 $ 39,678 $ 146,860 $ 136,804"
+      ],
+      "provenance_locators": [
+        "PDF page 4; page-text characters 0-1434",
+        "PDF page 21; page-text characters 0-2293"
+      ]
+    },
+    {
+      "rank": 6,
+      "node_id": "ATTR:AAPL:359e54a99a5a03a15e92",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Total net sales | Apple Inc. | FY2025_Q3",
+      "score": 1.36439501,
+      "hop": 0,
+      "via_edge_id": "",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "94036 USD_MILLIONS",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q",
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "Total net sales 94,036 85,777 313,695 296,105",
+        "Our revenue of $94 billion"
+      ],
+      "provenance_locators": [
+        "PDF page 4; page-text characters 0-1434",
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 0-2264"
+      ]
+    },
+    {
+      "rank": 7,
+      "node_id": "ATTR:AAPL:04230089de105a051d3d",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Gross margin | Apple Inc. | FY2025_YTD_Q3",
+      "score": 1.35910325,
+      "hop": 0,
+      "via_edge_id": "",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "146860 USD_MILLIONS",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q"
+      ],
+      "evidence_snippets": [
+        "Gross margin 43,718 39,678 146,860 136,804",
+        "Total gross margin $ 43,718 $ 39,678 $ 146,860 $ 136,804"
+      ],
+      "provenance_locators": [
+        "PDF page 4; page-text characters 0-1434",
+        "PDF page 21; page-text characters 0-2293"
+      ]
+    },
+    {
+      "rank": 8,
+      "node_id": "ATTR:AAPL:0d206b67c054dfb72833",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Other income/(expense) guidance | Apple Inc. | FY2025_Q4_GUIDANCE",
+      "score": 1.30936835,
+      "hop": 0,
+      "via_edge_id": "",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "-25 USD_MILLIONS",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "expect OI&E to be around negative $25 million"
+      ],
+      "provenance_locators": [
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 4298-6972"
+      ]
+    }
+  ],
+  "context_nodes": [
+    {
+      "rank": 1,
+      "node_id": "ATTR:AAPL:52720dde90d1dd03a387",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Gross margin guidance | Apple Inc. | FY2025_Q4_GUIDANCE",
+      "score": 2.07877059,
+      "hop": 0,
+      "via_edge_id": "",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "46 to 47 PERCENT",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "expect gross margin to be between 46% and 47%"
+      ],
+      "provenance_locators": [
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 4298-6972"
+      ]
+    },
+    {
+      "rank": 2,
+      "node_id": "DOC:AAPL:FY2025Q3:ECC",
+      "layer": "DOCUMENT",
+      "node_type": "EarningsCall",
+      "label": "Apple Inc. Q3 FY2025 earnings conference call",
+      "score": 1.51225482,
+      "hop": 1,
+      "via_edge_id": "ATTREDGE:dae869492375808afa53",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "status": "SOURCE_AND_PERIOD_VERIFIED",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "Q3 2025 Earnings Call Event date UTC 2025-07-31 21:00 Transcript ID 3511233 Transcript created UTC 2025-08-01 00:26:30 KeyDev ID 1952828274 Apple Inc., Q3 2025 Earnings Call, Jul 31, 2025 Presentation Suhasini Chandramouli Director of Investor Relations Execut"
+      ],
+      "provenance_locators": [
+        "DOCX paragraphs 1366-1428"
+      ]
+    },
+    {
+      "rank": 3,
+      "node_id": "FIN:GROSS_MARGIN",
+      "layer": "KNOWLEDGE",
+      "node_type": "FinancialConcept",
+      "label": "Gross margin",
+      "score": 1.5068523,
+      "hop": 1,
+      "via_edge_id": "ATTREDGE:7fab85bb1f88bb0b65ce",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "status": "CANONICAL_LINKED_ENTITY",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q",
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "gross margins",
+        "gross margin",
+        "Gross Margin",
+        "Gross margin"
+      ],
+      "provenance_locators": [
+        "PDF page 11; page-text characters 2127-4245",
+        "PDF page 21; page-text characters 0-2293",
+        "PDF page 18; page-text characters 0-2206",
+        "PDF page 4; page-text characters 0-1434",
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 4298-6972",
+        "DOCX paragraph 1370; Presentation; speaker Suhasini Chandramouli; characters 0-1535",
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 0-2264",
+        "DOCX paragraph 1421; Questions and Answers; speaker Kevan Parekh; characters 0-1312"
+      ]
+    },
+    {
+      "rank": 4,
+      "node_id": "EVENT:AAPL:cc00c09dbd10f26781d4",
+      "layer": "KNOWLEDGE",
+      "node_type": "Event",
+      "label": "Apple September-quarter 2025 guidance and outlook",
+      "score": 1.50660193,
+      "hop": 1,
+      "via_edge_id": "ATTREDGE:747982fa8290c803ce2b",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "Mac revenue was $8 billion, up 15% year-over-year, driven by continued strength across the portfolio, including MacBook Air, Mac mini and MacBook Pro. We grew in every geographic segment and saw double-digit growth in Europe, Greater China and the rest of Asia Pacific. The Mac installed base reached an all-time high, and we hit a June quarter record for upgraders. In the U.S., customer satisfaction was recently measured at 97%.",
+        "Finally, the situation around tariffs is evolving, so let me provide some color there. For the June quarter, we incurred approximately $800 million of tariff-related costs. For the September quarter, assuming the current global tariff rates, policies and applications do not change for the balance of the quarter and no new tariffs are added, we estimate the impact to add about $1.1 billion to our costs. This estimate should not be used to make projections for future quarters as there are many factors that could change, including tariff rates.",
+        "Products gross margin was 34.5%, down 140 basis points sequentially, driven by mix and tariff-related costs, partly offset by cost savings. Services gross margin was 75.6%, down 10 basis points sequentially. Operating expenses landed at $15.5 billion, up 8% year-over-year. This strong business performance led to June quarter records for both net income at $23.4 billion and diluted earnings per share of $1.57, which was up 12% year-over-year. Operating cash flow was also strong at $27.9 billion.",
+        "In Mac, we had another strong quarter with revenue of $8 billion, up 15% year-over-year, largely driven by the strength of the M4 MacBook Air. We set a June quarter record for upgraders on Mac, and we saw great performance in emerging markets with strong double-digit growth on revenue as well as strong double-digit growth on both upgraders and customers new to Mac.",
+        "Turning to Wearables, Home and Accessories. Revenue was $7.4 billion, and we saw a June quarter record for upgraders to Apple Watch. During the quarter, we marked the 10-year anniversary of Apple Watch, celebrating a decade of helping users navigate their health and fitness journeys. And with watchOS 26 Apple Watch will be more intelligent than ever with smart updates to the workout app and Smart Stack, along with a fresh new design that feels both dynamic and personal.",
+        "Great, Aaron. Thanks for the questions. Let me answer the first one, first around foreign exchange. For Q3, we really had no impact from a foreign exchange standpoint on the year-on-year results. And so -- when we look at both the revenue growth as well as the gross margin, there was virtually no impact from foreign exchange. As we look at going from Q3 to June quarter to the September quarter, again, very, very, as I mentioned earlier, a very small tailwind going from Q3 to Q4 from a foreign exchange standpoint on both revenue as well as gross margin.",
+        "As it relates to the EPIC decision, we -- keep in mind, we only just introduced the change required by the court in the June quarter. And as you know, we don't provide the level of detail. But in general, I would say it was a very, very -- in the U.S., we had a double-digit growth for the U.S. App Store, and we set an all-time record. And so we'll continue to monitor the effects on our business, but we'll continue to innovate and ensure that the App Store delivers the best experience for users and remains a great business opportunity for developers.",
+        "Thank you, Suhasini. Good afternoon, everyone, and thanks for joining the call. Today, we are proud to report a June quarter revenue record of $94 billion, up 10% from a year ago, which was better than we expected. EPS set a June quarter record of $1.57, up 12% year-over-year. We saw an acceleration of growth around the world in the vast majority of markets we track, including Greater China and many emerging markets. And we had June quarter revenue records in more than two dozen countries and regions, including the U.S., Canada, Latin America, Western Europe, the Middle East, India and South Asia. These results were driven by double-digit growth across iPhone, Mac and Services.",
+        "Yes. Thanks for the question. We're making good progress on a more personalized Siri, and we do expect to release the features next year, as we had said earlier, our focus from an AI point of view is on putting AI features across the platform that are deeply personal, private and seamlessly integrated. And of course, we've done that with more than 20 Apple Intelligence features so far from visual intelligence to cleanup to writing tools and all the rest. We are significantly growing our investment, we did during the June quarter, we will again in the September quarter."
+      ],
+      "provenance_locators": [
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 2114-4449",
+        "DOCX paragraph 1371; Presentation; speaker Timothy Cook; characters 10565-12293",
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 0-2264",
+        "DOCX paragraph 1371; Presentation; speaker Timothy Cook; characters 4223-6483",
+        "DOCX paragraph 1371; Presentation; speaker Timothy Cook; characters 6328-8645",
+        "DOCX paragraph 1421; Questions and Answers; speaker Kevan Parekh; characters 0-1312",
+        "DOCX paragraph 1401; Questions and Answers; speaker Kevan Parekh; characters 0-1121",
+        "DOCX paragraph 1371; Presentation; speaker Timothy Cook; characters 0-2250",
+        "DOCX paragraph 1389; Questions and Answers; speaker Timothy Cook; characters 0-1049"
+      ]
+    },
+    {
+      "rank": 5,
+      "node_id": "ATTR:AAPL:00f57889761e8a268369",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Revenue growth guidance | Apple Inc. | FY2025_Q4_GUIDANCE",
+      "score": 1.50538281,
+      "hop": 0,
+      "via_edge_id": "",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "mid- to high single digits year-over-year QUALITATIVE",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "expect our September quarter total company revenue to grow mid- to high single digits year-over-year"
+      ],
+      "provenance_locators": [
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 4298-6972"
+      ]
+    },
+    {
+      "rank": 6,
+      "node_id": "ATTR:AAPL:cf6dec3a49fb31fb7aa8",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Gross margin percentage | Apple Inc. | FY2025_Q3",
+      "score": 1.43500473,
+      "hop": 0,
+      "via_edge_id": "",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "46.5 PERCENT",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q",
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "Total gross margin percentage 46.5% 46.3% 46.8% 46.2%",
+        "Company gross margin was 46.5%"
+      ],
+      "provenance_locators": [
+        "PDF page 21; page-text characters 0-2293",
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 0-2264"
+      ]
+    },
+    {
+      "rank": 7,
+      "node_id": "ATTR:AAPL:6cf7bf43d30d916145d0",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Gross margin percentage | Apple Inc. | FY2025_YTD_Q3",
+      "score": 1.41162435,
+      "hop": 0,
+      "via_edge_id": "",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "46.8 PERCENT",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q"
+      ],
+      "evidence_snippets": [
+        "Total gross margin percentage 46.5% 46.3% 46.8% 46.2%"
+      ],
+      "provenance_locators": [
+        "PDF page 21; page-text characters 0-2293"
+      ]
+    },
+    {
+      "rank": 8,
+      "node_id": "COMPANY:AAPL",
+      "layer": "KNOWLEDGE",
+      "node_type": "Company",
+      "label": "Apple Inc.",
+      "score": 1.38939138,
+      "hop": 1,
+      "via_edge_id": "ATTREDGE:28086a1de1efa879b6c5",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "status": "CANONICAL_LINKED_ENTITY",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "",
+      "source_document_ids": [
+        "NEWS:AAPL:20250402:6ff4b56b41d5",
+        "NEWS:AAPL:20250407:8fbc7efe7269",
+        "NEWS:AAPL:20250407:14b231aa2ee8",
+        "NEWS:AAPL:20250409:6fc48a7f4879",
+        "NEWS:AAPL:20250410:1b6451379558",
+        "NEWS:AAPL:20250410:a26c51aea7d4",
+        "NEWS:AAPL:20250410:eb7b3e290f9e",
+        "NEWS:AAPL:20250412:e63ca2ef1be3",
+        "NEWS:AAPL:20250414:25698583ef81",
+        "NEWS:AAPL:20250415:8ba156c901d4",
+        "NEWS:AAPL:20250415:b52ac15d72c5",
+        "NEWS:AAPL:20250415:fdbdd47c7e1c",
+        "NEWS:AAPL:20250416:cd3d2368e007",
+        "NEWS:AAPL:20250418:c0a20c565cde",
+        "NEWS:AAPL:20250418:f23c0d3dd41b",
+        "NEWS:AAPL:20250418:2016199e1c1c",
+        "NEWS:AAPL:20250418:3598a805bcdb",
+        "NEWS:AAPL:20250422:339036aa79e7",
+        "NEWS:AAPL:20250422:cba7c0f86b31",
+        "NEWS:AAPL:20250423:1e08bbcb066d",
+        "NEWS:AAPL:20250424:538b345c33fa",
+        "NEWS:AAPL:20250425:f6d5b3b9c99b",
+        "NEWS:AAPL:20250505:7f08651a8d95",
+        "NEWS:AAPL:20250505:47a08ede64e2",
+        "NEWS:AAPL:20250505:2d0a47357864",
+        "NEWS:AAPL:20250505:41d918e1d2db",
+        "NEWS:AAPL:20250506:bf01c4b58de1",
+        "NEWS:AAPL:20250507:121684cace91",
+        "NEWS:AAPL:20250507:f6853bd258e5",
+        "NEWS:AAPL:20250507:f785d9f7d2ee",
+        "NEWS:AAPL:20250508:c82c511edae4",
+        "NEWS:AAPL:20250508:e15db66ce6d3",
+        "NEWS:AAPL:20250509:595db5190a3d",
+        "NEWS:AAPL:20250512:71421da39174",
+        "NEWS:AAPL:20250512:80fcff410043",
+        "NEWS:AAPL:20250512:57e762519b25",
+        "NEWS:AAPL:20250513:6dd681c4f538",
+        "NEWS:AAPL:20250514:35a927a6c0ca",
+        "NEWS:AAPL:20250515:6bd47b0cf32b",
+        "NEWS:AAPL:20250515:b14568eaf0c0",
+        "NEWS:AAPL:20250515:c8b5a4d9ad82",
+        "NEWS:AAPL:20250515:52e970f0e700",
+        "NEWS:AAPL:20250516:40080e8b8ad1",
+        "NEWS:AAPL:20250516:bb3d5dd81b06",
+        "NEWS:AAPL:20250517:a7bb69403aa2",
+        "NEWS:AAPL:20250519:48ab8361c314",
+        "NEWS:AAPL:20250519:e392f056099d",
+        "NEWS:AAPL:20250519:ac0c6875dff2",
+        "NEWS:AAPL:20250604:a4d8b731b453",
+        "NEWS:AAPL:20250604:d7676ddd5539",
+        "DOC:AAPL:FY2025Q3:10Q",
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "Apple",
+        "Apple Inc.",
+        "Apple Inc",
+        "AAPL",
+        "apple"
+      ],
+      "provenance_locators": [
+        "JSONL node_id NEWS:AAPL:20250402:6ff4b56b41d5; article characters 0-1441",
+        "JSONL node_id NEWS:AAPL:20250407:8fbc7efe7269; article characters 0-1888",
+        "JSONL node_id NEWS:AAPL:20250407:8fbc7efe7269; article characters 1733-2645",
+        "JSONL node_id NEWS:AAPL:20250407:14b231aa2ee8; article characters 1672-2728",
+        "JSONL node_id NEWS:AAPL:20250407:14b231aa2ee8; article characters 0-1829",
+        "JSONL node_id NEWS:AAPL:20250409:6fc48a7f4879; article characters 0-1137",
+        "JSONL node_id NEWS:AAPL:20250410:1b6451379558; article characters 3455-5345",
+        "JSONL node_id NEWS:AAPL:20250410:1b6451379558; article characters 1644-3611",
+        "JSONL node_id NEWS:AAPL:20250410:1b6451379558; article characters 0-1797",
+        "JSONL node_id NEWS:AAPL:20250410:a26c51aea7d4; article characters 1654-3684",
+        "JSONL node_id NEWS:AAPL:20250410:a26c51aea7d4; article characters 0-1812",
+        "JSONL node_id NEWS:AAPL:20250410:eb7b3e290f9e; article characters 0-779",
+        "JSONL node_id NEWS:AAPL:20250412:e63ca2ef1be3; article characters 0-2333",
+        "JSONL node_id NEWS:AAPL:20250414:25698583ef81; article characters 0-2066",
+        "JSONL node_id NEWS:AAPL:20250415:8ba156c901d4; article characters 0-2236",
+        "JSONL node_id NEWS:AAPL:20250415:b52ac15d72c5; article characters 1733-2968",
+        "JSONL node_id NEWS:AAPL:20250415:b52ac15d72c5; article characters 0-1886",
+        "JSONL node_id NEWS:AAPL:20250415:fdbdd47c7e1c; article characters 0-2300",
+        "JSONL node_id NEWS:AAPL:20250416:cd3d2368e007; article characters 1800-3768",
+        "JSONL node_id NEWS:AAPL:20250416:cd3d2368e007; article characters 0-1954",
+        "JSONL node_id NEWS:AAPL:20250416:cd3d2368e007; article characters 3614-5101",
+        "JSONL node_id NEWS:AAPL:20250418:c0a20c565cde; article characters 0-1880",
+        "JSONL node_id NEWS:AAPL:20250418:c0a20c565cde; article characters 1726-3115",
+        "JSONL node_id NEWS:AAPL:20250418:f23c0d3dd41b; article characters 0-2040",
+        "JSONL node_id NEWS:AAPL:20250418:2016199e1c1c; article characters 0-1977",
+        "JSONL node_id NEWS:AAPL:20250418:3598a805bcdb; article characters 0-1489",
+        "JSONL node_id NEWS:AAPL:20250422:339036aa79e7; article characters 2201-3131",
+        "JSONL node_id NEWS:AAPL:20250422:339036aa79e7; article characters 0-2355",
+        "JSONL node_id NEWS:AAPL:20250422:cba7c0f86b31; article characters 3457-5780",
+        "JSONL node_id NEWS:AAPL:20250422:cba7c0f86b31; article characters 0-1971",
+        "JSONL node_id NEWS:AAPL:20250422:cba7c0f86b31; article characters 1820-3614",
+        "JSONL node_id NEWS:AAPL:20250423:1e08bbcb066d; article characters 0-1819",
+        "JSONL node_id NEWS:AAPL:20250423:1e08bbcb066d; article characters 1666-3490",
+        "JSONL node_id NEWS:AAPL:20250423:1e08bbcb066d; article characters 3332-5185",
+        "JSONL node_id NEWS:AAPL:20250424:538b345c33fa; article characters 3430-4747",
+        "JSONL node_id NEWS:AAPL:20250424:538b345c33fa; article characters 1671-3588",
+        "JSONL node_id NEWS:AAPL:20250424:538b345c33fa; article characters 0-1824",
+        "JSONL node_id NEWS:AAPL:20250425:f6d5b3b9c99b; article characters 0-1826",
+        "JSONL node_id NEWS:AAPL:20250425:f6d5b3b9c99b; article characters 1670-3500",
+        "JSONL node_id NEWS:AAPL:20250425:f6d5b3b9c99b; article characters 3343-4487",
+        "JSONL node_id NEWS:AAPL:20250505:7f08651a8d95; article characters 1676-3538",
+        "JSONL node_id NEWS:AAPL:20250505:7f08651a8d95; article characters 3384-5601",
+        "JSONL node_id NEWS:AAPL:20250505:7f08651a8d95; article characters 0-1834",
+        "JSONL node_id NEWS:AAPL:20250505:47a08ede64e2; article characters 1745-3646",
+        "JSONL node_id NEWS:AAPL:20250505:47a08ede64e2; article characters 0-1902",
+        "JSONL node_id NEWS:AAPL:20250505:47a08ede64e2; article characters 3492-4910",
+        "JSONL node_id NEWS:AAPL:20250505:2d0a47357864; article characters 0-1761",
+        "JSONL node_id NEWS:AAPL:20250505:41d918e1d2db; article characters 0-1680",
+        "JSONL node_id NEWS:AAPL:20250506:bf01c4b58de1; article characters 1722-2940",
+        "JSONL node_id NEWS:AAPL:20250506:bf01c4b58de1; article characters 0-1878",
+        "JSONL node_id NEWS:AAPL:20250507:121684cace91; article characters 0-2076",
+        "JSONL node_id NEWS:AAPL:20250507:f6853bd258e5; article characters 0-2157",
+        "JSONL node_id NEWS:AAPL:20250507:f785d9f7d2ee; article characters 0-1852",
+        "JSONL node_id NEWS:AAPL:20250508:c82c511edae4; article characters 0-1555",
+        "JSONL node_id NEWS:AAPL:20250508:e15db66ce6d3; article characters 0-1851",
+        "JSONL node_id NEWS:AAPL:20250508:e15db66ce6d3; article characters 1699-3580",
+        "JSONL node_id NEWS:AAPL:20250508:e15db66ce6d3; article characters 3425-5668",
+        "JSONL node_id NEWS:AAPL:20250509:595db5190a3d; article characters 1690-3709",
+        "JSONL node_id NEWS:AAPL:20250509:595db5190a3d; article characters 0-1847",
+        "JSONL node_id NEWS:AAPL:20250512:71421da39174; article characters 0-1820",
+        "JSONL node_id NEWS:AAPL:20250512:80fcff410043; article characters 0-1866",
+        "JSONL node_id NEWS:AAPL:20250512:80fcff410043; article characters 1711-2823",
+        "JSONL node_id NEWS:AAPL:20250512:57e762519b25; article characters 0-1970",
+        "JSONL node_id NEWS:AAPL:20250513:6dd681c4f538; article characters 3356-5253",
+        "JSONL node_id NEWS:AAPL:20250513:6dd681c4f538; article characters 1666-3513",
+        "JSONL node_id NEWS:AAPL:20250513:6dd681c4f538; article characters 0-1824",
+        "JSONL node_id NEWS:AAPL:20250513:6dd681c4f538; article characters 5096-6401",
+        "JSONL node_id NEWS:AAPL:20250514:35a927a6c0ca; article characters 0-1808",
+        "JSONL node_id NEWS:AAPL:20250514:35a927a6c0ca; article characters 1653-3578",
+        "JSONL node_id NEWS:AAPL:20250515:6bd47b0cf32b; article characters 1731-3494",
+        "JSONL node_id NEWS:AAPL:20250515:6bd47b0cf32b; article characters 0-1889",
+        "JSONL node_id NEWS:AAPL:20250515:b14568eaf0c0; article characters 0-2283",
+        "JSONL node_id NEWS:AAPL:20250515:c8b5a4d9ad82; article characters 0-2273",
+        "JSONL node_id NEWS:AAPL:20250515:52e970f0e700; article characters 0-1922",
+        "JSONL node_id NEWS:AAPL:20250515:52e970f0e700; article characters 1766-2520",
+        "JSONL node_id NEWS:AAPL:20250516:40080e8b8ad1; article characters 0-1728",
+        "JSONL node_id NEWS:AAPL:20250516:bb3d5dd81b06; article characters 0-1997",
+        "JSONL node_id NEWS:AAPL:20250516:bb3d5dd81b06; article characters 1839-2717",
+        "JSONL node_id NEWS:AAPL:20250517:a7bb69403aa2; article characters 0-287",
+        "JSONL node_id NEWS:AAPL:20250519:48ab8361c314; article characters 0-1988",
+        "JSONL node_id NEWS:AAPL:20250519:e392f056099d; article characters 0-2270",
+        "JSONL node_id NEWS:AAPL:20250519:e392f056099d; article characters 2113-2522",
+        "JSONL node_id NEWS:AAPL:20250519:ac0c6875dff2; article characters 0-2192",
+        "JSONL node_id NEWS:AAPL:20250604:a4d8b731b453; article characters 0-2008",
+        "JSONL node_id NEWS:AAPL:20250604:a4d8b731b453; article characters 1853-3494",
+        "JSONL node_id NEWS:AAPL:20250604:d7676ddd5539; article characters 1784-2439",
+        "JSONL node_id NEWS:AAPL:20250604:d7676ddd5539; article characters 0-1941",
+        "PDF page 21; page-text characters 0-2293",
+        "PDF page 18; page-text characters 2051-4014",
+        "PDF page 9; page-text characters 0-2213",
+        "PDF page 14; page-text characters 0-2465",
+        "PDF page 8; page-text characters 0-1969",
+        "PDF page 17; page-text characters 0-2219",
+        "PDF page 20; page-text characters 0-1782",
+        "PDF page 5; page-text characters 0-1203",
+        "PDF page 24; page-text characters 0-2590",
+        "PDF page 1; page-text characters 0-2323",
+        "PDF page 6; page-text characters 0-1643",
+        "PDF page 17; page-text characters 2063-3809",
+        "PDF page 4; page-text characters 0-1434",
+        "PDF page 11; page-text characters 2127-4245",
+        "PDF page 16; page-text characters 0-601",
+        "PDF page 26; page-text characters 0-2663",
+        "PDF page 7; page-text characters 0-1498",
+        "PDF page 22; page-text characters 0-2774",
+        "PDF page 27; page-text characters 0-983",
+        "PDF page 25; page-text characters 4119-5551",
+        "PDF page 3; page-text characters 0-586",
+        "PDF page 10; page-text characters 0-2003",
+        "PDF page 23; page-text characters 2055-4258",
+        "PDF page 28; page-text characters 0-343",
+        "PDF page 15; page-text characters 0-2071",
+        "PDF page 13; page-text characters 0-34",
+        "PDF page 9; page-text characters 2061-3005",
+        "DOCX paragraph 1371; Presentation; speaker Timothy Cook; characters 10565-12293",
+        "DOCX paragraph 1371; Presentation; speaker Timothy Cook; characters 8489-10723",
+        "DOCX paragraph 1371; Presentation; speaker Timothy Cook; characters 0-2250",
+        "DOCX paragraph 1371; Presentation; speaker Timothy Cook; characters 2093-4377",
+        "DOCX paragraph 1370; Presentation; speaker Suhasini Chandramouli; characters 0-1535",
+        "DOCX paragraph 1383; Questions and Answers; speaker Erik Woodring; characters 0-681",
+        "DOCX paragraph 1395; Questions and Answers; speaker Wamsi Mohan; characters 0-528",
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 4298-6972",
+        "DOCX paragraph 1371; Presentation; speaker Timothy Cook; characters 6328-8645",
+        "DOCX paragraph 1427; Questions and Answers; speaker Suhasini Chandramouli; characters 0-588",
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 2114-4449",
+        "DOCX paragraph 1381; Questions and Answers; speaker Timothy Cook; characters 0-651",
+        "DOCX paragraph 1393; Questions and Answers; speaker Wamsi Mohan; characters 0-416"
+      ]
+    },
+    {
+      "rank": 9,
+      "node_id": "ATTR:AAPL:eddaacf0408c9533f3b5",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Gross margin | Apple Inc. | FY2025_Q3",
+      "score": 1.37377493,
+      "hop": 0,
+      "via_edge_id": "",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "43718 USD_MILLIONS",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q"
+      ],
+      "evidence_snippets": [
+        "Gross margin 43,718 39,678 146,860 136,804",
+        "Total gross margin $ 43,718 $ 39,678 $ 146,860 $ 136,804"
+      ],
+      "provenance_locators": [
+        "PDF page 4; page-text characters 0-1434",
+        "PDF page 21; page-text characters 0-2293"
+      ]
+    },
+    {
+      "rank": 10,
+      "node_id": "ATTR:AAPL:359e54a99a5a03a15e92",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Total net sales | Apple Inc. | FY2025_Q3",
+      "score": 1.36439501,
+      "hop": 0,
+      "via_edge_id": "",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "94036 USD_MILLIONS",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q",
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "Total net sales 94,036 85,777 313,695 296,105",
+        "Our revenue of $94 billion"
+      ],
+      "provenance_locators": [
+        "PDF page 4; page-text characters 0-1434",
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 0-2264"
+      ]
+    },
+    {
+      "rank": 11,
+      "node_id": "ATTR:AAPL:04230089de105a051d3d",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Gross margin | Apple Inc. | FY2025_YTD_Q3",
+      "score": 1.35910325,
+      "hop": 0,
+      "via_edge_id": "",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "146860 USD_MILLIONS",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q"
+      ],
+      "evidence_snippets": [
+        "Gross margin 43,718 39,678 146,860 136,804",
+        "Total gross margin $ 43,718 $ 39,678 $ 146,860 $ 136,804"
+      ],
+      "provenance_locators": [
+        "PDF page 4; page-text characters 0-1434",
+        "PDF page 21; page-text characters 0-2293"
+      ]
+    },
+    {
+      "rank": 12,
+      "node_id": "ATTR:AAPL:0d206b67c054dfb72833",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Other income/(expense) guidance | Apple Inc. | FY2025_Q4_GUIDANCE",
+      "score": 1.30936835,
+      "hop": 0,
+      "via_edge_id": "",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "-25 USD_MILLIONS",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "expect OI&E to be around negative $25 million"
+      ],
+      "provenance_locators": [
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 4298-6972"
+      ]
+    },
+    {
+      "rank": 13,
+      "node_id": "FIN:REVENUE",
+      "layer": "KNOWLEDGE",
+      "node_type": "FinancialConcept",
+      "label": "Revenue",
+      "score": 1.10816263,
+      "hop": 1,
+      "via_edge_id": "ATTREDGE:943be340253e8e9d5cd2",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "status": "CANONICAL_LINKED_ENTITY",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "",
+      "source_document_ids": [
+        "NEWS:AAPL:20250407:14b231aa2ee8",
+        "NEWS:AAPL:20250410:1b6451379558",
+        "NEWS:AAPL:20250414:25698583ef81",
+        "NEWS:AAPL:20250415:b52ac15d72c5",
+        "NEWS:AAPL:20250418:3598a805bcdb",
+        "NEWS:AAPL:20250505:7f08651a8d95",
+        "NEWS:AAPL:20250505:2d0a47357864",
+        "NEWS:AAPL:20250506:bf01c4b58de1",
+        "NEWS:AAPL:20250507:f6853bd258e5",
+        "NEWS:AAPL:20250507:f785d9f7d2ee",
+        "NEWS:AAPL:20250508:c82c511edae4",
+        "NEWS:AAPL:20250509:595db5190a3d",
+        "NEWS:AAPL:20250516:40080e8b8ad1",
+        "NEWS:AAPL:20250519:48ab8361c314",
+        "NEWS:AAPL:20250604:d7676ddd5539",
+        "DOC:AAPL:FY2025Q3:10Q",
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "revenue",
+        "sales",
+        "Sales",
+        "net sales",
+        "Total net sales",
+        "Net sales",
+        "total net sales",
+        "net\nsales",
+        "Revenue"
+      ],
+      "provenance_locators": [
+        "JSONL node_id NEWS:AAPL:20250407:14b231aa2ee8; article characters 1672-2728",
+        "JSONL node_id NEWS:AAPL:20250410:1b6451379558; article characters 1644-3611",
+        "JSONL node_id NEWS:AAPL:20250410:1b6451379558; article characters 0-1797",
+        "JSONL node_id NEWS:AAPL:20250414:25698583ef81; article characters 0-2066",
+        "JSONL node_id NEWS:AAPL:20250415:b52ac15d72c5; article characters 0-1886",
+        "JSONL node_id NEWS:AAPL:20250418:3598a805bcdb; article characters 0-1489",
+        "JSONL node_id NEWS:AAPL:20250505:7f08651a8d95; article characters 1676-3538",
+        "JSONL node_id NEWS:AAPL:20250505:7f08651a8d95; article characters 0-1834",
+        "JSONL node_id NEWS:AAPL:20250505:2d0a47357864; article characters 0-1761",
+        "JSONL node_id NEWS:AAPL:20250506:bf01c4b58de1; article characters 0-1878",
+        "JSONL node_id NEWS:AAPL:20250507:f6853bd258e5; article characters 0-2157",
+        "JSONL node_id NEWS:AAPL:20250507:f785d9f7d2ee; article characters 0-1852",
+        "JSONL node_id NEWS:AAPL:20250508:c82c511edae4; article characters 0-1555",
+        "JSONL node_id NEWS:AAPL:20250509:595db5190a3d; article characters 1690-3709",
+        "JSONL node_id NEWS:AAPL:20250516:40080e8b8ad1; article characters 0-1728",
+        "JSONL node_id NEWS:AAPL:20250519:48ab8361c314; article characters 0-1988",
+        "JSONL node_id NEWS:AAPL:20250604:d7676ddd5539; article characters 1784-2439",
+        "PDF page 17; page-text characters 2063-3809",
+        "PDF page 4; page-text characters 0-1434",
+        "PDF page 18; page-text characters 2051-4014",
+        "PDF page 20; page-text characters 0-1782",
+        "PDF page 9; page-text characters 2061-3005",
+        "PDF page 9; page-text characters 0-2213",
+        "PDF page 15; page-text characters 0-2071",
+        "PDF page 12; page-text characters 0-2790",
+        "PDF page 21; page-text characters 0-2293",
+        "PDF page 22; page-text characters 0-2774",
+        "PDF page 11; page-text characters 2127-4245",
+        "PDF page 6; page-text characters 0-1643",
+        "PDF page 26; page-text characters 0-2663",
+        "PDF page 25; page-text characters 0-2213",
+        "PDF page 8; page-text characters 0-1969",
+        "PDF page 3; page-text characters 0-586",
+        "PDF page 18; page-text characters 0-2206",
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 0-2264",
+        "DOCX paragraph 1371; Presentation; speaker Timothy Cook; characters 6328-8645",
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 4298-6972",
+        "DOCX paragraph 1371; Presentation; speaker Timothy Cook; characters 0-2250",
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 2114-4449",
+        "DOCX paragraph 1421; Questions and Answers; speaker Kevan Parekh; characters 0-1312",
+        "DOCX paragraph 1371; Presentation; speaker Timothy Cook; characters 4223-6483",
+        "DOCX paragraph 1390; Questions and Answers; speaker Benjamin Reitzes; characters 0-596",
+        "DOCX paragraph 1371; Presentation; speaker Timothy Cook; characters 8489-10723",
+        "DOCX paragraph 1371; Presentation; speaker Timothy Cook; characters 2093-4377",
+        "DOCX paragraph 1370; Presentation; speaker Suhasini Chandramouli; characters 0-1535",
+        "DOCX paragraph 1401; Questions and Answers; speaker Kevan Parekh; characters 0-1121"
+      ]
+    },
+    {
+      "rank": 14,
+      "node_id": "DOC:AAPL:FY2025Q3:10Q",
+      "layer": "DOCUMENT",
+      "node_type": "SECReport",
+      "label": "Apple Inc. Form 10-Q for the fiscal quarter ended 2025-06-28",
+      "score": 1.04361863,
+      "hop": 1,
+      "via_edge_id": "ATTREDGE:2c14a67ab95b2d2cf72d",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "SOURCE_AND_PERIOD_VERIFIED",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q"
+      ],
+      "evidence_snippets": [
+        "[PDF_PAGE_001] UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 10-Q (Mark One) ☒ QUARTERLY REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the quarterly period ended June 28, 2025 or ☐ TRANSITION R"
+      ],
+      "provenance_locators": [
+        "PDF pages 1-28"
+      ]
+    },
+    {
+      "rank": 15,
+      "node_id": "EVENT:AAPL:cd747a84627dadc380c6",
+      "layer": "KNOWLEDGE",
+      "node_type": "Event",
+      "label": "Apple FY2025 Q3 financial results",
+      "score": 1.0403982,
+      "hop": 1,
+      "via_edge_id": "ATTREDGE:c2aecf134cccde9637e2",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_MULTI_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q",
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "Net income $ 23,434 $ 21,448 $ 84,544 $ 79,000",
+        "Products and Services Performance The following table shows net sales by category for the three- and nine-month periods ended June 28, 2025 and June 29, 2024 (dollars in millions): Three Months Ended Nine Months Ended June 28, 2025 June 29, 2024 Change June 28, 2025 June 29, 2024 Change iPhone $ 44,582 $ 39,296 13 % $ 160,561 $ 154,961 4 % Mac 8,046 7,009 15 % 24,982 22,240 12 % iPad 6,581 7,162 (8)% 21,071 19,744 7 % Wearables, Home and Accessories 7,404 8,097 (9)% 26,673 27,963 (5)% Services 27,423 24,213 13 % 80,408 71,197 13 % Total net sales $ 94,036 $ 85,777 10 % $ 313,695 $ 296,105 6 % iPhone iPhone net sales increased during the third quarter and first nine months of 2025 compared to the same periods in 2024 due to higher net sales of Pro models.",
+        "2% Products Gross Margin Products gross margin increased during the third quarter of 2025 compared to the third quarter of 2024 due primarily to a different mix of products and favorable costs, partially offset by tariffs.",
+        "CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS (Unaudited) (In millions) Nine Months Ended June 28, 2025 June 29, 2024 Cash, cash equivalents, and restricted cash and cash equivalents, beginning balances $ 29,943 $ 30,737 Operating activities: Net income 84,544 79,000 Adjustments to reconcile net income to cash generated by operating activities: Depreciation and amortization 8,571 8,534 Share-based compensation expense 9,680 8,830 Other (1,748) (1,964) Changes in operating assets and liabilities: Accounts receivable, net 5,685 6,697 Vendor non-trade receivables 13,555 11,100 Inventories 1,223 41 Other current and non-current assets (6,116) (5,626) Accounts payable (18,479) (15,171) Other current and non-current liabilities (15,161) 2 Cash generated by operating activities 81,754 91,443 Investing activities: Purchases of marketable securities (17,591) (38,074) Proceeds from maturities of marketable securities 35,036 39,838 Proceeds from sales of marketable securities 10,785 7,382 Payments for acquisition of property, plant and equipment (9,473) (6,539) Other (975) (1,117) Cash generated by investing activities 17,782 1,490 Financing activities: Payments for taxes related to net share settlement of equity awards (5,719) (5,163) Payments for dividends and dividend equivalents (11,559) (11,430) Repurchases of common stock (70,579) (69,866) Proceeds from issuance of term debt, net 4,481 — Repayments of term debt (9,682) (7,400) Repayments of commercial paper, net (65) (2,985) Other (87) (191) Cash used in financing activities (93,210) (97,035) Increase/(Decrease) in cash, cash equivalents, and restricted cash and cash equivalents 6,326 (4,102) Cash, cash equivalents, and restricted cash and cash equivalents, ending balances $ 36,269 $ 26,635 Supplemental cash flow disclosure: Cash paid for income taxes, net $ 37,332 $ 19,230 See accompanying Notes to Condensed Consolidated Financial Statements.",
+        "ended June 28, 2025 and June 29, 2024 (dollars in millions): Three Months Ended Nine Months Ended June 28, 2025 June 29, 2024 Change June 28, 2025 June 29, 2024 Change Americas $ 41,198 $ 37,678 9 % $ 134,161 $ 125,381 7 % Europe 24,014 21,884 10 % 82,329 76,404 8 % Greater China 15,369 14,728 4 % 49,884 51,919 (4)% Japan 5,782 5,097 13 % 22,067 19,126 15 % Rest of Asia Pacific 7,673 6,390 20 % 25,254 23,275 9 % Total net sales $ 94,036 $ 85,777 10 % $ 313,695 $ 296,105 6 % Americas Americas net sales increased during the third quarter and first nine months of 2025 compared to the same periods in 2024 due primarily to higher net sales of iPhone and Services.",
+        "Operating Expenses Operating expenses for the three- and nine-month periods ended June 28, 2025 and June 29, 2024, were as follows (dollars in millions): Three Months Ended Nine Months Ended June 28, 2025 June 29, 2024 June 28, 2025 June 29, 2024 Research and development $ 8,866 $ 8,006 $ 25,684 $ 23,605 Percentage of total net sales 9% 9% 8% 8% Selling, general and administrative $ 6,650 $ 6,320 $ 20,553 $ 19,574 Percentage of total net sales 7% 7% 7% 7% Total operating expenses $ 15,516 $ 14,326 $ 46,237 $ 43,179 Percentage of total net sales 17% 17% 15% 15% Research and Development The growth in research and development (“R&D”) expense during the third quarter and first nine months of 2025 compared to the same periods in 2024 was driven primarily by increases in headcount-related expenses and infrastructure-related costs.",
+        "Thank you, Suhasini. Good afternoon, everyone, and thanks for joining the call. Today, we are proud to report a June quarter revenue record of $94 billion, up 10% from a year ago, which was better than we expected. EPS set a June quarter record of $1.57, up 12% year-over-year. We saw an acceleration of growth around the world in the vast majority of markets we track, including Greater China and many emerging markets. And we had June quarter revenue records in more than two dozen countries and regions, including the U.S., Canada, Latin America, Western Europe, the Middle East, India and South Asia. These results were driven by double-digit growth across iPhone, Mac and Services.",
+        "Products gross margin was 34.5%, down 140 basis points sequentially, driven by mix and tariff-related costs, partly offset by cost savings. Services gross margin was 75.6%, down 10 basis points sequentially. Operating expenses landed at $15.5 billion, up 8% year-over-year. This strong business performance led to June quarter records for both net income at $23.4 billion and diluted earnings per share of $1.57, which was up 12% year-over-year. Operating cash flow was also strong at $27.9 billion.",
+        "The App Store meanwhile continues to be the very best place to discover the latest apps from developers around the world in a safe and trusted way and App Store revenue grew double digits year-over-year, setting a June quarter record.",
+        "Yes, this is Kevan. Let me take that one. In general, I think just reminding, I think you just said, we had a very strong Services quarter, we had an all-time record at the $27.4 billion, up 13%. The one thing I would also say is our services performance was broad-based. So we also saw strength in developed and emerging markets, both parts of the world had double-digit growth. We also saw a sequential acceleration across the majority of our categories, including cloud services, where I mentioned in the prepared remarks that we had an all-time revenue record.",
+        "Wearables, Home and Accessories revenue was $7.4 billion, down 9% year-over-year. This was driven by a difficult compare on accessories due to the prior year's iPad launches that I just referred to. The Apple Watch installed base reached a new all-time high with over half of customers purchasing an Apple Watch during the quarter being new to the product. We also set a quarterly record for upgraders on Apple Watch and the latest customer satisfaction for Watch in the U.S. was reported at 97%.",
+        "Turning to Wearables, Home and Accessories. Revenue was $7.4 billion, and we saw a June quarter record for upgraders to Apple Watch. During the quarter, we marked the 10-year anniversary of Apple Watch, celebrating a decade of helping users navigate their health and fitness journeys. And with watchOS 26 Apple Watch will be more intelligent than ever with smart updates to the workout app and Smart Stack, along with a fresh new design that feels both dynamic and personal."
+      ],
+      "provenance_locators": [
+        "PDF page 5; page-text characters 0-1203",
+        "PDF page 20; page-text characters 0-1782",
+        "PDF page 21; page-text characters 0-2293",
+        "PDF page 8; page-text characters 0-1969",
+        "PDF page 18; page-text characters 2051-4014",
+        "PDF page 4; page-text characters 0-1434",
+        "PDF page 22; page-text characters 0-2774",
+        "DOCX paragraph 1371; Presentation; speaker Timothy Cook; characters 0-2250",
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 0-2264",
+        "DOCX paragraph 1371; Presentation; speaker Timothy Cook; characters 8489-10723",
+        "DOCX paragraph 1401; Questions and Answers; speaker Kevan Parekh; characters 0-1121",
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 2114-4449",
+        "DOCX paragraph 1371; Presentation; speaker Timothy Cook; characters 6328-8645",
+        "DOCX paragraph 1371; Presentation; speaker Timothy Cook; characters 4223-6483",
+        "DOCX paragraph 1371; Presentation; speaker Timothy Cook; characters 2093-4377"
+      ]
+    },
+    {
+      "rank": 16,
+      "node_id": "COMM:AAPL:48c92d844c98b83a4ee1",
+      "layer": "COMMUNITY",
+      "node_type": "DisclosureCommunity",
+      "label": "FY2025 Q3财务业绩、资本配置与管理层指引",
+      "score": 0.94460346,
+      "hop": 1,
+      "via_edge_id": "COMMMEMBER:99cabca700fcc01eb516",
+      "effective_available_time": "2025-08-01T23:59:59Z",
+      "status": "AUTO_CLUSTERED_CANDIDATE_RETRIEVAL_STRUCTURE",
+      "candidate_only": true,
+      "needs_review": false,
+      "value_display": "",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q",
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [],
+      "provenance_locators": []
+    },
+    {
+      "rank": 17,
+      "node_id": "ATTR:AAPL:0d939f1d0d9ac252fd06",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Services revenue growth guidance | Services | FY2025_Q4_GUIDANCE",
+      "score": 0.83984972,
+      "hop": 2,
+      "via_edge_id": "ATTREDGE:6df8be9305c8c90c31d1",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "similar to the June-quarter year-over-year rate QUALITATIVE",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "expect Services revenue to grow at a year-over-year rate similar to what we reported in the June quarter"
+      ],
+      "provenance_locators": [
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 4298-6972"
+      ]
+    },
+    {
+      "rank": 18,
+      "node_id": "ATTR:AAPL:a436ae371e1151f6b5b4",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Effective tax rate guidance | Apple Inc. | FY2025_Q4_GUIDANCE",
+      "score": 0.83875566,
+      "hop": 2,
+      "via_edge_id": "ATTREDGE:62f5fca3ae3d6f6c0ae9",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "17 PERCENT",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "tax rate to be around 17%"
+      ],
+      "provenance_locators": [
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 4298-6972"
+      ]
+    },
+    {
+      "rank": 19,
+      "node_id": "ATTR:AAPL:9425cdffe21cabcf7e04",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Operating expense guidance | Apple Inc. | FY2025_Q4_GUIDANCE",
+      "score": 0.83518137,
+      "hop": 2,
+      "via_edge_id": "ATTREDGE:2e320427a7a8e3a1f9f9",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "15600 to 15800 USD_MILLIONS",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "expect operating expenses to be between $15.6 billion and $15.8 billion"
+      ],
+      "provenance_locators": [
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 4298-6972"
+      ]
+    },
+    {
+      "rank": 20,
+      "node_id": "ATTR:AAPL:9ecf8dd58f343a02fd84",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Gross margin percentage | Services | FY2025_Q3",
+      "score": 0.83332729,
+      "hop": 2,
+      "via_edge_id": "ATTREDGE:1e391cefe53bcfad1d71",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "75.6 PERCENT",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q",
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "Services 75.6% 74.0% 75.5% 73.8%",
+        "Services gross margin was 75.6%"
+      ],
+      "provenance_locators": [
+        "PDF page 21; page-text characters 0-2293",
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 0-2264"
+      ]
+    },
+    {
+      "rank": 21,
+      "node_id": "ATTR:AAPL:ecf60a53edc3c2adca0f",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Gross margin percentage | Products | FY2025_Q3",
+      "score": 0.83258806,
+      "hop": 2,
+      "via_edge_id": "ATTREDGE:6738841a6e373ceb14c7",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "34.5 PERCENT",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q",
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "Products 34.5% 35.3% 36.9% 37.5%",
+        "Products gross margin was 34.5%"
+      ],
+      "provenance_locators": [
+        "PDF page 21; page-text characters 0-2293",
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 0-2264"
+      ]
+    },
+    {
+      "rank": 22,
+      "node_id": "ATTR:AAPL:af57928f1cbe84c774c2",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Estimated tariff-related cost impact | Apple Inc. | FY2025_Q4_GUIDANCE",
+      "score": 0.82653839,
+      "hop": 2,
+      "via_edge_id": "ATTREDGE:c1dc77d4814897ab08ea",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "1100 USD_MILLIONS",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "we estimate the impact to add about $1.1 billion to our costs"
+      ],
+      "provenance_locators": [
+        "DOCX paragraph 1371; Presentation; speaker Timothy Cook; characters 10565-12293"
+      ]
+    },
+    {
+      "rank": 23,
+      "node_id": "ATTR:AAPL:4a62e87edbad33220283",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Gross margin percentage | Apple Inc. | FY2024_Q3_COMPARATIVE",
+      "score": 0.79499704,
+      "hop": 2,
+      "via_edge_id": "ATTREDGE:0e874bf1a10f21330a6f",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "46.3 PERCENT",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q"
+      ],
+      "evidence_snippets": [
+        "Total gross margin percentage 46.5% 46.3% 46.8% 46.2%"
+      ],
+      "provenance_locators": [
+        "PDF page 21; page-text characters 0-2293"
+      ]
+    },
+    {
+      "rank": 24,
+      "node_id": "ATTR:AAPL:a150a60a4ca523edff43",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Gross margin percentage | Apple Inc. | FY2024_YTD_Q3_COMPARATIVE",
+      "score": 0.79427195,
+      "hop": 2,
+      "via_edge_id": "ATTREDGE:92e8460f4768d4a18a61",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "46.2 PERCENT",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q"
+      ],
+      "evidence_snippets": [
+        "Total gross margin percentage 46.5% 46.3% 46.8% 46.2%"
+      ],
+      "provenance_locators": [
+        "PDF page 21; page-text characters 0-2293"
+      ]
+    },
+    {
+      "rank": 25,
+      "node_id": "ATTR:AAPL:48b40a398bb5c7ae722f",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Gross margin | Services | FY2025_Q3",
+      "score": 0.79287807,
+      "hop": 2,
+      "via_edge_id": "ATTREDGE:7c3b3edb5644bdf26462",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "20725 USD_MILLIONS",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q"
+      ],
+      "evidence_snippets": [
+        "Services 20,725 17,917 60,670 52,563"
+      ],
+      "provenance_locators": [
+        "PDF page 21; page-text characters 0-2293"
+      ]
+    },
+    {
+      "rank": 26,
+      "node_id": "ATTR:AAPL:e619f0dca922295383e6",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Gross margin | Services | FY2025_YTD_Q3",
+      "score": 0.79190727,
+      "hop": 2,
+      "via_edge_id": "ATTREDGE:e8ea5dd7214417c4ac6c",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "60670 USD_MILLIONS",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q"
+      ],
+      "evidence_snippets": [
+        "Services 20,725 17,917 60,670 52,563"
+      ],
+      "provenance_locators": [
+        "PDF page 21; page-text characters 0-2293"
+      ]
+    },
+    {
+      "rank": 27,
+      "node_id": "ATTR:AAPL:65787efbebb18a32fe52",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Gross margin | Apple Inc. | FY2024_Q3_COMPARATIVE",
+      "score": 0.79155483,
+      "hop": 2,
+      "via_edge_id": "ATTREDGE:26ad8ae1252f096443d8",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "39678 USD_MILLIONS",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q"
+      ],
+      "evidence_snippets": [
+        "Gross margin 43,718 39,678 146,860 136,804",
+        "Total gross margin $ 43,718 $ 39,678 $ 146,860 $ 136,804"
+      ],
+      "provenance_locators": [
+        "PDF page 4; page-text characters 0-1434",
+        "PDF page 21; page-text characters 0-2293"
+      ]
+    },
+    {
+      "rank": 28,
+      "node_id": "ATTR:AAPL:d91ab5d6178577871ce5",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Gross margin | Apple Inc. | FY2024_YTD_Q3_COMPARATIVE",
+      "score": 0.79130465,
+      "hop": 2,
+      "via_edge_id": "ATTREDGE:11afdbb374ff87d03fc4",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "136804 USD_MILLIONS",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q"
+      ],
+      "evidence_snippets": [
+        "Total gross margin $ 43,718 $ 39,678 $ 146,860 $ 136,804",
+        "Gross margin 43,718 39,678 146,860 136,804"
+      ],
+      "provenance_locators": [
+        "PDF page 21; page-text characters 0-2293",
+        "PDF page 4; page-text characters 0-1434"
+      ]
+    },
+    {
+      "rank": 29,
+      "node_id": "FIN:NET_INCOME",
+      "layer": "KNOWLEDGE",
+      "node_type": "FinancialConcept",
+      "label": "Net income",
+      "score": 0.73250273,
+      "hop": 2,
+      "via_edge_id": "EDGE:178c25fd2c1c34ad38c7",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "status": "CANONICAL_LINKED_ENTITY",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "",
+      "source_document_ids": [
+        "NEWS:AAPL:20250410:1b6451379558",
+        "NEWS:AAPL:20250505:7f08651a8d95",
+        "NEWS:AAPL:20250507:f6853bd258e5",
+        "NEWS:AAPL:20250515:c8b5a4d9ad82",
+        "DOC:AAPL:FY2025Q3:10Q",
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "profit",
+        "profits",
+        "net\nincome",
+        "Net income",
+        "net income"
+      ],
+      "provenance_locators": [
+        "JSONL node_id NEWS:AAPL:20250410:1b6451379558; article characters 1644-3611",
+        "JSONL node_id NEWS:AAPL:20250505:7f08651a8d95; article characters 1676-3538",
+        "JSONL node_id NEWS:AAPL:20250507:f6853bd258e5; article characters 0-2157",
+        "JSONL node_id NEWS:AAPL:20250515:c8b5a4d9ad82; article characters 0-2273",
+        "PDF page 5; page-text characters 0-1203",
+        "PDF page 7; page-text characters 0-1498",
+        "PDF page 10; page-text characters 0-2003",
+        "PDF page 23; page-text characters 2055-4258",
+        "PDF page 8; page-text characters 0-1969",
+        "PDF page 4; page-text characters 0-1434",
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 0-2264"
+      ]
+    },
+    {
+      "rank": 30,
+      "node_id": "FIN:CASH_FLOW_OPERATIONS",
+      "layer": "KNOWLEDGE",
+      "node_type": "FinancialConcept",
+      "label": "Operating cash flow",
+      "score": 0.72370338,
+      "hop": 2,
+      "via_edge_id": "EDGE:945db3ed573b94522ec1",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "status": "CANONICAL_LINKED_ENTITY",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q",
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "cash generated by operating activities",
+        "Cash generated by operating activities",
+        "Operating cash flow"
+      ],
+      "provenance_locators": [
+        "PDF page 8; page-text characters 0-1969",
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 0-2264"
+      ]
+    },
+    {
+      "rank": 31,
+      "node_id": "FIN:OPERATING_EXPENSES",
+      "layer": "KNOWLEDGE",
+      "node_type": "FinancialConcept",
+      "label": "Operating expenses",
+      "score": 0.72285714,
+      "hop": 2,
+      "via_edge_id": "EDGE:cb0d8763cd6311af118f",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "status": "CANONICAL_LINKED_ENTITY",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q",
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "Operating expenses",
+        "operating expenses",
+        "operating\nexpenses",
+        "Operating Expenses"
+      ],
+      "provenance_locators": [
+        "PDF page 22; page-text characters 0-2774",
+        "PDF page 4; page-text characters 0-1434",
+        "PDF page 17; page-text characters 2063-3809",
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 4298-6972",
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 0-2264",
+        "DOCX paragraph 1370; Presentation; speaker Suhasini Chandramouli; characters 0-1535"
+      ]
+    },
+    {
+      "rank": 32,
+      "node_id": "ATTR:AAPL:c850dc6dd6361079fc92",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Gross margin | Products | FY2025_Q3",
+      "score": 0.58994518,
+      "hop": 2,
+      "via_edge_id": "ATTREDGE:e938cd5e67dac3c9bcb8",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "22993 USD_MILLIONS",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q"
+      ],
+      "evidence_snippets": [
+        "Products $ 22,993 $ 21,761 $ 86,190 $ 84,241"
+      ],
+      "provenance_locators": [
+        "PDF page 21; page-text characters 0-2293"
+      ]
+    },
+    {
+      "rank": 33,
+      "node_id": "ATTR:AAPL:fb01fc6b46b70640cead",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Total net sales | Apple Inc. | FY2025_YTD_Q3",
+      "score": 0.58702914,
+      "hop": 2,
+      "via_edge_id": "ATTREDGE:66075005737793fee0ad",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "313695 USD_MILLIONS",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q"
+      ],
+      "evidence_snippets": [
+        "Total net sales 94,036 85,777 313,695 296,105"
+      ],
+      "provenance_locators": [
+        "PDF page 4; page-text characters 0-1434"
+      ]
+    },
+    {
+      "rank": 34,
+      "node_id": "ATTR:AAPL:97d0e3f6177503de50b3",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Total net sales | Apple Inc. | FY2024_Q3_COMPARATIVE",
+      "score": 0.58518916,
+      "hop": 2,
+      "via_edge_id": "ATTREDGE:6648a39b85d061f3e1da",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "85777 USD_MILLIONS",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q"
+      ],
+      "evidence_snippets": [
+        "Total net sales 94,036 85,777 313,695 296,105"
+      ],
+      "provenance_locators": [
+        "PDF page 4; page-text characters 0-1434"
+      ]
+    },
+    {
+      "rank": 35,
+      "node_id": "ATTR:AAPL:62515172f6f799fce938",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Total net sales | Apple Inc. | FY2024_YTD_Q3_COMPARATIVE",
+      "score": 0.5847806,
+      "hop": 2,
+      "via_edge_id": "ATTREDGE:f730bbdccb6f6ee12fec",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "296105 USD_MILLIONS",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q"
+      ],
+      "evidence_snippets": [
+        "Total net sales 94,036 85,777 313,695 296,105"
+      ],
+      "provenance_locators": [
+        "PDF page 4; page-text characters 0-1434"
+      ]
+    },
+    {
+      "rank": 36,
+      "node_id": "ATTR:AAPL:51a5c0f2fc4ec99e7825",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Services net sales | Services | FY2025_Q3",
+      "score": 0.57700536,
+      "hop": 2,
+      "via_edge_id": "ATTREDGE:c35d2f3aaf6bca2ea043",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "27423 USD_MILLIONS",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q",
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "Services 27,423 24,213 80,408 71,197",
+        "Services revenue was $27.4 billion"
+      ],
+      "provenance_locators": [
+        "PDF page 4; page-text characters 0-1434",
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 0-2264"
+      ]
+    },
+    {
+      "rank": 37,
+      "node_id": "ATTR:AAPL:1f26192a29d3babb4a92",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Product-category net sales | Mac | FY2025_Q3",
+      "score": 0.57661385,
+      "hop": 2,
+      "via_edge_id": "ATTREDGE:0616b7ee48c7852f1a4f",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "8046 USD_MILLIONS",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q",
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "Mac 8,046 7,009 15 % 24,982 22,240 12 %",
+        "Mac revenue was $8 billion"
+      ],
+      "provenance_locators": [
+        "PDF page 20; page-text characters 0-1782",
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 0-2264"
+      ]
+    },
+    {
+      "rank": 38,
+      "node_id": "ATTR:AAPL:8ab4d7fe763caf0e31ad",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Product-category net sales | Services | FY2025_Q3",
+      "score": 0.57506772,
+      "hop": 2,
+      "via_edge_id": "ATTREDGE:102312bc0a114943d4b9",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "27423 USD_MILLIONS",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q",
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "Services 27,423 24,213 13 % 80,408 71,197 13 %",
+        "Our Services revenue reached an all-time high of $27.4 billion"
+      ],
+      "provenance_locators": [
+        "PDF page 20; page-text characters 0-1782",
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 2114-4449"
+      ]
+    },
+    {
+      "rank": 39,
+      "node_id": "ATTR:AAPL:ae4ebd015abf2406ad3a",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Products net sales | Products | FY2025_Q3",
+      "score": 0.57483969,
+      "hop": 2,
+      "via_edge_id": "ATTREDGE:f1ec39352bcd8c73720a",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "66613 USD_MILLIONS",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q",
+        "DOC:AAPL:FY2025Q3:ECC"
+      ],
+      "evidence_snippets": [
+        "Products $ 66,613 $ 61,564 $ 233,287 $ 224,908",
+        "Products revenue was $66.6 billion"
+      ],
+      "provenance_locators": [
+        "PDF page 4; page-text characters 0-1434",
+        "DOCX paragraph 1372; Presentation; speaker Kevan Parekh; characters 0-2264"
+      ]
+    },
+    {
+      "rank": 40,
+      "node_id": "ATTR:AAPL:8d21191e4d38db3619c2",
+      "layer": "ATTRIBUTE",
+      "node_type": "AttributeObservation",
+      "label": "Geographic net sales | Japan | FY2025_Q3",
+      "score": 0.57478926,
+      "hop": 2,
+      "via_edge_id": "ATTREDGE:38f9437e16f16337dbd6",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "candidate_only": false,
+      "needs_review": false,
+      "value_display": "5782 USD_MILLIONS",
+      "source_document_ids": [
+        "DOC:AAPL:FY2025Q3:10Q"
+      ],
+      "evidence_snippets": [
+        "Japan 5,782 5,097 13 % 22,067 19,126 15 %"
+      ],
+      "provenance_locators": [
+        "PDF page 18; page-text characters 2051-4014"
+      ]
+    }
+  ],
+  "context_edges": [
+    {
+      "edge_id": "ATTREDGE:00a9706e779e034f7dd7",
+      "source_id": "DOC:AAPL:FY2025Q3:ECC",
+      "target_id": "ATTR:AAPL:359e54a99a5a03a15e92",
+      "relation_type": "EVIDENCES_ATTRIBUTE",
+      "confidence": 1.0,
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:99effbbfa580f5fa6dc0"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:00b8509153be3b2840a3",
+      "source_id": "DOC:AAPL:FY2025Q3:ECC",
+      "target_id": "ATTR:AAPL:00f57889761e8a268369",
+      "relation_type": "EVIDENCES_ATTRIBUTE",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:b72f49d3533cbcf0f156"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:0616b7ee48c7852f1a4f",
+      "source_id": "ATTR:AAPL:1f26192a29d3babb4a92",
+      "target_id": "FIN:REVENUE",
+      "relation_type": "OBSERVES_FINANCIAL_CONCEPT",
+      "confidence": 1.0,
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:32954700e5b7ab76f28e",
+        "ATTEVIDENCE:47f9eefc2b339f257627"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:0c6a3d060f8e6b770bb5",
+      "source_id": "DOC:AAPL:FY2025Q3:ECC",
+      "target_id": "ATTR:AAPL:0d206b67c054dfb72833",
+      "relation_type": "EVIDENCES_ATTRIBUTE",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:2dedae0d2e4a1f71d591"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:0e874bf1a10f21330a6f",
+      "source_id": "ATTR:AAPL:4a62e87edbad33220283",
+      "target_id": "FIN:GROSS_MARGIN",
+      "relation_type": "OBSERVES_FINANCIAL_CONCEPT",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:214e39a0f7ef05b45a44"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:102312bc0a114943d4b9",
+      "source_id": "ATTR:AAPL:8ab4d7fe763caf0e31ad",
+      "target_id": "FIN:REVENUE",
+      "relation_type": "OBSERVES_FINANCIAL_CONCEPT",
+      "confidence": 1.0,
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:2060725c1722d7fdbb05",
+        "ATTEVIDENCE:476a2ef5d4c43bd757bd"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:10270427be9ff7d8f017",
+      "source_id": "COMPANY:AAPL",
+      "target_id": "ATTR:AAPL:a150a60a4ca523edff43",
+      "relation_type": "HAS_ATTRIBUTE",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:117b74f7e0469012d3a0"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:11afdbb374ff87d03fc4",
+      "source_id": "ATTR:AAPL:d91ab5d6178577871ce5",
+      "target_id": "FIN:GROSS_MARGIN",
+      "relation_type": "OBSERVES_FINANCIAL_CONCEPT",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:0683fbcf17c23c5bb358",
+        "ATTEVIDENCE:784e50fcea2a01775c1e"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:15a597f0e0d056d8ccc8",
+      "source_id": "COMPANY:AAPL",
+      "target_id": "ATTR:AAPL:0d206b67c054dfb72833",
+      "relation_type": "HAS_ATTRIBUTE",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:2dedae0d2e4a1f71d591"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:15eadfe76db38aa6fe21",
+      "source_id": "EVENT:AAPL:cc00c09dbd10f26781d4",
+      "target_id": "ATTR:AAPL:9425cdffe21cabcf7e04",
+      "relation_type": "HAS_NUMERIC_EVIDENCE",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:e1fd827430cf4be88d97"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:1651be9ca4d3139281f6",
+      "source_id": "DOC:AAPL:FY2025Q3:10Q",
+      "target_id": "ATTR:AAPL:9ecf8dd58f343a02fd84",
+      "relation_type": "EVIDENCES_ATTRIBUTE",
+      "confidence": 1.0,
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:debc075f1d0e7247f6d8"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:1779155efb0e5074568e",
+      "source_id": "COMPANY:AAPL",
+      "target_id": "ATTR:AAPL:00f57889761e8a268369",
+      "relation_type": "HAS_ATTRIBUTE",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:b72f49d3533cbcf0f156"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:1ab31caa71ff0af438aa",
+      "source_id": "ATTR:AAPL:6cf7bf43d30d916145d0",
+      "target_id": "FIN:GROSS_MARGIN",
+      "relation_type": "OBSERVES_FINANCIAL_CONCEPT",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:83939c6a5f117c424dcd"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:1e391cefe53bcfad1d71",
+      "source_id": "DOC:AAPL:FY2025Q3:ECC",
+      "target_id": "ATTR:AAPL:9ecf8dd58f343a02fd84",
+      "relation_type": "EVIDENCES_ATTRIBUTE",
+      "confidence": 1.0,
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:1af4f0f1925032cf4c17"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:22297649997e34c20ea0",
+      "source_id": "EVENT:AAPL:cd747a84627dadc380c6",
+      "target_id": "ATTR:AAPL:e619f0dca922295383e6",
+      "relation_type": "HAS_NUMERIC_EVIDENCE",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:4a8234b6ec16f85ce286"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:26ad8ae1252f096443d8",
+      "source_id": "ATTR:AAPL:65787efbebb18a32fe52",
+      "target_id": "FIN:GROSS_MARGIN",
+      "relation_type": "OBSERVES_FINANCIAL_CONCEPT",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:a39a8d4f31cf9ef3694d",
+        "ATTEVIDENCE:ebbfb010f18e8c3c4ddf"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:28086a1de1efa879b6c5",
+      "source_id": "COMPANY:AAPL",
+      "target_id": "ATTR:AAPL:52720dde90d1dd03a387",
+      "relation_type": "HAS_ATTRIBUTE",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:faedb8fd26c6dd7c43b2"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:28b6c7b14977b37f5cbf",
+      "source_id": "COMPANY:AAPL",
+      "target_id": "ATTR:AAPL:6cf7bf43d30d916145d0",
+      "relation_type": "HAS_ATTRIBUTE",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:83939c6a5f117c424dcd"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:2c14a67ab95b2d2cf72d",
+      "source_id": "DOC:AAPL:FY2025Q3:10Q",
+      "target_id": "ATTR:AAPL:cf6dec3a49fb31fb7aa8",
+      "relation_type": "EVIDENCES_ATTRIBUTE",
+      "confidence": 1.0,
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:722a0396db07cc9c3982"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:2e320427a7a8e3a1f9f9",
+      "source_id": "DOC:AAPL:FY2025Q3:ECC",
+      "target_id": "ATTR:AAPL:9425cdffe21cabcf7e04",
+      "relation_type": "EVIDENCES_ATTRIBUTE",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:e1fd827430cf4be88d97"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:32359b22c564bf46d38a",
+      "source_id": "COMPANY:AAPL",
+      "target_id": "ATTR:AAPL:4a62e87edbad33220283",
+      "relation_type": "HAS_ATTRIBUTE",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:214e39a0f7ef05b45a44"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:34bfc999bfa5ea80adac",
+      "source_id": "EVENT:AAPL:cc00c09dbd10f26781d4",
+      "target_id": "ATTR:AAPL:00f57889761e8a268369",
+      "relation_type": "HAS_NUMERIC_EVIDENCE",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:b72f49d3533cbcf0f156"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:35b74d4ec745d81361b8",
+      "source_id": "ATTR:AAPL:cf6dec3a49fb31fb7aa8",
+      "target_id": "FIN:GROSS_MARGIN",
+      "relation_type": "OBSERVES_FINANCIAL_CONCEPT",
+      "confidence": 1.0,
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:722a0396db07cc9c3982",
+        "ATTEVIDENCE:77a62faa5742f4ad3967"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:38f9437e16f16337dbd6",
+      "source_id": "ATTR:AAPL:8d21191e4d38db3619c2",
+      "target_id": "FIN:REVENUE",
+      "relation_type": "OBSERVES_FINANCIAL_CONCEPT",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:4852facb20b98287cb47"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:3a90b94fd8ccb0c54752",
+      "source_id": "DOC:AAPL:FY2025Q3:10Q",
+      "target_id": "ATTR:AAPL:a150a60a4ca523edff43",
+      "relation_type": "EVIDENCES_ATTRIBUTE",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:117b74f7e0469012d3a0"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:3d3008d3e985f55630cb",
+      "source_id": "EVENT:AAPL:cd747a84627dadc380c6",
+      "target_id": "ATTR:AAPL:4a62e87edbad33220283",
+      "relation_type": "HAS_NUMERIC_EVIDENCE",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:214e39a0f7ef05b45a44"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:3dc210ea081b14fccfa8",
+      "source_id": "EVENT:AAPL:cd747a84627dadc380c6",
+      "target_id": "ATTR:AAPL:6cf7bf43d30d916145d0",
+      "relation_type": "HAS_NUMERIC_EVIDENCE",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:83939c6a5f117c424dcd"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:3f8003e98d4153384a45",
+      "source_id": "EVENT:AAPL:cd747a84627dadc380c6",
+      "target_id": "ATTR:AAPL:65787efbebb18a32fe52",
+      "relation_type": "HAS_NUMERIC_EVIDENCE",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:a39a8d4f31cf9ef3694d",
+        "ATTEVIDENCE:ebbfb010f18e8c3c4ddf"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:471c16a74a1008fa036b",
+      "source_id": "ATTR:AAPL:359e54a99a5a03a15e92",
+      "target_id": "FIN:REVENUE",
+      "relation_type": "OBSERVES_FINANCIAL_CONCEPT",
+      "confidence": 1.0,
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:99effbbfa580f5fa6dc0",
+        "ATTEVIDENCE:f6d9a0283f8bcebec7cf"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:486388a9a5f6508becd4",
+      "source_id": "EVENT:AAPL:cd747a84627dadc380c6",
+      "target_id": "ATTR:AAPL:9ecf8dd58f343a02fd84",
+      "relation_type": "HAS_NUMERIC_EVIDENCE",
+      "confidence": 1.0,
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:1af4f0f1925032cf4c17",
+        "ATTEVIDENCE:debc075f1d0e7247f6d8"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:5b6ccde0884d10a18c97",
+      "source_id": "EVENT:AAPL:cd747a84627dadc380c6",
+      "target_id": "ATTR:AAPL:359e54a99a5a03a15e92",
+      "relation_type": "HAS_NUMERIC_EVIDENCE",
+      "confidence": 1.0,
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:99effbbfa580f5fa6dc0",
+        "ATTEVIDENCE:f6d9a0283f8bcebec7cf"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:5f2793fe11e353df7d31",
+      "source_id": "COMPANY:AAPL",
+      "target_id": "ATTR:AAPL:0d939f1d0d9ac252fd06",
+      "relation_type": "HAS_ATTRIBUTE",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:2d30c4e1873bbf88d91a"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:62f5fca3ae3d6f6c0ae9",
+      "source_id": "DOC:AAPL:FY2025Q3:ECC",
+      "target_id": "ATTR:AAPL:a436ae371e1151f6b5b4",
+      "relation_type": "EVIDENCES_ATTRIBUTE",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:ee9515ac58475161e795"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:66075005737793fee0ad",
+      "source_id": "ATTR:AAPL:fb01fc6b46b70640cead",
+      "target_id": "FIN:REVENUE",
+      "relation_type": "OBSERVES_FINANCIAL_CONCEPT",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:ac842ca01b31f3aa6d1c"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:6648a39b85d061f3e1da",
+      "source_id": "ATTR:AAPL:97d0e3f6177503de50b3",
+      "target_id": "FIN:REVENUE",
+      "relation_type": "OBSERVES_FINANCIAL_CONCEPT",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:e5d43ea4710bc851fc52"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:6738841a6e373ceb14c7",
+      "source_id": "DOC:AAPL:FY2025Q3:ECC",
+      "target_id": "ATTR:AAPL:ecf60a53edc3c2adca0f",
+      "relation_type": "EVIDENCES_ATTRIBUTE",
+      "confidence": 1.0,
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:35533510b269a46f5062"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:67ac9682492c466ea689",
+      "source_id": "COMPANY:AAPL",
+      "target_id": "ATTR:AAPL:cf6dec3a49fb31fb7aa8",
+      "relation_type": "HAS_ATTRIBUTE",
+      "confidence": 1.0,
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:722a0396db07cc9c3982",
+        "ATTEVIDENCE:77a62faa5742f4ad3967"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:6c4218ac6292d89515b3",
+      "source_id": "EVENT:AAPL:cd747a84627dadc380c6",
+      "target_id": "ATTR:AAPL:48b40a398bb5c7ae722f",
+      "relation_type": "HAS_NUMERIC_EVIDENCE",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:bc979e746f32065ae94f"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:6df8be9305c8c90c31d1",
+      "source_id": "DOC:AAPL:FY2025Q3:ECC",
+      "target_id": "ATTR:AAPL:0d939f1d0d9ac252fd06",
+      "relation_type": "EVIDENCES_ATTRIBUTE",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:2d30c4e1873bbf88d91a"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:72ccd89666a6bdfa0786",
+      "source_id": "COMPANY:AAPL",
+      "target_id": "ATTR:AAPL:04230089de105a051d3d",
+      "relation_type": "HAS_ATTRIBUTE",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:4ff803e79ec631b1513f",
+        "ATTEVIDENCE:e379c877c113c8543a6a"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:747982fa8290c803ce2b",
+      "source_id": "EVENT:AAPL:cc00c09dbd10f26781d4",
+      "target_id": "ATTR:AAPL:52720dde90d1dd03a387",
+      "relation_type": "HAS_NUMERIC_EVIDENCE",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:faedb8fd26c6dd7c43b2"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:75a9218b4cc64150bf9c",
+      "source_id": "DOC:AAPL:FY2025Q3:10Q",
+      "target_id": "ATTR:AAPL:eddaacf0408c9533f3b5",
+      "relation_type": "EVIDENCES_ATTRIBUTE",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:20b97e42a5949f779da8",
+        "ATTEVIDENCE:2d9d7d70e7b94b5c2594"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:78b4e5ddae7638b383fc",
+      "source_id": "EVENT:AAPL:cd747a84627dadc380c6",
+      "target_id": "ATTR:AAPL:d91ab5d6178577871ce5",
+      "relation_type": "HAS_NUMERIC_EVIDENCE",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:0683fbcf17c23c5bb358",
+        "ATTEVIDENCE:784e50fcea2a01775c1e"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:78fc9859381baaa549d4",
+      "source_id": "DOC:AAPL:FY2025Q3:10Q",
+      "target_id": "ATTR:AAPL:e619f0dca922295383e6",
+      "relation_type": "EVIDENCES_ATTRIBUTE",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:4a8234b6ec16f85ce286"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:7c3b3edb5644bdf26462",
+      "source_id": "ATTR:AAPL:48b40a398bb5c7ae722f",
+      "target_id": "FIN:GROSS_MARGIN",
+      "relation_type": "OBSERVES_FINANCIAL_CONCEPT",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:bc979e746f32065ae94f"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:7c541a8fba8b5d154d7c",
+      "source_id": "DOC:AAPL:FY2025Q3:ECC",
+      "target_id": "ATTR:AAPL:cf6dec3a49fb31fb7aa8",
+      "relation_type": "EVIDENCES_ATTRIBUTE",
+      "confidence": 1.0,
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:77a62faa5742f4ad3967"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:7c875787154b368491db",
+      "source_id": "DOC:AAPL:FY2025Q3:10Q",
+      "target_id": "ATTR:AAPL:4a62e87edbad33220283",
+      "relation_type": "EVIDENCES_ATTRIBUTE",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:214e39a0f7ef05b45a44"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:7fab85bb1f88bb0b65ce",
+      "source_id": "ATTR:AAPL:52720dde90d1dd03a387",
+      "target_id": "FIN:GROSS_MARGIN",
+      "relation_type": "OBSERVES_FINANCIAL_CONCEPT",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:faedb8fd26c6dd7c43b2"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:81e731b0de0c53946e7b",
+      "source_id": "ATTR:AAPL:0d939f1d0d9ac252fd06",
+      "target_id": "FIN:REVENUE",
+      "relation_type": "OBSERVES_FINANCIAL_CONCEPT",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:2d30c4e1873bbf88d91a"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:8f974c4d0e74c58fad0f",
+      "source_id": "COMPANY:AAPL",
+      "target_id": "ATTR:AAPL:eddaacf0408c9533f3b5",
+      "relation_type": "HAS_ATTRIBUTE",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:20b97e42a5949f779da8",
+        "ATTEVIDENCE:2d9d7d70e7b94b5c2594"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:900f900c258caa202bf0",
+      "source_id": "DOC:AAPL:FY2025Q3:10Q",
+      "target_id": "ATTR:AAPL:6cf7bf43d30d916145d0",
+      "relation_type": "EVIDENCES_ATTRIBUTE",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:83939c6a5f117c424dcd"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:91632a7920856c574257",
+      "source_id": "DOC:AAPL:FY2025Q3:10Q",
+      "target_id": "ATTR:AAPL:359e54a99a5a03a15e92",
+      "relation_type": "EVIDENCES_ATTRIBUTE",
+      "confidence": 1.0,
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:f6d9a0283f8bcebec7cf"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:92e8460f4768d4a18a61",
+      "source_id": "ATTR:AAPL:a150a60a4ca523edff43",
+      "target_id": "FIN:GROSS_MARGIN",
+      "relation_type": "OBSERVES_FINANCIAL_CONCEPT",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:117b74f7e0469012d3a0"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:943be340253e8e9d5cd2",
+      "source_id": "ATTR:AAPL:00f57889761e8a268369",
+      "target_id": "FIN:REVENUE",
+      "relation_type": "OBSERVES_FINANCIAL_CONCEPT",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:b72f49d3533cbcf0f156"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:977ca25894bc7c51018f",
+      "source_id": "ATTR:AAPL:eddaacf0408c9533f3b5",
+      "target_id": "FIN:GROSS_MARGIN",
+      "relation_type": "OBSERVES_FINANCIAL_CONCEPT",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:20b97e42a5949f779da8",
+        "ATTEVIDENCE:2d9d7d70e7b94b5c2594"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:9b7a8c06cb8ba70a7229",
+      "source_id": "DOC:AAPL:FY2025Q3:10Q",
+      "target_id": "ATTR:AAPL:04230089de105a051d3d",
+      "relation_type": "EVIDENCES_ATTRIBUTE",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:4ff803e79ec631b1513f",
+        "ATTEVIDENCE:e379c877c113c8543a6a"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:9c72333a6537929c1cd1",
+      "source_id": "EVENT:AAPL:cd747a84627dadc380c6",
+      "target_id": "ATTR:AAPL:eddaacf0408c9533f3b5",
+      "relation_type": "HAS_NUMERIC_EVIDENCE",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:20b97e42a5949f779da8",
+        "ATTEVIDENCE:2d9d7d70e7b94b5c2594"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:ac10e62f859031d7b2e6",
+      "source_id": "EVENT:AAPL:cd747a84627dadc380c6",
+      "target_id": "ATTR:AAPL:04230089de105a051d3d",
+      "relation_type": "HAS_NUMERIC_EVIDENCE",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:4ff803e79ec631b1513f",
+        "ATTEVIDENCE:e379c877c113c8543a6a"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:b539ba201232a6d64ce1",
+      "source_id": "EVENT:AAPL:cd747a84627dadc380c6",
+      "target_id": "ATTR:AAPL:a150a60a4ca523edff43",
+      "relation_type": "HAS_NUMERIC_EVIDENCE",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:117b74f7e0469012d3a0"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:b6f8603e8e1e8abbf0f2",
+      "source_id": "ATTR:AAPL:04230089de105a051d3d",
+      "target_id": "FIN:GROSS_MARGIN",
+      "relation_type": "OBSERVES_FINANCIAL_CONCEPT",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:4ff803e79ec631b1513f",
+        "ATTEVIDENCE:e379c877c113c8543a6a"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:c1dc77d4814897ab08ea",
+      "source_id": "DOC:AAPL:FY2025Q3:ECC",
+      "target_id": "ATTR:AAPL:af57928f1cbe84c774c2",
+      "relation_type": "EVIDENCES_ATTRIBUTE",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:914f879ed86daf396494"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:c28d652b23d37215de2c",
+      "source_id": "EVENT:AAPL:cc00c09dbd10f26781d4",
+      "target_id": "ATTR:AAPL:0d939f1d0d9ac252fd06",
+      "relation_type": "HAS_NUMERIC_EVIDENCE",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:2d30c4e1873bbf88d91a"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:c2aecf134cccde9637e2",
+      "source_id": "EVENT:AAPL:cd747a84627dadc380c6",
+      "target_id": "ATTR:AAPL:cf6dec3a49fb31fb7aa8",
+      "relation_type": "HAS_NUMERIC_EVIDENCE",
+      "confidence": 1.0,
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:722a0396db07cc9c3982",
+        "ATTEVIDENCE:77a62faa5742f4ad3967"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:c35d2f3aaf6bca2ea043",
+      "source_id": "ATTR:AAPL:51a5c0f2fc4ec99e7825",
+      "target_id": "FIN:REVENUE",
+      "relation_type": "OBSERVES_FINANCIAL_CONCEPT",
+      "confidence": 1.0,
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:8666f41bb33c09bf57be",
+        "ATTEVIDENCE:98d495639dd61ea378ab"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:d26f87b5a272ce8fbe85",
+      "source_id": "ATTR:AAPL:9ecf8dd58f343a02fd84",
+      "target_id": "FIN:GROSS_MARGIN",
+      "relation_type": "OBSERVES_FINANCIAL_CONCEPT",
+      "confidence": 1.0,
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:1af4f0f1925032cf4c17",
+        "ATTEVIDENCE:debc075f1d0e7247f6d8"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:daad4d8429ca470a29dc",
+      "source_id": "EVENT:AAPL:cc00c09dbd10f26781d4",
+      "target_id": "ATTR:AAPL:a436ae371e1151f6b5b4",
+      "relation_type": "HAS_NUMERIC_EVIDENCE",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:ee9515ac58475161e795"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:dae869492375808afa53",
+      "source_id": "DOC:AAPL:FY2025Q3:ECC",
+      "target_id": "ATTR:AAPL:52720dde90d1dd03a387",
+      "relation_type": "EVIDENCES_ATTRIBUTE",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:faedb8fd26c6dd7c43b2"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:dbca796c62daefdd0b1c",
+      "source_id": "DOC:AAPL:FY2025Q3:10Q",
+      "target_id": "ATTR:AAPL:65787efbebb18a32fe52",
+      "relation_type": "EVIDENCES_ATTRIBUTE",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:a39a8d4f31cf9ef3694d",
+        "ATTEVIDENCE:ebbfb010f18e8c3c4ddf"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:e7ed2dfa6381e0f5ddd8",
+      "source_id": "EVENT:AAPL:cc00c09dbd10f26781d4",
+      "target_id": "ATTR:AAPL:0d206b67c054dfb72833",
+      "relation_type": "HAS_NUMERIC_EVIDENCE",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:2dedae0d2e4a1f71d591"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:e8ea5dd7214417c4ac6c",
+      "source_id": "ATTR:AAPL:e619f0dca922295383e6",
+      "target_id": "FIN:GROSS_MARGIN",
+      "relation_type": "OBSERVES_FINANCIAL_CONCEPT",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:4a8234b6ec16f85ce286"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:e938cd5e67dac3c9bcb8",
+      "source_id": "DOC:AAPL:FY2025Q3:10Q",
+      "target_id": "ATTR:AAPL:c850dc6dd6361079fc92",
+      "relation_type": "EVIDENCES_ATTRIBUTE",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:9aac3259572760126b6f"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:ec42b5fa03966dd4b8a7",
+      "source_id": "DOC:AAPL:FY2025Q3:10Q",
+      "target_id": "ATTR:AAPL:48b40a398bb5c7ae722f",
+      "relation_type": "EVIDENCES_ATTRIBUTE",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:bc979e746f32065ae94f"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:f1ec39352bcd8c73720a",
+      "source_id": "ATTR:AAPL:ae4ebd015abf2406ad3a",
+      "target_id": "FIN:REVENUE",
+      "relation_type": "OBSERVES_FINANCIAL_CONCEPT",
+      "confidence": 1.0,
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:1d60c9593743623954d3",
+        "ATTEVIDENCE:8ccbab9b0d9311db6b51"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:f427ae275c382f247d4e",
+      "source_id": "COMPANY:AAPL",
+      "target_id": "ATTR:AAPL:359e54a99a5a03a15e92",
+      "relation_type": "HAS_ATTRIBUTE",
+      "confidence": 1.0,
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:99effbbfa580f5fa6dc0",
+        "ATTEVIDENCE:f6d9a0283f8bcebec7cf"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:f6b7dcbc7dea1b8fbd31",
+      "source_id": "COMPANY:AAPL",
+      "target_id": "ATTR:AAPL:a436ae371e1151f6b5b4",
+      "relation_type": "HAS_ATTRIBUTE",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:ee9515ac58475161e795"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:f70d3092d1504116db05",
+      "source_id": "COMPANY:AAPL",
+      "target_id": "ATTR:AAPL:9425cdffe21cabcf7e04",
+      "relation_type": "HAS_ATTRIBUTE",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:e1fd827430cf4be88d97"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:f730bbdccb6f6ee12fec",
+      "source_id": "ATTR:AAPL:62515172f6f799fce938",
+      "target_id": "FIN:REVENUE",
+      "relation_type": "OBSERVES_FINANCIAL_CONCEPT",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:1ae6ed9b9631378f1819"
+      ]
+    },
+    {
+      "edge_id": "ATTREDGE:ffa59c81e47365f787ea",
+      "source_id": "DOC:AAPL:FY2025Q3:10Q",
+      "target_id": "ATTR:AAPL:d91ab5d6178577871ce5",
+      "relation_type": "EVIDENCES_ATTRIBUTE",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:00:00Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:0683fbcf17c23c5bb358",
+        "ATTEVIDENCE:784e50fcea2a01775c1e"
+      ]
+    },
+    {
+      "edge_id": "COMMMEMBER:069a30aa14fd0609c366",
+      "source_id": "COMM:AAPL:48c92d844c98b83a4ee1",
+      "target_id": "ATTR:AAPL:a436ae371e1151f6b5b4",
+      "relation_type": "HAS_ATTRIBUTE_MEMBER",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T23:59:59Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:ee9515ac58475161e795"
+      ]
+    },
+    {
+      "edge_id": "COMMMEMBER:2b7e37e0060b78e87a7b",
+      "source_id": "COMM:AAPL:48c92d844c98b83a4ee1",
+      "target_id": "ATTR:AAPL:a150a60a4ca523edff43",
+      "relation_type": "HAS_ATTRIBUTE_MEMBER",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T23:59:59Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:117b74f7e0469012d3a0"
+      ]
+    },
+    {
+      "edge_id": "COMMMEMBER:539ed311478f8194dee0",
+      "source_id": "COMM:AAPL:48c92d844c98b83a4ee1",
+      "target_id": "ATTR:AAPL:00f57889761e8a268369",
+      "relation_type": "HAS_ATTRIBUTE_MEMBER",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T23:59:59Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:b72f49d3533cbcf0f156"
+      ]
+    },
+    {
+      "edge_id": "COMMMEMBER:85093ab8097da5a59fbb",
+      "source_id": "COMM:AAPL:48c92d844c98b83a4ee1",
+      "target_id": "FIN:REVENUE",
+      "relation_type": "HAS_KNOWLEDGE_MEMBER",
+      "confidence": 1.0,
+      "status": "CANONICAL_LINKED_ENTITY",
+      "effective_available_time": "2025-08-01T23:59:59Z",
+      "evidence_ids": [
+        "MENTION:0256c4321e778021c7eb",
+        "MENTION:03313cb313db01954bf6",
+        "MENTION:0519ec633175fdcbda20",
+        "MENTION:0618f93aa7e471e6a5a7",
+        "MENTION:06a57087653c7e6bbce0",
+        "MENTION:082de7758243bfc63822",
+        "MENTION:0a6d976d860d03de9146",
+        "MENTION:108d13e678ac208bd2e1",
+        "MENTION:145d5400967c20df483b",
+        "MENTION:14d2dc7d0c8eb2da3988",
+        "MENTION:15a1528a94236658c764",
+        "MENTION:15e87e476ae745372c76",
+        "MENTION:1702ba976568ca021fbb",
+        "MENTION:182f0e6bcff094dd834d",
+        "MENTION:185c7204650e303747a7",
+        "MENTION:18901c2f0646fecb3cf5",
+        "MENTION:1bd888e12d7a6befe3fd",
+        "MENTION:1dd476524bc5661bd221",
+        "MENTION:2272d2e2513f26bf4d6b",
+        "MENTION:24374aad6971febf1c36",
+        "MENTION:262d57ab54eb44b71ad4",
+        "MENTION:26408b4f4fde2d520bd3",
+        "MENTION:28bb1b7bead07e547804",
+        "MENTION:28c5442a27355fbff610",
+        "MENTION:2a6bcc1ce6f0d7d33f48",
+        "MENTION:2f7bf2b4f0b5c795e3f9",
+        "MENTION:2fba9f68220c32e57605",
+        "MENTION:303c50a09984d080fd3e",
+        "MENTION:3288f25077fd35b207e5",
+        "MENTION:33fecbee890510c86006",
+        "MENTION:3aaf794a8561c8ee6679",
+        "MENTION:3ade61892ce52edd442c",
+        "MENTION:3d61d79cbc6e29ef179c",
+        "MENTION:4057e0aace2a69843145",
+        "MENTION:40fba2c09563a8c2e8ce",
+        "MENTION:41aaf89740e9d225d089",
+        "MENTION:4df162933c853d258aa7",
+        "MENTION:526ba051abf4a4beff39",
+        "MENTION:55a5f3c234ad392c199d",
+        "MENTION:5e189419018ad834c9ea",
+        "MENTION:60ade0cffc4d03cf1dc4",
+        "MENTION:62c9052da27e23b5684f",
+        "MENTION:65ae8585dcf461eeb332",
+        "MENTION:68d3186d9e0d3bc692ad",
+        "MENTION:69b152da8bea98bdc8a1",
+        "MENTION:6b96fe1dde26114dbe6f",
+        "MENTION:70784f48065aa4b09dfa",
+        "MENTION:837e8ad6c36cafcb60e5",
+        "MENTION:83e7dc3c8d99ee00971b",
+        "MENTION:85aba018948c3aff63ad",
+        "MENTION:8617991409f81b7041f6",
+        "MENTION:883131f0dfe753fa84e5",
+        "MENTION:8c1ffe51775f2f585d7d",
+        "MENTION:8d76efed2c1b5e6b6a5a",
+        "MENTION:8e47f5013d891b019a19",
+        "MENTION:9231dfb8f52b5bafc06e",
+        "MENTION:95bc754c3747c1ae385c",
+        "MENTION:97030e6ed6344e426bdb",
+        "MENTION:999d8eabdf0c4536dc98",
+        "MENTION:9af5c895428d654b0cee",
+        "MENTION:9b4598f5a3a0f52b69f0",
+        "MENTION:a247235a53bbd8d3ba07",
+        "MENTION:a34445dbc59f76df7912",
+        "MENTION:ab98e1b7cb203aabe7c0",
+        "MENTION:ab9901fe662257871b15",
+        "MENTION:ac7e3854c7508a2e8f34",
+        "MENTION:acb0f3e54dec231bf1a1",
+        "MENTION:ad032e69838ac3a931e1",
+        "MENTION:ae75ce37543182b6d4ab",
+        "MENTION:b45224e035c233ffc36b",
+        "MENTION:b4ff34f30ac6ee593929",
+        "MENTION:b66a276b137c0a286df2",
+        "MENTION:bec203797ce2e6d86289",
+        "MENTION:c341ce0a386e7d9652cd",
+        "MENTION:c4a5b965ed0953d59356",
+        "MENTION:c4b9e298ec2d50beb5db",
+        "MENTION:c62f3ee8b20641f9508b",
+        "MENTION:c9069d5a9f34de8b8c55",
+        "MENTION:d3318d8541d0fe63979e",
+        "MENTION:d531c612a6803138b343",
+        "MENTION:d58c20a728d695b3107e",
+        "MENTION:d6c890b31e972d65770c",
+        "MENTION:d858aed99e40707523a4",
+        "MENTION:d8bdc2e255b4fcd5e24d",
+        "MENTION:da1ed4d743607be32703",
+        "MENTION:da3459a7ee5427f39e5d",
+        "MENTION:daac2c0c2efa48e8212a",
+        "MENTION:dd37a0506889c6bde66f",
+        "MENTION:dde9d559f6f7de9e2a20",
+        "MENTION:e2559ea3d4be48149902",
+        "MENTION:e63a2298f3e71ac5eea4",
+        "MENTION:e71128fd0377c5f4149f",
+        "MENTION:eb961a8950cd9d5dca50",
+        "MENTION:ec3b85cc013df224b118",
+        "MENTION:ed08c316cf64a8a98cd4",
+        "MENTION:f0996b47f53aa7faf4d7",
+        "MENTION:f0cd0431406f75840162",
+        "MENTION:f49eb71fa07b83fb32ef",
+        "MENTION:f62d773b04c7073dc49b",
+        "MENTION:f856357f4e3330274509",
+        "MENTION:f8b9e19b9036f6c31771",
+        "MENTION:f97715b8bb6db6332ea1",
+        "MENTION:ff30241149927781ea83",
+        "MENTION:ff809822e3caa1156370"
+      ]
+    },
+    {
+      "edge_id": "COMMMEMBER:99cabca700fcc01eb516",
+      "source_id": "COMM:AAPL:48c92d844c98b83a4ee1",
+      "target_id": "ATTR:AAPL:52720dde90d1dd03a387",
+      "relation_type": "HAS_ATTRIBUTE_MEMBER",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T23:59:59Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:faedb8fd26c6dd7c43b2"
+      ]
+    },
+    {
+      "edge_id": "COMMMEMBER:a9e56dcc7d364f7b0581",
+      "source_id": "COMM:AAPL:48c92d844c98b83a4ee1",
+      "target_id": "ATTR:AAPL:0d939f1d0d9ac252fd06",
+      "relation_type": "HAS_ATTRIBUTE_MEMBER",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T23:59:59Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:2d30c4e1873bbf88d91a"
+      ]
+    },
+    {
+      "edge_id": "COMMMEMBER:aa02a82a83f47fdcba14",
+      "source_id": "COMM:AAPL:48c92d844c98b83a4ee1",
+      "target_id": "ATTR:AAPL:0d206b67c054dfb72833",
+      "relation_type": "HAS_ATTRIBUTE_MEMBER",
+      "confidence": 0.95,
+      "status": "MANAGEMENT_GUIDANCE_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T23:59:59Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:2dedae0d2e4a1f71d591"
+      ]
+    },
+    {
+      "edge_id": "COMMMEMBER:b82c745fbacd5400c3a9",
+      "source_id": "COMM:AAPL:48c92d844c98b83a4ee1",
+      "target_id": "ATTR:AAPL:cf6dec3a49fb31fb7aa8",
+      "relation_type": "HAS_ATTRIBUTE_MEMBER",
+      "confidence": 1.0,
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "effective_available_time": "2025-08-01T23:59:59Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:722a0396db07cc9c3982",
+        "ATTEVIDENCE:77a62faa5742f4ad3967"
+      ]
+    },
+    {
+      "edge_id": "COMMMEMBER:bb011753bc106db95ef5",
+      "source_id": "COMM:AAPL:48c92d844c98b83a4ee1",
+      "target_id": "ATTR:AAPL:eddaacf0408c9533f3b5",
+      "relation_type": "HAS_ATTRIBUTE_MEMBER",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T23:59:59Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:20b97e42a5949f779da8",
+        "ATTEVIDENCE:2d9d7d70e7b94b5c2594"
+      ]
+    },
+    {
+      "edge_id": "COMMMEMBER:c2e3d3dbe23aac30940b",
+      "source_id": "COMM:AAPL:48c92d844c98b83a4ee1",
+      "target_id": "ATTR:AAPL:359e54a99a5a03a15e92",
+      "relation_type": "HAS_ATTRIBUTE_MEMBER",
+      "confidence": 1.0,
+      "status": "AUTO_VERIFIED_CROSS_SOURCE",
+      "effective_available_time": "2025-08-01T23:59:59Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:99effbbfa580f5fa6dc0",
+        "ATTEVIDENCE:f6d9a0283f8bcebec7cf"
+      ]
+    },
+    {
+      "edge_id": "COMMMEMBER:c7e6bcdbe0425700038f",
+      "source_id": "COMM:AAPL:48c92d844c98b83a4ee1",
+      "target_id": "FIN:GROSS_MARGIN",
+      "relation_type": "HAS_KNOWLEDGE_MEMBER",
+      "confidence": 1.0,
+      "status": "CANONICAL_LINKED_ENTITY",
+      "effective_available_time": "2025-08-01T23:59:59Z",
+      "evidence_ids": [
+        "MENTION:006dbb5a1d49f4eb7d1f",
+        "MENTION:07a88a110f7c3a529b5c",
+        "MENTION:2977e75c23f8d8f645f2",
+        "MENTION:2c17272f3aab00598c47",
+        "MENTION:35fa05133a93ad3fb9a1",
+        "MENTION:3c490b59e7c948f4fbbf",
+        "MENTION:5531d820b326b376594a",
+        "MENTION:556d69c7e711a959d4e9",
+        "MENTION:64fee46fc834961ff8f6",
+        "MENTION:656ac998e3afd4b1a524",
+        "MENTION:68bbe19a8f266ce962f5",
+        "MENTION:77d836262b9dad6a6e53",
+        "MENTION:78b6d8049d5f28c4d472",
+        "MENTION:78bad08c0a82499abffe",
+        "MENTION:7a9f039eb18c16d35639",
+        "MENTION:8a8468158cba747f9d93",
+        "MENTION:8bdfda7b2cff4bf4ed3d",
+        "MENTION:8f68636252c814a8d89b",
+        "MENTION:9e1fd436e737d75969e9",
+        "MENTION:ab1dedfa8d898e70c250",
+        "MENTION:ca81e82a337f0ea62386",
+        "MENTION:cd62fa1907e04253e361",
+        "MENTION:d1b5eaab7022b29c9be5",
+        "MENTION:d250e45599ccaadb5f70",
+        "MENTION:d29942ad2e1a79fe9c56",
+        "MENTION:d6fff3e750e8e37dfe1f",
+        "MENTION:dbcb356a82bcca538a01",
+        "MENTION:e1ce6e47c98791f92a61"
+      ]
+    },
+    {
+      "edge_id": "COMMMEMBER:ca55a81997e56dbad314",
+      "source_id": "COMM:AAPL:48c92d844c98b83a4ee1",
+      "target_id": "ATTR:AAPL:04230089de105a051d3d",
+      "relation_type": "HAS_ATTRIBUTE_MEMBER",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T23:59:59Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:4ff803e79ec631b1513f",
+        "ATTEVIDENCE:e379c877c113c8543a6a"
+      ]
+    },
+    {
+      "edge_id": "COMMMEMBER:d653a111e809ac3a8e75",
+      "source_id": "COMM:AAPL:48c92d844c98b83a4ee1",
+      "target_id": "ATTR:AAPL:4a62e87edbad33220283",
+      "relation_type": "HAS_ATTRIBUTE_MEMBER",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T23:59:59Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:214e39a0f7ef05b45a44"
+      ]
+    },
+    {
+      "edge_id": "COMMMEMBER:e44beb913ce20b6aeee7",
+      "source_id": "COMM:AAPL:48c92d844c98b83a4ee1",
+      "target_id": "ATTR:AAPL:6cf7bf43d30d916145d0",
+      "relation_type": "HAS_ATTRIBUTE_MEMBER",
+      "confidence": 0.99,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T23:59:59Z",
+      "evidence_ids": [
+        "ATTEVIDENCE:83939c6a5f117c424dcd"
+      ]
+    },
+    {
+      "edge_id": "EDGE:09ce940f365c655f1da6",
+      "source_id": "EVENT:AAPL:cc00c09dbd10f26781d4",
+      "target_id": "FIN:GROSS_MARGIN",
+      "relation_type": "HAS_FINANCIAL_CONCEPT",
+      "confidence": 0.9,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "EVIDENCE:9ed0f5a4207bd7da929f",
+        "EVIDENCE:54e3c4c8b2ff2ed52b39",
+        "EVENTMENTION:1f68ca5211ef129f9bfc",
+        "EVENTMENTION:e0ef688705ba1bde6f54"
+      ]
+    },
+    {
+      "edge_id": "EDGE:1531557bd74ce32e6ac5",
+      "source_id": "EVENT:AAPL:cc00c09dbd10f26781d4",
+      "target_id": "FIN:REVENUE",
+      "relation_type": "HAS_FINANCIAL_CONCEPT",
+      "confidence": 0.9,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "EVIDENCE:9ed0f5a4207bd7da929f",
+        "EVIDENCE:0dc5e3c70976322e1568",
+        "EVIDENCE:6e63c7568c4799cbb083",
+        "EVIDENCE:7a5259b76df6508aa618",
+        "EVIDENCE:dc20512419031a2c15ea",
+        "EVENTMENTION:1f68ca5211ef129f9bfc",
+        "EVENTMENTION:723deb024ac18e8da948",
+        "EVENTMENTION:c53e364919c92ef8b61e",
+        "EVENTMENTION:d88decf6532519eb275f",
+        "EVENTMENTION:effdd33ed15f115e00cc"
+      ]
+    },
+    {
+      "edge_id": "EDGE:178c25fd2c1c34ad38c7",
+      "source_id": "EVENT:AAPL:cc00c09dbd10f26781d4",
+      "target_id": "FIN:NET_INCOME",
+      "relation_type": "HAS_FINANCIAL_CONCEPT",
+      "confidence": 0.9,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "EVIDENCE:54e3c4c8b2ff2ed52b39",
+        "EVENTMENTION:e0ef688705ba1bde6f54"
+      ]
+    },
+    {
+      "edge_id": "EDGE:68e04cb105a56b28c7b0",
+      "source_id": "EVENT:AAPL:cd747a84627dadc380c6",
+      "target_id": "FIN:GROSS_MARGIN",
+      "relation_type": "HAS_FINANCIAL_CONCEPT",
+      "confidence": 0.95,
+      "status": "AUTO_VERIFIED_MULTI_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "EVIDENCE:620b633b010ea7f9b785",
+        "EVIDENCE:625290cf719d3f813067",
+        "EVENTMENTION:56bb1f1f355bea498c1a",
+        "EVENTMENTION:a38600225176f80f0c39"
+      ]
+    },
+    {
+      "edge_id": "EDGE:7e930d24dca0e116161a",
+      "source_id": "DOC:AAPL:FY2025Q3:ECC",
+      "target_id": "EVENT:AAPL:cc00c09dbd10f26781d4",
+      "relation_type": "EVIDENCES",
+      "confidence": 0.9,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "EVIDENCE:9ed0f5a4207bd7da929f",
+        "EVIDENCE:0dc5e3c70976322e1568",
+        "EVIDENCE:30ce2185ae6b570673ea",
+        "EVIDENCE:54e3c4c8b2ff2ed52b39",
+        "EVIDENCE:6e63c7568c4799cbb083",
+        "EVIDENCE:7a5259b76df6508aa618",
+        "EVIDENCE:b7d5ce85aa71b81221bc",
+        "EVIDENCE:dc20512419031a2c15ea",
+        "EVIDENCE:e8b249188ef13cac88e7",
+        "EVENTMENTION:1f68ca5211ef129f9bfc",
+        "EVENTMENTION:36aa44afea28ac6cbe80",
+        "EVENTMENTION:64424e5dfa4b818a7dbb",
+        "EVENTMENTION:723deb024ac18e8da948",
+        "EVENTMENTION:83ebe903e37fcedd3160",
+        "EVENTMENTION:c53e364919c92ef8b61e",
+        "EVENTMENTION:d88decf6532519eb275f",
+        "EVENTMENTION:e0ef688705ba1bde6f54",
+        "EVENTMENTION:effdd33ed15f115e00cc"
+      ]
+    },
+    {
+      "edge_id": "EDGE:945db3ed573b94522ec1",
+      "source_id": "EVENT:AAPL:cc00c09dbd10f26781d4",
+      "target_id": "FIN:CASH_FLOW_OPERATIONS",
+      "relation_type": "HAS_FINANCIAL_CONCEPT",
+      "confidence": 0.9,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "EVIDENCE:54e3c4c8b2ff2ed52b39",
+        "EVENTMENTION:e0ef688705ba1bde6f54"
+      ]
+    },
+    {
+      "edge_id": "EDGE:cb0d8763cd6311af118f",
+      "source_id": "EVENT:AAPL:cc00c09dbd10f26781d4",
+      "target_id": "FIN:OPERATING_EXPENSES",
+      "relation_type": "HAS_FINANCIAL_CONCEPT",
+      "confidence": 0.9,
+      "status": "AUTO_VERIFIED_PRIMARY_SOURCE",
+      "effective_available_time": "2025-08-01T00:26:30Z",
+      "evidence_ids": [
+        "EVIDENCE:54e3c4c8b2ff2ed52b39",
+        "EVENTMENTION:e0ef688705ba1bde6f54"
+      ]
+    }
+  ],
+  "warnings": [
+    "Results include candidate/review nodes. Inspect status and evidence before treating them as facts.",
+    "Community nodes are retrieval structures derived from the complete-quarter graph, not factual or causal relations."
+  ]
+}

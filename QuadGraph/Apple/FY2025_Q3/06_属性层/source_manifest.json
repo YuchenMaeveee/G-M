@@ -1,0 +1,55 @@
+{
+  "builder": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\90_可复现代码\\scripts\\build_attribute_layer.py",
+  "builder_sha256": "dd6da5dbb2baecdda47b67e891ccd0351bf03953a814a23d8c2e95c2faa704a2",
+  "config": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\00_配置与说明\\attribute_layer_config.json",
+  "dataset_version": "apple_fy2025_q3_attribute_layer_v1.0",
+  "generated_at": "2026-10-12T06:48:58Z",
+  "inputs": [
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\04_统一文档层\\document_nodes.jsonl",
+      "sha256": "8aa7ede6bb5b8151edb84f812de42e734d7e4cfe3739ea0c10caf2626f8c496b"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\04_统一文档层\\extraction_units.jsonl",
+      "sha256": "e5e4740789552e9f4ac2977d606fba1db175748d43327f821a7e7f1c53b937e9"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\05_知识图谱层\\entity_nodes.csv",
+      "sha256": "3a28f5cbb24c1ff5bc5c87506eeeadeece062c29b8b0e923577e4aa2673eda22"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\05_知识图谱层\\event_nodes.csv",
+      "sha256": "6a46432c71abfb87c3d1dafd108ca82ae86a2a2229e16e828e3e665e5d3c1924"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\06_属性层\\attribute_nodes.csv",
+      "sha256": "ab6faa36f21f98ae1d4d0b1bb22c134f8c3b3095ffac876cc3332f49eb1b040d"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\06_属性层\\attribute_edges.csv",
+      "sha256": "30a89d0f3c16604d6ea8fd07dbf8b1dbdcaede41776ca1bb38f72a09cca432a4"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\06_属性层\\attribute_evidence_spans.csv",
+      "sha256": "3b0eff3786e6d7ac650c1353a822c236ea26c573b4bae6ec71ff526fb5be1dbb"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\06_属性层\\metric_dictionary.csv",
+      "sha256": "178bf7414604b59010513b6d2ccb46e3c3766daf66156c16b0a7d1e9255fcd39"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\06_属性层\\reconciliation_report.csv",
+      "sha256": "8aae7cde6ac5e408988906655a18488f631118efbd2a9917011fbbd77b1874d9"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\06_属性层\\attribute_assertions.jsonl",
+      "sha256": "c711ecd7fc1578deca5af271b187dfe80fee763c4f11995b5f99b79cdc42cc6f"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q3\\06_属性层\\stage3_quality_report.json",
+      "sha256": "d18b6cd07bcb91b0a9c2732cc78d5770f384aa34034581e57dd8b3a64a4082b1"
+    }
+  ]
+}
