@@ -1,0 +1,5 @@
+﻿quarter_id,status,graph_as_of,financial_report_nodes,earnings_call_nodes,news_nodes,community_nodes,document_nodes,entity_nodes,event_nodes,attribute_nodes,unified_nodes,unified_edges,retrieval_smoke_hit_rate,evidence_offset_failures,news_selected_start,news_selected_end,news_candidate_end
+AMAZON_FY2025_Q1,PASS,2025-05-02T23:59:59Z,1,1,60,11,62,35,128,22,258,1342,1.0,0,2025-01-05,2025-04-26,2025-04-27
+AMAZON_FY2025_Q2,PASS,2025-08-01T23:59:59Z,1,1,60,10,62,35,125,22,254,1337,1.0,0,2025-04-02,2025-07-30,2025-07-30
+AMAZON_FY2025_Q3,PASS,2025-10-31T23:59:59Z,1,1,60,10,62,36,130,22,260,1386,1.0,0,2025-07-07,2025-10-02,2025-10-02
+AMAZON_FY2025_Q4,PASS,2026-02-06T23:59:59Z,1,1,60,9,62,35,151,22,279,1515,1.0,0,2025-10-01,2026-02-05,2026-02-05

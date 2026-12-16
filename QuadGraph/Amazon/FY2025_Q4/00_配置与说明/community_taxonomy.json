@@ -1,0 +1,131 @@
+{
+  "advertising": {
+    "keywords": [
+      "advertising",
+      "ads",
+      "sponsored",
+      "ad business"
+    ],
+    "title": "Advertising services"
+  },
+  "ai_infrastructure": {
+    "keywords": [
+      "artificial intelligence",
+      "generative ai",
+      "trainium",
+      "inferentia",
+      "data center",
+      "anthropic",
+      "rufus"
+    ],
+    "title": "AI products and infrastructure"
+  },
+  "aws_cloud": {
+    "keywords": [
+      "aws",
+      "amazon web services",
+      "cloud",
+      "bedrock",
+      "cloud contract"
+    ],
+    "title": "AWS cloud growth and customers"
+  },
+  "financial": {
+    "keywords": [
+      "revenue",
+      "net sales",
+      "earnings",
+      "margin",
+      "profit",
+      "cash flow",
+      "capex",
+      "capital expenditure"
+    ],
+    "title": "Financial performance and capital"
+  },
+  "innovation": {
+    "keywords": [
+      "kuiper",
+      "zoox",
+      "satellite",
+      "robotaxi",
+      "new venture"
+    ],
+    "title": "Kuiper, Zoox and new ventures"
+  },
+  "legal": {
+    "keywords": [
+      "lawsuit",
+      "court",
+      "legal",
+      "judge",
+      "antitrust",
+      "ftc",
+      "regulator",
+      "governance"
+    ],
+    "title": "Regulation, litigation and governance"
+  },
+  "logistics": {
+    "keywords": [
+      "fulfillment",
+      "warehouse",
+      "delivery",
+      "logistics",
+      "supply chain",
+      "inventory"
+    ],
+    "title": "Fulfillment, delivery and supply chain"
+  },
+  "markets": {
+    "keywords": [
+      "china",
+      "europe",
+      "tariff",
+      "trade",
+      "walmart",
+      "microsoft",
+      "google",
+      "competition",
+      "eu"
+    ],
+    "title": "Markets, trade and competition"
+  },
+  "prime_media": {
+    "keywords": [
+      "prime",
+      "prime video",
+      "alexa",
+      "kindle",
+      "audible",
+      "twitch",
+      "fire tv"
+    ],
+    "title": "Prime, media and devices"
+  },
+  "retail": {
+    "keywords": [
+      "online stores",
+      "e-commerce",
+      "retail",
+      "seller",
+      "marketplace",
+      "shopping",
+      "sales"
+    ],
+    "title": "Retail and e-commerce"
+  },
+  "workforce": {
+    "keywords": [
+      "executive",
+      "chief",
+      "layoff",
+      "job",
+      "employee",
+      "workforce",
+      "departure",
+      "hiring"
+    ],
+    "title": "Leadership and workforce"
+  }
+}

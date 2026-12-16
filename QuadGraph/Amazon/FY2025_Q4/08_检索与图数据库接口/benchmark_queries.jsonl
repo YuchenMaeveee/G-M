@@ -1,0 +1,8 @@
+{"expected_layers": ["ATTRIBUTE"], "expected_terms": ["net sales", "net income"], "query": "Amazon net sales and net income", "query_id": "Q01"}
+{"expected_layers": ["COMMUNITY", "DOCUMENT", "KNOWLEDGE"], "expected_terms": ["aws", "cloud"], "query": "Amazon AWS cloud growth", "query_id": "Q02"}
+{"expected_layers": ["DOCUMENT", "KNOWLEDGE"], "expected_terms": ["bedrock", "trainium", "anthropic"], "query": "Amazon AI Bedrock Trainium Anthropic", "query_id": "Q03"}
+{"expected_layers": ["COMMUNITY", "DOCUMENT", "KNOWLEDGE"], "expected_terms": ["retail", "marketplace", "seller"], "query": "Amazon retail marketplace sellers", "query_id": "Q04"}
+{"expected_layers": ["ATTRIBUTE"], "expected_terms": ["capital expenditure", "cash"], "query": "Amazon capital expenditures cash", "query_id": "Q05"}
+{"expected_layers": ["COMMUNITY", "DOCUMENT", "KNOWLEDGE"], "expected_terms": ["advertising", "ads"], "query": "Amazon advertising services", "query_id": "Q06"}
+{"expected_layers": ["DOCUMENT", "KNOWLEDGE"], "expected_terms": ["prime", "alexa", "kuiper"], "query": "Amazon Prime Alexa Kuiper products", "query_id": "Q07"}
+{"expected_layers": ["DOCUMENT", "KNOWLEDGE"], "expected_terms": ["tariff", "antitrust", "ftc"], "query": "Amazon tariffs antitrust FTC policy", "query_id": "Q08"}

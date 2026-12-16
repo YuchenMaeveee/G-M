@@ -1,0 +1,280 @@
+﻿node_id:ID,:LABEL,name,node_type,available_time,status,quarter_id
+COMM:AMZN:Q4:AI_INFRASTRUCTURE,COMMUNITY,AI products and infrastructure,DisclosureCommunity,2025-12-23T12:00:28Z,DETERMINISTIC_TOPIC_COMMUNITY,AMAZON_FY2025_Q4
+COMM:AMZN:Q4:AWS_CLOUD,COMMUNITY,AWS cloud growth and customers,DisclosureCommunity,2026-01-30T10:00:02Z,DETERMINISTIC_TOPIC_COMMUNITY,AMAZON_FY2025_Q4
+COMM:AMZN:Q4:FINANCIAL,COMMUNITY,Financial performance and capital,DisclosureCommunity,2026-02-06T00:00:00Z,DETERMINISTIC_TOPIC_COMMUNITY,AMAZON_FY2025_Q4
+COMM:AMZN:Q4:LEGAL,COMMUNITY,"Regulation, litigation and governance",DisclosureCommunity,2025-12-03T22:24:53Z,DETERMINISTIC_TOPIC_COMMUNITY,AMAZON_FY2025_Q4
+COMM:AMZN:Q4:LOGISTICS,COMMUNITY,"Fulfillment, delivery and supply chain",DisclosureCommunity,2025-12-24T10:03:51Z,DETERMINISTIC_TOPIC_COMMUNITY,AMAZON_FY2025_Q4
+COMM:AMZN:Q4:MARKETS,COMMUNITY,"Markets, trade and competition",DisclosureCommunity,2026-01-21T05:01:01Z,DETERMINISTIC_TOPIC_COMMUNITY,AMAZON_FY2025_Q4
+COMM:AMZN:Q4:PRIME_MEDIA,COMMUNITY,"Prime, media and devices",DisclosureCommunity,2026-01-25T10:57:01Z,DETERMINISTIC_TOPIC_COMMUNITY,AMAZON_FY2025_Q4
+COMM:AMZN:Q4:RETAIL,COMMUNITY,Retail and e-commerce,DisclosureCommunity,2025-12-26T10:56:35Z,DETERMINISTIC_TOPIC_COMMUNITY,AMAZON_FY2025_Q4
+COMM:AMZN:Q4:WORKFORCE,COMMUNITY,Leadership and workforce,DisclosureCommunity,2026-02-05T10:25:01Z,DETERMINISTIC_TOPIC_COMMUNITY,AMAZON_FY2025_Q4
+DOC:AMZN:FY2025Q4:10K,DOCUMENT,Amazon 10-K for FY2025 Q4,FinancialReportDocument,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+DOC:AMZN:FY2025Q4:ECC,DOCUMENT,Amazon FY2025 Q4 Earnings Call,EarningsCallDocument,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251001:bc429072d2a7,DOCUMENT,The 5 hottest AI features from Amazon’s September hardware reveal,NewsDocument,2025-10-01T00:00:00Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251128:fe245fb6d52b,DOCUMENT,It's the best deal of Black Friday – get an Amazon Echo Auto for just $14.99 and add full Alexa smarts to your car,NewsDocument,2025-11-28T17:58:30Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251128:317a34c578bd,DOCUMENT,"Amazon Will Invest $50 Billion and Create 1,100 Jobs in 2026",NewsDocument,2025-11-28T18:30:51Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251128:94278e814cd8,DOCUMENT,"75 best last-minute Amazon Black Friday deals to score before the massive sale ends — up to 90% off Apple, Crest, Yeti & more",NewsDocument,2025-11-28T23:45:39Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251129:e726048becb7,DOCUMENT,"100+ of the best last-minute Black Friday deals in Canada: Shop sales from Best Buy, Amazon, Lululemon & more before they end",NewsDocument,2025-11-29T00:45:48Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251129:52fbce1c3f84,DOCUMENT,"Amazon Doesn’t Care About Margins on Echo Show, Now Selling 15′′ Smart Home Hub at Pure Cost",NewsDocument,2025-11-29T01:05:05Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251129:9ecf65732a1a,DOCUMENT,"Is Amazon’s AI Push Threatening Climate Goals and Jobs? Over 1,000 Employees Send Open Letter to Andy Jassy",NewsDocument,2025-11-29T03:11:55Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251130:8210ffbaa4c4,DOCUMENT,'Our jobs and the Earth are at risk': 1000-plus Amazon staff raise alarm over AI and data-centre push,NewsDocument,2025-11-30T03:31:57Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251201:c597a46dcbf8,DOCUMENT,Loka Achieves AWS Agentic AI Specialization,NewsDocument,2025-12-01T01:10:29Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251201:5f2ae39da9f9,DOCUMENT,"Cyber Monday 2025 Deals Are Live: 69+ Sales Worth Shopping From Apple, Amazon, Shark and More",NewsDocument,2025-12-01T01:40:43Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251201:f2b6c4c45603,DOCUMENT,"$5,000 invested in Amazon stock 5 years ago is now worth...",NewsDocument,2025-12-01T02:42:14Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251203:feaa38f6608c,DOCUMENT,"Snowflake Doubles AWS Marketplace Growth YoY, Eclipses $2 Billion in Sales as New Integrations Accelerate Enterprise Data and AI Adoption",NewsDocument,2025-12-03T21:20:11Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251203:38624d549b1b,DOCUMENT,Amazon Prime Members Can Get Two Free E-Books in December,NewsDocument,2025-12-03T22:00:00Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251203:ce667c09e46d,DOCUMENT,"Pa. Amazon warehouse worker sues company, saying she was fired for being pregnant",NewsDocument,2025-12-03T22:24:53Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251210:ab5722d69413,DOCUMENT,"Amazon India crosses $20 billion in seller exports, eyes AI to power its next growth wave",NewsDocument,2025-12-10T05:20:56Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251210:f1e08d5f9c92,DOCUMENT,"Amazon to invest over US$35 billion in India on AI, exports",NewsDocument,2025-12-10T05:44:22Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251210:1aa028784767,DOCUMENT,Amazon expands its footprint in India with $35 bn investment plan spanning over next 5 years,NewsDocument,2025-12-10T06:01:50Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251212:b8fa107518ae,DOCUMENT,Telangana Government & Amazon Web Services Sign Agreement Under Which Latter Will Invest $7 Billion For Expanding Cloud Data Center Infrastructure,NewsDocument,2025-12-12T06:58:06Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251212:34eeb82f19ec,DOCUMENT,"Amazon stakes $35 Billion to boost India’s AI future, Joining google and microsoft in the tech race",NewsDocument,2025-12-12T09:29:39Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251212:83be4b573e10,DOCUMENT,Amazon Prime Video scraps AI-powered TV show recaps after 'Fallout' fallout,NewsDocument,2025-12-12T19:33:52Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251213:e68c154be03d,DOCUMENT,Amazon Prime Video is offering its U.S. subscribers a major upgrade for free,NewsDocument,2025-12-13T10:15:00Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251213:8e5319d24288,DOCUMENT,Amazon Luna Launches on Comcast’s Xfinity Devices in the U.S (Gaming News Roundup),NewsDocument,2025-12-13T21:21:56Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251215:8d7fdfe16ff0,DOCUMENT,"United States Encryption Software Market to Reach USD 47.52 Billion by 2031 | Robust 17.17% CAGR | North America Leads with 40% Share | Key Players: IBM, Microsoft, AWS, Check Point, Cisco",NewsDocument,2025-12-15T06:44:33Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251215:87daa1097ffd,DOCUMENT,Amazon Prime’s record $2.5 billion settlement: When payments will go out,NewsDocument,2025-12-15T10:30:00Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251215:bef9c12018ef,DOCUMENT,"Desktop Virtualization Market to Reach US$ 42.8 Billion by 2032 at 13.8% CAGR - North America Leads with 38% Share | Microsoft, VMware, Citrix, IBM & AWS",NewsDocument,2025-12-15T10:33:03Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251216:0f950cbf8a34,DOCUMENT,"Full Page Open Letter Calls on Amazon, Google, Meta, & Microsoft to Stop Fueling Climate Change with Data Center Demands",NewsDocument,2025-12-16T04:51:09Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251216:73d7c7d05c50,DOCUMENT,"United States AI in Renewable Energy Market to Reach USD 4.85 Billion by 2032 | CAGR 24.32% | North America Leads with 37% Share | Key Players: ABB, Siemens, Schneider Electric, General Electric, AWS, Alpiq, Atos, FlexGen",NewsDocument,2025-12-16T09:05:56Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251216:f43ae4324e24,DOCUMENT,"Startup backed by Altman, JPMorgan announces capital lending partnership with Amazon",NewsDocument,2025-12-16T11:00:02Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251217:7c8c2a8a82c6,DOCUMENT,OpenAI in talks with Amazon about investment that could exceed $10 billion,NewsDocument,2025-12-17T04:42:44Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251217:9afab95b6db8,DOCUMENT,Amazon In Talks To Invest $10 Billion In OpenAI; Deal Involving Trainium Chips: Report,NewsDocument,2025-12-17T05:19:28Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251217:108277c804f0,DOCUMENT,Amazon Eyes $10 Billion Investment and Chip Deal in OpenAI,NewsDocument,2025-12-17T11:55:33Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251218:c4ff1e994a9d,DOCUMENT,OpenAI in talks with Amazon for $10 bn investment and AI chips: Report,NewsDocument,2025-12-18T04:25:40Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251218:154caecfbb04,DOCUMENT,"Trump's $100,000 H1B Visa Fee Sparks Shareholder Revolt As Amazon, Google Pressed On Long-Term Impact Of ICE Activity",NewsDocument,2025-12-18T05:36:00Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251218:a9a909452227,DOCUMENT,Amazon Plans To Lay Off 370 Employees At European HQ In Luxembourg: Who Are At Risk?,NewsDocument,2025-12-18T10:47:51Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251219:569af3577ed0,DOCUMENT,Nvidia memo says Capital One discussed alternatives to AWS as AI costs could 'get out of hand',NewsDocument,2025-12-19T10:00:01Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251220:ff27ecda8e8f,DOCUMENT,Expert-approved Super Saturday picks for last-minute gifts from Amazon,NewsDocument,2025-12-20T10:01:00Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251220:82fef2e3dc58,DOCUMENT,Amazon Super Saturday: Deals delivered by Christmas are up to 40% off today,NewsDocument,2025-12-20T13:51:42Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251220:ff5831b75275,DOCUMENT,Get Amazon gifts with 4-star customer ratings + Christmas delivery,NewsDocument,2025-12-20T13:59:49Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251221:b6ba4b2f76b1,DOCUMENT,Amazon Prime is offering its U.S. subscribers this major free upgrade,NewsDocument,2025-12-21T10:22:00Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251221:4a349f97b8e4,DOCUMENT,"US lawmakers in letter to Google, Microsoft, Amazon and Meta: Your data centers are increasing electricity bills for Americans as ...",NewsDocument,2025-12-21T10:38:39Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251221:bfbc2a3ef996,DOCUMENT,Amazon Stock in 2026: Key Catalysts and What Investors Should Watch,NewsDocument,2025-12-21T12:37:00Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251222:6faec028f87d,DOCUMENT,"Cloud Robotics Market to Reach US$ 37.08 Billion by 2032 at 20.36% CAGR; North America Leads with 37% Share - Key Players: ABB, Microsoft, Amazon Robotics",NewsDocument,2025-12-22T06:48:53Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251222:578cdfcc6db5,DOCUMENT,"Web Hosting Services Market to Reach US$ 265.18 Billion by 2033 at 11.6% CAGR; Cloud and Managed Hosting Drive Growth - Key Players: AWS, Google, GoDaddy",NewsDocument,2025-12-22T11:06:32Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251222:7a44071ab316,DOCUMENT,"Nvidia employee gives update on Capital One, claims bank is concerned about rising AI costs with Amazon Web Services as it looks to control expenses",NewsDocument,2025-12-22T12:10:12Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251223:baf58682a8a8,DOCUMENT,'There were many years of issues that led to the situation we're in' — iRobot CEO on why the failed Amazon deal can't be blamed for the company's issues,NewsDocument,2025-12-23T06:00:00Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251223:ba8233bba757,DOCUMENT,Oregon Cattle Rancher Accuses Amazon Data Center of Poisoning Local Water Supply,NewsDocument,2025-12-23T12:00:28Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251223:13efe4395b99,DOCUMENT,"I've found the best holiday deals that can still arrive overnight or same-day at Amazon, Best Buy and Walmart",NewsDocument,2025-12-23T13:00:00Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251224:0768241a8a73,DOCUMENT,"IoT Security Market to Reach US$ 113.76 Billion by 2033 at 16.8% CAGR; North America Leads with 41% Share - Key Players: Microsoft, AWS, Google",NewsDocument,2025-12-24T09:56:57Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251224:6c8306379193,DOCUMENT,"Amazon delivery scam: As a tech journalist, I have this one warning for you",NewsDocument,2025-12-24T10:03:51Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251224:49caf3315fd0,DOCUMENT,Amazon faces 'leader's dilemma' — fight AI shopping bots or join them,NewsDocument,2025-12-24T12:00:02Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251225:fa6a41372ab1,DOCUMENT,Amazon founder Jeff Bezos: I was a little naive and told all my investors that they had 70% chance to ...,NewsDocument,2025-12-25T09:03:37Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251226:94aa0e31a0a0,DOCUMENT,"Billionaire Ken Griffin Sells Amazon Stock and Buys an AI Stock Up 1,030% Since 2024 (Hint: Not Nvidia)",NewsDocument,2025-12-26T08:55:00Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251226:cc100c2f9ade,DOCUMENT,"80+ best Boxing Day sales in Canada in 2025 — save up to 90% at Amazon, Lululemon, Best Buy and more | LIVE UPDATES",NewsDocument,2025-12-26T10:56:35Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251226:dd91ca4f0359,DOCUMENT,"Best Amazon Boxing Day TV deals: Save up to $1,202 on major brands like LG, Samsung and Philips",NewsDocument,2025-12-26T11:41:40Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20251227:7c3a8669adb8,DOCUMENT,"Tech layoffs in 2025: From TCS to Amazon — these IT firms laid off over 1,00,000 employees amid AI reshaping market",NewsDocument,2025-12-27T14:01:20Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20260121:a9343d7639e8,DOCUMENT,Amazon CEO says that tariffs are starting to 'creep' into prices as vendors run out of stockpiled goods,NewsDocument,2026-01-21T05:01:01Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20260125:a2fefec4c2cc,DOCUMENT,I'm a co-creator of Alexa. Writing a 6-page memo helped me decide to quit Amazon and launch my own AI startup.,NewsDocument,2026-01-25T10:57:01Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20260130:2c2d1a84936c,DOCUMENT,A leaked AWS org chart shows who reports to CEO Matt Garman now — and who's out,NewsDocument,2026-01-30T10:00:02Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20260131:06f12860c881,DOCUMENT,Amazon’s layoffs are staggering. We’ve seen this before,NewsDocument,2026-01-31T10:00:46Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+NEWS:AMZN:20260205:b7d6b8dca591,DOCUMENT,Amazon is laying off thousands of workers as it closes Fresh stores. Here's the severance package it's offering staff.,NewsDocument,2026-02-05T10:25:01Z,FINAL_HIGH_PRECISION_SELECTED,AMAZON_FY2025_Q4
+COMPANY:AMZN,KNOWLEDGE,"Amazon.com, Inc.",Company,2025-10-01T00:00:00Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+PERSON:ANDY_JASSY,KNOWLEDGE,Andy Jassy,Person,2025-11-29T03:11:55Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+PERSON:BRIAN_OLSAVSKY,KNOWLEDGE,Brian Olsavsky,Person,2025-12-12T19:33:52Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+PERSON:JEFF_BEZOS,KNOWLEDGE,Jeff Bezos,Person,2025-11-29T03:11:55Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+SEGMENT:NORTH_AMERICA,KNOWLEDGE,North America,BusinessSegment,2025-12-15T06:44:33Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+SEGMENT:INTERNATIONAL,KNOWLEDGE,International,BusinessSegment,2025-12-16T09:05:56Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+SEGMENT:AWS,KNOWLEDGE,Amazon Web Services,BusinessSegment,2025-11-28T18:30:51Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+PRODUCT:PRIME,KNOWLEDGE,Amazon Prime,Product,2025-12-01T01:40:43Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+PRODUCT:PRIME_VIDEO,KNOWLEDGE,Prime Video,Product,2025-11-29T01:05:05Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+PRODUCT:ALEXA,KNOWLEDGE,Alexa,Product,2025-10-01T00:00:00Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+PRODUCT:KINDLE,KNOWLEDGE,Kindle,Product,2025-10-01T00:00:00Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+PRODUCT:RUFUS,KNOWLEDGE,Rufus,Product,2025-12-10T06:01:50Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+BUSINESS:WHOLE_FOODS,KNOWLEDGE,Whole Foods Market,BusinessSegment,2026-02-05T10:25:01Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+BUSINESS:ADVERTISING,KNOWLEDGE,Advertising services,BusinessSegment,2026-02-05T23:34:21Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+TECH:AI,KNOWLEDGE,Artificial intelligence,PolicyOrTechnology,2025-10-01T00:00:00Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+TECH:BEDROCK,KNOWLEDGE,Amazon Bedrock,PolicyOrTechnology,2025-12-01T01:10:29Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+TECH:TRAINIUM,KNOWLEDGE,AWS Trainium,PolicyOrTechnology,2025-12-17T04:42:44Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+TECH:INFERENTIA,KNOWLEDGE,AWS Inferentia,PolicyOrTechnology,2025-12-17T04:42:44Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+ORG:ANTHROPIC,KNOWLEDGE,Anthropic,Company,2025-12-17T04:42:44Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+ORG:MICROSOFT,KNOWLEDGE,Microsoft,Company,2025-10-01T00:00:00Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+ORG:GOOGLE,KNOWLEDGE,Google,Company,2025-10-01T00:00:00Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+ORG:WALMART,KNOWLEDGE,Walmart,Company,2025-11-29T00:45:48Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+ORG:FTC,KNOWLEDGE,Federal Trade Commission,Organization,2025-12-15T10:30:00Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+ORG:SEC,KNOWLEDGE,SEC,Organization,2026-02-05T23:34:21Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+ORG:EU,KNOWLEDGE,European Union,Organization,2025-12-18T10:47:51Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+GEO:UNITED_STATES,KNOWLEDGE,United States,Geography,2025-11-28T17:58:30Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+GEO:CHINA,KNOWLEDGE,China,Geography,2025-12-15T06:44:33Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+GEO:EUROPE,KNOWLEDGE,Europe,Geography,2025-12-10T05:44:22Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+FIN:NET_SALES,KNOWLEDGE,Net sales,FinancialConcept,2025-12-01T02:42:14Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+FIN:OPERATING_INCOME,KNOWLEDGE,Operating income,FinancialConcept,2025-12-21T12:37:00Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+FIN:NET_INCOME,KNOWLEDGE,Net income,FinancialConcept,2025-12-01T02:42:14Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+FIN:OPERATING_CASH_FLOW,KNOWLEDGE,Operating cash flow,FinancialConcept,2026-02-05T23:34:21Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+FIN:FREE_CASH_FLOW,KNOWLEDGE,Free cash flow,FinancialConcept,2026-02-05T23:34:21Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+FIN:CAPEX,KNOWLEDGE,Capital expenditures,FinancialConcept,2025-12-12T19:33:52Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+POLICY:TARIFFS,KNOWLEDGE,Tariffs and trade policy,PolicyOrTechnology,2025-12-23T06:00:00Z,CANONICAL_LINKED_ENTITY,AMAZON_FY2025_Q4
+EVENT:AMZN:472cfab5d8fafa3d3c5f,KNOWLEDGE,"Litigation Or Legal Dispute: General Counsel from September 2012 to May 2014, and as Vice President and Associate General Co",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:9c1ffdefa94ddb91465b,KNOWLEDGE,"Guidance Outlook: For example, we expect a disproportionate amount of",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:29faa49d0b4882221e94,KNOWLEDGE,"Retail Or Marketplace Change: and as our third-party seller sales grow, the cost of this program will increase and could nega",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:ec25e6652a3334f9a2ad,KNOWLEDGE,Retail Or Marketplace Change: increase in accounts payable as of December 31 due to inventory purchases and third-party selle,Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:606326d2fbea2a7c413b,KNOWLEDGE,"Guidance Outlook: We have been subject to, and expect to continue to be subject to, claims and legal proceedings ",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:9757bb21726963f5392f,KNOWLEDGE,"Financial Results: Our revenue growth may not be sustainable, and our percentage growth rates may decrease.",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:c512043d99e68a24e5b8,KNOWLEDGE,"Litigation Or Legal Dispute: our customers to a risk of loss, disclosure, or misuse of such information; adversely affect ou",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:6a331bf3604209f33dd3,KNOWLEDGE,"Litigation Or Legal Dispute: risk of loss, disclosure, or misuse of such information; adversely affect our operating results",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:b2f425b27e6c41314827,KNOWLEDGE,Capital Allocation Or Financing: Volatility in our stock price could adversely affect our business and financing opportunities a,Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:eb84573349ac7b11c119,KNOWLEDGE,"Litigation Or Legal Dispute: regularly subject to actual and threatened claims, litigation, reviews, investigations, and oth",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:ef4134e5e80a76af13a8,KNOWLEDGE,"Litigation Or Legal Dispute: Claims, Litigation, Government Investigations, and Other Proceedings May Adversely Affect Our B",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:0de064c2bf93bde28436,KNOWLEDGE,"Guidance Outlook: All statements other than statements of historical fact, including statements regarding guidanc",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:d468f3be45bb90a41d42,KNOWLEDGE,Guidance Outlook: We also expect some variability in accounts payable days over,Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:bc7e77306b3b625726cb,KNOWLEDGE,"Guidance Outlook: We expect spending in technology and infrastructure will increase over time, which can negative",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:db8bf97780cc4ed4aeef,KNOWLEDGE,"Fulfillment Or Logistics Change: measure of sensitivity, for every 1% of additional inventory valuation allowance as of December",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:a23e1fed548f3126345d,KNOWLEDGE,"Financial Results: The increase in operating cash flow in 2025, compared to the prior year, was due to an increase",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:3371dc530530d3a9fccd,KNOWLEDGE,"Ai Product Or Infrastructure: which primarily reflect investments in convertible notes from Anthropic, PBC (“Anthropic”), inc",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:3f5e73c7206449e8262c,KNOWLEDGE,"Capital Allocation Or Financing: financing activities resulted from proceeds from short-term debt, and other and long-term-debt ",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:8df2ab72f8a9fd85183d,KNOWLEDGE,Financial Results: and digital media content where we record revenue gross.,Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:c82dfaddc82654d8f325,KNOWLEDGE,Financial Results: exchange rates reduced North America net sales by $454 million in 2025.,Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:e4abc7b5e614d4ac0eb8,KNOWLEDGE,Financial Results: Changes in foreign exchange rates increased net sales by $4.,Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:c6fc53b34c93e0aae251,KNOWLEDGE,"Aws Cloud Growth: AWS sales increased 20% in 2025, compared to the prior year.",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:e53d0d2952a0de23b5af,KNOWLEDGE,"Ai Product Or Infrastructure: increase over time as we continue to add infrastructure and employees, including to support our",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:3bc783ee774469726cb2,KNOWLEDGE,"Product Or Service Launch: launch, and payroll costs, and launch services deposits upon launch).",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:2520d293af020fa5b562,KNOWLEDGE,Regulatory Or Policy Action: billion we recorded in Q3 2025 related to the settlement of a lawsuit with the FTC and $2.,Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:9ba08695e19b361ebe3f,KNOWLEDGE,Capital Allocation Or Financing: 3 billion in 2024 and 2025 and was primarily related to debt and finance leases.,Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:dc8a351b7fe2adc45e5b,KNOWLEDGE,"Capital Allocation Or Financing: Net cash provided by (used in) financing activities $ (11,812) $ 9,661",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:8292f6888f6f60bc2a07,KNOWLEDGE,"Capital Allocation Or Financing: As of December 31, 2025, we had long-term debt with a face value of $68.",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:b3f407daa103954a196c,KNOWLEDGE,"Ai Product Or Infrastructure: record our available-for-sale convertible debt investments in private companies at fair value, ",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:f86f29e5f1a43547a418,KNOWLEDGE,Regulatory Or Policy Action: 5 billion of expense related to the settlement of a lawsuit with the FTC.,Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:89f405d4f9b4d105be4f,KNOWLEDGE,"Ai Product Or Infrastructure: 6 billion for the year ended December 31, 2025 is primarily from the portions of our convertibl",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:f04d067e410c432e4557,KNOWLEDGE,"Product Or Service Launch: network launch services deposits, were $6.",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:889d47b5a943380f084b,KNOWLEDGE,Product Or Service Launch: expense satellite network launch services deposits upon launch to “Technology and infrastructur,Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:5e5616254e91bd5ebf5d,KNOWLEDGE,Product Or Service Launch: satellite network launch service deposits to construction-in-progress included within “Property,Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:cbf2c23c8c2790ac3bc1,KNOWLEDGE,Product Or Service Launch: net of accumulated amortization; satellite network launch services deposits; and affordable hou,Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:f26bfa867835582a941a,KNOWLEDGE,"Ai Product Or Infrastructure: 3 billion in convertible notes from Anthropic, which are classified as available-for-",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:314980c9959911e03ac5,KNOWLEDGE,Capacity Or Datacenter Investment: 0 billion unsecured 364-day revolving credit facility with a syndicate of lenders (the,Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:833a0d55c7d42d1e3870,KNOWLEDGE,Capacity Or Datacenter Investment: 03% on the undrawn portion of the credit facility.,Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:2386830b4b538c013cd8,KNOWLEDGE,Regulatory Or Policy Action: Administrative Tribunal (the “TAR”) affirmed the ICA’s decision but reduced the fine to €752 mi,Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:fb6f974b60edf7ca663d,KNOWLEDGE,Regulatory Or Policy Action: decision imposes a fine of €746 million and corresponding practice revisions.,Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:e38bf5c9e4893702bc63,KNOWLEDGE,"Executive Or Governance Change: Total stock-based compensation expense (1) $ 24,023 $ 22,011 $ 19,467",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:c21d45ea876f2fe7905a,KNOWLEDGE,"Executive Or Governance Change: In March 2022, the Board of Directors authorized a program to repurchase up to $10.",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:aaa4a87a27d0df6ec07d,KNOWLEDGE,Executive Or Governance Change: 9 billion of net unrecognized compensation cost related to unvested stock-based,Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:ea6e0534f777e0b443a3,KNOWLEDGE,Executive Or Governance Change: an increase in excess tax benefits from stock-based compensation and an increase in our foreign,Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:6d9707d52adfa45d4164,KNOWLEDGE,Executive Or Governance Change: 6 billion of excess tax benefits from stock-based compensation for 2024 and 2025.,Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:a900307d4ab0cd6710ed,KNOWLEDGE,"Aws Cloud Growth: The AWS segment consists of amounts earned from global sales of compute, storage, database, and",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:3997e0aae1a9bfe95070,KNOWLEDGE,"Retail Or Marketplace Change: Online stores (1) $ 231,872 $ 247,029 $ 269,287",Event,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:6bc5b8d72938e4607a2a,KNOWLEDGE,"Guidance Outlook: It's not possible to accurately predict demand for our goods and services, and therefore, our a",Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:2764c45a50bdc23c3bcc,KNOWLEDGE,"Guidance Outlook: Our guidance assumes, among other things, that we don't conclude any additional business acquis",Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:b6ef9baf9de47978e590,KNOWLEDGE,"Financial Results: AWS is now a $142 billion annualized run rate business, and our chips business, inclusive of Gr",Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:17e1ac5a41f5b5428241,KNOWLEDGE,"Aws Cloud Growth: AWS growth continued to accelerate to 24%, the fastest we've seen in 13 quarters, up $2.",Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:5dc0b17236208f2ada88,KNOWLEDGE,Aws Cloud Growth: Graviton is up to 40% more price performance than leading x86 processors and is used expansivel,Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:d30050c40028395d2b50,KNOWLEDGE,Aws Cloud Growth: start-ups use AWS as their primary cloud provider than the next two providers combined.,Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:72ae3fb085ab0d6db038,KNOWLEDGE,Ai Product Or Infrastructure: Bedrock is now a multibillion-dollar annualized run rate business and customer spend grew 60% q,Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:ebeeee72ff30797fb3f2,KNOWLEDGE,"Product Or Service Launch: 4 million Trainium2 chips, our fastest ramping chip launch ever.",Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:bf4315fc997ec8243c3b,KNOWLEDGE,Financial Results: Trainium2 is 30% to 40% more price performance than comparable GPUs and is a multibillion-dolla,Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:f00d81b73d388b420b73,KNOWLEDGE,"Guidance Outlook: We expect to invest about $200 billion in capital expenditures across Amazon, but predominantly",Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:a49ce89071bb52f59eb1,KNOWLEDGE,"Retail Or Marketplace Change: , representing one out of every three units sold in our store, and we've become a go-to grocery",Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:6139b6bfff267b952f43,KNOWLEDGE,"Product Or Service Launch: Just six months after launch, ad to delivery already makes up about 10% of all Prime volume ful",Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:10ad571a85c464903b37,KNOWLEDGE,"Retail Or Marketplace Change: For example, in India, customer response exceeded our most optimistic expectations, and we're s",Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:5a3956b112494defdcbc,KNOWLEDGE,"Guidance Outlook: And our creative agent lets advertisers research, brainstorm and generate full funnel ad campai",Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:f88ce614994b8be93e28,KNOWLEDGE,Financial Results: 3 billion of revenue in the quarter and growing 22% year-over-year.,Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:f0b530b7dc77f2b7ec74,KNOWLEDGE,"Guidance Outlook: We've launched 180 satellites, have more than 20 launches planned in 2026, more than 30 in 2027",Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:0fcd4ebf81f1cc4c1b22,KNOWLEDGE,"Financial Results: In Q4, we reported worldwide operating income of $25 billion.",Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:f7437e7996c354e09369,KNOWLEDGE,"Financial Results: In the North America segment, fourth quarter revenue was $127.",Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:7007dcc9ad0c9237650d,KNOWLEDGE,"Retail Or Marketplace Change: In Q4, Worldwide third-party seller unit mix was 61%.",Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:a5a9e0788b7a918084d2,KNOWLEDGE,"Fulfillment Or Logistics Change: We will continue optimizing inventory placement to drive down distance travel, reduce touches p",Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:6265f748d633bd505a57,KNOWLEDGE,"Aws Cloud Growth: AWS is 35% operating margin through Q4, up 40 basis points year-over-year.",Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:fbad28f5f60c9e222255,KNOWLEDGE,"Ai Product Or Infrastructure: And I think if you look, we're already off to a really good start having Trainium underneath th",Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:ef617bbb8d1722eec005,KNOWLEDGE,"Aws Cloud Growth: If you look at what we've done with Trainium, if you look at what we've done with Graviton, whi",Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:547eb39b5dc81c8213e0,KNOWLEDGE,"Ai Product Or Infrastructure: And what you're also seeing is Trainium3, which is the next version of Trainium, which we just ",Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:8889f27ffcf03f1a9b40,KNOWLEDGE,"Ai Product Or Infrastructure: If you combine Trainium and Graviton, it's well over a $10 billion annualized run rate business",Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:210ff3db5fc7a442f381,KNOWLEDGE,Ai Product Or Infrastructure: Customers who use Rufus are about 60% more likely to complete a purchase.,Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:231a9d67b29b2af4ae1d,KNOWLEDGE,Ai Product Or Infrastructure: And we have about -- we have 300 million customers who used Rufus in 2025.,Event,2026-02-05T23:34:21Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+EVENT:AMZN:68f233588ca332c9376f,KNOWLEDGE,Guidance Outlook: New Echos and Kindles are coming tomorrow – 5 things to expect from Amazon's big 2025 hardware ,Event,2025-10-01T00:00:00Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:5cbf65058509d233142d,KNOWLEDGE,"Ai Product Or Infrastructure: Additionally, Amazon plans to invest $15 billion in northern Indiana to build data center campu",Event,2025-11-28T18:30:51Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:87bd7bd2dfb7b6de6c78,KNOWLEDGE,Product Or Service Launch: Hard drive storage: Seagate Portable 2TB External Hard Drive | $90 (was $115) Streaming stick: ,Event,2025-11-28T23:45:39Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:8f127eb9fd6e2e877c20,KNOWLEDGE,"Retail Or Marketplace Change: Plus, get a head start on holiday shopping and take up to 82% off (before the extra 25% !",Event,2025-11-29T00:45:48Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:c107eeade1fbbf1b5ba6,KNOWLEDGE,Aws Cloud Growth: Trump demanded an end to “wokeness” in AI; Amazon has scaled back its commitments to DEI and of,Event,2025-11-29T03:11:55Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:fb5c2cbb0f0b9002aa78,KNOWLEDGE,"Ai Product Or Infrastructure: More than 1,000 Amazon employees have issued an open call, warning that the firm's ""all-costs j",Event,2025-11-30T03:31:57Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:c303cded9b0f53e36ad7,KNOWLEDGE,"Aws Cloud Growth: Loka, the Silicon Valley consultancy Amazon Web Services (AWS) named Innovation Partner of the ",Event,2025-12-01T01:10:29Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:d24752611657778a7f77,KNOWLEDGE,Guidance Outlook: Loka is an AWS Premier Partner and top migration partner that regularly contributes to the AWS ,Event,2025-12-01T01:10:29Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:dbd23f7d3bbda32daaa2,KNOWLEDGE,"Regulatory Or Policy Action: 6-star average rating from 96,407 reviews on Amazon Cosrx’s essence is made with 96% snail muci",Event,2025-12-01T01:40:43Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:942d5e8cf18610f258a7,KNOWLEDGE,Partnership Or Acquisition: I vetted each deal to make sure it’s 20% off or more and highly rated with at least a 4.,Event,2025-12-01T01:40:43Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:247db666137ad5f1defd,KNOWLEDGE,"Financial Results: As we reported last month, the company's latest quarterly report showed Amazon's sales increasi",Event,2025-12-01T02:42:14Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:0982e43cb46ab77ef65c,KNOWLEDGE,"Aws Cloud Growth: Snowflake Doubles AWS Marketplace Growth YoY, Eclipses $2 Billion in Sales as New Integrations ",Event,2025-12-03T21:20:11Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:0204b5b7d68b50f74998,KNOWLEDGE,Ai Product Or Infrastructure: [BENGALURU] Amazon plans to invest more than US$35 billion in India by 2030 to expand its opera,Event,2025-12-10T05:44:22Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:d6c493dd96359a81138e,KNOWLEDGE,"Retail Or Marketplace Change: Keystone’s findings show Amazon digitised more than 12 million small businesses, enabled $20 bi",Event,2025-12-10T06:01:50Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:399a207e0dfa5c0f0c09,KNOWLEDGE,"Aws Cloud Growth: With the newly announced USD 7 billion expansion over the next 14 years, the Hyderabad AWS Regi",Event,2025-12-12T06:58:06Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:f30d15294d4ba01ea821,KNOWLEDGE,"Guidance Outlook: Cumulative export volumes are currently estimated at nearly $20 billion, but Amazon’s push to a",Event,2025-12-12T09:29:39Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:6c5faf67dadd6893df71,KNOWLEDGE,"Fulfillment Or Logistics Change: 8 million jobs in fulfillment, logistics, tech and software development, business-to-business s",Event,2025-12-12T09:29:39Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:3c701d5777c50b3d94a8,KNOWLEDGE,Ai Product Or Infrastructure: Google has pledged $15 billion to build a new AI hub in Visakhapatnam as well as a hyperscale d,Event,2025-12-12T09:29:39Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:5950e5ce63daf813c221,KNOWLEDGE,"Financial Results: During the company's February earnings call, Chief Finance Officer Brian Olsavsky said that 202",Event,2025-12-12T19:33:52Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:60453896e0b66aebf885,KNOWLEDGE,"Aws Cloud Growth: fficer Brian Olsavsky said that 2025 capital expenditures could reach over $100 billion, with t",Event,2025-12-12T19:33:52Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:2c87ec3db3965305c6c9,KNOWLEDGE,Product Or Service Launch: Comcast and Amazon have partnered to launch the Amazon Luna cloud gaming service across X1 and ,Event,2025-12-13T21:21:56Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:8dc194958b7ca97050d2,KNOWLEDGE,"Aws Cloud Growth: 17% CAGR | North America Leads with 40% Share | Key Players: IBM, Microsoft, AWS, Check Point, ",Event,2025-12-15T06:44:33Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:6f9fa7399fae79dffd3b,KNOWLEDGE,"Retail Or Marketplace Change: Retail & E-commerce represents 12%, driven by secure online transactions and customer data prot",Event,2025-12-15T06:44:33Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:ae890b1972c7af291064,KNOWLEDGE,"Guidance Outlook: The Rest of the World (RoW), including Latin America, the Middle East, and Africa, represents a",Event,2025-12-15T06:44:33Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:aeab98778ff3402be30e,KNOWLEDGE,"Retail Or Marketplace Change: ” Fast forward to now, the e-commerce giant is starting to cut checks and payout customers.",Event,2025-12-15T10:30:00Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:d0d49a3d546cee37d326,KNOWLEDGE,"Aws Cloud Growth: 8% CAGR - North America Leads with 38% Share | Microsoft, VMware, Citrix, IBM & AWS 12-15-2025 ",Event,2025-12-15T10:33:03Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:bf1762ffcd7ffc5e26f3,KNOWLEDGE,"Ai Product Or Infrastructure: 1%: Offers industry-leading virtualization platforms, multi-cloud management, and software-defi",Event,2025-12-15T10:33:03Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:0bc488f4f8c053ada22e,KNOWLEDGE,"Partnership Or Acquisition: Latin America - 3% share: ""Boosted by growing remote work adoption and increasing investment in",Event,2025-12-15T10:33:03Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:ecf6d687e5640cc9545d,KNOWLEDGE,"Aws Cloud Growth: 32% | North America Leads with 37% Share | Key Players: ABB, Siemens, Schneider Electric, Gener",Event,2025-12-16T09:05:56Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:0980a83a89565f78184e,KNOWLEDGE,"Regulatory Or Policy Action: According to the International Renewable Energy Agency (IRENA), renewable energy could meet up ",Event,2025-12-16T09:05:56Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:852c7bcd2a2f4ac8a78f,KNOWLEDGE,Partnership Or Acquisition: ✅ April 2025: Shell announced an investment in an AI start-up focused on hydrogen energy optimi,Event,2025-12-16T09:05:56Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:1923a4060a967816b26f,KNOWLEDGE,"Guidance Outlook: 8% share: A global leader in power and automation technologies, ABB integrates AI and IoT-based",Event,2025-12-16T09:05:56Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:82cdd73089d01eba5e83,KNOWLEDGE,"Fulfillment Or Logistics Change: Once approved, Amazon sellers can draw from the line as needed and choose a term ranging from t",Event,2025-12-16T11:00:02Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:d089aa72ebd2f3f78b37,KNOWLEDGE,"Partnership Or Acquisition: With Slope's new deal, sellers can take a few minutes directly on Amazon Seller Central to appl",Event,2025-12-16T11:00:02Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:1bcac93f1f7476bbe960,KNOWLEDGE,"Ai Product Or Infrastructure: Amazon has invested at least $8 billion into OpenAI rival Anthropic, but the e-commerce giant c",Event,2025-12-17T04:42:44Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:25d87479fc7ac9db4722,KNOWLEDGE,"Aws Cloud Growth: Last month, OpenAI signed a deal to buy $38 billion worth of capacity from AWS, its first contr",Event,2025-12-17T04:42:44Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:8f52997cf180228c97e8,KNOWLEDGE,Ai Product Or Infrastructure: News / Republic Business / Amazon In Talks To Invest $10 Billion In OpenAI; Deal Involving Trai,Event,2025-12-17T05:19:28Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:f515b8034ce71b7d80d6,KNOWLEDGE,"Ai Product Or Infrastructure: That investment could value the artificial intelligence startup at upwards of $500 billion, Reu",Event,2025-12-17T11:55:33Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:7d6f4a378cc9c74b5bb1,KNOWLEDGE,Partnership Or Acquisition: ”The post Amazon Eyes $10 Billion Investment and Chip Deal in OpenAI appeared first on PYMNTS.,Event,2025-12-17T11:55:33Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:f787a6a1e402e85fa322,KNOWLEDGE,"Ai Product Or Infrastructure: Microsoft recently said it would invest up to $5 billion in Anthropic, while Nvidia plans to in",Event,2025-12-18T04:25:40Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:da2594ab4d80ae4400a3,KNOWLEDGE,"Aws Cloud Growth: Also, OpenAI recently signed its first contract with AWS, agreeing to buy $38 billion worth of ",Event,2025-12-18T04:25:40Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:706afb1b515a787e913d,KNOWLEDGE,"Executive Or Governance Change: Trump’s H1B Fee Sparks Concerns Proxy advisor SOC Investment Group, which primarily works with ",Event,2025-12-18T05:36:00Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:279d83c2f3211f571309,KNOWLEDGE,Aws Cloud Growth: Business Insider previously reported that some AI startups are delaying AWS spend.,Event,2025-12-19T10:00:01Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:7c6e304671f6331da116,KNOWLEDGE,"Partnership Or Acquisition: More than 10,000 shoppers purchased it in the past month, too, and it’s a deal selling fast at ",Event,2025-12-20T10:01:00Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:8c41e8c8ca0a60e4937f,KNOWLEDGE,"Guidance Outlook: Why Trust Post Wanted by the New York Post For over 200 years, the New York Post has been Ameri",Event,2025-12-20T10:01:00Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:4f3bfdc6b0df66608a00,KNOWLEDGE,"Product Or Service Launch: From $50 off the new AirPods Pro 3 to almost every Kindle e-reader on sale, I'm pleasantly surp",Event,2025-12-20T13:51:42Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:47bfaf868e9dfda57f57,KNOWLEDGE,"Guidance Outlook: Data centers now consume over 4% of US electricity, projected to triple by 2028 Data centers cu",Event,2025-12-21T10:38:39Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:8c99c0195eb076ba8a66,KNOWLEDGE,"Financial Results: It's a major financial contributor, with third-quarter revenue of $33 billion and operating inc",Event,2025-12-21T12:37:00Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:4653e185d6a4eff1e9b0,KNOWLEDGE,Guidance Outlook: 36% during the forecast period 2025-2032.,Event,2025-12-22T06:48:53Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:c1730c7e3de798103420,KNOWLEDGE,"Ai Product Or Infrastructure: 3%: Provides cloud and AI infrastructure through Azure, enabling cloud robotics, simulation, di",Event,2025-12-22T06:48:53Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:0d8371ab926bd2eb18df,KNOWLEDGE,Fulfillment Or Logistics Change: Purchase this report before year-end and unlock an exclusive 30% discount: (Purchase 2 or more ,Event,2025-12-22T06:48:53Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:bcfa0c61045681f1def0,KNOWLEDGE,Partnership Or Acquisition: Middle East & Africa - 3% share: Driven by growing investment in technology infrastructure and ,Event,2025-12-22T06:48:53Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:cecb7ed3fc71b0fb4012,KNOWLEDGE,"Aws Cloud Growth: 6% CAGR; Cloud and Managed Hosting Drive Growth - Key Players: AWS, Google, GoDaddy 12-22-2025 ",Event,2025-12-22T11:06:32Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:81af26d6a80c52fcbf92,KNOWLEDGE,"Product Or Service Launch: Industry Developments - Launch of advanced hosting solutions including managed, cloud, VPS (vir",Event,2025-12-22T11:06:32Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:b98ce3a0b23b4ba82656,KNOWLEDGE,Aws Cloud Growth: Business Insider previously reported that AI startups are increasingly delaying AWS spending in,Event,2025-12-22T12:10:12Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:1e9bcce406de58a00301,KNOWLEDGE,"Product Or Service Launch: In terms of immediate effects, Cohen says it's ""business as usual"", with previously developed p",Event,2025-12-23T06:00:00Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:2aa85b4dbaa67338be48,KNOWLEDGE,"Ai Product Or Infrastructure: Rolling Stone reports in collaboration with : — Rolling Stone (@RollingStone) Data centers, whi",Event,2025-12-23T12:00:28Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:4370458bfd371c625a8b,KNOWLEDGE,Product Or Service Launch: There's also a huge sale on Amazon's own Alexa-powered devices which start at $10.,Event,2025-12-23T13:00:00Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:c720ae69433990c67f4f,KNOWLEDGE,Guidance Outlook: Offering the same performance and battery life as its pricer sibling (with the same lenses as t,Event,2025-12-23T13:00:00Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:567c90cd063aecc98c38,KNOWLEDGE,"Aws Cloud Growth: 8% CAGR; North America Leads with 41% Share - Key Players: Microsoft, AWS, Google 12-24-2025 10",Event,2025-12-24T09:56:57Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:968a0417e4f01a9aabcb,KNOWLEDGE,Product Or Service Launch: Industry Developments - Launch of end-to-end IoT security platforms offering device authenticat,Event,2025-12-24T09:56:57Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:8f18ba381b6c7b11d1aa,KNOWLEDGE,"Guidance Outlook: Asia Pacific - 25% share: ""Fueled by rapid industrial digitalization, smart city projects, expa",Event,2025-12-24T09:56:57Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:9d17b40189ee7e929a98,KNOWLEDGE,"Executive Or Governance Change: As I was in a hurry, I ended up paying the delivery executive via UPI.",Event,2025-12-24T10:03:51Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:571c3573839c2a3b857b,KNOWLEDGE,Guidance Outlook: Consulting firm McKinsey projected that agentic commerce could generate $1 trillion in U.,Event,2025-12-24T12:00:02Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:a48468aad7683aefdb59,KNOWLEDGE,"Litigation Or Legal Dispute: In November, Amazon sued Perplexity over an agent in the startup's Comet browser that allows it",Event,2025-12-24T12:00:02Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:12cb5d3308f3f8b37feb,KNOWLEDGE,Ai Product Or Infrastructure: Amazon has also developed an AI shopping assistant called Rufus that is on pace to deliver $10 ,Event,2025-12-26T08:55:00Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:4a6fa5c6a2f3c63bdc39,KNOWLEDGE,Financial Results: Wall Street estimates Amazon's earnings will increase at 18% annually over the next three years,Event,2025-12-26T08:55:00Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:8fd66eb47552f14b82ae,KNOWLEDGE,"Partnership Or Acquisition: Whether your budget is $200 or $2,000, there is likely a television deal for you, including bra",Event,2025-12-26T11:41:40Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:3aae6c041bd7f7a21895,KNOWLEDGE,"Ai Product Or Infrastructure: These job cuts are often linked to artificial intelligence , as companies are looking for ways ",Event,2025-12-27T14:01:20Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:862dfc405e757cb4bd7b,KNOWLEDGE,"Workforce Change: — Apple: According to a Bloomberg report, iPhone maker Apple has laid off dozens of sales worke",Event,2025-12-27T14:01:20Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:3b006e6f2d6479c54570,KNOWLEDGE,"Guidance Outlook: A month earlier, the company had also reportedly cut more than 200 contractors working on its A",Event,2025-12-27T14:01:20Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:8683ab9e55a5212bb3e7,KNOWLEDGE,"Supply Chain Or Tariff: Earlier in Trump's tariff push, a rumour that Amazon would start displaying exactly how much ta",Event,2026-01-21T05:01:01Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:6f05921f8b8646871727,KNOWLEDGE,"Financial Results: According to the Kiel Institute for the World Economy, a German think tank, 96% of the new reve",Event,2026-01-21T05:01:01Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:415cd2612fea2a908392,KNOWLEDGE,Product Or Service Launch: Startups can be better-suited to exploring unconventional ideasIt's certainly possible to launc,Event,2026-01-25T10:57:01Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:6ae48370c80547cbc12b,KNOWLEDGE,Guidance Outlook: I expect I'll work at a big company again at some point in my career.,Event,2026-01-25T10:57:01Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:f637c7346d421cbbf8a9,KNOWLEDGE,"Workforce Change: Amazon’s staggering jobs cuts this week, the second wave since October, brings the commerce gia",Event,2026-01-31T10:00:46Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+EVENT:AMZN:430b810ab64a9efe8190,KNOWLEDGE,Financial Results: 2 billion in net sales in the September quarter alone last year and has a $2.,Event,2026-01-31T10:00:46Z,CANDIDATE_REVIEW,AMAZON_FY2025_Q4
+ATTR:d633f7cd75808b1979c7,ATTRIBUTE,Net product sales: 296266.0 USD_MILLIONS,AttributeObservation,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+ATTR:f8e2b799367035a87a8d,ATTRIBUTE,Net service sales: 420658.0 USD_MILLIONS,AttributeObservation,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+ATTR:cab7554190b425e8a2bf,ATTRIBUTE,Total net sales: 716924.0 USD_MILLIONS,AttributeObservation,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+ATTR:7c3b89a0368967700401,ATTRIBUTE,Cost of sales: 356414.0 USD_MILLIONS,AttributeObservation,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+ATTR:b86025d8af5b7a3c2229,ATTRIBUTE,Fulfillment expense: 109074.0 USD_MILLIONS,AttributeObservation,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+ATTR:08c6c8c3bbceab8430cb,ATTRIBUTE,Technology and infrastructure expense: 108521.0 USD_MILLIONS,AttributeObservation,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+ATTR:6404cce2ba4e53666caa,ATTRIBUTE,Sales and marketing expense: 47129.0 USD_MILLIONS,AttributeObservation,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+ATTR:447b464685516da561a3,ATTRIBUTE,General and administrative expense: 11172.0 USD_MILLIONS,AttributeObservation,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+ATTR:8bfedd9394f754eb0ae0,ATTRIBUTE,Total operating expenses: 636949.0 USD_MILLIONS,AttributeObservation,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+ATTR:c3942a58f10e045f3ad1,ATTRIBUTE,Operating income: 79975.0 USD_MILLIONS,AttributeObservation,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+ATTR:a5ceaff44613d5036c63,ATTRIBUTE,Net income: 77670.0 USD_MILLIONS,AttributeObservation,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+ATTR:9fda4d4f5e02274c0343,ATTRIBUTE,Basic earnings per share: 7.29 USD_PER_SHARE,AttributeObservation,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+ATTR:ecbf12908c13849bac8e,ATTRIBUTE,Diluted earnings per share: 7.17 USD_PER_SHARE,AttributeObservation,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+ATTR:9c30204fbca25d954345,ATTRIBUTE,Cash and cash equivalents: 86810.0 USD_MILLIONS,AttributeObservation,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+ATTR:779024dfa7dc7179d736,ATTRIBUTE,Marketable securities: 36219.0 USD_MILLIONS,AttributeObservation,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+ATTR:b296b64ad9cdc855392b,ATTRIBUTE,Inventories: 38325.0 USD_MILLIONS,AttributeObservation,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+ATTR:c789dc99287933a70e73,ATTRIBUTE,Total current assets: 229083.0 USD_MILLIONS,AttributeObservation,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+ATTR:13f1a103d159f8589209,ATTRIBUTE,"Property and equipment, net: 357025.0 USD_MILLIONS",AttributeObservation,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+ATTR:0ffdf5822f2dae13fb3d,ATTRIBUTE,Total assets: 818042.0 USD_MILLIONS,AttributeObservation,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+ATTR:7e6ed08f0e5d12be41b5,ATTRIBUTE,Accounts payable: 121909.0 USD_MILLIONS,AttributeObservation,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+ATTR:7ca19d3cddbf13c5731d,ATTRIBUTE,Total current liabilities: 218005.0 USD_MILLIONS,AttributeObservation,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4
+ATTR:183988440b0b5d7613b0,ATTRIBUTE,Long-term debt: 65648.0 USD_MILLIONS,AttributeObservation,2026-02-06T00:00:00Z,SOURCE_VERIFIED,AMAZON_FY2025_Q4

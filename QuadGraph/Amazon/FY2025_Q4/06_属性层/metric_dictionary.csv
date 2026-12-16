@@ -1,0 +1,23 @@
+﻿metric_id,metric_name,category,canonical_unit,description,source_priority,dataset_version
+METRIC:NET_PRODUCT_SALES,Net product sales,revenue,USD_MILLIONS,Amazon Net product sales,SEC filing > earnings call > news,amazon_fy2025_q4_attribute_layer_v1.0
+METRIC:NET_SERVICE_SALES,Net service sales,revenue,USD_MILLIONS,Amazon Net service sales,SEC filing > earnings call > news,amazon_fy2025_q4_attribute_layer_v1.0
+METRIC:TOTAL_NET_SALES,Total net sales,revenue,USD_MILLIONS,Amazon Total net sales,SEC filing > earnings call > news,amazon_fy2025_q4_attribute_layer_v1.0
+METRIC:COST_OF_SALES,Cost of sales,cost,USD_MILLIONS,Amazon Cost of sales,SEC filing > earnings call > news,amazon_fy2025_q4_attribute_layer_v1.0
+METRIC:FULFILLMENT_EXPENSE,Fulfillment expense,operating_expense,USD_MILLIONS,Amazon Fulfillment expense,SEC filing > earnings call > news,amazon_fy2025_q4_attribute_layer_v1.0
+METRIC:TECHNOLOGY_INFRASTRUCTURE_EXPENSE,Technology and infrastructure expense,operating_expense,USD_MILLIONS,Amazon Technology and infrastructure expense,SEC filing > earnings call > news,amazon_fy2025_q4_attribute_layer_v1.0
+METRIC:SALES_MARKETING_EXPENSE,Sales and marketing expense,operating_expense,USD_MILLIONS,Amazon Sales and marketing expense,SEC filing > earnings call > news,amazon_fy2025_q4_attribute_layer_v1.0
+METRIC:G_AND_A_EXPENSE,General and administrative expense,operating_expense,USD_MILLIONS,Amazon General and administrative expense,SEC filing > earnings call > news,amazon_fy2025_q4_attribute_layer_v1.0
+METRIC:TOTAL_OPERATING_EXPENSES,Total operating expenses,operating_expense,USD_MILLIONS,Amazon Total operating expenses,SEC filing > earnings call > news,amazon_fy2025_q4_attribute_layer_v1.0
+METRIC:OPERATING_INCOME,Operating income,profitability,USD_MILLIONS,Amazon Operating income,SEC filing > earnings call > news,amazon_fy2025_q4_attribute_layer_v1.0
+METRIC:NET_INCOME,Net income,profitability,USD_MILLIONS,Amazon Net income,SEC filing > earnings call > news,amazon_fy2025_q4_attribute_layer_v1.0
+METRIC:BASIC_EPS,Basic earnings per share,per_share,USD_PER_SHARE,Amazon Basic earnings per share,SEC filing > earnings call > news,amazon_fy2025_q4_attribute_layer_v1.0
+METRIC:DILUTED_EPS,Diluted earnings per share,per_share,USD_PER_SHARE,Amazon Diluted earnings per share,SEC filing > earnings call > news,amazon_fy2025_q4_attribute_layer_v1.0
+METRIC:CASH_AND_CASH_EQUIVALENTS,Cash and cash equivalents,balance_sheet,USD_MILLIONS,Amazon Cash and cash equivalents,SEC filing > earnings call > news,amazon_fy2025_q4_attribute_layer_v1.0
+METRIC:MARKETABLE_SECURITIES,Marketable securities,balance_sheet,USD_MILLIONS,Amazon Marketable securities,SEC filing > earnings call > news,amazon_fy2025_q4_attribute_layer_v1.0
+METRIC:INVENTORIES,Inventories,balance_sheet,USD_MILLIONS,Amazon Inventories,SEC filing > earnings call > news,amazon_fy2025_q4_attribute_layer_v1.0
+METRIC:TOTAL_CURRENT_ASSETS,Total current assets,balance_sheet,USD_MILLIONS,Amazon Total current assets,SEC filing > earnings call > news,amazon_fy2025_q4_attribute_layer_v1.0
+METRIC:PROPERTY_EQUIPMENT_NET,"Property and equipment, net",balance_sheet,USD_MILLIONS,"Amazon Property and equipment, net",SEC filing > earnings call > news,amazon_fy2025_q4_attribute_layer_v1.0
+METRIC:TOTAL_ASSETS,Total assets,balance_sheet,USD_MILLIONS,Amazon Total assets,SEC filing > earnings call > news,amazon_fy2025_q4_attribute_layer_v1.0
+METRIC:ACCOUNTS_PAYABLE,Accounts payable,balance_sheet,USD_MILLIONS,Amazon Accounts payable,SEC filing > earnings call > news,amazon_fy2025_q4_attribute_layer_v1.0
+METRIC:TOTAL_CURRENT_LIABILITIES,Total current liabilities,balance_sheet,USD_MILLIONS,Amazon Total current liabilities,SEC filing > earnings call > news,amazon_fy2025_q4_attribute_layer_v1.0
+METRIC:LONG_TERM_DEBT,Long-term debt,balance_sheet,USD_MILLIONS,Amazon Long-term debt,SEC filing > earnings call > news,amazon_fy2025_q4_attribute_layer_v1.0
