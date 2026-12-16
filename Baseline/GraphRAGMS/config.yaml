@@ -1,0 +1,94 @@
+project:
+  gm_root: "F:/G-M"
+  shared_corpus_root: "F:/G-M/outputs/Baselines/BM25/01_corpus"
+  questions_root: "D:/G-M/Questions/02_Data_and_Audit"
+  output_root: "F:/G-M/outputs/Baselines/GraphRAGMS"
+
+companies:
+  - "Alphabet"
+  - "Amazon"
+  - "Apple"
+  - "CocaCola"
+  - "JPMorgan"
+  - "Meta"
+  - "Microsoft"
+  - "NVIDIA"
+  - "Tesla"
+  - "Walmart"
+
+quarters:
+  - "FY2025_Q1"
+  - "FY2025_Q2"
+  - "FY2025_Q3"
+  - "FY2025_Q4"
+
+input:
+  chunks_filename: "chunks.jsonl"
+  corpus_audit_filename: "corpus_audit.json"
+  text_field: "content"
+  graphrag_file_type: "jsonl"
+  require_available_time: true
+  require_graph_as_of: true
+
+experiment:
+  baseline: "GraphRAGMS"
+  method_family: "graph_enhanced"
+  expected_company_quarters: 40
+  expected_questions_per_company_quarter: 30
+  expected_total_questions: 1200
+  evaluation_contract: "same_as_bm25_colbert_none_raptor"
+
+graphrag:
+  implementation: "microsoft_graphrag"
+  package_version: "3.3.0"
+  index_method: "standard"
+  query_mode: "global"
+  chunk_size: 600
+  chunk_overlap: 100
+  encoding_model: "cl100k_base"
+
+indexing_model:
+  provider: "openai"
+  model_id: "gpt-4o-mini-2024-07-18"
+  api_key_env: "OPENAI_API_KEY"
+  temperature: 0
+
+answer_model:
+  provider: "openai"
+  model_id: "gpt-4o-mini-2024-07-18"
+  api_key_env: "OPENAI_API_KEY"
+  temperature: 0
+  max_output_tokens: 512
+  structured_outputs: true
+  store: false
+  tools_enabled: false
+
+questions:
+  model_input_relative: "model_input/questions_30_en.jsonl"
+  evaluation_relative: "evaluation/questions_labels_sources_30.jsonl"
+
+global_query:
+  method: "global"
+  community_level: 2
+  dynamic_community_selection: false
+  allow_general_knowledge: false
+  prompt_version: "graphrag_ms_global_forecast_v3"
+  map_prompt: "prompts/global_search_forecast_map.txt"
+  reduce_prompt: "prompts/global_search_forecast_reduce.txt"
+  response_type: "a single valid JSON object only, with no Markdown or surrounding prose"
+  api_key_env: "GRAPHRAG_API_KEY"
+  map_max_completion_tokens: 1000
+  reduce_max_completion_tokens: 512
+  pricing_per_million_tokens:
+    input: 0.15
+    output: 0.60
+
+evaluation:
+  numeric_relative_error_threshold: 0.10
+
+embedding:
+  provider: "openai"
+  model_id: "text-embedding-3-small"
+  api_key_env: "GRAPHRAG_API_KEY"
+  vector_size: 1536
+

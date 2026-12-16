@@ -1,0 +1,76 @@
+project:
+  gm_root: "F:/G-M"
+  questions_root: "D:/G-M/Questions/02_Data_and_Audit"
+  source_output_root: "F:/G-M/outputs/Baselines/GraphRAGMS"
+  index_root: "F:/G-M/outputs/Baselines/GraphRAGMS/02_indexes"
+  input_manifest_root: "F:/G-M/outputs/Baselines/GraphRAGMS/01_input"
+  output_root: "F:/G-M/outputs/Baselines/GraphRAGMS"
+
+companies:
+  - "Alphabet"
+  - "Amazon"
+  - "Apple"
+  - "CocaCola"
+  - "JPMorgan"
+  - "Meta"
+  - "Microsoft"
+  - "NVIDIA"
+  - "Tesla"
+  - "Walmart"
+
+quarters:
+  - "FY2025_Q1"
+  - "FY2025_Q2"
+  - "FY2025_Q3"
+  - "FY2025_Q4"
+
+experiment:
+  baseline: "GraphRAGMSLocal"
+  method_family: "graph_enhanced"
+  expected_company_quarters: 40
+  expected_questions_per_company_quarter: 30
+  expected_total_questions: 1200
+  evaluation_contract: "same_as_bm25_colbert_none_raptor_graphragms_global"
+
+questions:
+  model_input_relative: "model_input/questions_30_en.jsonl"
+  evaluation_relative: "evaluation/questions_labels_sources_30.jsonl"
+
+answer_model:
+  provider: "openai"
+  model_id: "gpt-4o-mini-2024-07-18"
+  api_key_env: "GRAPHRAG_API_KEY"
+  temperature: 0
+  max_output_tokens: 512
+  structured_outputs: true
+  store: false
+  tools_enabled: false
+
+embedding:
+  provider: "openai"
+  model_id: "text-embedding-3-small"
+  api_key_env: "GRAPHRAG_API_KEY"
+  vector_size: 1536
+
+local_query:
+  method: "local"
+  community_level: 2
+  prompt_version: "graphrag_ms_local_forecast_v1"
+  system_prompt: "prompts/local_search_forecast_system.txt"
+  response_type: "a single valid JSON object only, with no Markdown or surrounding prose"
+  text_unit_prop: 0.50
+  community_prop: 0.15
+  conversation_history_max_turns: 5
+  top_k_entities: 10
+  top_k_relationships: 10
+  max_context_tokens: 12000
+  pricing_per_million_tokens:
+    chat_input: 0.15
+    chat_output: 0.60
+    embedding_input: 0.02
+
+evaluation:
+  numeric_relative_error_threshold: 0.10
+  prediction_relative: "05_predictions/local_parsed_predictions.jsonl"
+  per_question_relative: "06_evaluation/local_per_question_results.csv"
+  summary_relative: "06_evaluation/local_summary.json"
