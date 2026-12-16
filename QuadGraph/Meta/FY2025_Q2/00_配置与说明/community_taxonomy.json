@@ -1,0 +1,119 @@
+{
+  "advertising": {
+    "keywords": [
+      "advertising",
+      "ads",
+      "ad impressions",
+      "price per ad",
+      "advertiser"
+    ],
+    "title": "Advertising performance"
+  },
+  "ai": {
+    "keywords": [
+      "artificial intelligence",
+      "generative ai",
+      "meta ai",
+      "llama",
+      "ai assistant",
+      "model"
+    ],
+    "title": "Meta AI and Llama"
+  },
+  "engagement": {
+    "keywords": [
+      "daily active",
+      "monthly active",
+      "engagement",
+      "reels",
+      "monetization"
+    ],
+    "title": "Users, engagement and monetization"
+  },
+  "family_apps": {
+    "keywords": [
+      "facebook",
+      "instagram",
+      "whatsapp",
+      "messenger",
+      "threads",
+      "family of apps"
+    ],
+    "title": "Family of Apps platforms"
+  },
+  "financial": {
+    "keywords": [
+      "revenue",
+      "earnings",
+      "margin",
+      "profit",
+      "cash flow",
+      "capex",
+      "capital expenditure"
+    ],
+    "title": "Financial performance and capital"
+  },
+  "infrastructure": {
+    "keywords": [
+      "data center",
+      "server",
+      "gpu",
+      "infrastructure",
+      "capital expenditure",
+      "compute"
+    ],
+    "title": "Data centers and AI infrastructure"
+  },
+  "legal": {
+    "keywords": [
+      "lawsuit",
+      "court",
+      "legal",
+      "antitrust",
+      "ftc",
+      "regulator",
+      "privacy",
+      "content moderation",
+      "child safety"
+    ],
+    "title": "Regulation, privacy and litigation"
+  },
+  "markets": {
+    "keywords": [
+      "china",
+      "europe",
+      "india",
+      "tiktok",
+      "bytedance",
+      "google",
+      "apple",
+      "competition",
+      "eu"
+    ],
+    "title": "Markets and competition"
+  },
+  "reality_labs": {
+    "keywords": [
+      "reality labs",
+      "quest",
+      "virtual reality",
+      "augmented reality",
+      "ray-ban meta",
+      "smart glasses"
+    ],
+    "title": "Reality Labs, Quest and wearables"
+  },
+  "workforce": {
+    "keywords": [
+      "executive",
+      "chief",
+      "layoff",
+      "job",
+      "employee",
+      "workforce",
+      "departure",
+      "hiring"
+    ],
+    "title": "Leadership and workforce"
+  }
+}

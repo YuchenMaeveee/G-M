@@ -1,0 +1,8 @@
+{"expected_layers": ["ATTRIBUTE"], "expected_terms": ["revenue", "net income"], "query": "Meta revenue and net income", "query_id": "Q01"}
+{"expected_layers": ["COMMUNITY", "DOCUMENT", "KNOWLEDGE"], "expected_terms": ["advertising", "ad impressions", "price per ad"], "query": "Meta advertising impressions and price per ad", "query_id": "Q02"}
+{"expected_layers": ["DOCUMENT", "KNOWLEDGE"], "expected_terms": ["meta ai", "llama"], "query": "Meta AI Llama models", "query_id": "Q03"}
+{"expected_layers": ["COMMUNITY", "DOCUMENT", "KNOWLEDGE"], "expected_terms": ["facebook", "instagram", "whatsapp", "threads"], "query": "Meta Facebook Instagram WhatsApp Threads", "query_id": "Q04"}
+{"expected_layers": ["ATTRIBUTE"], "expected_terms": ["cash", "marketable securities"], "query": "Meta cash and marketable securities", "query_id": "Q05"}
+{"expected_layers": ["COMMUNITY", "DOCUMENT", "KNOWLEDGE"], "expected_terms": ["reality labs", "quest", "smart glasses"], "query": "Meta Reality Labs Quest smart glasses", "query_id": "Q06"}
+{"expected_layers": ["DOCUMENT", "KNOWLEDGE"], "expected_terms": ["engagement", "monetization"], "query": "Meta engagement and monetization", "query_id": "Q07"}
+{"expected_layers": ["DOCUMENT", "KNOWLEDGE"], "expected_terms": ["privacy", "antitrust", "ftc"], "query": "Meta privacy antitrust FTC policy", "query_id": "Q08"}

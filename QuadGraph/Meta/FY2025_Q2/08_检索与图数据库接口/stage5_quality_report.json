@@ -1,0 +1,10 @@
+{
+  "benchmark_hit_rate": 1.0,
+  "benchmark_queries": 8,
+  "benchmark_scope": "deterministic smoke test; not a scientific retrieval evaluation",
+  "indexed_edges": 1951,
+  "indexed_nodes": 282,
+  "neo4j_nodes": 282,
+  "neo4j_relationships": 1951,
+  "status": "PASS"
+}

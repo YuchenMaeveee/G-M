@@ -1,0 +1,18 @@
+{
+  "ecc": {
+    "components": 33,
+    "keydev_id": 1951479981,
+    "path": "D:\\G-M\\ECC_Transcript.parquet",
+    "transcript_id": 3508964
+  },
+  "news": {
+    "documents": 60,
+    "path": "D:\\G-M\\outputs\\Meta_QuadGraph\\FY2025_Q2\\01_最终新闻节点\\meta_fy2025_q2_news_nodes.jsonl"
+  },
+  "quarter_id": "META_FY2025_Q2",
+  "sec": {
+    "pages": 134,
+    "path": "D:\\G-M\\outputs\\SP100_Selected_Companies_SEC_Financial_Reports_PDF\\Meta_Platforms_Inc\\2025\\2025-07-31_10-Q_report-2025-06-30_0001628280-25-036791.pdf",
+    "sha256": "ddd39c15ff7c02936d3c17b420cff45871073466cc39fc221611c08c5ccd5643"
+  }
+}

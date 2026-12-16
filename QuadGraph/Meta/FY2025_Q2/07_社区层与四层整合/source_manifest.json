@@ -1,0 +1,9 @@
+{
+  "chunks_are_nodes": false,
+  "community_method": "DETERMINISTIC_DOCUMENT_THEME_AGGREGATION",
+  "source_layers": [
+    "DOCUMENT",
+    "KNOWLEDGE",
+    "ATTRIBUTE"
+  ]
+}
