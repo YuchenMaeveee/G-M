@@ -1,0 +1,47 @@
+{
+  "company": {
+    "company_id": "COMPANY:JPM",
+    "name": "JPMorgan Chase & Co.",
+    "ticker": "JPM"
+  },
+  "dataset_version": "jpmorgan_fy2025_q2_quadgraph_v1.0",
+  "policy": {
+    "chunks_are_graph_nodes": false,
+    "document_nodes": "one filing + one earnings call + each selected news article",
+    "formal_attribute_sources": [
+      "SEC filing",
+      "earnings call"
+    ],
+    "news_events_default_status": "CANDIDATE_REVIEW",
+    "raw_sources_are_immutable": true
+  },
+  "quarter": {
+    "filing_date": "2025-08-05",
+    "fiscal_quarter": "Q2",
+    "fiscal_year": 2025,
+    "graph_as_of": "2025-08-05T23:59:59Z",
+    "news_window_end": "2025-07-15",
+    "period_end": "2025-06-30",
+    "period_start": "2025-04-01",
+    "quarter_id": "JPMORGAN_FY2025_Q2",
+    "results_date": "2025-07-15"
+  },
+  "schema_version": "1.0.0",
+  "sources": {
+    "ecc": {
+      "available_time": "2025-07-15T17:52:54Z",
+      "event_time": "2025-07-15T12:30:00Z",
+      "keydev_id": 1880671969,
+      "path": "D:\\G-M\\ECC_Transcript.parquet",
+      "transcript_id": 3497367
+    },
+    "news_master": "D:\\G-M\\outputs\\10_Companies_news_2020_2026\\JPMorgan_Chase_and_Co_news.jsonl.gz",
+    "news_master_actual_end": "2026-07-26",
+    "news_source_policy": "unified 2020-2026 company corpus with deterministic relevance, materiality, source-quality and noise screening",
+    "sec": {
+      "accession": "0000019617-25-000615",
+      "form_type": "10-Q",
+      "path": "D:\\G-M\\outputs\\SP100_Selected_Companies_SEC_Financial_Reports_PDF\\JPMorgan_Chase_and_Co\\2025\\2025-08-05_10-Q_report-2025-06-30_0000019617-25-000615.pdf"
+    }
+  }
+}

@@ -1,0 +1,273 @@
+﻿node_id:ID,:LABEL,name,node_type,available_time,status,quarter_id
+COMM:JPM:Q2:CONSUMER,COMMUNITY,Consumer banking and cards,DisclosureCommunity,2025-07-01T23:46:59Z,DETERMINISTIC_TOPIC_COMMUNITY,JPMORGAN_FY2025_Q2
+COMM:JPM:Q2:CREDIT,COMMUNITY,"Credit quality, loans and provisions",DisclosureCommunity,2025-07-15T16:53:38Z,DETERMINISTIC_TOPIC_COMMUNITY,JPMORGAN_FY2025_Q2
+COMM:JPM:Q2:DEPOSITS_LIQUIDITY,COMMUNITY,"Deposits, funding and liquidity",DisclosureCommunity,2025-07-15T19:16:05Z,DETERMINISTIC_TOPIC_COMMUNITY,JPMORGAN_FY2025_Q2
+COMM:JPM:Q2:FINANCIAL,COMMUNITY,Financial performance and profitability,DisclosureCommunity,2025-08-05T00:00:00Z,DETERMINISTIC_TOPIC_COMMUNITY,JPMORGAN_FY2025_Q2
+COMM:JPM:Q2:INVESTMENT_BANKING,COMMUNITY,Investment banking and markets,DisclosureCommunity,2025-05-19T16:49:33Z,DETERMINISTIC_TOPIC_COMMUNITY,JPMORGAN_FY2025_Q2
+COMM:JPM:Q2:LEGAL,COMMUNITY,"Regulation, litigation and governance",DisclosureCommunity,2025-07-14T16:38:53Z,DETERMINISTIC_TOPIC_COMMUNITY,JPMORGAN_FY2025_Q2
+COMM:JPM:Q2:MACRO,COMMUNITY,"Rates, economy and market conditions",DisclosureCommunity,2025-05-13T19:05:04Z,DETERMINISTIC_TOPIC_COMMUNITY,JPMORGAN_FY2025_Q2
+COMM:JPM:Q2:TECHNOLOGY,COMMUNITY,"Technology, AI and digital finance",DisclosureCommunity,2025-07-09T16:26:21Z,DETERMINISTIC_TOPIC_COMMUNITY,JPMORGAN_FY2025_Q2
+COMM:JPM:Q2:WEALTH,COMMUNITY,Asset and wealth management,DisclosureCommunity,2025-05-08T19:38:56Z,DETERMINISTIC_TOPIC_COMMUNITY,JPMORGAN_FY2025_Q2
+COMM:JPM:Q2:WORKFORCE,COMMUNITY,Leadership and workforce,DisclosureCommunity,2025-05-09T18:50:55Z,DETERMINISTIC_TOPIC_COMMUNITY,JPMORGAN_FY2025_Q2
+DOC:JPM:FY2025Q2:10Q,DOCUMENT,JPMorgan 10-Q for FY2025 Q2,FinancialReportDocument,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+DOC:JPM:FY2025Q2:ECC,DOCUMENT,JPMorgan FY2025 Q2 Earnings Call,EarningsCallDocument,2025-07-15T17:52:54Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250403:b9ebc86b7ec8,DOCUMENT,"Trump's tariffs are largest US tax hike since 1968, JPM warns",NewsDocument,2025-04-03T22:28:05Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250404:4aa18750dccf,DOCUMENT,JPMorgan Highlights Mounting Pressures on Bitcoin as Tariffs Intensify,NewsDocument,2025-04-04T17:38:38Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250404:567097d4c83e,DOCUMENT,Tariff Effect: Will US face recession this year? JPMorgan has the answer to this question. Read on to find out,NewsDocument,2025-04-04T19:54:53Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250404:a57bc1fd0ebe,DOCUMENT,Trump’s tariffs to send U.S. into recession: JPMorgan,NewsDocument,2025-04-04T22:41:46Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250405:afc154f0e505,DOCUMENT,JPMorgan Ups Odds of Global Recession to 60 Percent Following Trump Tariffs,NewsDocument,2025-04-05T18:06:38Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250405:c744385b8e20,DOCUMENT,JPMorgan Predicts US Recession as Trump Doubles Down on Tariffs Despite Economic Fallout,NewsDocument,2025-04-05T21:30:02Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250407:aa9e53d4bbec,DOCUMENT,JPMorgan’s Jamie Dimon warns on trade war after Wall Street CEOs met Lutnick on tariffs,NewsDocument,2025-04-07T16:58:37Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250407:cef4cf1b1b21,DOCUMENT,JP Morgan CEO Ackman warns on tariffs as markets tumble,NewsDocument,2025-04-07T21:30:00Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250410:960e74cd7344,DOCUMENT,JPMorgan CEO Jamie Dimon used FOX News appearance to influence Trump on tariffs,NewsDocument,2025-04-10T17:51:28Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250410:9157b4cb3326,DOCUMENT,"JPMorgan Cools On Portland General, Turns Bearish On Eversource Amid Recession, Tariff Risks",NewsDocument,2025-04-10T19:57:49Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250410:9649a3be1123,DOCUMENT,"Why Bank Stocks JPMorgan Chase, Bank of America, and Wells Fargo Are Falling Ahead of Earnings",NewsDocument,2025-04-10T20:12:06Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250411:316b30ee4f19,DOCUMENT,What JPMorgan Chase's first-quarter earnings call with Jamie Dimon revealed about where the economy is heading,NewsDocument,2025-04-11T18:03:58Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250411:e039fdd11934,DOCUMENT,JPMorgan Responds To The Fed: There Is A Liquidity Crisis Right Now,NewsDocument,2025-04-11T18:16:18Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250411:9e2669d6c545,DOCUMENT,"JPMorgan, Wells Fargo, Morgan Stanley post Q1 profits amid economic uncertainty",NewsDocument,2025-04-11T19:34:08Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250414:1d7c466aba4a,DOCUMENT,"Fresh debt from JPMorgan, Morgan Stanley draws warm reception from investors in hopeful sign",NewsDocument,2025-04-14T18:15:00Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250414:92691a03d02d,DOCUMENT,"Banking On Less: Truist Trims Price Forecasts For JPMorgan, Wells Fargo After Mixed Signals",NewsDocument,2025-04-14T18:51:37Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250415:dbaaf5678b41,DOCUMENT,"Investment Management Market Hits New High | Major Giants J.P. Morgan, Morgan Stanley, Edward Jones, Raymond James",NewsDocument,2025-04-15T16:46:44Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250417:1a78f1e4ce77,DOCUMENT,"JPMorgan Chase Bank India to expand presence in startup banking, says CEO Chawda",NewsDocument,2025-04-17T00:00:06Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250418:cdcac42b0626,DOCUMENT,"Solar Rising, Grid Struggling: J.P. Morgan’s 2025 Energy Outlook",NewsDocument,2025-04-18T16:13:50Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250418:efdd2f908e4b,DOCUMENT,US House Committee Urges BofA & JPM To Abandon Chinese Firm's IPO Deal,NewsDocument,2025-04-18T18:55:00Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250420:07fb14a2f6f2,DOCUMENT,"Donald Trump's Trade War: JPMorgan Predicts Deals, Higher Taxes and Potential Recession Avoidance",NewsDocument,2025-04-20T19:40:32Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250422:949c3f0360f0,DOCUMENT,JPMorgan cautions most investors won't have the stomach to handle CoreWeave's volatility,NewsDocument,2025-04-22T16:46:46Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250424:72d782e8c1c5,DOCUMENT,JPMorgan and Citi Among Banks Tapped For Argentina Pipeline Loan,NewsDocument,2025-04-24T20:08:06Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250506:f35681c84c45,DOCUMENT,"AI helped boost JP Morgan sales, add clients",NewsDocument,2025-05-06T16:16:00Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250506:d9589b1aff9c,DOCUMENT,"Duolingo Scores High Marks From JPMorgan As Learners, Profits Multiply",NewsDocument,2025-05-06T19:43:31Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250506:a53153b752a5,DOCUMENT,"JPMorgan says AI helped boost sales, add clients",NewsDocument,2025-05-06T20:22:05Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250507:7cc26eae9a43,DOCUMENT,"Robinhood Markets, Inc. to Present at the J.P. Morgan Global Technology, Media and Communications Conference on May 14, 2025",NewsDocument,2025-05-07T20:05:00Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250508:edd8ae9d9f7b,DOCUMENT,Neutral Territory For Occidental? JPMorgan Weighs Strong Q1 Against Future Challenges,NewsDocument,2025-05-08T17:03:13Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250508:2f1e91dd3cd3,DOCUMENT,"J.P. Morgan Wealth Management Review 2025: Pros, Cons, and Alternatives",NewsDocument,2025-05-08T19:38:56Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250509:2e58ef2f6c22,DOCUMENT,JPMorgan to rent 20 floors in historic Buenos Aires office deal,NewsDocument,2025-05-09T18:50:55Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250509:1bb06281745e,DOCUMENT,"JPMorgan Chase CEO Jamie Dimon calls Trump tariffs ‘too large, too big and too aggressive’",NewsDocument,2025-05-09T18:52:36Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250512:410aad9b2dbc,DOCUMENT,"Blade Air Mobility to Present at the 2025 J.P. Morgan Annual Global Technology, Media, and ...",NewsDocument,2025-05-12T18:02:01Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250513:0028b131e33e,DOCUMENT,"JPMorgan drops US recession call, ups China outlook",NewsDocument,2025-05-13T19:05:04Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250515:6d772fadb534,DOCUMENT,"JPMorgan Investor Day Looms, Here Are 5 Core Topics To Watch",NewsDocument,2025-05-15T20:40:46Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250516:955fa1e51227,DOCUMENT,"Teladoc's Outlook Clouds As JPMorgan Points To Uncertainty In Behavioral Health, Margin Pressure",NewsDocument,2025-05-16T17:00:09Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250519:43b567519a5c,DOCUMENT,"JPMorgan Chase's Jamie Dimon discusses succession, acquisitions, expenses at Investor Day",NewsDocument,2025-05-19T16:27:37Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250519:482e1938b447,DOCUMENT,JPMorgan sees investment-banking fees falling by mid-teens,NewsDocument,2025-05-19T16:49:33Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250519:f5bd531d120e,DOCUMENT,"Moody's downgrades BofA, JPMorgan, Wells Fargo, other big banks after U.S. credit cut",NewsDocument,2025-05-19T18:47:01Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250519:9a0c304130ad,DOCUMENT,"Moody’s downgrades JPMorgan, BofA, Wells Fargo after U.S. credit cut",NewsDocument,2025-05-19T21:40:00Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250604:a1fb450d8502,DOCUMENT,JPMorgan To Accept Crypto-Linked ETFs As Loan Collateral,NewsDocument,2025-06-04T17:44:44Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250604:ddb2420f733e,DOCUMENT,Jamie Dimon scored a win in the debate over private credit risks,NewsDocument,2025-06-04T20:07:00Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250604:91121cfe3c44,DOCUMENT,JPMorgan to Accept Bitcoin ETF Shares as Loan Collateral,NewsDocument,2025-06-04T20:16:59Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250604:2a9729287883,DOCUMENT,JPMorgan to Accept Bitcoin ETFs as Loan Collateral,NewsDocument,2025-06-04T22:41:28Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250701:c0d34971de81,DOCUMENT,Chase Bank Closing Branches For 24 Hours. Here's Why,NewsDocument,2025-07-01T23:46:59Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250709:33f7a2f0dd62,DOCUMENT,Nvidia hits $4 trillion but JPM is all praise for a different AI chip stock,NewsDocument,2025-07-09T16:26:21Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250711:7353c337390b,DOCUMENT,"Cramer's week ahead: Earnings from JPMorgan, Netflix, Goldman Sachs and PepsiCo",NewsDocument,2025-07-11T22:57:55Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250713:a6b64780f43c,DOCUMENT,Global upstream oil spending could contract for first time since 2020: JP Morgan,NewsDocument,2025-07-13T17:00:50Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250714:fb4e13efaa57,DOCUMENT,JPMorgan Opens Door for Open Banking Data ‘Tariffs’ and Upends Aggregators,NewsDocument,2025-07-14T16:38:53Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250715:91a9a4169175,DOCUMENT,JPMorgan Chase Q2 Profit Hits 15 Billion,NewsDocument,2025-07-15T16:29:21Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250715:636a646c019a,DOCUMENT,"JPMorgan Earnings: Consumers Are ‘Fine,’ Dimon Backs JPM Coin",NewsDocument,2025-07-15T16:53:38Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250715:d187f245c944,DOCUMENT,JPMorgan Chase & Co. (JPM) Q2 2025 Earnings Call Transcript,NewsDocument,2025-07-15T18:25:46Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+NEWS:JPM:20250715:631bff15c917,DOCUMENT,JPMorgan to test stablecoin services alongside proprietary deposit token in bid to speed settlements,NewsDocument,2025-07-15T19:16:05Z,FINAL_HIGH_PRECISION_SELECTED,JPMORGAN_FY2025_Q2
+COMPANY:JPM,KNOWLEDGE,JPMorgan Chase & Co.,Company,2025-04-03T22:28:05Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+PERSON:JAMIE_DIMON,KNOWLEDGE,Jamie Dimon,Person,2025-04-07T16:58:37Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+PERSON:JEREMY_BARNUM,KNOWLEDGE,Jeremy Barnum,Person,2025-04-11T18:03:58Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+PERSON:MARIANNE_LAKE,KNOWLEDGE,Marianne Lake,Person,2025-05-15T20:40:46Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+PERSON:MARY_ERDOES,KNOWLEDGE,Mary Erdoes,Person,2025-05-06T20:22:05Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+SEGMENT:CCB,KNOWLEDGE,Consumer & Community Banking,BusinessSegment,2025-07-15T16:53:38Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+SEGMENT:CIB,KNOWLEDGE,Commercial & Investment Bank,BusinessSegment,2025-05-19T16:49:33Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+SEGMENT:AWM,KNOWLEDGE,Asset & Wealth Management,BusinessSegment,2025-05-06T16:16:00Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+SEGMENT:CORPORATE,KNOWLEDGE,Corporate,BusinessSegment,2025-04-07T16:58:37Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+PRODUCT:CHASE_CARD,KNOWLEDGE,Chase credit cards,Product,2025-07-15T17:52:54Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+PRODUCT:CHASE_BANKING,KNOWLEDGE,Chase banking,Product,2025-05-08T19:38:56Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+PRODUCT:INVESTMENT_BANKING,KNOWLEDGE,Investment banking,Product,2025-04-10T20:12:06Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+PRODUCT:PAYMENTS,KNOWLEDGE,Payments,Product,2025-05-08T19:38:56Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+PRODUCT:ASSET_MANAGEMENT,KNOWLEDGE,Asset management,Product,2025-05-08T19:38:56Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+PRODUCT:PRIVATE_BANK,KNOWLEDGE,Private Bank,Product,2025-05-08T19:38:56Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+TECH:AI,KNOWLEDGE,Artificial intelligence,PolicyOrTechnology,2025-04-04T17:38:38Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+TECH:KINEXYS,KNOWLEDGE,Kinexys,PolicyOrTechnology,2025-05-15T20:40:46Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+ORG:FED,KNOWLEDGE,Federal Reserve,Organization,2025-04-04T17:38:38Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+ORG:OCC,KNOWLEDGE,Office of the Comptroller of the Currency,Organization,2025-08-05T00:00:00Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+ORG:FDIC,KNOWLEDGE,Federal Deposit Insurance Corporation,Organization,2025-08-05T00:00:00Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+ORG:CFPB,KNOWLEDGE,Consumer Financial Protection Bureau,Organization,2025-07-14T16:38:53Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+ORG:SEC,KNOWLEDGE,SEC,Organization,2025-05-07T20:05:00Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+ORG:DOJ,KNOWLEDGE,U.S. Department of Justice,Organization,2025-08-05T00:00:00Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+ORG:BANK_OF_AMERICA,KNOWLEDGE,Bank of America,Company,2025-04-04T19:54:53Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+ORG:CITIGROUP,KNOWLEDGE,Citigroup,Company,2025-04-04T22:41:46Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+ORG:GOLDMAN_SACHS,KNOWLEDGE,Goldman Sachs,Company,2025-04-04T17:38:38Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+ORG:MORGAN_STANLEY,KNOWLEDGE,Morgan Stanley,Company,2025-04-04T17:38:38Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+ORG:WELLS_FARGO,KNOWLEDGE,Wells Fargo,Company,2025-04-10T20:12:06Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+GEO:UNITED_STATES,KNOWLEDGE,United States,Geography,2025-04-03T22:28:05Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+GEO:EUROPE,KNOWLEDGE,Europe,Geography,2025-04-04T19:54:53Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+GEO:CHINA,KNOWLEDGE,China,Geography,2025-04-04T17:38:38Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+FIN:TOTAL_NET_REVENUE,KNOWLEDGE,Total net revenue,FinancialConcept,2025-04-05T21:30:02Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+FIN:NET_INTEREST_INCOME,KNOWLEDGE,Net interest income,FinancialConcept,2025-04-14T18:51:37Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+FIN:NONINTEREST_REVENUE,KNOWLEDGE,Noninterest revenue,FinancialConcept,2025-08-05T00:00:00Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+FIN:NET_INCOME,KNOWLEDGE,Net income,FinancialConcept,2025-04-07T16:58:37Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+FIN:PROVISION_FOR_CREDIT_LOSSES,KNOWLEDGE,Provision for credit losses,FinancialConcept,2025-08-05T00:00:00Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+FIN:NONINTEREST_EXPENSE,KNOWLEDGE,Noninterest expense,FinancialConcept,2025-08-05T00:00:00Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+FIN:LOANS,KNOWLEDGE,Loans,FinancialConcept,2025-04-11T18:03:58Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+FIN:DEPOSITS,KNOWLEDGE,Deposits,FinancialConcept,2025-07-15T16:29:21Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+FIN:TOTAL_ASSETS,KNOWLEDGE,Total assets,FinancialConcept,2025-08-05T00:00:00Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+FIN:ALLOWANCE_FOR_LOAN_LOSSES,KNOWLEDGE,Allowance for loan losses,FinancialConcept,2025-08-05T00:00:00Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+FIN:CET1_RATIO,KNOWLEDGE,CET1 ratio,FinancialConcept,2025-07-15T16:29:21Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+FIN:ROTCE,KNOWLEDGE,Return on tangible common equity,FinancialConcept,2025-07-15T16:29:21Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+FIN:NET_CHARGE_OFFS,KNOWLEDGE,Net charge-offs,FinancialConcept,2025-07-15T16:53:38Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+POLICY:TARIFFS,KNOWLEDGE,Tariffs and trade policy,PolicyOrTechnology,2025-04-03T22:28:05Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+POLICY:INTEREST_RATES,KNOWLEDGE,Interest-rate policy,PolicyOrTechnology,2025-04-04T22:41:46Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+POLICY:CAPITAL_RULES,KNOWLEDGE,Bank capital rules,PolicyOrTechnology,2025-07-15T16:53:38Z,CANONICAL_LINKED_ENTITY,JPMORGAN_FY2025_Q2
+EVENT:JPM:6bed6922f74cd82fa1e2,KNOWLEDGE,"Financial Results: Net income $ 14,987 $ 14,643 $ 14,005 $ 12,898 $ 18,149 $ 29,630 $ 31,568",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:9394f0d1feb0f9fa8808,KNOWLEDGE,"Financial Results: Total net revenue $ 44,912 $ 45,310 $ 42,768 $ 42,654 $ 50,200 $ 90,222 $ 92,134",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:e2195b0433ba052dddf7,KNOWLEDGE,"Credit Loss Or Asset Quality: Nonperforming assets $ 10,480 $ 9,105 $ 9,300 $ 8,628 $ 8,423 $ 10,480 $ 8,423",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:f54430720ef570ab4ef1,KNOWLEDGE,"Financial Results: 9 billion net gain related to Visa shares, and total noninterest expense included a $1.",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:3eedbc66a8b82e923ce1,KNOWLEDGE,Litigation Or Legal Dispute: within the meaning of the Private Securities Litigation,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:8ebd434204e9b9001262,KNOWLEDGE,"Financial Results: Total net revenue - managed basis $ 45,680 $ 50,992 (10) $ 91,694 $ 93,540 (2)",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:5a68e13b03fc253c3ffa,KNOWLEDGE,"Financial Results: Noninterest revenue $ 21,703 $ 27,454 (21)% $ 43,740 $ 46,306 (6)%",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:125843e98a6b80485518,KNOWLEDGE,"Net Interest Income Or Margin: 2%, driven by higher Markets net interest income,",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:15b6df761d29d0c878b0,KNOWLEDGE,"Guidance Outlook: macroeconomic outlook, including a decrease in the",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:41fed240a3eaf5e922e4,KNOWLEDGE,Credit Loss Or Asset Quality: · The Firm’s nonperforming assets totaled $10.,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:7d8fad9dda5228b75c66,KNOWLEDGE,"Capital Or Liquidity Change: · CET1 capital was $284 billion, and the Standardized",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:d4695c51bb778874d33b,KNOWLEDGE,"Investment Banking Or Markets: Investment banking fees $ 2,499 $ 2,304 8 % $ 4,677 $ 4,258 10 %",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:a3a2c0a4b2e379c3ab9a,KNOWLEDGE,Credit Loss Or Asset Quality: allowance for credit losses was $749 million.,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:8d55e49996efdbfa977c,KNOWLEDGE,Credit Loss Or Asset Quality: allowance for credit losses was $821 million.,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:7e9a6524f6dba681716b,KNOWLEDGE,"Regulatory Or Policy Action: FDIC-related expense $ 302 $ 291 $ 291 $ 1,264",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:4fcba58f79484129e2cc,KNOWLEDGE,"Executive Or Governance Change: Compensation expense $ 13,710 $ 12,953 6 % $ 27,803 $ 26,071 7 %",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:a5f9d8341498b7d2842a,KNOWLEDGE,Credit Loss Or Asset Quality: net addition to the allowance for loan losses of $608,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:4dfe062cfac09a858ede,KNOWLEDGE,Loan Or Deposit Change: · a decline in Home Lending as loan sales and,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:26e4e9591715f4a7f9e5,KNOWLEDGE,"Net Interest Income Or Margin: Net interest income ‒ reported $ 23,209 $ 22,746 2 % $ 46,482 $ 45,828 1 %",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:e0ae9439626ca967b29b,KNOWLEDGE,"Net Interest Income Or Margin: Net interest income excluding Markets $ 22,753 $ 22,938 (1) $ 45,343 $ 45,958 (1)",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:baee870b913c0511f471,KNOWLEDGE,"Loan Or Deposit Change: Lending- and deposit-related fees $ 888 $ 830 7 % $ 1,727 $ 1,652 5 %",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:aef319f6081fcb80319a,KNOWLEDGE,Consumer Or Card Change: Mortgage fees and related income $ 347 $ 346 — % $ 610 $ 620 (2)%,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:3c5046e11dd3441df7aa,KNOWLEDGE,Loan Or Deposit Change: (b) Average Home Lending loans held-for sale and loans at fair value were $8.,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:f7eae6aa6275711d22c0,KNOWLEDGE,"Loan Or Deposit Change: (a) At June 30, 2025 and 2024, Home Lending loans held-for-sale and loans at fair value were $8",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:bec1e8fe470e72c8b9a7,KNOWLEDGE,Guidance Outlook: from being placed on nonaccrual status as permitted by regulatory guidance.,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:bd58c0a3a4a7901cab5f,KNOWLEDGE,Asset Or Wealth Management: Banking & Wealth Management $ 790 $ 685 15 $ 790 $ 685 15,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:37dabec78897e11424e6,KNOWLEDGE,Consumer Or Card Change: (e) Firmwide mortgage origination volume was $16.,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:4d81df6d1448187cbfbd,KNOWLEDGE,"Investment Banking Or Markets: Investment banking fees $ 2,513 $ 2,356 7 % $ 4,761 $ 4,370 9 %",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:c329637926e0fa15c84a,KNOWLEDGE,"Investment Banking Or Markets: Global Corporate Banking & Global Investment Banking $ 6,319 $ 6,090 4 % $ 12,248 $ 11,656 5 %",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:4662c2bd4f0cea2ac6ba,KNOWLEDGE,"Investment Banking Or Markets: valuation adjustments, and certain components of fair value option elected liabilities, which a",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:e65be42b7c6fd4714a2a,KNOWLEDGE,"Investment Banking Or Markets: ‒ Equity underwriting fees were $465 million, down",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:e116bbb4462366c5dcd9,KNOWLEDGE,"Investment Banking Or Markets: ‒ Advisory fees were $844 million, up 8%,",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:59098853999b6bc4b2b7,KNOWLEDGE,"Commercial Banking Or Payments: Total Banking & Payments loans $ 345,440 $ 351,447 (2) $ 342,709 $ 350,881 (2)",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:6f8f25711310d2f795d6,KNOWLEDGE,"Asset Or Wealth Management: Asset Management $ 2,705 $ 2,437 11 $ 5,376 $ 4,763 13",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:7c34d06db16ff8743d5b,KNOWLEDGE,"Asset Or Wealth Management: Asset management fees $ 3,642 $ 3,304 10 % $ 7,237 $ 6,474 12 %",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:58dcb271dad84adc0919,KNOWLEDGE,Asset Or Wealth Management: Revenue from Global Private Bank was $6.,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:daebfbbfd0cba71348c2,KNOWLEDGE,Asset Or Wealth Management: Revenue from Global Private Bank was $3.,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:18c031a5566a2a1b382d,KNOWLEDGE,Regulatory Or Policy Action: (f) Included an FDIC special assessment accrual release of $323 million for the three months en,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:25c3ea8d1342b89c2d58,KNOWLEDGE,"Capital Or Liquidity Change: 2024, CET1 capital reﬂected a $720 million beneﬁt.",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:bd6edc647e8d00bf660a,KNOWLEDGE,"Capital Or Liquidity Change: CET1 capital $ 283,854 $ 275,513 $ 283,854 $ 275,513",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:613297cb0032bfaae645,KNOWLEDGE,"Capital Or Liquidity Change: 0 billion, respectively; and the Basel III Advanced Credit risk RWA included wholesale and reta",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:e4639975a030d495e6e8,KNOWLEDGE,Executive Or Governance Change: approved by the Board of Directors does not establish,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:487506ba7a2293ec2d28,KNOWLEDGE,Capital Allocation Or Financing: previously-approved common share repurchase,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:fa8f3fd10926b3c95ca5,KNOWLEDGE,"Capital Or Liquidity Change: stand-alone 100% minimum LCR requirement, and that",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:e5a4ccaacdc965f57d63,KNOWLEDGE,"Capital Allocation Or Financing: months ended June 30, 2024, driven by dividend",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:1e92efc75f246fb4f578,KNOWLEDGE,"Loan Or Deposit Change: December 31, 2024, and the average deposit balances for the three and six months ended June 30,",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:e8be29587a20dcd44d0c,KNOWLEDGE,"Consumer Or Card Change: Credit card securitization $ 5,374 $ 5,312 $ 5,365 $ 5,302 $ 5,345 $ 4,935",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:f157d0452e1561619e97,KNOWLEDGE,"Consumer Or Card Change: Credit card securitization $ — $ — $ — $ — $ — $ 2,348 $ — $ —",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:ce2613509f90196e224d,KNOWLEDGE,"Guidance Outlook: credit card loans from being placed on nonaccrual status, as permitted by regulatory guidance.",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:a5ed81a240653a49c7d4,KNOWLEDGE,Litigation Or Legal Dispute: the settlement mechanism of the derivative aﬀect the,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:da3348f60606d4fe6e74,KNOWLEDGE,"Litigation Or Legal Dispute: derivative contracts, counterparties and settlement types.",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:ed1f8882a36293d6382b,KNOWLEDGE,Guidance Outlook: (c) The Firm’s policy is generally to exempt credit card loans from being placed on nonaccrual ,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:8d4a1ba902c57cd76905,KNOWLEDGE,"Guidance Outlook: consistent with the historical changes used in the simulation, the Firm would expect to incur V",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:3a2068c85ec263191b3c,KNOWLEDGE,Litigation Or Legal Dispute: 185 for information concerning Russian litigation.,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:f6f1dc713fd76eaddb08,KNOWLEDGE,Litigation Or Legal Dispute: as those from settlement and clearing activities.,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:74423ca9e08d2d00297c,KNOWLEDGE,Consumer Or Card Change: The credit card rewards liability was $15.,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:99d81bac2418d67cc69d,KNOWLEDGE,"Macro Or Rate Environment: Interest rate $ 54,950 $ 2,092 $ 37,849 $ 94,891 $ 46,220 $ 1,065 $ 28,871 $ 76,156",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:f3bf461e96ee1e5a782b,KNOWLEDGE,"Macro Or Rate Environment: Interest rate $ 290,734 $ — $ 290,734 $ 24,945 $ 274,226 $ 2 $ 274,228 $ 9,239",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:52abdbd1327eec24f896,KNOWLEDGE,"Macro Or Rate Environment: Interest rate $ 310,306 $ — $ 310,306 $ 25,470 $ 290,615 $ 4 $ 290,619 $ 9,356",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:e2c214bf2b96be05f352,KNOWLEDGE,Macro Or Rate Environment: Interest rate $ 79 $ 565 $ 644 $ — $ 596 $ —,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:5ee436dd3d8a109dbce6,KNOWLEDGE,Macro Or Rate Environment: Interest rate $ 160 $ (42) $ 118 $ — $ 122 $ —,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:d009c50da3bbbd8a7822,KNOWLEDGE,Net Interest Income Or Margin: increase (reduce) net interest income in future periods.,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:3260276ccd24e2c30298,KNOWLEDGE,Commercial Banking Or Payments: Firm made a payment of $609 million to the FDIC on,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:87e4ee52b54f63afda9e,KNOWLEDGE,"Regulatory Or Policy Action: the FDIC, which resulted in a gain of $588 million",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:e73f8a73eb1a99a78fce,KNOWLEDGE,Regulatory Or Policy Action: (a) Included an FDIC special assessment accrual release of $323,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:7b526fd7a21402b99881,KNOWLEDGE,"Net Interest Income Or Margin: Net interest income $ 23,209 $ 22,746 $ 46,482 $ 45,828",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:f1c2b9c1b7084be37a16,KNOWLEDGE,"Capital Allocation Or Financing: December 31, 2024, and the quarterly dividend declarations for the three and six months ended J",Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:40b783b5388f44c274fa,KNOWLEDGE,Capital Allocation Or Financing: Shares repurchased pursuant to the common share repurchase program during the six months ended ,Event,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:5e553d16213c90ff7b6d,KNOWLEDGE,"Financial Results: We ended the quarter with a CET1 ratio of 15%, down 40 basis points versus the prior quarter as",Event,2025-07-15T17:52:54Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:ae009296499743e66ca2,KNOWLEDGE,"Financial Results: This quarter, the firm reported net income of $15 billion, EPS of $5.",Event,2025-07-15T17:52:54Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:2db3754913d79ea03275,KNOWLEDGE,Executive Or Governance Change: Our new SCB also reflects the Board's intention to increase the dividend to $1.,Event,2025-07-15T17:52:54Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:d7b7e9512404ceb9aced,KNOWLEDGE,"Net Interest Income Or Margin: Turning to Card Services & Auto, revenue was up 15% year-on-year, predominantly driven by Card ",Event,2025-07-15T17:52:54Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:2b95fbffc2cf11101f96,KNOWLEDGE,"Loan Or Deposit Change: Finally, Credit costs were $696 million, driven by builds in our C&I portfolio, including new l",Event,2025-07-15T17:52:54Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:1ad6e15fec6f7a934e7e,KNOWLEDGE,"Loan Or Deposit Change: Security Services revenue was up 12% year-on-year, driven by higher deposit balances and fee gr",Event,2025-07-15T17:52:54Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:020abadad3146d9105d3,KNOWLEDGE,"Guidance Outlook: First, we now expect NII ex Markets to be approximately $92 billion, with the increase driven b",Event,2025-07-15T17:52:54Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:39af8d461fd5c4cf88ac,KNOWLEDGE,Guidance Outlook: So now let me formalize that and give you updated guidance.,Event,2025-07-15T17:52:54Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:85f05946ed881f1d79b7,KNOWLEDGE,"Guidance Outlook: Second, on adjusted expense, we now expect it to be about $95.",Event,2025-07-15T17:52:54Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:4099d9b1300d7ddd6c91,KNOWLEDGE,"Guidance Outlook: And finally, on credit, we continue to expect the Card net charge-off rate to be approximately ",Event,2025-07-15T17:52:54Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:62f7209c92fad1a30d17,KNOWLEDGE,Guidance Outlook: You saw that we kept our net charge-off guidance unchanged.,Event,2025-07-15T17:52:54Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:c85145145329cb884c02,KNOWLEDGE,"Macro Or Rate Environment: And on the point of tariffs, I guess, obviously, you recall the slide that we did at Investor D",Event,2025-07-15T17:52:54Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:bc70efaaae2235dc7d1d,KNOWLEDGE,Loan Or Deposit Change: So I think what you're referring to is a slide where Marianne talked about kind of the potentia,Event,2025-07-15T17:52:54Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:4ea2b5efb5401baf00f6,KNOWLEDGE,Loan Or Deposit Change: I'm only going to talk about how they increase lending for a second.,Event,2025-07-15T17:52:54Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:d516aae7b0f80701c584,KNOWLEDGE,"Net Interest Income Or Margin: But then when we look at the P&L in the Commercial & Investment Bank, net interest income is do",Event,2025-07-15T17:52:54Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:321678027b3c89187353,KNOWLEDGE,"Loan Or Deposit Change: After a long time of kind of bemoaning slow C&I loan growth, you had this extraordinary growth ",Event,2025-07-15T17:52:54Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+EVENT:JPM:1b250890d6c2920223fe,KNOWLEDGE,"Macro Or Rate Environment: The bank has raised its risk of global recession to 60%, up from 40% previously, and said the t",Event,2025-04-03T22:28:05Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:549919cb6130a4773802,KNOWLEDGE,Macro Or Rate Environment: Bitcoin’s finite supply (21 million cap) and decentralization still appeal as a long-term infla,Event,2025-04-04T17:38:38Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:c652554a4e13d0e9f99f,KNOWLEDGE,"Guidance Outlook: If the Fed cuts rates (four expected in 2025) to offset a GDP drag (JPMorgan’s 1% estimate), li",Event,2025-04-04T17:38:38Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:4afd63231e94a6f2a26a,KNOWLEDGE,"Capital Or Liquidity Change: organ’s 1% estimate), liquidity could prop Bitcoin up, but persistent inflation fears favor gol",Event,2025-04-04T17:38:38Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:03cf313c92fc4378dabe,KNOWLEDGE,Guidance Outlook: Some investors expect financial markets to react negatively to these policies.,Event,2025-04-04T19:54:53Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:f1524cf6093aae7c1326,KNOWLEDGE,Macro Or Rate Environment: Tariffs increase the cost of imported goods.,Event,2025-04-04T19:54:53Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:8c89795802fde45425ef,KNOWLEDGE,"Guidance Outlook: ” On Friday, Citi economists cut their forecast for growth this year to just 0.",Event,2025-04-04T22:41:46Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:02bbdbfa16c8671ba250,KNOWLEDGE,"Macro Or Rate Environment: ” Responding in a Thursday note titled, There Will Be Blood , head of global economic research ",Event,2025-04-05T18:06:38Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:db38665c5bc2aff26bdb,KNOWLEDGE,"Guidance Outlook: 2% in March, the economy added 228,000 jobs, which was better than expected.",Event,2025-04-05T18:06:38Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:fe6cc30face46a5feab4,KNOWLEDGE,Guidance Outlook: “The pinch from higher prices that we expect in coming months may hit harder than in the post-p,Event,2025-04-05T21:30:02Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:17673b3dd8f94de5b7fe,KNOWLEDGE,"Macro Or Rate Environment: Feroli said the tariffs will increase consumer prices, depress household spending, and weigh he",Event,2025-04-05T21:30:02Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:d7bc20cfa0ab23e5de0a,KNOWLEDGE,Financial Results: It earned a record annual profit last year.,Event,2025-04-07T16:58:37Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:181b942fc74bea4a9423,KNOWLEDGE,Macro Or Rate Environment: and global recession this year to 60% from 40% after Trump unveiled the steepest trade barriers,Event,2025-04-07T21:30:00Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:58fc2c7a469b70c42ae2,KNOWLEDGE,Financial Results: The lender earned a record annual profit last year.,Event,2025-04-07T21:30:00Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:590edacce65d14666b1a,KNOWLEDGE,"Guidance Outlook: Portland General Electric: Also, the analyst lowered Portland General Electric’s rating from Ov",Event,2025-04-10T19:57:49Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:b4aace4ccf83eb947d93,KNOWLEDGE,"Macro Or Rate Environment: Furthermore, Trump left tariffs on China in place and actually raised them to 145%, setting up ",Event,2025-04-10T20:12:06Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:567add8815424f3b0b56,KNOWLEDGE,"Guidance Outlook: However, if banks can somehow hold guidance or bring it down less than expected, shares could g",Event,2025-04-10T20:12:06Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:4ec3bd992a59bb79daeb,KNOWLEDGE,"Guidance Outlook: The bank reported better-than-expected results for the three months ending March 31, but all ey",Event,2025-04-11T18:03:58Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:46aaa8b92ecb36902ba4,KNOWLEDGE,"Loan Or Deposit Change: Still, the bank is building reserves of $441 million for consumer lending and $549 million for ",Event,2025-04-11T18:03:58Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:7e2f147ecbdd787b36a2,KNOWLEDGE,Guidance Outlook: Expect a similar collapse if and when China devalues this time as Beijing will again scramble t,Event,2025-04-11T18:16:18Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:14ae079cb656391a1e7f,KNOWLEDGE,Macro Or Rate Environment: But an unconditional denial of easing to Trump would be too obvious (especially one which is ba,Event,2025-04-11T18:16:18Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:f9b27865eeb4cf9033e6,KNOWLEDGE,"Financial Results: 4% year-on-year, but saw its net profit rise 6% to $4.",Event,2025-04-11T19:34:08Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:9d475a81b0a2430c6859,KNOWLEDGE,"Guidance Outlook: Consequently, McDonald cut the price forecast from $264 to $251 while maintaining a Hold rating",Event,2025-04-14T18:51:37Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:c213302e904ffbc8d08e,KNOWLEDGE,"Regulatory Or Policy Action: Most of our clients in this segment have yearly revenues of $200-900 million,"" said Chawda, who",Event,2025-04-17T00:00:06Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:3d283f942ee0b7fe5d2c,KNOWLEDGE,Guidance Outlook: I’m still skeptical of the ability to modularize and shrink the world’s most capital-intensive ,Event,2025-04-18T16:13:50Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:7da32045eab9b282bf46,KNOWLEDGE,"Partnership Or Acquisition: Morgan report recognizes that since 2021, the US shale period of losses has ended, and fossil f",Event,2025-04-18T16:13:50Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:e1262a502e83aa1c6285,KNOWLEDGE,Financial Results: This should ensure a steady growth of 6%-8% for NextEra's earnings per share until 2030.,Event,2025-04-18T16:13:50Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:770a2ae031c44a4e62da,KNOWLEDGE,"Partnership Or Acquisition: The company's reported aggressive pursuit of the CATL deal, despite its low fee structure and t",Event,2025-04-18T18:55:00Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:858f8ff11b0029326103,KNOWLEDGE,Guidance Outlook: What Happened: The global investment strategy team at JPMorgan Wealth Management has projected ,Event,2025-04-20T19:40:32Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:bc6094f645b937d559a7,KNOWLEDGE,"Guidance Outlook: ""This meaningfully shifts the risk profile and volatility of bookings higher for CoreWeave; its",Event,2025-04-22T16:46:46Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:112ff15afa19618c5fef,KNOWLEDGE,"Guidance Outlook: 7 billion loan for the project, according to people familiar with the matter.",Event,2025-04-24T20:08:06Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:00e2cc60ac05b31a7206,KNOWLEDGE,Guidance Outlook: Smilek notes that Duolingo is on track to make significant progress toward its long-term adjust,Event,2025-05-06T19:43:31Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:5257dc252e30aa7e702a,KNOWLEDGE,"Macro Or Rate Environment: In the days surrounding US President Donald Trump's tariff announcement last month, US stock ma",Event,2025-05-06T20:22:05Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:d248c1e27b166f6daf28,KNOWLEDGE,Guidance Outlook: Achieving this target would necessitate a significant increase in production during the second ,Event,2025-05-08T17:03:13Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:8cd258f82857f0ea1fb6,KNOWLEDGE,"Asset Or Wealth Management: Morgan Wealth Management Pros$0 account minimum and low feesTrade commission-free stocks, ETFs,",Event,2025-05-08T19:38:56Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:4825b6cc335eb382bf3c,KNOWLEDGE,"Guidance Outlook: However, you need at least $100,000 to unlock one-on-one guidance from a dedicated financial ad",Event,2025-05-08T19:38:56Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:033fd4f336f786577cbb,KNOWLEDGE,"Investment Banking Or Markets: Morgan Investment advisory program fees range from $10,000 to $100,000 investment minimums with",Event,2025-05-08T19:38:56Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:3d9299241623b0cf3d6b,KNOWLEDGE,"Litigation Or Legal Dispute: $55 million worth of the settlement will go toward local charities and victim assistance, while",Event,2025-05-08T19:38:56Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:eddb38770df4b47af0c3,KNOWLEDGE,"Partnership Or Acquisition: ” The head of the nation’s largest bank, who earned $39 million last year, also weighed in on t",Event,2025-05-09T18:52:36Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:de2ac3e01c54c3780f17,KNOWLEDGE,"Partnership Or Acquisition: 7%, with potential for an increase if a deal is reached in the next few months.",Event,2025-05-13T19:05:04Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:2b59c14e9624dba2d7ab,KNOWLEDGE,Guidance Outlook: Last year's guidance pegged NII in the mid-$70 billion range.,Event,2025-05-15T20:40:46Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:d8612881a8d8ceb515db,KNOWLEDGE,"Guidance Outlook: 40 per share, down from prior guidance for a loss of $0.",Event,2025-05-16T17:00:09Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:1e7c2b3a188cc07773ed,KNOWLEDGE,"Guidance Outlook: The bank's stock traders took in a record haul in the first quarter, as they benefited from the",Event,2025-05-19T16:49:33Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:95c2438774dea278ac9e,KNOWLEDGE,"Investment Banking Or Markets: Employees across corporate staff, advisory units, equity underwriting and retail and commercial",Event,2025-05-19T16:49:33Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:43d9cafc278cf1113770,KNOWLEDGE,"Capital Allocation Or Financing: What Happened: Quoting unnamed sources, Bloomberg reported that the bank will initially begin o",Event,2025-06-04T17:44:44Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:6a9b5e2b6c7c8862ec45,KNOWLEDGE,Capital Allocation Or Financing: JPMorgan Chase plans to offer financing to clients using spot bitcoin exchange-traded funds (ET,Event,2025-06-04T22:41:28Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:456ed95de87d8e9fbb96,KNOWLEDGE,Technology Or Digital Finance: ”What’s also worth mentioning is that the semiconductor company has guided toward $50 billion i,Event,2025-07-09T16:26:21Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:55ac7d813d727210da5b,KNOWLEDGE,"Financial Results: tock is going for a forward price-to-earnings multiple of about 50, significantly higher than s",Event,2025-07-09T16:26:21Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:de00fc20e515cd20ddc5,KNOWLEDGE,"Guidance Outlook: All regions, except the Middle East, are expected to reduce capital allocation for oil and gas ",Event,2025-07-13T17:00:50Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:57ff8d06ba814542ab74,KNOWLEDGE,"Financial Results: 50% ) reported second quarter 2025 earnings on July 15, posting net income of $15 billion, earn",Event,2025-07-15T16:29:21Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:bf9bdf0e7fc5394f7a55,KNOWLEDGE,"Guidance Outlook: On an adjusted expense-basis, guidance was revised upward to $95.",Event,2025-07-15T16:29:21Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:82782c5f7ea724434dc2,KNOWLEDGE,"Guidance Outlook: 6% in the current year, which has been consistent with previous guidance.",Event,2025-07-15T16:53:38Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:f7baa6739b826df9a7a2,KNOWLEDGE,"Financial Results: This quarter, the firm reported net income of $15 billion, EPS of $5.",Event,2025-07-15T18:25:46Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+EVENT:JPM:967e5e999d47b8399aa3,KNOWLEDGE,Financial Results: JPMorgan CEO Jamie Dimon said on a July 15 earnings call that the bank will launch products tie,Event,2025-07-15T19:16:05Z,CANDIDATE_REVIEW,JPMORGAN_FY2025_Q2
+ATTR:81f610a45165c5b375de,ATTRIBUTE,Investment banking fees: 2499.0 USD_MILLIONS,AttributeObservation,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+ATTR:2edbf4169dda67529f07,ATTRIBUTE,Principal transactions: 7149.0 USD_MILLIONS,AttributeObservation,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+ATTR:20e3d5a7849508a8a955,ATTRIBUTE,Asset management fees: 4806.0 USD_MILLIONS,AttributeObservation,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+ATTR:ad978cd58afa9b2a87e1,ATTRIBUTE,Noninterest revenue: 21703.0 USD_MILLIONS,AttributeObservation,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+ATTR:669fbe4a87df651ff690,ATTRIBUTE,Net interest income: 23209.0 USD_MILLIONS,AttributeObservation,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+ATTR:b022d6f270d540ef7c85,ATTRIBUTE,Total net revenue: 44912.0 USD_MILLIONS,AttributeObservation,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+ATTR:b669dd4ccfe81d089b59,ATTRIBUTE,Provision for credit losses: 2849.0 USD_MILLIONS,AttributeObservation,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+ATTR:3f7bca530497ea0a177f,ATTRIBUTE,Total noninterest expense: 23779.0 USD_MILLIONS,AttributeObservation,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+ATTR:08918fff8338376dcfc6,ATTRIBUTE,Income before income tax expense: 18284.0 USD_MILLIONS,AttributeObservation,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+ATTR:e703ed8e0ded6f414f10,ATTRIBUTE,Net income: 14987.0 USD_MILLIONS,AttributeObservation,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+ATTR:bbb8dd32aca38110eed4,ATTRIBUTE,Basic earnings per share: 5.25 USD_PER_SHARE,AttributeObservation,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+ATTR:5800a64e9ecd4accbaf3,ATTRIBUTE,Diluted earnings per share: 5.24 USD_PER_SHARE,AttributeObservation,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+ATTR:6d4066ace4661aa2a0fa,ATTRIBUTE,Cash and due from banks: 23759.0 USD_MILLIONS,AttributeObservation,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+ATTR:8d71f4e980f04e228522,ATTRIBUTE,Deposits with banks: 396568.0 USD_MILLIONS,AttributeObservation,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+ATTR:4dac43c80ce20f68aceb,ATTRIBUTE,Trading assets: 889856.0 USD_MILLIONS,AttributeObservation,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+ATTR:82286a7dd4189c1c484c,ATTRIBUTE,"Investment securities, net: 745939.0 USD_MILLIONS",AttributeObservation,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+ATTR:47f06ccfed125f1d357c,ATTRIBUTE,Loans: 1411992.0 USD_MILLIONS,AttributeObservation,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+ATTR:b37f2b0934d4143c27ac,ATTRIBUTE,Allowance for loan losses: -24953.0 USD_MILLIONS,AttributeObservation,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+ATTR:b52f4848241fd239c12c,ATTRIBUTE,"Loans, net of allowance for loan losses: 1387039.0 USD_MILLIONS",AttributeObservation,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+ATTR:aeac526912ec0a66dd4e,ATTRIBUTE,Total assets: 4552482.0 USD_MILLIONS,AttributeObservation,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+ATTR:a01db2f62d3c71884d1e,ATTRIBUTE,Deposits: 2562380.0 USD_MILLIONS,AttributeObservation,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+ATTR:815b30750d5c899c1b73,ATTRIBUTE,Long-term debt: 419802.0 USD_MILLIONS,AttributeObservation,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
+ATTR:e59741d9400c20683ced,ATTRIBUTE,Total stockholders' equity: 356924.0 USD_MILLIONS,AttributeObservation,2025-08-05T00:00:00Z,SOURCE_VERIFIED,JPMORGAN_FY2025_Q2
