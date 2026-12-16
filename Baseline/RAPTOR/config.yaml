@@ -1,0 +1,94 @@
+project:
+  gm_root: "F:/G-M"
+  shared_corpus_root: "F:/G-M/outputs/Baselines/BM25/01_corpus"
+  questions_root: "D:/G-M/Questions/02_Data_and_Audit"
+  output_root: "F:/G-M/outputs/Baselines/RAPTOR"
+  embedding_model_path: "F:/G-M/models/retrievers/sentence-transformers_multi-qa-mpnet-base-cos-v1"
+
+companies:
+  - "Alphabet"
+  - "Amazon"
+  - "Apple"
+  - "CocaCola"
+  - "JPMorgan"
+  - "Meta"
+  - "Microsoft"
+  - "NVIDIA"
+  - "Tesla"
+  - "Walmart"
+
+quarters:
+  - "FY2025_Q1"
+  - "FY2025_Q2"
+  - "FY2025_Q3"
+  - "FY2025_Q4"
+
+input:
+  chunks_filename: "chunks.jsonl"
+  corpus_audit_filename: "corpus_audit.json"
+  text_field: "content"
+  require_available_time: true
+  require_graph_as_of: true
+
+raptor:
+  implementation: "official_parthsarthi03_adapted"
+  official_repository: "https://github.com/parthsarthi03/raptor"
+  official_commit: "7da1d48a7e1d7dec61a63c9d9aae84e2dfaa5767"
+  tokenizer: "cl100k_base"
+  leaf_max_tokens: 100
+  max_tree_layers: 5
+  clustering: "umap_soft_gmm"
+  reduction_dimension: 10
+  soft_membership_threshold: 0.10
+  max_cluster_tokens: 3500
+  random_seed: 224
+  summary_max_output_tokens: 150
+  collapsed_tree: true
+  retrieval_max_tokens: 2000
+  retrieval_approximate_top_k: 20
+
+embedding:
+  provider: "sentence_transformers"
+  model_id: "sentence-transformers/multi-qa-mpnet-base-cos-v1"
+  revision: "d51b22a1dfa8184e9258074e56e2875e50612dca"
+  local_files_only: true
+  device: "cpu"
+  normalize_embeddings: true
+
+summarization_model:
+  provider: "openai"
+  model_id: "gpt-4o-mini-2024-07-18"
+  api_key_env: "OPENAI_API_KEY"
+  temperature: 0
+  max_output_tokens: 150
+  store: false
+  original_paper_model: "gpt-3.5-turbo"
+  substitution_reason: "Original model shut down by OpenAI on 2026-10-23"
+  system_prompt: "You are a Summarizing Text Portal"
+  user_prompt_template: "Write a summary of the following, including as many key details as possible: {context}:"
+
+answer_model:
+  provider: "openai"
+  model_id: "gpt-4o-mini-2024-07-18"
+  api_key_env: "OPENAI_API_KEY"
+  temperature: 0
+  max_output_tokens: 512
+  structured_outputs: true
+  store: false
+  tools_enabled: false
+
+questions:
+  model_input_relative: "model_input/questions_30_en.jsonl"
+  evaluation_relative: "evaluation/questions_labels_sources_30.jsonl"
+
+experiment:
+  method_family: "graph_enhanced"
+  expected_company_quarters: 40
+  expected_questions_per_company_quarter: 30
+  expected_total_questions: 1200
+  prompt_version: "raptor_adapted_v1"
+  evaluation_contract: "same_as_bm25_colbert_none"
+
+evaluation:
+  numeric_relative_error_threshold: 0.10
+
