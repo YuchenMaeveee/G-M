@@ -1,0 +1,28 @@
+﻿metric_id,metric_name,category,canonical_unit,description,source_priority,dataset_version
+METRIC:NET_OPERATING_REVENUES,Net operating revenues,revenue,USD_MILLIONS,Coca-Cola Net operating revenues,SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:COST_OF_GOODS_SOLD,Cost of goods sold,cost,USD_MILLIONS,Coca-Cola Cost of goods sold,SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:GROSS_PROFIT,Gross profit,profitability,USD_MILLIONS,Coca-Cola Gross profit,SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:SG_AND_A_EXPENSE,"Selling, general and administrative expenses",operating_expense,USD_MILLIONS,"Coca-Cola Selling, general and administrative expenses",SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:OTHER_OPERATING_CHARGES,Other operating charges,operating_expense,USD_MILLIONS,Coca-Cola Other operating charges,SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:OPERATING_INCOME,Operating income,profitability,USD_MILLIONS,Coca-Cola Operating income,SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:INTEREST_INCOME,Interest income,financing,USD_MILLIONS,Coca-Cola Interest income,SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:INTEREST_EXPENSE,Interest expense,financing_cost,USD_MILLIONS,Coca-Cola Interest expense,SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:EQUITY_INCOME_LOSS_NET,Equity income (loss) — net,non_operating,USD_MILLIONS,Coca-Cola Equity income (loss) — net,SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:OTHER_INCOME_LOSS_NET,Other income (loss) — net,non_operating,USD_MILLIONS,Coca-Cola Other income (loss) — net,SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:INCOME_BEFORE_TAXES,Income before income taxes,profitability,USD_MILLIONS,Coca-Cola Income before income taxes,SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:INCOME_TAXES,Income taxes,tax,USD_MILLIONS,Coca-Cola Income taxes,SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:NET_INCOME,Consolidated net income,profitability,USD_MILLIONS,Coca-Cola Consolidated net income,SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:BASIC_EPS,Basic net income per share,per_share,USD_PER_SHARE,Coca-Cola Basic net income per share,SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:CASH_AND_CASH_EQUIVALENTS,Cash and cash equivalents,balance_sheet,USD_MILLIONS,Coca-Cola Cash and cash equivalents,SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:SHORT_TERM_INVESTMENTS,Short-term investments,balance_sheet,USD_MILLIONS,Coca-Cola Short-term investments,SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:CASH_AND_SHORT_TERM_INVESTMENTS,"Total cash, cash equivalents and short-term investments",balance_sheet,USD_MILLIONS,"Coca-Cola Total cash, cash equivalents and short-term investments",SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:MARKETABLE_SECURITIES,Marketable securities,balance_sheet,USD_MILLIONS,Coca-Cola Marketable securities,SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:TRADE_ACCOUNTS_RECEIVABLE,Trade accounts receivable,balance_sheet,USD_MILLIONS,Coca-Cola Trade accounts receivable,SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:INVENTORY,Inventories,balance_sheet,USD_MILLIONS,Coca-Cola Inventories,SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:TOTAL_CURRENT_ASSETS,Total current assets,balance_sheet,USD_MILLIONS,Coca-Cola Total current assets,SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:PROPERTY_PLANT_EQUIPMENT_NET,"Property, plant and equipment — net",balance_sheet,USD_MILLIONS,"Coca-Cola Property, plant and equipment — net",SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:TOTAL_ASSETS,Total assets,balance_sheet,USD_MILLIONS,Coca-Cola Total assets,SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:ACCOUNTS_PAYABLE_ACCRUED,Accounts payable and accrued expenses,balance_sheet,USD_MILLIONS,Coca-Cola Accounts payable and accrued expenses,SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:LOANS_AND_NOTES_PAYABLE,Loans and notes payable,balance_sheet,USD_MILLIONS,Coca-Cola Loans and notes payable,SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:TOTAL_CURRENT_LIABILITIES,Total current liabilities,balance_sheet,USD_MILLIONS,Coca-Cola Total current liabilities,SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0
+METRIC:LONG_TERM_DEBT,Long-term debt,balance_sheet,USD_MILLIONS,Coca-Cola Long-term debt,SEC filing > earnings call > news,cocacola_fy2025_q2_attribute_layer_v1.0

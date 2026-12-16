@@ -1,0 +1,42 @@
+{
+  "candidate_count": 80,
+  "candidate_date_end": "2025-07-22",
+  "candidate_date_start": "2025-04-04",
+  "includes_2026_news": false,
+  "quarter_id": "COCACOLA_FY2025_Q2",
+  "selected_by_source": {
+    "bbc.com": 1,
+    "businessinsider.com": 1,
+    "cnn.com": 1,
+    "dailydot.com": 1,
+    "devdiscourse.com": 1,
+    "economictimes.indiatimes.com": 2,
+    "english.news.cn": 1,
+    "gizmodo.com": 1,
+    "globenewswire.com": 1,
+    "ijr.com": 1,
+    "kvue.com": 1,
+    "livemint.com": 1,
+    "manilatimes.net": 1,
+    "merca20.com": 1,
+    "qatar-tribune.com": 1,
+    "rawstory.com": 1,
+    "reuters.com": 1,
+    "tdpelmedia.com": 1,
+    "the-sun.com": 2,
+    "thepeninsulaqatar.com": 1,
+    "theweek.in": 1
+  },
+  "selected_by_theme": {
+    "brands": 12,
+    "financial": 1,
+    "health_nutrition": 6,
+    "legal": 1,
+    "supply_chain": 3
+  },
+  "selected_count": 23,
+  "selected_date_end": "2025-07-22",
+  "selected_date_start": "2025-04-04",
+  "window_end": "2025-07-22",
+  "window_start": "2025-03-29"
+}
