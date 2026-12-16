@@ -1,0 +1,18 @@
+{
+  "ecc": {
+    "components": 49,
+    "keydev_id": 1977999388,
+    "path": "D:\\G-M\\ECC_Transcript.parquet",
+    "transcript_id": 3648785
+  },
+  "news": {
+    "documents": 8,
+    "path": "D:\\G-M\\outputs\\CocaCola_QuadGraph\\FY2025_Q4\\01_最终新闻节点\\cocacola_fy2025_q4_news_nodes.jsonl"
+  },
+  "quarter_id": "COCACOLA_FY2025_Q4",
+  "sec": {
+    "pages": 221,
+    "path": "D:\\G-M\\outputs\\SP100_Selected_Companies_SEC_Financial_Reports_PDF\\The_Coca_Cola_Company\\2026\\2026-02-20_10-K_report-2025-12-31_0001628280-26-010047.pdf",
+    "sha256": "f297677295d2bde2b1a3dfb7b8448f1a46949b621aaa38a64afcbf2bf44fcd04"
+  }
+}

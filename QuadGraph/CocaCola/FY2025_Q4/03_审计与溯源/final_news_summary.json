@@ -1,0 +1,24 @@
+{
+  "candidate_count": 8,
+  "candidate_date_end": "2026-02-06",
+  "candidate_date_start": "2025-12-14",
+  "includes_2026_news": true,
+  "quarter_id": "COCACOLA_FY2025_Q4",
+  "selected_by_source": {
+    "Business Insider": 2,
+    "Marca Claro": 1,
+    "The Guardian": 1,
+    "The Hindu": 1,
+    "The Hindu - Business Line": 3
+  },
+  "selected_by_theme": {
+    "brands": 6,
+    "health_nutrition": 1,
+    "marketing": 1
+  },
+  "selected_count": 8,
+  "selected_date_end": "2026-02-06",
+  "selected_date_start": "2025-12-14",
+  "window_end": "2026-02-10",
+  "window_start": "2025-09-27"
+}

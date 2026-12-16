@@ -1,0 +1,10 @@
+{
+  "attribute_edges": 54,
+  "attribute_nodes": 27,
+  "evidence_spans": 27,
+  "metric_count": 27,
+  "news_used_as_formal_attribute_source": 0,
+  "offset_failures": 0,
+  "status": "PASS",
+  "values_retained_in_nodes": true
+}

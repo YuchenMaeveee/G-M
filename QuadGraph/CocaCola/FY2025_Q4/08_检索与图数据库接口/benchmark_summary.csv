@@ -1,0 +1,9 @@
+﻿query_id,query,expected_layers,expected_terms,passed,top_node_id,top_score
+Q01,Coca-Cola net operating revenues and net income,"[""ATTRIBUTE""]","[""net operating revenues"", ""net income""]",1,DOC:KO:FY2025Q4:10K,3.074628
+Q02,Coca-Cola unit case volume and price mix,"[""DOCUMENT"", ""KNOWLEDGE""]","[""unit case volume"", ""price/mix"", ""price mix""]",1,COMM:KO:Q4:FINANCIAL,4.376494
+Q03,Coca-Cola brands Coke Sprite Fanta,"[""COMMUNITY"", ""DOCUMENT"", ""KNOWLEDGE""]","[""coke"", ""sprite"", ""fanta""]",1,COMM:KO:Q4:BRANDS,5.591089
+Q04,Coca-Cola bottling and refranchising,"[""COMMUNITY"", ""DOCUMENT"", ""KNOWLEDGE""]","[""bottling"", ""bottler"", ""refranchis""]",1,DOC:KO:FY2025Q4:ECC,4.593428
+Q05,Coca-Cola cash short-term investments and debt,"[""ATTRIBUTE""]","[""cash"", ""short-term investments"", ""debt""]",1,DOC:KO:FY2025Q4:10K,4.574628
+Q06,Coca-Cola North America EMEA Latin America,"[""DOCUMENT"", ""KNOWLEDGE""]","[""north america"", ""emea"", ""latin america""]",1,DOC:KO:FY2025Q4:ECC,4.616785
+Q07,Coca-Cola sugar nutrition policy,"[""COMMUNITY"", ""DOCUMENT"", ""KNOWLEDGE""]","[""sugar"", ""nutrition""]",1,COMM:KO:Q4:HEALTH_NUTRITION,3.904534
+Q08,Coca-Cola packaging water sustainability,"[""COMMUNITY"", ""DOCUMENT"", ""KNOWLEDGE""]","[""packaging"", ""water"", ""sustainability""]",1,DOC:KO:FY2025Q4:10K,4.549752

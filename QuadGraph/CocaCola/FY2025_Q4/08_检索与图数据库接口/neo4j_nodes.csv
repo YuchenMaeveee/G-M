@@ -1,0 +1,165 @@
+﻿node_id:ID,:LABEL,name,node_type,available_time,status,quarter_id
+COMM:KO:Q4:BRANDS,COMMUNITY,Beverage brands and portfolio innovation,DisclosureCommunity,2026-02-06T05:26:53Z,DETERMINISTIC_TOPIC_COMMUNITY,COCACOLA_FY2025_Q4
+COMM:KO:Q4:FINANCIAL,COMMUNITY,"Financial performance, volume and pricing",DisclosureCommunity,2026-02-20T00:00:00Z,DETERMINISTIC_TOPIC_COMMUNITY,COCACOLA_FY2025_Q4
+COMM:KO:Q4:HEALTH_NUTRITION,COMMUNITY,"Health, nutrition and sugar policy",DisclosureCommunity,2026-01-21T05:02:39Z,DETERMINISTIC_TOPIC_COMMUNITY,COCACOLA_FY2025_Q4
+COMM:KO:Q4:MARKETING,COMMUNITY,"Marketing, sponsorships and consumer engagement",DisclosureCommunity,2025-12-26T10:30:01Z,DETERMINISTIC_TOPIC_COMMUNITY,COCACOLA_FY2025_Q4
+DOC:KO:FY2025Q4:10K,DOCUMENT,Coca-Cola 10-K for FY2025 Q4,FinancialReportDocument,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+DOC:KO:FY2025Q4:ECC,DOCUMENT,Coca-Cola FY2025 Q4 Earnings Call,EarningsCallDocument,2026-02-10T17:35:03Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+NEWS:KO:20251214:bcc2b9d9659c,DOCUMENT,Coca-Cola in talks with TDR Capital to rescue Costa Coffee deal,NewsDocument,2025-12-14T08:58:48Z,FINAL_HIGH_PRECISION_SELECTED,COCACOLA_FY2025_Q4
+NEWS:KO:20251219:81d6ab0e1cfa,DOCUMENT,"Coca-Cola India FY25 profit rises 46.3% to ₹615 cr, revenue at ₹5,042.56 cr",NewsDocument,2025-12-19T09:32:18Z,FINAL_HIGH_PRECISION_SELECTED,COCACOLA_FY2025_Q4
+NEWS:KO:20251219:3693ad447ea8,DOCUMENT,"Coca-Cola India FY25 profit rises 46.3% to ₹615 crore, revenue at ₹5,042.56 cr",NewsDocument,2025-12-19T09:43:03Z,FINAL_HIGH_PRECISION_SELECTED,COCACOLA_FY2025_Q4
+NEWS:KO:20251223:65b865ef9a1c,DOCUMENT,A historic deal is in the works: Coca-Cola looks to offload one of its big brands and is already in talks with a private equity firm,NewsDocument,2025-12-23T11:51:14Z,FINAL_HIGH_PRECISION_SELECTED,COCACOLA_FY2025_Q4
+NEWS:KO:20251226:c1768236bbf9,DOCUMENT,"5 AI advertising controversies that turned heads this year, from Meta's AI granny to Coca-Cola's shape-shifting trucks",NewsDocument,2025-12-26T10:30:01Z,FINAL_HIGH_PRECISION_SELECTED,COCACOLA_FY2025_Q4
+NEWS:KO:20260114:83717b2d1bf1,DOCUMENT,Coca-Cola reportedly abandons plans to sell Costa Coffee chain,NewsDocument,2026-01-14T11:35:37Z,FINAL_HIGH_PRECISION_SELECTED,COCACOLA_FY2025_Q4
+NEWS:KO:20260121:469b046fdfe1,DOCUMENT,Coca-Cola's CEO said the company is eyeing a big healthy food trend — and it's not protein,NewsDocument,2026-01-21T05:02:39Z,FINAL_HIGH_PRECISION_SELECTED,COCACOLA_FY2025_Q4
+NEWS:KO:20260206:aacb6929f3ed,DOCUMENT,Coca-Cola to discontinue frozen products in US and Canada,NewsDocument,2026-02-06T05:26:53Z,FINAL_HIGH_PRECISION_SELECTED,COCACOLA_FY2025_Q4
+COMPANY:KO,KNOWLEDGE,The Coca-Cola Company,Company,2025-12-14T08:58:48Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+PERSON:JAMES_QUINCEY,KNOWLEDGE,James Quincey,Person,2026-01-14T11:35:37Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+PERSON:JOHN_MURPHY,KNOWLEDGE,John Murphy,Person,2026-02-10T17:35:03Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+PERSON:HENRIQUE_BRAUN,KNOWLEDGE,Henrique Braun,Person,2026-01-14T11:35:37Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+SEGMENT:EMEA,KNOWLEDGE,"Europe, Middle East and Africa",BusinessSegment,2026-02-10T17:35:03Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+SEGMENT:LATIN_AMERICA,KNOWLEDGE,Latin America,BusinessSegment,2026-02-10T17:35:03Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+SEGMENT:NORTH_AMERICA,KNOWLEDGE,North America,BusinessSegment,2026-02-10T17:35:03Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+SEGMENT:ASIA_PACIFIC,KNOWLEDGE,Asia Pacific,BusinessSegment,2026-02-10T17:35:03Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+SEGMENT:GLOBAL_VENTURES,KNOWLEDGE,Global Ventures,BusinessSegment,2026-02-20T00:00:00Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+SEGMENT:BOTTLING_INVESTMENTS,KNOWLEDGE,Bottling Investments,BusinessSegment,2026-01-21T05:02:39Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+PRODUCT:COCA_COLA,KNOWLEDGE,Coca-Cola,Product,2026-01-21T05:02:39Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+PRODUCT:SPRITE,KNOWLEDGE,Sprite,Product,2025-12-19T09:32:18Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+PRODUCT:FANTA,KNOWLEDGE,Fanta,Product,2025-12-23T11:51:14Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+PRODUCT:MINUTE_MAID,KNOWLEDGE,Minute Maid,Product,2025-12-19T09:32:18Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+PRODUCT:POWERADE,KNOWLEDGE,Powerade,Product,2026-02-10T17:35:03Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+PRODUCT:DASANI,KNOWLEDGE,Dasani,Product,2026-02-10T17:35:03Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+PRODUCT:TOPO_CHICO,KNOWLEDGE,Topo Chico,Product,2026-02-20T00:00:00Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+PRODUCT:FAIRLIFE,KNOWLEDGE,fairlife,Product,2026-02-06T05:26:53Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+PRODUCT:BODYARMOR,KNOWLEDGE,BODYARMOR,Product,2026-02-10T17:35:03Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+PRODUCT:COSTA,KNOWLEDGE,Costa Coffee,Product,2025-12-14T08:58:48Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+PRODUCT:SMARTWATER,KNOWLEDGE,smartwater,Product,2026-02-10T17:35:03Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+ORG:CCEP,KNOWLEDGE,Coca-Cola Europacific Partners,Company,2026-02-20T00:00:00Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+ORG:COCA_COLA_FEMSA,KNOWLEDGE,Coca-Cola FEMSA,Company,2026-02-20T00:00:00Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+ORG:COCA_COLA_HBC,KNOWLEDGE,Coca-Cola HBC,Company,2026-02-20T00:00:00Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+ORG:COCA_COLA_CONSOLIDATED,KNOWLEDGE,Coca-Cola Consolidated,Company,2026-02-10T17:35:03Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+ORG:SWIRE_COCA_COLA,KNOWLEDGE,Swire Coca-Cola,Company,2026-02-20T00:00:00Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+ORG:PEPSICO,KNOWLEDGE,PepsiCo,Company,2026-01-21T05:02:39Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+ORG:KEURIG_DR_PEPPER,KNOWLEDGE,Keurig Dr Pepper,Company,2026-02-20T00:00:00Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+ORG:FTC,KNOWLEDGE,Federal Trade Commission,Organization,2026-02-20T00:00:00Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+ORG:WHO,KNOWLEDGE,World Health Organization,Organization,2025-12-26T10:30:01Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+ORG:SEC,KNOWLEDGE,SEC,Organization,2026-02-10T17:35:03Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+GEO:UNITED_STATES,KNOWLEDGE,United States,Geography,2025-12-14T08:58:48Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+GEO:INDIA,KNOWLEDGE,India,Geography,2025-12-19T09:32:18Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+GEO:MEXICO,KNOWLEDGE,Mexico,Geography,2026-02-10T17:35:03Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+GEO:CHINA,KNOWLEDGE,China,Geography,2026-02-06T05:26:53Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+GEO:EUROPE,KNOWLEDGE,Europe,Geography,2026-02-10T17:35:03Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+GEO:AFRICA,KNOWLEDGE,Africa,Geography,2026-02-10T17:35:03Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+FIN:NET_OPERATING_REVENUES,KNOWLEDGE,Net operating revenues,FinancialConcept,2025-12-19T09:32:18Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+FIN:UNIT_CASE_VOLUME,KNOWLEDGE,Unit case volume,FinancialConcept,2026-02-10T17:35:03Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+FIN:PRICE_MIX,KNOWLEDGE,Price/mix,FinancialConcept,2026-02-10T17:35:03Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+FIN:OPERATING_MARGIN,KNOWLEDGE,Operating margin,FinancialConcept,2026-02-10T17:35:03Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+FIN:OPERATING_INCOME,KNOWLEDGE,Operating income,FinancialConcept,2026-02-10T17:35:03Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+FIN:NET_INCOME,KNOWLEDGE,Net income,FinancialConcept,2025-12-19T09:32:18Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+FIN:EPS,KNOWLEDGE,Earnings per share,FinancialConcept,2026-02-10T17:35:03Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+FIN:CAPEX,KNOWLEDGE,Capital expenditures,FinancialConcept,2026-02-20T00:00:00Z,CANONICAL_LINKED_ENTITY,COCACOLA_FY2025_Q4
+EVENT:KO:b3d5f11f8953ef56893f,KNOWLEDGE,"Guidance Outlook: All statements that address operating performance, events or developments that we expect or ant",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:54b0c6b441d16018c171,KNOWLEDGE,"Guidance Outlook: ” Generally, the words “believe,” “expect,”",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:255e4e9f4d6efa8b4b8c,KNOWLEDGE,"Volume Or Price Mix Change: Brazil and India, which together accounted for 33% of our worldwide unit case volume.",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:de49108fd56fccdd6485,KNOWLEDGE,Volume Or Price Mix Change: Unit case volume outside the United States represented 84% of the Company’s worldwide,Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:c330a463b75467d0b347,KNOWLEDGE,"Volume Or Price Mix Change: In 2025, these five bottling partners combined represented 44% of our total worldwide unit case",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:725206b2371500245871,KNOWLEDGE,Guidance Outlook: We expect continued scrutiny of ingredients or,Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:af38b23071a2dee18783,KNOWLEDGE,"Guidance Outlook: 2026 or in the future, and we expect other states to consider adopting similar laws in the futu",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:b44e9bb12af1adfe1ea1,KNOWLEDGE,"Marketing Or Sponsorship Change: Such pressures may also increase marketing costs along with in-store placement, slotting and ot",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:5b6869f65a2778de3a87,KNOWLEDGE,Guidance Outlook: We expect the inflationary pressures on certain input and other costs to continue to impact our,Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:d3e0aff5ea1e291bf943,KNOWLEDGE,"Acquisition Or Divestiture: our industry relating to the marketing, labeling or sale of sweetened beverages may reduce dema",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:9c37f939e750c85116c0,KNOWLEDGE,"Bottling Or Refranchising Change: We, our bottling partners or contract manufacturers have recalled, and could in the future reca",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:b875afe1d38d3b3f92b1,KNOWLEDGE,"Financial Results: the year ended December 31, 2025, one bottler accounted for 10% of our net operating revenues, ",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:d223e49a2f7d3f64984f,KNOWLEDGE,Financial Results: portion of profits earned by multinational businesses with an annual global revenue exceeding €,Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:5f72659c7e8243e001a4,KNOWLEDGE,"Financial Results: For instance, the United States Internal Revenue Service (“IRS”) is seeking to increase our U.",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:bbd07e607811726ff6bd,KNOWLEDGE,"Litigation Or Legal Dispute: supplemental opinion (together with the original Tax Court opinion, “Opinions”) also siding wit",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:d2ab2f9a26a9e897d233,KNOWLEDGE,"Litigation Or Legal Dispute: For additional information regarding the tax litigation, refer to Part I, “Item 3.",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:d25c97f9a4858cd66873,KNOWLEDGE,"Litigation Or Legal Dispute: either in the litigation period or thereafter, may also have an impact on the transition tax pa",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:1df6d4a34d55127ab6f9,KNOWLEDGE,Supply Chain Or Packaging Change: Changes in laws and regulations relating to beverage containers and packaging could increase ou,Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:04500ec7e03538eaff56,KNOWLEDGE,Litigation Or Legal Dispute: internationally or lead to litigation or legal proceedings that could result in civil or crimin,Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:32810428c4fbe7b70df9,KNOWLEDGE,"Litigation Or Legal Dispute: relevant litigation claims or legal proceedings, as appropriate.",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:5438f072e8010b91cb89,KNOWLEDGE,Financial Results: 8 billion of net operating revenues from operations outside the United States.,Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:e65c35379608d7a32f74,KNOWLEDGE,"Financial Results: If interest rates increase, our net income could be negatively affected.",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:76bc8106e9f16e65f557,KNOWLEDGE,"Bottling Or Refranchising Change: downgraded, such bottling partners’ interest expense could increase, which would reduce our equ",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:3c57c2a81b1c81633525,KNOWLEDGE,"Supply Chain Or Packaging Change: regulatory requirements may cause disruptions in, or an increase in the costs associated with, ",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:13485f3881c4e5fd0944,KNOWLEDGE,Partnership Or Commercial Agreement: contract in an amount exceeding $9 million for costs incurred by Aqua-Chem to date in connectio,Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:46ef0d8f9b16bf635a78,KNOWLEDGE,"Regulatory Or Policy Action: Two of the insurers, one with a $15 million policy limit and one with a $25 million policy limi",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:646fa45413d8565e8168,KNOWLEDGE,"Regulatory Or Policy Action: The judgment directs, among other things, that each insurer whose policy is triggered is jointl",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:2f5e26414e77db5ec781,KNOWLEDGE,"Volume Or Price Mix Change: Prior to trial, the IRS increased its transfer pricing adjustment by $385 million, resulting in",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:cb650617c2016ee4e63e,KNOWLEDGE,Volume Or Price Mix Change: not reported unit case volume or recognized concentrate sales volume related to a licensed bran,Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:9ff6bbb99dbc691e66a0,KNOWLEDGE,"Volume Or Price Mix Change: Typically, the Company has not reported unit case volume or",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:e8bb61d1d44f3849f6f6,KNOWLEDGE,"Geographic Market Change: unit, growth of 3% in the Africa operating unit and growth in energy drinks, partially offset b",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:6442e1bbf3403dea4c6d,KNOWLEDGE,Bottling Or Refranchising Change: entered into as a part of the refranchising of certain of our bottling operations and $9 millio,Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:09875e2740e6ed537edc,KNOWLEDGE,Acquisition Or Divestiture: $15 million for the amortization of noncompete agreements related to the BodyArmor acquisition ,Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:21c085449e65bdbc4651,KNOWLEDGE,"Marketing Or Sponsorship Change: entrate sales volume of 1%, higher commodity costs, increased marketing spending, higher other ",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:2a1b0e7018395b78502e,KNOWLEDGE,Bottling Or Refranchising Change: refranchising of our bottling operations in the Philippines and recognized a gain of $506 milli,Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:e3d46953d8a3576287f7,KNOWLEDGE,"Bottling Or Refranchising Change: related to the refranchising of certain bottling operations in Ghana, and expense of $22 millio",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:85bc70ef2c801f2c9752,KNOWLEDGE,Acquisition Or Divestiture: The Company also recognized a gain of $338 million related to the sale of a portion,Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:6d007fe6c7c8b77713db,KNOWLEDGE,"Capital Allocation Or Financing: Instead, we use debt financing to lower our overall cost of capital and increase our return on ",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:bd66db2ab113a77ac20e,KNOWLEDGE,"Capital Allocation Or Financing: In addition to these funds, our commercial paper program, and our ability to issue long-term de",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:f140b500ecc843b7c25a,KNOWLEDGE,Acquisition Or Divestiture: the sale of our ownership interest in an equity method investee in Pakistan in 2023 and the col,Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:4609ec432f4ef2a4285c,KNOWLEDGE,"Capital Allocation Or Financing: Net cash used in financing activities was $8,140 million and $6,910 million in 2025 and 2024, r",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:dbde9808270b85c2ba1c,KNOWLEDGE,"Capital Allocation Or Financing: commercial paper and short-term debt with maturities of 90 days or less, $5,276 million of paym",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:1df7cfc50e84c85d862c,KNOWLEDGE,"Capital Allocation Or Financing: During 2024, the Company made payments of debt of $9,533 million, which consisted of $1,269 mil",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:e85e5be519d042878447,KNOWLEDGE,"Executive Or Governance Change: In 2019, our Board of Directors authorized the 2019 Plan, a share repurchase plan of up to 150 ",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:1160bc3231761e79f7ef,KNOWLEDGE,Acquisition Or Divestiture: The activities during 2025 included $157 million of withholding taxes and other direct costs re,Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:2808c61b8415e689148f,KNOWLEDGE,"Acquisition Or Divestiture: During 2025, the Company received proceeds of $1,338 million from the sale of a noncontrolling ",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:f4d30c9381a1d95cb73e,KNOWLEDGE,"Supply Chain Or Packaging Change: Raw materials and packaging $ 2,708 $ 2,794",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:f889a4dead6d5ba2c6ae,KNOWLEDGE,"Sustainability Or Water Change: should be assessed, including, among others, a significant decrease in market value, a signific",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:ffa8d8b9842d17304371,KNOWLEDGE,"Executive Or Governance Change: be achieved, we recognize compensation expense for the proportionate share of the total fair va",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:da291cb62a4a3e9b5678,KNOWLEDGE,"Partnership Or Commercial Agreement: operations in the Philippines to CCEP and a local business partner, for which we received cash ",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:8ed3ff23b5cd82d56db0,KNOWLEDGE,"Executive Or Governance Change: In 2023, the Company recorded stock-based compensation expense of $254 million in the line item",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:d8f926ff48f5ff2bcdb0,KNOWLEDGE,"Executive Or Governance Change: Total stock-based compensation expense was $279 million, $286 million and $251 million in 2025,",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:f1bddd44ad59f4331535,KNOWLEDGE,"Executive Or Governance Change: As of December 31, 2025, we had $236 million of total unrecognized compensation cost related to",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:708a8ef133cc502f9190,KNOWLEDGE,Executive Or Governance Change: our consolidated statements of income related to total stock-based compensation expense was $47,Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:a258f0f6f439c0c19b14,KNOWLEDGE,"Supply Chain Or Packaging Change: of $340 million must be utilized within the next five years, and the remainder can be utilized ",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:f1ce6b6b2ce452912a86,KNOWLEDGE,"Partnership Or Commercial Agreement: related to the BodyArmor acquisition, $13 million related to an indemnification agreement enter",Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:40caaf5649365a6e0c9a,KNOWLEDGE,Partnership Or Commercial Agreement: operating segment and $35 million related to an indemnification agreement entered into as a par,Event,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:04866cb0cdd41088ba2b,KNOWLEDGE,"Financial Results: After years of being stuck at around $2 comparable earnings per share, we inflected our earning",Event,2026-02-10T17:35:03Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:04c182df04a65ea89563,KNOWLEDGE,"Financial Results: As a result of delivering on these 4 strategic priorities, we've had a 7% average organic reven",Event,2026-02-10T17:35:03Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:6979542ceb2086e58459,KNOWLEDGE,"Financial Results: Rounding out the P&L, ongoing efficiency and effectiveness initiatives drove strong comparable ",Event,2026-02-10T17:35:03Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:291246564514b9dab723,KNOWLEDGE,"Guidance Outlook: Despite a complex external environment in 2025, we delivered on our initial top line and bottom",Event,2026-02-10T17:35:03Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:294da2f5d5b02c060a0e,KNOWLEDGE,"Guidance Outlook: With that, I will turn the call over to John to discuss 2025 performance and guidance for 2026.",Event,2026-02-10T17:35:03Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:e2236eaaa9e6c1e487bf,KNOWLEDGE,Guidance Outlook: I'm confident we will deliver on our 2026 guidance and capture the best opportunities available,Event,2026-02-10T17:35:03Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:3750f63874ffad368a28,KNOWLEDGE,"Financial Results: 4 billion in 2025, which is an increase of approximately $600 million versus the prior year's f",Event,2026-02-10T17:35:03Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:4fae995461fda2248e1f,KNOWLEDGE,"Financial Results: Adjusted free cash flow conversion in 2025 was 93%, in line with our long-term targeted range f",Event,2026-02-10T17:35:03Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:bd06a7b092de5fc2e779,KNOWLEDGE,Guidance Outlook: We also expect to generate approximately $12.,Event,2026-02-10T17:35:03Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:75d1c7ca1c9faa57ed47,KNOWLEDGE,"Guidance Outlook: Notwithstanding volatility in certain commodities and evolving global trade dynamics, we expect",Event,2026-02-10T17:35:03Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:9d668a9087db4a595614,KNOWLEDGE,"Geographic Market Change: And then just on the volume side, impressive 1% result in the quarter against a tough 2% compar",Event,2026-02-10T17:35:03Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:24977cb9262eae567d6f,KNOWLEDGE,"Volume Or Price Mix Change: Underlying pricing, as John mentioned, was really 4%.",Event,2026-02-10T17:35:03Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:ab39d9ea77557b455438,KNOWLEDGE,"Volume Or Price Mix Change: In the fourth quarter, pricing came in at 1%, but actually, it was really 4%.",Event,2026-02-10T17:35:03Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:ba0eba4709edad1037cc,KNOWLEDGE,"Marketing Or Sponsorship Change: And then the third point relates primarily to just some of the timing of marketing investments,",Event,2026-02-10T17:35:03Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:958627527f2b89762498,KNOWLEDGE,"Supply Chain Or Packaging Change: When I say that we want to be closer to the consumer, is to understand them from a local point ",Event,2026-02-10T17:35:03Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+EVENT:KO:8536542ddf57eb3a60d6,KNOWLEDGE,"Acquisition Or Divestiture: US soft drinks company Coca-Cola’s proposed sale of Costa Coffee is at risk of collapsing, with",Event,2025-12-14T08:58:48Z,CANDIDATE_REVIEW,COCACOLA_FY2025_Q4
+EVENT:KO:ff530bd175d997f80fd1,KNOWLEDGE,"Financial Results: 03 crore in FY25, while its revenue from operations rise 7% to ₹5,042.",Event,2025-12-19T09:43:03Z,CANDIDATE_REVIEW,COCACOLA_FY2025_Q4
+EVENT:KO:08d960e56c01655c3f96,KNOWLEDGE,Acquisition Or Divestiture: The sale of this Coca-Cola asset could prove to be an important litmus test in determining the ,Event,2025-12-23T11:51:14Z,CANDIDATE_REVIEW,COCACOLA_FY2025_Q4
+EVENT:KO:3f814278bd8ea43afe78,KNOWLEDGE,"Marketing Or Sponsorship Change: A survey of more than 6,000 US consumers conducted by the brand-tracking platform Tracksuit in ",Event,2025-12-26T10:30:01Z,CANDIDATE_REVIEW,COCACOLA_FY2025_Q4
+EVENT:KO:8f7f0315ffb76fbe48ef,KNOWLEDGE,Acquisition Or Divestiture: Brand partnerships with AI social accounts dropped by around 30% in the first eight months of 2,Event,2025-12-26T10:30:01Z,CANDIDATE_REVIEW,COCACOLA_FY2025_Q4
+EVENT:KO:0bcbb20a38356d70b761,KNOWLEDGE,Partnership Or Commercial Agreement: It first emerged in August that Coca-Cola was working with bankers on a review of Costa that co,Event,2026-01-14T11:35:37Z,CANDIDATE_REVIEW,COCACOLA_FY2025_Q4
+ATTR:80dd82862a7522b3d1da,ATTRIBUTE,Net operating revenues: 47941.0 USD_MILLIONS,AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:afbf123d2563376abc88,ATTRIBUTE,Cost of goods sold: 18397.0 USD_MILLIONS,AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:f8464b5d785eae7739dc,ATTRIBUTE,Gross profit: 29544.0 USD_MILLIONS,AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:4435fa957e011d37c696,ATTRIBUTE,"Selling, general and administrative expenses: 14521.0 USD_MILLIONS",AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:143937f2ddca6b0921dd,ATTRIBUTE,Other operating charges: 1261.0 USD_MILLIONS,AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:20c1f488176072fc64c7,ATTRIBUTE,Operating income: 13762.0 USD_MILLIONS,AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:67bb1f005cbe8ec606f9,ATTRIBUTE,Interest income: 786.0 USD_MILLIONS,AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:c6d3b6f7b03901a1f17b,ATTRIBUTE,Interest expense: 1654.0 USD_MILLIONS,AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:3dc471ac128bfb5d784d,ATTRIBUTE,Equity income (loss) — net: 2031.0 USD_MILLIONS,AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:04c825bbfb3837649137,ATTRIBUTE,Other income (loss) — net: 1073.0 USD_MILLIONS,AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:6c9486e3be9126bccdc2,ATTRIBUTE,Income before income taxes: 15998.0 USD_MILLIONS,AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:f9cb499b0e1f3641295d,ATTRIBUTE,Income taxes: 2861.0 USD_MILLIONS,AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:227007efd3445cb40f57,ATTRIBUTE,Consolidated net income: 13137.0 USD_MILLIONS,AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:21b32b2bb8510dc16036,ATTRIBUTE,Basic net income per share: 3.05 USD_PER_SHARE,AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:b80362576710349fea01,ATTRIBUTE,Cash and cash equivalents: 10270.0 USD_MILLIONS,AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:2d08824c40a301ed975a,ATTRIBUTE,Short-term investments: 3602.0 USD_MILLIONS,AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:42f42e444aba2a78a449,ATTRIBUTE,"Total cash, cash equivalents and short-term investments: 13872.0 USD_MILLIONS",AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:ebd4c50a066522f63fc6,ATTRIBUTE,Marketable securities: 1934.0 USD_MILLIONS,AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:991efad7079b0e5a8bbb,ATTRIBUTE,Trade accounts receivable: 3038.0 USD_MILLIONS,AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:4a5518acdb0897f3b8e4,ATTRIBUTE,Inventories: 4425.0 USD_MILLIONS,AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:84618443d4cf50d8a3e2,ATTRIBUTE,Total current assets: 31044.0 USD_MILLIONS,AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:905a33a6b78c53b00d28,ATTRIBUTE,"Property, plant and equipment — net: 9613.0 USD_MILLIONS",AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:70496a80984bcbb9d0ca,ATTRIBUTE,Total assets: 104816.0 USD_MILLIONS,AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:b0d8586a17b20ffa3f0d,ATTRIBUTE,Accounts payable and accrued expenses: 14813.0 USD_MILLIONS,AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:f8591ecce7acce36a333,ATTRIBUTE,Loans and notes payable: 1551.0 USD_MILLIONS,AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:b4f4314407f06198f4ca,ATTRIBUTE,Total current liabilities: 21281.0 USD_MILLIONS,AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4
+ATTR:42f75448ecf79e037dbb,ATTRIBUTE,Long-term debt: 42119.0 USD_MILLIONS,AttributeObservation,2026-02-20T00:00:00Z,SOURCE_VERIFIED,COCACOLA_FY2025_Q4

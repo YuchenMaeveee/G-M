@@ -1,0 +1,169 @@
+{
+  "bottling": {
+    "keywords": [
+      "bottler",
+      "bottling",
+      "refranchise",
+      "coca-cola europacific",
+      "coca-cola femsa",
+      "coca-cola hbc",
+      "swire coca-cola",
+      "coca-cola consolidated"
+    ],
+    "title": "Bottling system and refranchising"
+  },
+  "brands": {
+    "keywords": [
+      "coca-cola",
+      "coke",
+      "sprite",
+      "fanta",
+      "minute maid",
+      "powerade",
+      "dasani",
+      "topo chico",
+      "fairlife",
+      "bodyarmor",
+      "costa coffee",
+      "new product"
+    ],
+    "title": "Beverage brands and portfolio innovation"
+  },
+  "financial": {
+    "keywords": [
+      "net operating revenues",
+      "revenue",
+      "earnings",
+      "margin",
+      "profit",
+      "unit case volume",
+      "price/mix",
+      "pricing",
+      "cash flow",
+      "guidance"
+    ],
+    "title": "Financial performance, volume and pricing"
+  },
+  "geographies": {
+    "keywords": [
+      "north america",
+      "latin america",
+      "emea",
+      "europe",
+      "middle east",
+      "africa",
+      "asia pacific",
+      "china",
+      "india",
+      "mexico"
+    ],
+    "title": "Geographic operating markets"
+  },
+  "health_nutrition": {
+    "keywords": [
+      "sugar",
+      "sweetener",
+      "nutrition",
+      "health",
+      "obesity",
+      "zero sugar",
+      "diet",
+      "food and drug"
+    ],
+    "title": "Health, nutrition and sugar policy"
+  },
+  "legal": {
+    "keywords": [
+      "lawsuit",
+      "court",
+      "legal",
+      "settlement",
+      "antitrust",
+      "ftc",
+      "doj",
+      "fda",
+      "regulator",
+      "governance"
+    ],
+    "title": "Regulation, litigation and governance"
+  },
+  "marketing": {
+    "keywords": [
+      "marketing",
+      "advertising",
+      "campaign",
+      "sponsor",
+      "olympics",
+      "fifa",
+      "consumer engagement"
+    ],
+    "title": "Marketing, sponsorships and consumer engagement"
+  },
+  "markets": {
+    "keywords": [
+      "currency",
+      "foreign exchange",
+      "tariff",
+      "trade",
+      "inflation",
+      "consumer",
+      "competition",
+      "pepsico",
+      "keurig dr pepper"
+    ],
+    "title": "Currencies, trade and competition"
+  },
+  "supply_chain": {
+    "keywords": [
+      "supply chain",
+      "distribution",
+      "facility",
+      "plant",
+      "aluminum",
+      "packaging",
+      "plastic",
+      "bottle",
+      "can",
+      "sweetener"
+    ],
+    "title": "Supply chain, ingredients and packaging"
+  },
+  "sustainability": {
+    "keywords": [
+      "water",
+      "climate",
+      "sustainability",
+      "recycling",
+      "plastic",
+      "emissions",
+      "environment"
+    ],
+    "title": "Water and environmental sustainability"
+  },
+  "transactions": {
+    "keywords": [
+      "acquisition",
+      "acquire",
+      "divest",
+      "refranchise",
+      "joint venture",
+      "partnership",
+      "deal",
+      "stake sale"
+    ],
+    "title": "Acquisitions, divestitures and partnerships"
+  },
+  "workforce": {
+    "keywords": [
+      "executive",
+      "chief",
+      "layoff",
+      "job",
+      "employee",
+      "workforce",
+      "departure",
+      "hiring"
+    ],
+    "title": "Leadership and workforce"
+  }
+}

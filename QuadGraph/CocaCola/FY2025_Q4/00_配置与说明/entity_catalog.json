@@ -1,0 +1,492 @@
+[
+  {
+    "aliases": [
+      "The Coca-Cola Company",
+      "Coca-Cola",
+      "KO"
+    ],
+    "canonical_name": "The Coca-Cola Company",
+    "description": "Target company.",
+    "entity_id": "COMPANY:KO",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "James Quincey",
+      "Quincey"
+    ],
+    "canonical_name": "James Quincey",
+    "description": "Chairman and Chief Executive Officer during FY2025.",
+    "entity_id": "PERSON:JAMES_QUINCEY",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "John Murphy",
+      "Murphy"
+    ],
+    "canonical_name": "John Murphy",
+    "description": "President and Chief Financial Officer during FY2025.",
+    "entity_id": "PERSON:JOHN_MURPHY",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "Henrique Braun",
+      "Braun"
+    ],
+    "canonical_name": "Henrique Braun",
+    "description": "Executive Vice President and Chief Operating Officer during FY2025.",
+    "entity_id": "PERSON:HENRIQUE_BRAUN",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "Europe, Middle East and Africa",
+      "EMEA"
+    ],
+    "canonical_name": "Europe, Middle East and Africa",
+    "description": "Geographic operating segment.",
+    "entity_id": "SEGMENT:EMEA",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Latin America",
+      "LATAM"
+    ],
+    "canonical_name": "Latin America",
+    "description": "Geographic operating segment.",
+    "entity_id": "SEGMENT:LATIN_AMERICA",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "North America"
+    ],
+    "canonical_name": "North America",
+    "description": "Geographic operating segment.",
+    "entity_id": "SEGMENT:NORTH_AMERICA",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Asia Pacific"
+    ],
+    "canonical_name": "Asia Pacific",
+    "description": "Geographic operating segment.",
+    "entity_id": "SEGMENT:ASIA_PACIFIC",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Global Ventures"
+    ],
+    "canonical_name": "Global Ventures",
+    "description": "Global Ventures operating segment.",
+    "entity_id": "SEGMENT:GLOBAL_VENTURES",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Bottling Investments",
+      "BIG"
+    ],
+    "canonical_name": "Bottling Investments",
+    "description": "Company-owned bottling operations.",
+    "entity_id": "SEGMENT:BOTTLING_INVESTMENTS",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Coca-Cola",
+      "Coca Cola",
+      "Coke"
+    ],
+    "canonical_name": "Coca-Cola",
+    "description": "Core sparkling soft-drink brand.",
+    "entity_id": "PRODUCT:COCA_COLA",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Sprite"
+    ],
+    "canonical_name": "Sprite",
+    "description": "Sparkling soft-drink brand.",
+    "entity_id": "PRODUCT:SPRITE",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Fanta"
+    ],
+    "canonical_name": "Fanta",
+    "description": "Sparkling soft-drink brand.",
+    "entity_id": "PRODUCT:FANTA",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Minute Maid"
+    ],
+    "canonical_name": "Minute Maid",
+    "description": "Juice brand.",
+    "entity_id": "PRODUCT:MINUTE_MAID",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Powerade"
+    ],
+    "canonical_name": "Powerade",
+    "description": "Sports-drink brand.",
+    "entity_id": "PRODUCT:POWERADE",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Dasani"
+    ],
+    "canonical_name": "Dasani",
+    "description": "Water brand.",
+    "entity_id": "PRODUCT:DASANI",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Topo Chico"
+    ],
+    "canonical_name": "Topo Chico",
+    "description": "Sparkling-water brand.",
+    "entity_id": "PRODUCT:TOPO_CHICO",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "fairlife",
+      "Fairlife"
+    ],
+    "canonical_name": "fairlife",
+    "description": "Dairy and nutrition brand.",
+    "entity_id": "PRODUCT:FAIRLIFE",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "BODYARMOR",
+      "BodyArmor"
+    ],
+    "canonical_name": "BODYARMOR",
+    "description": "Sports-drink brand.",
+    "entity_id": "PRODUCT:BODYARMOR",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Costa Coffee",
+      "Costa"
+    ],
+    "canonical_name": "Costa Coffee",
+    "description": "Coffee brand and business.",
+    "entity_id": "PRODUCT:COSTA",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "smartwater",
+      "Smartwater"
+    ],
+    "canonical_name": "smartwater",
+    "description": "Premium-water brand.",
+    "entity_id": "PRODUCT:SMARTWATER",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Coca-Cola Europacific Partners",
+      "CCEP"
+    ],
+    "canonical_name": "Coca-Cola Europacific Partners",
+    "description": "Independent Coca-Cola bottling partner.",
+    "entity_id": "ORG:CCEP",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Coca-Cola FEMSA",
+      "KOF"
+    ],
+    "canonical_name": "Coca-Cola FEMSA",
+    "description": "Independent Coca-Cola bottling partner.",
+    "entity_id": "ORG:COCA_COLA_FEMSA",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Coca-Cola HBC"
+    ],
+    "canonical_name": "Coca-Cola HBC",
+    "description": "Independent Coca-Cola bottling partner.",
+    "entity_id": "ORG:COCA_COLA_HBC",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Coca-Cola Consolidated",
+      "Coke Consolidated"
+    ],
+    "canonical_name": "Coca-Cola Consolidated",
+    "description": "Independent Coca-Cola bottling partner and equity investee.",
+    "entity_id": "ORG:COCA_COLA_CONSOLIDATED",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Swire Coca-Cola"
+    ],
+    "canonical_name": "Swire Coca-Cola",
+    "description": "Coca-Cola bottling partner.",
+    "entity_id": "ORG:SWIRE_COCA_COLA",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "PepsiCo",
+      "Pepsi"
+    ],
+    "canonical_name": "PepsiCo",
+    "description": "Global beverage competitor.",
+    "entity_id": "ORG:PEPSICO",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Keurig Dr Pepper",
+      "KDP"
+    ],
+    "canonical_name": "Keurig Dr Pepper",
+    "description": "Beverage competitor.",
+    "entity_id": "ORG:KEURIG_DR_PEPPER",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Federal Trade Commission",
+      "FTC"
+    ],
+    "canonical_name": "Federal Trade Commission",
+    "description": "U.S. competition regulator.",
+    "entity_id": "ORG:FTC",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "Food and Drug Administration",
+      "FDA"
+    ],
+    "canonical_name": "U.S. Food and Drug Administration",
+    "description": "U.S. food and beverage regulator.",
+    "entity_id": "ORG:FDA",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "World Health Organization",
+      "WHO"
+    ],
+    "canonical_name": "World Health Organization",
+    "description": "International public-health organization.",
+    "entity_id": "ORG:WHO",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "Securities and Exchange Commission",
+      "SEC"
+    ],
+    "canonical_name": "SEC",
+    "description": "U.S. securities regulator.",
+    "entity_id": "ORG:SEC",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "United States",
+      "U.S.",
+      "US"
+    ],
+    "canonical_name": "United States",
+    "description": "Market and jurisdiction.",
+    "entity_id": "GEO:UNITED_STATES",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "India",
+      "Indian"
+    ],
+    "canonical_name": "India",
+    "description": "Market and operating geography.",
+    "entity_id": "GEO:INDIA",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "Mexico",
+      "Mexican"
+    ],
+    "canonical_name": "Mexico",
+    "description": "Market and operating geography.",
+    "entity_id": "GEO:MEXICO",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "China",
+      "Chinese"
+    ],
+    "canonical_name": "China",
+    "description": "Market and sourcing geography.",
+    "entity_id": "GEO:CHINA",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "Europe",
+      "European"
+    ],
+    "canonical_name": "Europe",
+    "description": "Market and operating geography.",
+    "entity_id": "GEO:EUROPE",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "Africa",
+      "African"
+    ],
+    "canonical_name": "Africa",
+    "description": "Market and operating geography.",
+    "entity_id": "GEO:AFRICA",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "net operating revenues",
+      "revenue",
+      "revenues"
+    ],
+    "canonical_name": "Net operating revenues",
+    "description": "Revenue concept.",
+    "entity_id": "FIN:NET_OPERATING_REVENUES",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "unit case volume",
+      "case volume",
+      "volume growth"
+    ],
+    "canonical_name": "Unit case volume",
+    "description": "Beverage-volume concept.",
+    "entity_id": "FIN:UNIT_CASE_VOLUME",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "price/mix",
+      "price mix",
+      "pricing mix"
+    ],
+    "canonical_name": "Price/mix",
+    "description": "Pricing and product-mix concept.",
+    "entity_id": "FIN:PRICE_MIX",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "operating margin",
+      "comparable operating margin"
+    ],
+    "canonical_name": "Operating margin",
+    "description": "Operating-margin concept.",
+    "entity_id": "FIN:OPERATING_MARGIN",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "operating income",
+      "income from operations"
+    ],
+    "canonical_name": "Operating income",
+    "description": "Operating-income concept.",
+    "entity_id": "FIN:OPERATING_INCOME",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "net income",
+      "profit",
+      "earnings"
+    ],
+    "canonical_name": "Net income",
+    "description": "Net-income concept.",
+    "entity_id": "FIN:NET_INCOME",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "earnings per share",
+      "EPS"
+    ],
+    "canonical_name": "Earnings per share",
+    "description": "Per-share earnings concept.",
+    "entity_id": "FIN:EPS",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "operating cash flow",
+      "cash flow from operations"
+    ],
+    "canonical_name": "Operating cash flow",
+    "description": "Operating-cash-flow concept.",
+    "entity_id": "FIN:OPERATING_CASH_FLOW",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "capital expenditures",
+      "capital expenditure",
+      "CapEx",
+      "capex"
+    ],
+    "canonical_name": "Capital expenditures",
+    "description": "Capital-expenditure concept.",
+    "entity_id": "FIN:CAPEX",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "sugar tax",
+      "sugary drink tax",
+      "nutrition policy"
+    ],
+    "canonical_name": "Sugar taxes and nutrition policy",
+    "description": "Health and nutrition policy affecting beverages.",
+    "entity_id": "POLICY:SUGAR_TAX",
+    "entity_type": "PolicyOrTechnology"
+  },
+  {
+    "aliases": [
+      "packaging regulation",
+      "recycling regulation",
+      "deposit return scheme"
+    ],
+    "canonical_name": "Packaging and recycling regulation",
+    "description": "Packaging and environmental policy.",
+    "entity_id": "POLICY:PACKAGING",
+    "entity_type": "PolicyOrTechnology"
+  }
+]

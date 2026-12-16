@@ -1,0 +1,5 @@
+﻿quarter_id,status,graph_as_of,financial_report_nodes,earnings_call_nodes,news_nodes,community_nodes,document_nodes,entity_nodes,event_nodes,attribute_nodes,unified_nodes,unified_edges,retrieval_smoke_hit_rate,evidence_offset_failures,news_selected_start,news_selected_end,news_candidate_end
+COCACOLA_FY2025_Q1,REVIEW,2025-05-01T23:59:59Z,1,1,10,5,12,39,75,27,158,709,1.0,0,2025-02-14,2025-04-25,2025-04-25
+COCACOLA_FY2025_Q2,REVIEW,2025-07-24T23:59:59Z,1,1,23,5,25,39,74,27,170,800,1.0,0,2025-04-04,2025-07-22,2025-07-22
+COCACOLA_FY2025_Q3,REVIEW,2025-10-23T23:59:59Z,1,1,27,5,29,40,79,27,180,874,1.0,0,2025-07-10,2025-07-30,2025-07-30
+COCACOLA_FY2025_Q4,REVIEW,2026-02-20T23:59:59Z,1,1,8,4,10,45,78,27,164,741,1.0,0,2025-12-14,2026-02-06,2026-02-06
