@@ -1,0 +1,18 @@
+{
+  "ecc": {
+    "components": 26,
+    "keydev_id": 1966404326,
+    "path": "D:\\G-M\\ECC_Transcript.parquet",
+    "transcript_id": 3573984
+  },
+  "news": {
+    "documents": 60,
+    "path": "D:\\G-M\\outputs\\Amazon_QuadGraph\\FY2025_Q3\\01_最终新闻节点\\amazon_fy2025_q3_news_nodes.jsonl"
+  },
+  "quarter_id": "AMAZON_FY2025_Q3",
+  "sec": {
+    "pages": 74,
+    "path": "D:\\G-M\\outputs\\SP100_Selected_Companies_SEC_Financial_Reports_PDF\\Amazon_com_Inc\\2025\\2025-10-31_10-Q_report-2025-09-30_0001018724-25-000123.pdf",
+    "sha256": "234170a62a7277d21c9d7df9809a3ae043cacd99efef0d0972bbf902adc7a715"
+  }
+}
