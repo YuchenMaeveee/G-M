@@ -1,0 +1,71 @@
+project:
+  gm_root: "F:/G-M"
+  shared_corpus_root: "F:/G-M/outputs/Baselines/BM25/01_corpus"
+  questions_root: "D:/G-M/Questions/02_Data_and_Audit"
+  output_root: "F:/G-M/outputs/Baselines/Qwen3Embedding06B"
+  hf_cache_root: "F:/G-M/model_cache/huggingface"
+
+companies:
+  - name: "Alphabet"
+  - name: "Amazon"
+  - name: "Apple"
+  - name: "CocaCola"
+  - name: "JPMorgan"
+  - name: "Meta"
+  - name: "Microsoft"
+  - name: "NVIDIA"
+  - name: "Tesla"
+  - name: "Walmart"
+
+quarters:
+  - "FY2025_Q1"
+  - "FY2025_Q2"
+  - "FY2025_Q3"
+  - "FY2025_Q4"
+
+corpus:
+  chunks_filename: "chunks.jsonl"
+  text_field: "search_text"
+  require_available_time: true
+  require_graph_as_of: true
+
+questions:
+  model_input_relative: "model_input/questions_30_en.jsonl"
+  evaluation_relative: "evaluation/questions_labels_sources_30.jsonl"
+
+qwen3_embedding:
+  model_id: "Qwen/Qwen3-Embedding-0.6B"
+  revision: "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3"
+  retrieval_method: "Qwen3-Embedding-0.6B-proxy"
+  local_model_path: "F:/G-M/model_cache/huggingface/models--Qwen--Qwen3-Embedding-0.6B/snapshots/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3"
+  local_files_only: true
+  device: "cpu"
+  require_cuda: false
+  max_seq_length: 2048
+  document_batch_size: 1
+  query_batch_size: 4
+  normalize_embeddings: true
+  storage_dtype: "float32"
+  top_k: 10
+  scoring: "cosine_similarity"
+  query_instruction: "Given a financial forecasting question, retrieve historical passages from the same company and source quarter that provide relevant evidence for answering the question."
+
+model:
+  provider: "to_be_decided"
+  model_id: "TO_BE_DECIDED"
+  local_model_path: ""
+  local_files_only: true
+  max_new_tokens: 512
+  do_sample: false
+  seed: 42
+  trust_remote_code: false
+
+experiment:
+  expected_company_quarters: 40
+  expected_questions_per_company_quarter: 30
+  expected_total_questions: 1200
+  prompt_version: "qwen3emb06b_proxy_v1"
+  corpus_contract: "same_frozen_chunks_as_bm25"
+  exact_retriever_required: false
+  proxy_for: "Qwen/Qwen3-Embedding-8B"
+  resume_existing: true

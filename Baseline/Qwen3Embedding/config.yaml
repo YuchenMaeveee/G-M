@@ -1,0 +1,74 @@
+project:
+  gm_root: "F:/G-M"
+  shared_corpus_root: "F:/G-M/outputs/Baselines/BM25/01_corpus"
+  questions_root: "D:/G-M/Questions/02_Data_and_Audit"
+  output_root: "F:/G-M/outputs/Baselines/Qwen3Embedding8B"
+  hf_cache_root: "F:/G-M/model_cache/huggingface"
+
+companies:
+  - name: "Alphabet"
+  - name: "Amazon"
+  - name: "Apple"
+  - name: "CocaCola"
+  - name: "JPMorgan"
+  - name: "Meta"
+  - name: "Microsoft"
+  - name: "NVIDIA"
+  - name: "Tesla"
+  - name: "Walmart"
+
+quarters:
+  - "FY2025_Q1"
+  - "FY2025_Q2"
+  - "FY2025_Q3"
+  - "FY2025_Q4"
+
+corpus:
+  chunks_filename: "chunks.jsonl"
+  text_field: "search_text"
+  require_available_time: true
+  require_graph_as_of: true
+
+questions:
+  model_input_relative: "model_input/questions_30_en.jsonl"
+  evaluation_relative: "evaluation/questions_labels_sources_30.jsonl"
+
+qwen3_embedding:
+  model_id: "Qwen/Qwen3-Embedding-8B"
+  revision: "1d8ad4ca9b3dd8059ad90a75d4983776a23d44af"
+  retrieval_method: "Qwen3-Embedding-8B"
+  local_model_path: ""
+  local_files_only: false
+  device: "cuda"
+  require_cuda: true
+  max_seq_length: 2048
+  document_batch_size: 1
+  query_batch_size: 4
+  normalize_embeddings: true
+  storage_dtype: "float32"
+  top_k: 10
+  scoring: "cosine_similarity"
+  query_instruction: "Given a financial forecasting question, retrieve historical passages from the same company and source quarter that provide relevant evidence for answering the question."
+
+model:
+  provider: "openai"
+  model_id: "gpt-4o-mini-2024-07-18"
+  endpoint: "/v1/responses"
+  execution_mode: "direct"
+  api_key_env: "OPENAI_API_KEY"
+  temperature: 0
+  max_output_tokens: 512
+  structured_outputs: true
+  store: false
+  tools_enabled: false
+
+evaluation:
+  numeric_relative_error_threshold: 0.10
+
+experiment:
+  expected_company_quarters: 40
+  expected_questions_per_company_quarter: 30
+  expected_total_questions: 1200
+  prompt_version: "qwen3emb8b_v1"
+  corpus_contract: "same_frozen_chunks_as_bm25"
+  exact_retriever_required: true
