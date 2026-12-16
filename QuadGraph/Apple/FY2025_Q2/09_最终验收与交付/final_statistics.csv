@@ -1,0 +1,15 @@
+﻿section,metric,value,unit,notes
+Document,Documents,80,nodes,"1 SEC 10-Q, 1 earnings call, 78 fiscal-period news"
+Knowledge,Entities,70,nodes,Canonical linked entities
+Knowledge,Events,67,nodes,38 remain candidate review
+Attribute,Attribute observations,233,nodes,Numeric and objective observations
+Community,Disclosure communities,10,nodes,Candidate retrieval structures
+Integrated graph,Unified nodes,460,nodes,Exactly four layers
+Integrated graph,Unified edges,2674,edges,All endpoints resolved
+Provenance,Exact evidence spans,388,spans,132 event + 256 attribute
+Retrieval,Benchmark queries,16,queries,8 tasks in English and Chinese
+Retrieval,Benchmark passed,16,queries,100.0% hit rate
+Database,Neo4j nodes,460,rows,Bulk import
+Database,Neo4j relationships,2674,rows,Bulk import
+Acceptance,Quality checks,25,checks,25 passed
+Demonstration,Representative paths,4,paths,Two paths cover all four layers

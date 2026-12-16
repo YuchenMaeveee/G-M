@@ -1,0 +1,94 @@
+{
+  "dataset_version": "apple_fy2025_q2_attribute_layer_v2.0",
+  "quarter_id": "APPLE_FY2025_Q2",
+  "company_id": "COMPANY:AAPL",
+  "graph_as_of": "2025-05-02T23:59:59Z",
+  "inputs": {
+    "document_nodes": "04_统一文档层/document_nodes.jsonl",
+    "extraction_units": "04_统一文档层/extraction_units.jsonl",
+    "entity_nodes": "05_知识图谱层/entity_nodes.csv",
+    "event_nodes": "05_知识图谱层/event_nodes.csv"
+  },
+  "output_directory": "06_属性层",
+  "source_hierarchy": [
+    {
+      "document_type": "SEC_10Q",
+      "priority": 100,
+      "use": "精确历史财务数值与公司规模"
+    },
+    {
+      "document_type": "EARNINGS_CALL",
+      "priority": 80,
+      "use": "交叉印证、仅在10-Q缺失时补充客观数值、管理层指引"
+    },
+    {
+      "document_type": "NEWS",
+      "priority": 0,
+      "use": "本版本不生成正式属性节点"
+    }
+  ],
+  "scope": {
+    "actual_periods": [
+      "FY2025_Q2",
+      "FY2024_Q2_COMPARATIVE",
+      "FY2025_YTD_Q2",
+      "FY2024_YTD_Q2_COMPARATIVE",
+      "2025-03-29_INSTANT",
+      "2024-09-28_COMPARATIVE_INSTANT"
+    ],
+    "guidance_period": "FY2025_Q3",
+    "selected_groups": [
+      "income_statement",
+      "balance_sheet",
+      "cash_flow",
+      "geographic_revenue",
+      "product_revenue",
+      "gross_margin",
+      "tax_rate",
+      "capital_return",
+      "liquidity_and_debt",
+      "management_guidance"
+    ],
+    "excluded": [
+      "旧财报数据中的189维市场特征",
+      "新闻中的未经主来源确认数字",
+      "无法确定期间、单位或口径的数字",
+      "将抽取文本块建成图节点"
+    ]
+  },
+  "normalization": {
+    "currency": "USD",
+    "monetary_unit": "USD_MILLIONS",
+    "share_count_unit": "SHARES_MILLIONS",
+    "percentage_unit": "PERCENT",
+    "per_share_unit": "USD_PER_SHARE",
+    "cash_outflow_policy": "保存为正的支出规模，并在sign_convention中明确OUTFLOW_POSITIVE_MAGNITUDE",
+    "qualitative_guidance_policy": "保留原文，不把low-to-mid single digits擅自转换为数值区间"
+  },
+  "reconciliation": {
+    "reported_rounding_tolerance": "电话会以billion/million披露的舍入数值，按其最小披露位的一半设置容差",
+    "monetary_relative_tolerance": 0.011,
+    "monetary_absolute_tolerance_usd_millions": 1.0,
+    "percentage_absolute_tolerance": 0.11,
+    "per_share_absolute_tolerance": 0.01,
+    "share_count_absolute_tolerance_millions": 1.0,
+    "canonical_value_rule": "优先SEC 10-Q精确值；电话会舍入值仅增加证据和更早可得时间，不覆盖精确值"
+  },
+  "relation_schema": [
+    "HAS_ATTRIBUTE",
+    "EVIDENCES_ATTRIBUTE",
+    "OBSERVES_FINANCIAL_CONCEPT",
+    "HAS_NUMERIC_EVIDENCE"
+  ],
+  "quality_gates": {
+    "require_evidence_for_every_attribute": true,
+    "require_exact_evidence_offsets": true,
+    "require_company_edge_for_every_attribute": true,
+    "require_metric_dictionary_entry": true,
+    "reject_future_available_time": true,
+    "reject_orphan_edges": true,
+    "reject_news_as_formal_attribute_source": true,
+    "reject_unexplained_unit_or_period": true,
+    "reject_legacy_189_dimension_features": true
+  }
+}

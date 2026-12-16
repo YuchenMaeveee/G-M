@@ -1,0 +1,103 @@
+{
+  "created_at_utc": "2026-10-07T03:46:38.232156+00:00",
+  "dataset_version": "apple_fy2025_q2_news_v2.0",
+  "deletion_recoverability": "All deleted items are generated intermediates and can be recreated from the immutable source corpus, retained configuration, and retained code.",
+  "final_node_ids_sha256": "999ae4f69f090550fe9a7c2750062bdfb2ab0b1cae4437bf6db9805bd319249c",
+  "final_outputs": [
+    {
+      "bytes": 53468,
+      "relative_path": "01_最终新闻节点/apple_fy2025_q2_news_nodes.csv",
+      "sha256": "6f40eb88b55f3117a15aba6f0b2ecc284874354de79ba473908842714453caf0"
+    },
+    {
+      "bytes": 251007,
+      "relative_path": "01_最终新闻节点/apple_fy2025_q2_news_nodes.jsonl",
+      "sha256": "7e82a8ff076d0a4145dcfc188b574d85f2bd1958bc4f81932674090e178337cd"
+    },
+    {
+      "bytes": 63664,
+      "relative_path": "02_后续知识抽取/news_relation_candidates.csv",
+      "sha256": "bf51b60cb36dedcaff5060b8ae952f46aeb09268352c3f29319138fe39869618"
+    }
+  ],
+  "finalization_basis": "USER_REQUESTED_FISCAL_PERIOD_ONLY_NEWS_SCOPE",
+  "generated_artifacts_approved_for_deletion": [
+    {
+      "bytes": 16662934,
+      "relative_path": "_rebuild_workspace/01_news_scope/apple_fy2025_q2_news_scope.jsonl",
+      "sha256": "ae703330a8c8aa3491a4b10d581ab0797a75772617580327d3359d3bb75819d8"
+    },
+    {
+      "bytes": 16662934,
+      "relative_path": "_rebuild_workspace/02_news_normalized/news_normalized.jsonl",
+      "sha256": "ae703330a8c8aa3491a4b10d581ab0797a75772617580327d3359d3bb75819d8"
+    },
+    {
+      "bytes": 409439,
+      "relative_path": "_rebuild_workspace/03_news_clusters/cluster_assignments.csv",
+      "sha256": "f6b98d4d52e23b8496efa04ccccd1bbbf18cccc7eabc9262daf8cbf3e39f3df5"
+    },
+    {
+      "bytes": 292151,
+      "relative_path": "_rebuild_workspace/03_news_clusters/duplicate_members.jsonl",
+      "sha256": "4cdad40e65d3208ac5e346f9f1b252902ddf80b13b4603b168275b26671b448c"
+    },
+    {
+      "bytes": 1082376,
+      "relative_path": "_rebuild_workspace/04_news_candidates/news_candidates.csv",
+      "sha256": "3765e7328e0f31c29ffce568fbc5b185e14300edec1908242e10a5ded0707501"
+    },
+    {
+      "bytes": 17435811,
+      "relative_path": "_rebuild_workspace/04_news_candidates/news_candidates.jsonl",
+      "sha256": "2a6978ae7b75042ac46340f1bc360d29673dda425b575278581d76f93601f29e"
+    },
+    {
+      "bytes": 179682,
+      "relative_path": "_rebuild_workspace/05_news_review/audit_sample.csv",
+      "sha256": "2ee20ed4e9a4dd4d569b4fbb9020eaec4306c33d3d5561245cc7361918f13819"
+    },
+    {
+      "bytes": 88489,
+      "relative_path": "_rebuild_workspace/05_news_review/review_queue.csv",
+      "sha256": "b7d340500ffeb708ecb4959d5d6e40b12c538095f17f9c69769e75f20769d321"
+    },
+    {
+      "bytes": 57628,
+      "relative_path": "_rebuild_workspace/06_formal_news_nodes/news_candidate_edges.csv",
+      "sha256": "b76d8eb7e93aaa429a3e79f5c5771fdf11d692f608f55c5ef8c10a04b99b0415"
+    },
+    {
+      "bytes": 51517,
+      "relative_path": "_rebuild_workspace/06_formal_news_nodes/news_nodes.csv",
+      "sha256": "f03fc8693f5dfa859ed9cfc39a93e02d13bac988a0b8a5690317d4c9de1eaa08"
+    },
+    {
+      "bytes": 240832,
+      "relative_path": "_rebuild_workspace/06_formal_news_nodes/news_nodes.jsonl",
+      "sha256": "6580340cc59dcb686b438f60da54da2b71b0a98f516038db4d1f6ac980c0f396"
+    },
+    {
+      "bytes": 2819,
+      "relative_path": "_rebuild_workspace/07_audit/filter_summary.json",
+      "sha256": "0e1ffb0d5b24f0509a39ab19994bab269b3eb3e7983756ba51785a505fed0bed"
+    },
+    {
+      "bytes": 778026,
+      "relative_path": "_rebuild_workspace/07_audit/news_disposition.csv",
+      "sha256": "813308787c1cb769414fa6db8e486f20d7f67252ca6f910c45ca96000165c6fb"
+    },
+    {
+      "bytes": 876,
+      "relative_path": "_rebuild_workspace/07_audit/筛选报告.md",
+      "sha256": "2e8010bb17ea8bf585a037c988b9b484f641082d0ffa74fdf54ae4911c41c454"
+    }
+  ],
+  "project_root": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q2",
+  "schema_version": "1.0.0",
+  "source_corpus": {
+    "path": "D:\\G-M\\outputs\\Apple_Microsoft_news_2020_2025\\Apple_Inc_news.jsonl.gz",
+    "rows": 23536,
+    "sha256": "d1f3da18dae57b8e2657cc5a7e21d665bce5d836494bf8ad26fb763088c66ff1"
+  }
+}

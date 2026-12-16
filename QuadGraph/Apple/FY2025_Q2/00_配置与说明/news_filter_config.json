@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "company": {
+    "name": "Apple Inc.",
+    "ticker": "AAPL",
+    "company_node_id": "COMPANY:AAPL"
+  },
+  "graph": {
+    "quarter_id": "APPLE_FY2025_Q2",
+    "period_start": "2024-12-29",
+    "period_end": "2025-03-29",
+    "disclosure_start": "2025-03-30",
+    "graph_as_of": "2025-05-02",
+    "news_temporal_scope": "FISCAL_START_TO_DISCLOSURE_DATE"
+  },
+  "clustering": {
+    "near_duplicate_similarity": 0.88,
+    "maximum_date_gap_days": 3,
+    "minimum_title_token_jaccard": 0.45,
+    "max_tfidf_features": 50000
+  },
+  "decision": {
+    "auto_keep_min_score": 7,
+    "review_min_score": 4,
+    "reject_weak_relevance_below": 8,
+    "hard_noise_override_score": 9,
+    "audit_keep_sample": 50,
+    "audit_reject_sample": 100,
+    "random_seed": 20250930
+  },
+  "source_policy": {
+    "trusted_sources": [
+      "Reuters",
+      "Financial Times",
+      "The Wall Street Journal",
+      "Associated Press",
+      "AP News",
+      "Bloomberg",
+      "CNBC",
+      "BBC"
+    ],
+    "specialist_sources": [
+      "businessinsider.com",
+      "cnet.com",
+      "forbes.com",
+      "marketwatch.com",
+      "techcrunch.com",
+      "theverge.com",
+      "wired.com",
+      "zdnet.com",
+      "9to5 Mac",
+      "Apple Insider"
+    ],
+    "low_independence_sources": [
+      "news.knowledia.com",
+      "openpr.com",
+      "Openpr.com",
+      "prnewswire.com",
+      "Pr Newswire",
+      "globenewswire.com",
+      "Globe Newswire",
+      "startupnews.fyi"
+    ]
+  },
+  "policy": {
+    "news_temporal_scope": "FISCAL_START_TO_DISCLOSURE_DATE",
+    "include_earnings_disclosure_window": true,
+    "open_event_enabled": true,
+    "generic_company_mention_is_not_sufficient": true,
+    "raw_input_is_immutable": true,
+    "formal_nodes_only_from_auto_keep": true,
+    "chunks_are_processing_artifacts_not_nodes": true
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "counts": {
+    "attribute_edges": 918,
+    "attribute_evidence_spans": 256,
+    "attributes": 233,
+    "benchmark_passed": 16,
+    "benchmark_queries": 16,
+    "candidate_events": 38,
+    "communities": 10,
+    "documents": 80,
+    "entities": 70,
+    "event_evidence_spans": 132,
+    "events": 67,
+    "evidence_spans": 388,
+    "extraction_units": 243,
+    "indexed_edges": 2674,
+    "indexed_nodes": 460,
+    "knowledge_edges": 1076,
+    "knowledge_nodes": 137,
+    "neo4j_edges": 2674,
+    "neo4j_nodes": 460,
+    "news_documents": 78,
+    "primary_documents": 2,
+    "representative_paths": 4,
+    "unified_edges": 2674,
+    "unified_nodes": 460
+  },
+  "delivery_version": "apple_fy2025_q2_delivery_v2.0",
+  "evidence_audit": {
+    "error_ids": [],
+    "errors": 0,
+    "total": 388
+  },
+  "generated_at": "2026-10-12T06:50:55Z",
+  "layer_counts": {
+    "ATTRIBUTE": 233,
+    "COMMUNITY": 10,
+    "DOCUMENT": 80,
+    "KNOWLEDGE": 137
+  },
+  "limitations": [
+    "Single-company, single-quarter validation only.",
+    "The retrieval benchmark is an in-domain functional smoke test, not a general QA accuracy estimate.",
+    "Community nodes are candidate retrieval structures and are not causal relations.",
+    "No GFM training, downstream G-Reasoner evaluation, or delisting prediction is included."
+  ],
+  "quality_checks": {
+    "passed": 25,
+    "total": 25
+  },
+  "representative_paths": [
+    "P01_FINANCIAL_RESULTS",
+    "P02_TARIFF_GUIDANCE",
+    "P03_SIRI_PRIVACY_LAWSUIT",
+    "P04_DMA_REGULATION"
+  ],
+  "retrieval_benchmark": {
+    "hit_rate": 1.0,
+    "passed": 16,
+    "total": 16
+  },
+  "verification_status": "VERIFIED"
+}

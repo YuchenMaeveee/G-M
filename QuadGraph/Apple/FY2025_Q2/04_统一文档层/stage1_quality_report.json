@@ -1,0 +1,42 @@
+{
+  "checks": {
+    "actual_document_nodes": 80,
+    "chunks_are_graph_nodes": false,
+    "document_type_counts": {
+      "EARNINGS_CALL": 1,
+      "NEWS": 78,
+      "SEC_10Q": 1
+    },
+    "documents_with_units": 80,
+    "ecc_qa_rounds": 10,
+    "ecc_source_paragraph_range": [
+      1301,
+      1365
+    ],
+    "expected_document_nodes": 80,
+    "extraction_units": 243,
+    "future_nodes_after_graph_as_of": 0,
+    "sec_blank_pages": [
+      13
+    ],
+    "sec_pdf_pages": 28,
+    "unique_document_node_ids": 80,
+    "unique_extraction_unit_ids": 243
+  },
+  "completed_at_utc": "2026-10-12T06:45:50.785456+00:00",
+  "dataset_version": "apple_fy2025_q2_document_layer_v2.0",
+  "errors": [],
+  "graph_as_of": "2025-05-02",
+  "news_details": {
+    "news_nodes": 78,
+    "temporal_role_counts": {
+      "IN_FISCAL_QUARTER": 55,
+      "POST_QUARTER_PRE_DISCLOSURE": 23
+    }
+  },
+  "schema_version": "1.0.0",
+  "status": "PASS",
+  "warnings": [
+    "SEC PDF contains visually verified blank pages: 13"
+  ]
+}

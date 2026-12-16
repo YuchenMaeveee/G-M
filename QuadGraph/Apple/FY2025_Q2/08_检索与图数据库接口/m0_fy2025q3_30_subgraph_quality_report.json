@@ -1,0 +1,24 @@
+{
+  "verification_status": "VERIFIED",
+  "retrieval_method": "M0_TFIDF_GLOBAL_TOP12_TWO_HOP",
+  "questions": 30,
+  "retrieval_as_of": "2025-05-02T23:59:59Z",
+  "output_files": [
+    "m0_fy2025q3_30_subgraphs.jsonl",
+    "m0_fy2025q3_30_subgraph_summary.csv",
+    "m0_fy2025q3_30_subgraph_nodes.csv",
+    "m0_fy2025q3_30_subgraph_edges.csv"
+  ],
+  "checks": {
+    "exactly_30_unique_questions": true,
+    "all_edge_endpoints_inside_each_subgraph": true,
+    "all_layer_counts_sum_to_subgraph_nodes": true,
+    "all_queries_use_q2_graph_cutoff": true,
+    "no_q3_outcome_graph_used": true
+  },
+  "totals": {
+    "question_subgraphs": 30,
+    "node_memberships": 1545,
+    "edge_memberships": 4972
+  }
+}

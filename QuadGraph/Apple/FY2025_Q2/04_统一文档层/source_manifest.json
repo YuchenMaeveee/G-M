@@ -1,0 +1,59 @@
+{
+  "completed_at_utc": "2026-10-12T06:45:50.785456+00:00",
+  "counts": {
+    "document_nodes": 80,
+    "document_type_counts": {
+      "EARNINGS_CALL": 1,
+      "NEWS": 78,
+      "SEC_10Q": 1
+    },
+    "extraction_units": 243
+  },
+  "dataset_version": "apple_fy2025_q2_document_layer_v2.0",
+  "outputs": [
+    {
+      "bytes": 96700,
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q2\\04_统一文档层\\document_nodes.csv",
+      "sha256": "8bbea6126e01af2e1657a905a048eb66700a13d52cdc293948700c2475221186"
+    },
+    {
+      "bytes": 529033,
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q2\\04_统一文档层\\document_nodes.jsonl",
+      "sha256": "ee10d1672adf68c3e48e12064f1f251001493b0acdbd5817b270a4dbf78eca24"
+    },
+    {
+      "bytes": 589612,
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q2\\04_统一文档层\\extraction_units.jsonl",
+      "sha256": "af0c9810facd0d9d8e27ae4c6c8ed5af6dc596a2677e645c3e47e81b2861fb3c"
+    },
+    {
+      "bytes": 1048,
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q2\\04_统一文档层\\stage1_quality_report.json",
+      "sha256": "22898bdd9fb0f49a667a7a017c275a15d2df4763da73fe9f41c0d5db92b30aed"
+    },
+    {
+      "bytes": 1211,
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q2\\04_统一文档层\\README.md",
+      "sha256": "f4df4bc91d6f40b242e97cee7db857e057f009f7ac35f97e91ad9001ce25e44d"
+    }
+  ],
+  "raw_sources_immutable": true,
+  "schema_version": "1.0.0",
+  "sources": {
+    "ecc": {
+      "bytes": 450892,
+      "path": "D:\\G-M\\outputs\\ECC_2020_2025\\Apple Inc._ECC.docx",
+      "sha256": "ab354395093bb633599c99c91205f7da4a18e3ac7e5208981684b36cb0128028"
+    },
+    "news": {
+      "bytes": 391531,
+      "path": "D:\\G-M\\outputs\\Apple_QuadGraph\\FY2025_Q2\\01_最终新闻节点\\apple_fy2025_q2_news_nodes.jsonl",
+      "sha256": "91526607535f67f34fd2288942f3fbb77bf4ff9e25fb53c8977098de043bf1be"
+    },
+    "sec_10q": {
+      "bytes": 287537,
+      "path": "D:\\G-M\\outputs\\Apple_Microsoft_SEC_Financial_Reports_2020_2025_PDF\\Apple_Inc\\2025\\2025-05-02_10-Q_report-2025-03-29_0000320193-25-000057.pdf",
+      "sha256": "80080f3c9dc124eaa72530fd436ba6acf4be192ce6a1121293f9237bbe0fae4f"
+    }
+  }
+}
