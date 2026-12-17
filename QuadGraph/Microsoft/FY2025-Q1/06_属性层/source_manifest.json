@@ -1,0 +1,17 @@
+{
+  "dataset_version": "microsoft_fy2025_q1_attribute_layer_v1.0",
+  "generated_files": [
+    "attribute_assertions.jsonl",
+    "attribute_edges.csv",
+    "attribute_evidence_spans.csv",
+    "attribute_nodes.csv",
+    "metric_dictionary.csv",
+    "reconciliation_report.csv",
+    "stage3_quality_report.json"
+  ],
+  "input_documents": [
+    "DOC:MSFT:FY2025Q1:10Q",
+    "DOC:MSFT:FY2025Q1:ECC"
+  ],
+  "source_policy": "SEC_10Q > EARNINGS_CALL > NEWS_EXCLUDED"
+}

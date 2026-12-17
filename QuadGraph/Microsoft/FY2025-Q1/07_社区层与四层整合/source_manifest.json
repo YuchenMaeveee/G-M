@@ -1,0 +1,109 @@
+{
+  "algorithm": "TF-IDF weighted graph features + deterministic average-linkage agglomerative clustering",
+  "builder": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\90_可复现代码\\scripts\\build_community_layer.py",
+  "builder_sha256": "60cd0c5a305016ce04fdfa596b8cdc5f8efa83bf80a854dd128c6d6b80db62eb",
+  "config": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\00_配置与说明\\community_layer_config.json",
+  "config_sha256": "eb2e924ff0ec40de5d0159cf5bb87bf109abc2d445988b7ee42c1c4d6e19c0b1",
+  "dataset_version": "microsoft_fy2025_q1_quadgraph_v1.0",
+  "generated_at": "2026-10-21T07:03:30Z",
+  "inputs": [
+    {
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\04_统一文档层\\document_nodes.csv",
+      "sha256": "4eb8b78a62474caa7afbe18dec108f275fd5a5efb5c7333cf551366a61b83e4a"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\04_统一文档层\\document_nodes.jsonl",
+      "sha256": "3360a9c84909479aa258da8b347c6076b4bef571eebb1eafb279c75fd612a3b8"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\05_知识图谱层\\entity_nodes.csv",
+      "sha256": "2b9f4b8ae7d8f8e1e5063af8ad7b2ca1322fde8398e0a096124115719cf0b45b"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\05_知识图谱层\\event_nodes.csv",
+      "sha256": "c6bd9e5aaf097896bf3039884be684bf840ab757d7f195e979191d89214b0459"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\05_知识图谱层\\knowledge_edges.csv",
+      "sha256": "33dbbf7b8bd9558d530bc1c0ccb966bfc3e6cdde1d91e2a898a7e124aa349b0f"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\05_知识图谱层\\entity_mentions.jsonl",
+      "sha256": "d727198d4f125e86303b2356b6b09a72510e9e3c462f238776b62a68ad985923"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\05_知识图谱层\\evidence_spans.csv",
+      "sha256": "a603d61b99fef6272d0826c8ad352dcce29f04cc10a1b0ef7a140aba7b8740fe"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\06_属性层\\attribute_nodes.csv",
+      "sha256": "604d258422ab60c4b658402742dacf74e04ef490cb595c4cfabcfa6ec8ecb5cc"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\06_属性层\\attribute_edges.csv",
+      "sha256": "78947e3075e02af2655f5f8b67a05d2f4e88ce12bdc8017db3845266fd00c9ea"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\06_属性层\\attribute_evidence_spans.csv",
+      "sha256": "7c4cfa80bd2aa9832f193d9b41a70f0f461364596c4a6d2a04fbb22c142e6c7c"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\06_属性层\\metric_dictionary.csv",
+      "sha256": "0a1ef2eb213d5dd0891caee1b512a7634a05430ee70f5fa2aec0541380901a3f"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\07_社区层与四层整合\\community_nodes.csv",
+      "sha256": "27e57560cfc9da6d13601b477905ed15e3a746075f1093849e277de9f87c319f"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\07_社区层与四层整合\\community_document_edges.csv",
+      "sha256": "7132806e54323f72bcd2fe38f74166abee6fb1828ae8262a24b80dff8c9bbe52"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\07_社区层与四层整合\\community_member_edges.csv",
+      "sha256": "277989efce841203a2254218e2950ad509b7da7db98687265eaac7a9291a280e"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\07_社区层与四层整合\\community_relation_edges.csv",
+      "sha256": "d64ae2135bb746e08aed8e31c571f76a612041edc740b398c53c13b5ccb7798b"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\07_社区层与四层整合\\community_evidence_links.csv",
+      "sha256": "a3ced5adb39241a04e901df3f4f755ec67f40f180e108ed68e9181792667ef7b"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\07_社区层与四层整合\\document_similarity_edges.csv",
+      "sha256": "0273938212f045c123e548b0e77d23294cef44f915d8488ebc197c4e2f514d59"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\07_社区层与四层整合\\document_community_assignments.csv",
+      "sha256": "78cf23a2f1b986a6c0f0876cbd4da75eec839d9d14739e9e7e7cef171696a9b3"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\07_社区层与四层整合\\community_feature_summary.csv",
+      "sha256": "c33a016c7dd617ec6ce8e3b8f1af384e825b94a08b34b6d0fcbc8d701367d8cb"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\07_社区层与四层整合\\unified_node_registry.csv",
+      "sha256": "5662697a9c993bb1854bce69ffadcb18ffcaf422c07924d05dd32b3c956f6141"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\07_社区层与四层整合\\unified_edge_registry.csv",
+      "sha256": "4ef9c0a735ba9918ecc73afe6077f2c76204378a44ae4279a9a28ec279ec3aa2"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\07_社区层与四层整合\\community_summaries.jsonl",
+      "sha256": "d6b5d962fff6fd6be0a7ac6863d967cc8582f4d736878440043562ff15a81567"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\07_社区层与四层整合\\feature_catalog.jsonl",
+      "sha256": "8af582ab09f09c3b0d21950e1234e1340f978fc2a725ed1497cb7e279cc4f28d"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q1\\07_社区层与四层整合\\stage4_quality_report.json",
+      "sha256": "f075c9d7c7a25b6529e7dd5afb150199438df0234021803df9102bbd5f54ce6f"
+    }
+  ]
+}
