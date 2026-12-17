@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "nvidia_fy2025_q2_document_layer_v1.0",
+  "company": {
+    "company_id": "COMPANY:NVDA",
+    "ticker": "NVDA",
+    "name": "NVIDIA Corporation"
+  },
+  "quarter": {
+    "quarter_id": "NVIDIA_FY2025_Q2",
+    "fiscal_year": 2025,
+    "fiscal_quarter": "Q2",
+    "period_start": "2024-04-29",
+    "period_end": "2024-07-28",
+    "graph_as_of": "2024-08-28"
+  },
+  "sources": {
+    "sec_10q": {
+      "path": "D:\\G-M\\outputs\\Apple_Microsoft_SEC_Financial_Reports_2020_2025_PDF\\NVIDIA_Corporation\\2024\\2024-08-28_10-Q_report-2024-07-28_0001045810-24-000264.pdf",
+      "document_id": "DOC:NVDA:FY2025Q2:10Q",
+      "filing_date": "2024-08-28",
+      "accession_number": "0001045810-24-000264",
+      "form_type": "10-Q",
+      "expected_page_count": 65
+    },
+    "ecc": {
+      "path": "D:\\G-M\\outputs\\ECC_2020_2025\\NVIDIA Corporation_ECC.docx",
+      "document_id": "DOC:NVDA:FY2025Q2:ECC",
+      "target_heading": "Q2 2025 Earnings Call",
+      "next_heading": "Q3 2025 Earnings Call",
+      "event_time_utc": "2024-08-28T21:00:00Z",
+      "transcript_created_utc": "2024-08-28T23:40:55Z",
+      "transcript_id": "3244951",
+      "keydev_id": "1889399475",
+      "expected_heading_paragraph": 816
+    },
+    "news": {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q2\\01_最终新闻节点\\nvidia_fy2025_q2_news_nodes.jsonl",
+      "expected_nodes": 41,
+      "temporal_scope": "FISCAL_START_TO_DISCLOSURE_DATE"
+    }
+  },
+  "chunking": {
+    "sec_10q": {
+      "target_chars": 2200,
+      "max_chars": 2800,
+      "overlap_chars": 160,
+      "minimum_chars": 40
+    },
+    "ecc": {
+      "target_chars": 2200,
+      "max_chars": 2800,
+      "overlap_chars": 160,
+      "minimum_chars": 40
+    },
+    "news": {
+      "target_chars": 1800,
+      "max_chars": 2400,
+      "overlap_chars": 160,
+      "minimum_chars": 40
+    }
+  },
+  "policy": {
+    "chunks_are_graph_nodes": false,
+    "retain_full_text_in_jsonl": true,
+    "csv_contains_metadata_only": true,
+    "ecc_available_time_basis": "transcript_created_utc",
+    "raw_sources_are_immutable": true
+  }
+}

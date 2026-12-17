@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "nvidia_fy2025_q2_news_high_precision_v1.0",
+  "generated_at_utc": "2026-10-07T08:26:47.066019+00:00",
+  "files": [
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q2\\90_可复现代码\\scripts\\filter_quarter_news.py",
+      "sha256": "650af56738475ec16c5784f9eff7f2f69aae7d6665456bdb4a1ec7ea6a7e67fc",
+      "bytes": 48205
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q2\\90_可复现代码\\scripts\\finalize_high_precision_news.py",
+      "sha256": "3309e15597b3b492939f4de3e544b59ecd8345eeab04aa89ddf1172a304326d7",
+      "bytes": 12578
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q2\\00_配置与说明\\news_filter_config.json",
+      "sha256": "2c96ca800a61c904f786ad52dae30fdb3ae8e6ae74a3159f87393b629c185d22",
+      "bytes": 1870
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q2\\00_配置与说明\\high_precision_selection_config.json",
+      "sha256": "ef12fb2c633d6880fda4d39dcdc353b6ae53ea7d7f4682960aebd457cb89c818",
+      "bytes": 2071
+    },
+    {
+      "path": "D:\\G-M\\outputs\\Apple_Microsoft_news_2020_2025\\NVIDIA_Corporation_news.jsonl.gz",
+      "sha256": "d059c660a940f4309ca58031247bad930e5d07bf430a7a2dbbe8bb70e44c8fb0",
+      "bytes": 14788399
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q2\\03_审计与溯源\\自动筛选中间结果\\04_候选筛选\\news_candidates.jsonl",
+      "sha256": "fc5a1703db3995161f2155e675440a7ebc79204c2667531c622552dbfda672c4",
+      "bytes": 4858216
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q2\\01_最终新闻节点\\nvidia_fy2025_q2_news_nodes.jsonl",
+      "sha256": "1c935cba77df223b1d6739897f93f91138dec2e1a66ffe3e6a4ede55b3061442",
+      "bytes": 124891
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q2\\01_最终新闻节点\\nvidia_fy2025_q2_news_nodes.csv",
+      "sha256": "cd845affe22433b9feaddb1580becefcbcd4c71f1120ef2316318d314c1ba0ae",
+      "bytes": 109245
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q2\\02_新闻关系候选\\news_relation_candidates.csv",
+      "sha256": "ff848b8c2d2844a92255e0a029d80719c3016bcfa2fb8d988ac24c3e5ce36721",
+      "bytes": 27915
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q2\\03_审计与溯源\\high_precision_selection_decisions.csv",
+      "sha256": "e83df409f08eea2874cbb10b7c1e90dac2f54c0c60693daead548adb4b8b736d",
+      "bytes": 18363
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q2\\03_审计与溯源\\final_news_summary.json",
+      "sha256": "1824b8387b813bcaff4179602630593e21c65861726fab0b9d5d3eaa6d129085",
+      "bytes": 1810
+    }
+  ]
+}

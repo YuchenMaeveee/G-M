@@ -1,0 +1,42 @@
+{
+  "checks": {
+    "all_attributes_have_company_edge": true,
+    "all_attributes_have_evidence": true,
+    "all_available_by_graph_as_of": true,
+    "all_evidence_offsets_exact": true,
+    "cross_source_reconciliation_passes": true,
+    "guidance_ranges_verified": true,
+    "known_values_verified": true,
+    "no_news_formal_attributes": true,
+    "no_orphan_edges": true
+  },
+  "counts": {
+    "attribute_edges": 537,
+    "attribute_nodes": 197,
+    "by_category": {
+      "balance_sheet": 46,
+      "capital_return": 1,
+      "cash_flow": 25,
+      "income_statement": 73,
+      "management_guidance": 8,
+      "market_platform_revenue": 28,
+      "segment_actual": 16
+    },
+    "by_scenario": {
+      "ACTUAL": 189,
+      "MANAGEMENT_GUIDANCE": 8
+    },
+    "evidence_spans": 202,
+    "metric_definitions": 73,
+    "news_sourced_formal_attributes": 0,
+    "reconciliations": 5
+  },
+  "dataset_version": "nvidia_fy2025_q2_attribute_layer_v1.0",
+  "notes": [
+    "SEC 10-Q is canonical for precise historical values.",
+    "Earnings-call values corroborate SEC values and provide management guidance.",
+    "News does not create formal numeric attributes.",
+    "Extraction units are processing artifacts, not graph nodes."
+  ],
+  "verification_status": "VERIFIED"
+}
