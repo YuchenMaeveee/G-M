@@ -1,0 +1,464 @@
+[
+  {
+    "aliases": [
+      "Tesla, Inc.",
+      "Tesla Inc.",
+      "Tesla",
+      "TSLA"
+    ],
+    "canonical_name": "Tesla, Inc.",
+    "description": "Target company.",
+    "entity_id": "COMPANY:TSLA",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Elon Musk",
+      "Musk"
+    ],
+    "canonical_name": "Elon Musk",
+    "description": "Chief Executive Officer.",
+    "entity_id": "PERSON:ELON_MUSK",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "Vaibhav Taneja",
+      "Taneja"
+    ],
+    "canonical_name": "Vaibhav Taneja",
+    "description": "Chief Financial Officer.",
+    "entity_id": "PERSON:VAIBHAV_TANEJA",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "Travis Axelrod",
+      "Axelrod"
+    ],
+    "canonical_name": "Travis Axelrod",
+    "description": "Head of Investor Relations.",
+    "entity_id": "PERSON:TRAVIS_AXELROD",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "Lars Moravy",
+      "Moravy"
+    ],
+    "canonical_name": "Lars Moravy",
+    "description": "Vice President of Vehicle Engineering.",
+    "entity_id": "PERSON:LARS_MORAVY",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "Ashok Elluswamy",
+      "Elluswamy"
+    ],
+    "canonical_name": "Ashok Elluswamy",
+    "description": "Autopilot and AI executive.",
+    "entity_id": "PERSON:ASHOK_ELLUSWAMY",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "Model 3"
+    ],
+    "canonical_name": "Model 3",
+    "description": "Tesla sedan.",
+    "entity_id": "PRODUCT:MODEL_3",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Model Y"
+    ],
+    "canonical_name": "Model Y",
+    "description": "Tesla crossover.",
+    "entity_id": "PRODUCT:MODEL_Y",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Model S"
+    ],
+    "canonical_name": "Model S",
+    "description": "Tesla premium sedan.",
+    "entity_id": "PRODUCT:MODEL_S",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Model X"
+    ],
+    "canonical_name": "Model X",
+    "description": "Tesla premium SUV.",
+    "entity_id": "PRODUCT:MODEL_X",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Cybertruck"
+    ],
+    "canonical_name": "Cybertruck",
+    "description": "Tesla electric pickup.",
+    "entity_id": "PRODUCT:CYBERTRUCK",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Tesla Semi",
+      "Semi"
+    ],
+    "canonical_name": "Tesla Semi",
+    "description": "Tesla heavy truck.",
+    "entity_id": "PRODUCT:SEMI",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Cybercab",
+      "Cyber cab"
+    ],
+    "canonical_name": "Cybercab",
+    "description": "Purpose-built autonomous vehicle.",
+    "entity_id": "PRODUCT:CYBERCAB",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Robotaxi",
+      "robotaxi service",
+      "robotaxi"
+    ],
+    "canonical_name": "Robotaxi",
+    "description": "Autonomous ride-hailing service.",
+    "entity_id": "PRODUCT:ROBOTAXI",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Optimus",
+      "Tesla Bot"
+    ],
+    "canonical_name": "Optimus",
+    "description": "Humanoid robot.",
+    "entity_id": "PRODUCT:OPTIMUS",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Megapack",
+      "Megapack 3",
+      "Megablock"
+    ],
+    "canonical_name": "Megapack",
+    "description": "Grid-scale energy storage.",
+    "entity_id": "PRODUCT:MEGAPACK",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Powerwall",
+      "Powerwall 3"
+    ],
+    "canonical_name": "Powerwall",
+    "description": "Residential energy storage.",
+    "entity_id": "PRODUCT:POWERWALL",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Full Self-Driving",
+      "Full Self Driving",
+      "FSD",
+      "FSD Supervised"
+    ],
+    "canonical_name": "Full Self-Driving",
+    "description": "Driver-assistance and autonomy software.",
+    "entity_id": "TECH:FSD",
+    "entity_type": "PolicyOrTechnology"
+  },
+  {
+    "aliases": [
+      "Autopilot"
+    ],
+    "canonical_name": "Autopilot",
+    "description": "Driver-assistance system.",
+    "entity_id": "TECH:AUTOPILOT",
+    "entity_type": "PolicyOrTechnology"
+  },
+  {
+    "aliases": [
+      "artificial intelligence",
+      "AI"
+    ],
+    "canonical_name": "Artificial intelligence",
+    "description": "Artificial intelligence.",
+    "entity_id": "TECH:AI",
+    "entity_type": "PolicyOrTechnology"
+  },
+  {
+    "aliases": [
+      "Dojo"
+    ],
+    "canonical_name": "Dojo",
+    "description": "Tesla AI training platform.",
+    "entity_id": "TECH:DOJO",
+    "entity_type": "PolicyOrTechnology"
+  },
+  {
+    "aliases": [
+      "4680",
+      "4680 cells",
+      "4680 cell"
+    ],
+    "canonical_name": "4680 battery cell",
+    "description": "Tesla battery-cell format.",
+    "entity_id": "TECH:4680",
+    "entity_type": "PolicyOrTechnology"
+  },
+  {
+    "aliases": [
+      "automotive",
+      "vehicle business",
+      "auto business"
+    ],
+    "canonical_name": "Automotive",
+    "description": "Automotive segment.",
+    "entity_id": "SEGMENT:AUTOMOTIVE",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "energy generation and storage",
+      "energy storage",
+      "Tesla Energy",
+      "energy business"
+    ],
+    "canonical_name": "Energy generation and storage",
+    "description": "Energy segment.",
+    "entity_id": "SEGMENT:ENERGY",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "services and other",
+      "services business"
+    ],
+    "canonical_name": "Services and other",
+    "description": "Services segment.",
+    "entity_id": "SEGMENT:SERVICES",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "NHTSA",
+      "National Highway Traffic Safety Administration"
+    ],
+    "canonical_name": "NHTSA",
+    "description": "U.S. auto-safety regulator.",
+    "entity_id": "ORG:NHTSA",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "Securities and Exchange Commission",
+      "SEC"
+    ],
+    "canonical_name": "SEC",
+    "description": "U.S. securities regulator.",
+    "entity_id": "ORG:SEC",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "European Union",
+      "EU"
+    ],
+    "canonical_name": "European Union",
+    "description": "European Union.",
+    "entity_id": "ORG:EU",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "BYD",
+      "BYD Co."
+    ],
+    "canonical_name": "BYD",
+    "description": "Electric-vehicle competitor.",
+    "entity_id": "ORG:BYD",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Panasonic"
+    ],
+    "canonical_name": "Panasonic",
+    "description": "Battery supplier and partner.",
+    "entity_id": "ORG:PANASONIC",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "CATL",
+      "Contemporary Amperex Technology"
+    ],
+    "canonical_name": "CATL",
+    "description": "Battery supplier.",
+    "entity_id": "ORG:CATL",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "United States",
+      "U.S.",
+      "US"
+    ],
+    "canonical_name": "United States",
+    "description": "Market and jurisdiction.",
+    "entity_id": "GEO:UNITED_STATES",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "China",
+      "Chinese"
+    ],
+    "canonical_name": "China",
+    "description": "Market and manufacturing geography.",
+    "entity_id": "GEO:CHINA",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "Europe",
+      "European"
+    ],
+    "canonical_name": "Europe",
+    "description": "Market geography.",
+    "entity_id": "GEO:EUROPE",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "Texas",
+      "Austin"
+    ],
+    "canonical_name": "Texas",
+    "description": "Texas operations and Robotaxi market.",
+    "entity_id": "GEO:TEXAS",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "California",
+      "Fremont"
+    ],
+    "canonical_name": "California",
+    "description": "California operations.",
+    "entity_id": "GEO:CALIFORNIA",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "Germany",
+      "Berlin",
+      "Grünheide",
+      "Gruenheide"
+    ],
+    "canonical_name": "Germany",
+    "description": "German market and factory.",
+    "entity_id": "GEO:GERMANY",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "revenue",
+      "revenues",
+      "sales"
+    ],
+    "canonical_name": "Revenue",
+    "description": "Revenue concept.",
+    "entity_id": "FIN:REVENUE",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "gross margin",
+      "gross profit"
+    ],
+    "canonical_name": "Gross margin",
+    "description": "Gross-profit concept.",
+    "entity_id": "FIN:GROSS_MARGIN",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "net income",
+      "profit",
+      "earnings"
+    ],
+    "canonical_name": "Net income",
+    "description": "Net-income concept.",
+    "entity_id": "FIN:NET_INCOME",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "free cash flow",
+      "FCF"
+    ],
+    "canonical_name": "Free cash flow",
+    "description": "Free-cash-flow concept.",
+    "entity_id": "FIN:FREE_CASH_FLOW",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "capital expenditures",
+      "capital expenditure",
+      "CapEx",
+      "capex"
+    ],
+    "canonical_name": "Capital expenditures",
+    "description": "Capital-expenditure concept.",
+    "entity_id": "FIN:CAPEX",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "automotive regulatory credits",
+      "regulatory credits"
+    ],
+    "canonical_name": "Automotive regulatory credits",
+    "description": "Regulatory credit revenue.",
+    "entity_id": "FIN:REGULATORY_CREDITS",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "EV tax credit",
+      "$7,500 credit",
+      "IRA consumer credit",
+      "consumer credit"
+    ],
+    "canonical_name": "U.S. EV tax credit",
+    "description": "Electric-vehicle consumer incentive.",
+    "entity_id": "POLICY:EV_TAX_CREDIT",
+    "entity_type": "PolicyOrTechnology"
+  },
+  {
+    "aliases": [
+      "tariff",
+      "tariffs",
+      "trade policy"
+    ],
+    "canonical_name": "Tariffs and trade policy",
+    "description": "Tariffs and trade policy.",
+    "entity_id": "POLICY:TARIFFS",
+    "entity_type": "PolicyOrTechnology"
+  }
+]

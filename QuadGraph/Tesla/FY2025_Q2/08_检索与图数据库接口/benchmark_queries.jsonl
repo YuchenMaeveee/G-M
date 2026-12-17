@@ -1,0 +1,8 @@
+{"expected_layers": ["ATTRIBUTE"], "expected_terms": ["revenue", "net income"], "query": "Tesla revenue and net income", "query_id": "Q01"}
+{"expected_layers": ["DOCUMENT", "KNOWLEDGE"], "expected_terms": ["fsd", "robotaxi", "autonomous"], "query": "Tesla FSD robotaxi autonomous driving", "query_id": "Q02"}
+{"expected_layers": ["COMMUNITY", "DOCUMENT", "KNOWLEDGE"], "expected_terms": ["production", "deliveries"], "query": "Tesla vehicle production and deliveries", "query_id": "Q03"}
+{"expected_layers": ["DOCUMENT", "KNOWLEDGE"], "expected_terms": ["energy storage", "megapack", "powerwall"], "query": "Tesla energy storage Megapack Powerwall", "query_id": "Q04"}
+{"expected_layers": ["ATTRIBUTE"], "expected_terms": ["capital expenditure", "cash"], "query": "Tesla capital expenditures cash investments", "query_id": "Q05"}
+{"expected_layers": ["DOCUMENT", "KNOWLEDGE"], "expected_terms": ["recall", "safety", "nhtsa"], "query": "Tesla recalls safety NHTSA", "query_id": "Q06"}
+{"expected_layers": ["DOCUMENT", "KNOWLEDGE"], "expected_terms": ["model y", "cybertruck", "semi"], "query": "Tesla Model Y Cybertruck Semi products", "query_id": "Q07"}
+{"expected_layers": ["DOCUMENT", "KNOWLEDGE"], "expected_terms": ["tariff", "tax credit"], "query": "Tesla tariffs EV tax credits policy", "query_id": "Q08"}

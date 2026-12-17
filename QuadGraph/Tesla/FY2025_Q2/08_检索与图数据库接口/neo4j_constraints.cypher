@@ -1,0 +1,1 @@
+CREATE CONSTRAINT quadgraph_node_id IF NOT EXISTS FOR (n) REQUIRE n.node_id IS UNIQUE;
