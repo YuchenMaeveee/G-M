@@ -1,0 +1,39 @@
+{
+  "verification_status": "VERIFIED",
+  "retrieval_method": "M0_TFIDF_GLOBAL_TOP12_TWO_HOP",
+  "source_graph_quarter": "FY2025Q3",
+  "target_question_quarter": "FY2025Q4",
+  "questions": 30,
+  "retrieval_as_of": "2024-11-21T05:01:24Z",
+  "inputs": {
+    "project_root": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3",
+    "questions": "D:\\G-M\\Questions\\02_Data_and_Audit\\FY2025Q3\\NVIDIA\\model_input\\questions_30_en.jsonl",
+    "questions_sha256": "ca02f382ed8aa8763753fc9fd11e9fc6c0c71eda61ade6bb4f7b152152d560ef",
+    "retriever": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\90_可复现代码\\scripts\\quadgraph_retrieval.py",
+    "retriever_sha256": "3935f6910a7d75986e4460ffa2022db47f37c094e2b9e3a58dfb4e4926143d39",
+    "retrieval_config": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\00_配置与说明\\retrieval_layer_config.json",
+    "retrieval_config_sha256": "3e5fce6ccf29df3a5b9e896c12d484c8afb281708fb8244fd4cd63b229a1abd6"
+  },
+  "output_files": [
+    "m0_fy2025q4_30_subgraphs.jsonl",
+    "m0_fy2025q4_30_subgraph_summary.csv",
+    "m0_fy2025q4_30_subgraph_nodes.csv",
+    "m0_fy2025q4_30_subgraph_edges.csv",
+    "m0_fy2025q4_30_subgraph_quality_report.json"
+  ],
+  "checks": {
+    "expected_unique_question_count": true,
+    "all_edge_endpoints_inside_each_subgraph": true,
+    "all_layer_counts_sum_to_subgraph_nodes": true,
+    "all_queries_use_configured_graph_cutoff": true,
+    "source_graph_precedes_target_question_quarter": true
+  },
+  "totals": {
+    "question_subgraphs": 30,
+    "node_memberships": 1519,
+    "edge_memberships": 4192
+  },
+  "question_set_quarter": "FY2025Q3",
+  "graph_quarter": "FY2025Q3",
+  "answer_source_quarter": "FY2025Q4"
+}

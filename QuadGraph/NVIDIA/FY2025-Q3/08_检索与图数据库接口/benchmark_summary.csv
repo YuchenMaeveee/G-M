@@ -1,0 +1,17 @@
+﻿query_id,base_id,language,query,as_of,candidate_policy,seed_count,context_node_count,context_edge_count,expectation_group_count,passed_group_count,passed,top_seed_node_id,top_seed_label
+Q01_TOTAL_REVENUE_EN,Q01_TOTAL_REVENUE,en,What was NVIDIA total revenue for FY2025 Q3?,2024-11-21T05:01:24Z,flag,12,52,104,1,1,1,ATTR:97108ed049582560b60a,Total revenue | NVIDIA Corporation | FY2025_Q3
+Q01_TOTAL_REVENUE_ZH,Q01_TOTAL_REVENUE,zh,英伟达2025财年第三季度的总收入是多少？,2024-11-21T05:01:24Z,flag,12,59,116,1,1,1,ATTR:62d4403710f61d74a45a,Data Center revenue | Data Center | FY2025_Q3
+Q02_REVENUE_GUIDANCE_EN,Q02_REVENUE_GUIDANCE,en,What total revenue guidance did NVIDIA give for FY2025 Q4?,2024-11-21T05:01:24Z,flag,12,50,86,1,1,1,ATTR:5c86b502b3d677caaddf,Q4 total revenue guidance | NVIDIA Corporation | FY2025_Q4_GUIDANCE
+Q02_REVENUE_GUIDANCE_ZH,Q02_REVENUE_GUIDANCE,zh,英伟达对2025财年第四季度给出的总收入指引是什么？,2024-11-21T05:01:24Z,flag,12,60,111,1,1,1,ATTR:5c86b502b3d677caaddf,Q4 total revenue guidance | NVIDIA Corporation | FY2025_Q4_GUIDANCE
+Q03_CAPEX_EN,Q03_CAPEX,en,How much did NVIDIA spend on property equipment and intangible assets in the first nine months of FY2025?,2024-11-21T05:01:24Z,flag,12,39,73,1,1,1,ATTR:5a1af026881c5063ca26,"Purchases of property, equipment and intangibles | NVIDIA Corporation | FY2025_YTD_Q3"
+Q03_CAPEX_ZH,Q03_CAPEX,zh,英伟达2025财年前九个月的资本支出（购买物业、设备和无形资产）是多少？,2024-11-21T05:01:24Z,flag,12,60,152,1,1,1,ATTR:d5963d66169410d401b7,Additional Paid In Capital | NVIDIA Corporation | 2024-10-27_INSTANT
+Q04_DATA_CENTER_EN,Q04_DATA_CENTER,en,What was NVIDIA Data Center revenue in FY2025 Q3?,2024-11-21T05:01:24Z,flag,12,37,77,1,1,1,ATTR:f314fa384533e6029108,Data Center revenue | Data Center | FY2025_YTD_Q3
+Q04_DATA_CENTER_ZH,Q04_DATA_CENTER,zh,英伟达数据中心业务在2025财年第三季度的收入是多少？,2024-11-21T05:01:24Z,flag,12,54,107,1,1,1,ATTR:f314fa384533e6029108,Data Center revenue | Data Center | FY2025_YTD_Q3
+Q05_BLACKWELL_AI_EN,Q05_BLACKWELL_AI,en,What did NVIDIA disclose about Blackwell and AI product development?,2024-11-21T05:01:24Z,flag,12,60,287,2,2,1,PRODUCT:BLACKWELL,Blackwell
+Q05_BLACKWELL_AI_ZH,Q05_BLACKWELL_AI,zh,英伟达披露了哪些与Blackwell和人工智能产品研发有关的信息？,2024-11-21T05:01:24Z,flag,12,60,259,2,2,1,PRODUCT:BLACKWELL,Blackwell
+Q06_OFFICIAL_RESULTS_DOCUMENTS_EN,Q06_OFFICIAL_RESULTS_DOCUMENTS,en,Which official documents reported NVIDIA FY2025 Q3 financial results?,2024-11-21T05:01:24Z,flag,12,60,216,1,1,1,DOC:NVDA:FY2025Q3:ECC,NVIDIA Corporation Q3 FY2025 earnings conference call
+Q06_OFFICIAL_RESULTS_DOCUMENTS_ZH,Q06_OFFICIAL_RESULTS_DOCUMENTS,zh,哪些官方文档披露了英伟达2025财年第三季度的财务业绩？,2024-11-21T05:01:24Z,flag,12,60,231,1,1,1,COMM:NVDA:763c0bffbc9b6607232f,财务业绩
+Q07_BLACKWELL_SUPPLY_EN,Q07_BLACKWELL_SUPPLY,en,What supply chain events affected NVIDIA Blackwell?,2024-11-21T05:01:24Z,flag,12,60,242,2,2,1,EVENT:NVDA:0d8ee688e0c716275cff,NVIDIA | Blackwell | supply-chain change
+Q07_BLACKWELL_SUPPLY_ZH,Q07_BLACKWELL_SUPPLY,zh,哪些供应链事件影响了英伟达Blackwell产品？,2024-11-21T05:01:24Z,flag,12,60,241,2,2,1,PRODUCT:BLACKWELL,Blackwell
+Q08_SHARE_REPURCHASE_EN,Q08_SHARE_REPURCHASE,en,How much cash did NVIDIA use to repurchase common stock in the first nine months of FY2025?,2024-11-21T05:01:24Z,flag,12,43,81,1,1,1,ATTR:c4762316579e0688ae11,Payments for common-stock repurchases | NVIDIA Corporation | FY2025_YTD_Q3
+Q08_SHARE_REPURCHASE_ZH,Q08_SHARE_REPURCHASE,zh,英伟达在2025财年前九个月用于回购普通股的现金是多少？,2024-11-21T05:01:24Z,flag,12,51,89,1,1,1,ATTR:c4762316579e0688ae11,Payments for common-stock repurchases | NVIDIA Corporation | FY2025_YTD_Q3

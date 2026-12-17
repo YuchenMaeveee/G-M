@@ -1,0 +1,109 @@
+{
+  "algorithm": "TF-IDF weighted graph features + deterministic average-linkage agglomerative clustering",
+  "builder": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\90_可复现代码\\scripts\\build_community_layer.py",
+  "builder_sha256": "e710328f386abc0b7f849447c3767594ebb393496c062c29618288b1a12b3e8e",
+  "config": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\00_配置与说明\\community_layer_config.json",
+  "config_sha256": "e4cf50eaa4ab497ba1ace3d6071d4e49048566e742f0c523660df3ac05f9b657",
+  "dataset_version": "nvidia_fy2025_q3_quadgraph_v1.0",
+  "generated_at": "2026-10-12T06:46:54Z",
+  "inputs": [
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\04_统一文档层\\document_nodes.csv",
+      "sha256": "2414968fda0a126021bc5a6a1c76653a6833a9e610886dbbd3f4815be46623c3"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\04_统一文档层\\document_nodes.jsonl",
+      "sha256": "eafd49f47740650bb2adf64e32bcfa6a2a63952d0340a140596bf4ca9382c3eb"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\05_知识图谱层\\entity_nodes.csv",
+      "sha256": "6015d4da8cc5ae72110613959d2ceb1fba8658e655bc4e6e7e6b697f6d8aec17"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\05_知识图谱层\\event_nodes.csv",
+      "sha256": "06aa24766178ba75c3517d32a864e204400c30ccaa1296cb54022de85c74b666"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\05_知识图谱层\\knowledge_edges.csv",
+      "sha256": "1720f14ccd1d6e4ac76572a1cb2a23712aa688008dd8177dc1dd5b410dc75980"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\05_知识图谱层\\entity_mentions.jsonl",
+      "sha256": "3d75c0eeef0b804044f9ee8770a03f07811ee472c26ed810cd002c51fd0df835"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\05_知识图谱层\\evidence_spans.csv",
+      "sha256": "915aa63ef813fdb89aaab645470a0df01a4ce5ddccebb7828555b3f2ee05d8c9"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\06_属性层\\attribute_nodes.csv",
+      "sha256": "cdab67d25458bf5f84d4f1118fb2d507f671ecec7bcf321c83cd3f56362d06aa"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\06_属性层\\attribute_edges.csv",
+      "sha256": "6b3ddf23e94fc1fbd4a5370628ddaa491f83547bd6346224c057d02c2a4fabbc"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\06_属性层\\attribute_evidence_spans.csv",
+      "sha256": "fd692a6784b6c1f4e7d97b3180543529f28e2ea9113e18886f2add039d1a5dff"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\06_属性层\\metric_dictionary.csv",
+      "sha256": "784846688e2f8a970c08b8972bac74e12a393e4a403143d06a20d5b20e2e4cfc"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\07_社区层与四层整合\\community_nodes.csv",
+      "sha256": "144bfd1947ef5318e669fbe5743b4239940c7883a89a9ab9c277ca3234f44a36"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\07_社区层与四层整合\\community_document_edges.csv",
+      "sha256": "8a43e77e51045578e5c4d5d85e22ade161dbd99e2b0fe5af8de317762737cb1b"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\07_社区层与四层整合\\community_member_edges.csv",
+      "sha256": "98c64111c78c355b23cd34c13fe917e7e0ef5514965088aaabf3daca81186263"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\07_社区层与四层整合\\community_relation_edges.csv",
+      "sha256": "cc3c9c82dd041a43ade197d5cdec67cd2fc328c0f154a8b588cd54cffdfe2906"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\07_社区层与四层整合\\community_evidence_links.csv",
+      "sha256": "950d2b38199c5e3695952bb331d98de4bb1e43505395180c9575c1defa2176a4"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\07_社区层与四层整合\\document_similarity_edges.csv",
+      "sha256": "b8f6cb1566bccfa7d8f5182a62afb0ef13bdc6df46b24e22e4e613499478f428"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\07_社区层与四层整合\\document_community_assignments.csv",
+      "sha256": "aa9da06249f336e9ecb3531537e8f1d236766307e79b74cd39763e2005d9fa8d"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\07_社区层与四层整合\\community_feature_summary.csv",
+      "sha256": "fe579e8c53f831883e53ab70cdcd7c127ee5168d5fc4ea1ad333ab8279aa5839"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\07_社区层与四层整合\\unified_node_registry.csv",
+      "sha256": "9b9d1cd4fc05b60e77b6f33bdcda930aa25a1ce37b52dab5e3a5f6fc67bab30d"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\07_社区层与四层整合\\unified_edge_registry.csv",
+      "sha256": "16d42f1f35ad13c6b04a7ce7cea73af59e3af3a433a46acc7970682796226c30"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\07_社区层与四层整合\\community_summaries.jsonl",
+      "sha256": "046b9e3a38c0d72d4b394612118024542993c6d7f6f2a0f90168e73004989ee9"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\07_社区层与四层整合\\feature_catalog.jsonl",
+      "sha256": "4ceffeccb92a208e8a0a29101b021f04a4ac211a54ed1f80ab80f7d3d2c4612a"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\07_社区层与四层整合\\stage4_quality_report.json",
+      "sha256": "8860a92c3f4f3c01322889b92d9b49accc1008d22fbe5a0636c19fbc582934dc"
+    }
+  ]
+}
