@@ -1,0 +1,75 @@
+{
+  "dataset_version": "nvidia_fy2025_q1_knowledge_layer_v1.0",
+  "generated_at": "2026-10-21T15:26:21.348231+08:00",
+  "method": "DETERMINISTIC_AUDITABLE_ENTITY_LINKING_AND_EVENT_EXTRACTION",
+  "generator": {
+    "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q1\\90_可复现代码\\scripts\\build_knowledge_layer.py",
+    "sha256": "23d85511caf4228d5486a04374ee074571b1a5a4443400ecf8d1c589d8629c92"
+  },
+  "inputs": [
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q1\\04_统一文档层\\document_nodes.jsonl",
+      "sha256": "ace1d735e4dd3df85019e7576a18a41e5e4f6c8e6538c6ee8a44b572b16d894d"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q1\\04_统一文档层\\extraction_units.jsonl",
+      "sha256": "20671839c363f600e8006aeab55633466da9e2acfc9ed24499e8c8bfa754579e"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q1\\02_新闻关系候选\\news_relation_candidates.csv",
+      "sha256": "681318eb7cd44750aa8714e6b50177de7153aacd061328355caa4080c98a2f72"
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q1\\00_配置与说明\\knowledge_layer_config.json",
+      "sha256": "03c2360aec3f13d8b34ff2ded630c5c27555ec2efce043ae70df9e3e2e38eec2"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q1\\05_知识图谱层\\entity_nodes.csv",
+      "sha256": "81b5ea1e780459d68c7dab8ac8345c10b8cd1e2028184e960f0bb02eb144828b",
+      "bytes": 19107
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q1\\05_知识图谱层\\event_nodes.csv",
+      "sha256": "9061a1ecef4f3232cd7cfba2d440dc85c925dffb0df4670bfe374ce7332e11b1",
+      "bytes": 31913
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q1\\05_知识图谱层\\knowledge_edges.csv",
+      "sha256": "414f42f198a4516784eee673089d67379a2c60f199810bf01281f9d10ff82ae9",
+      "bytes": 361176
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q1\\05_知识图谱层\\evidence_spans.csv",
+      "sha256": "c5827a4fdbc06f93048895acef21b0d9f57f24b7a2dd7ed9bfd0d2887a407796",
+      "bytes": 67327
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q1\\05_知识图谱层\\review_queue.csv",
+      "sha256": "40bb613049b1a0866bfa4d7f821e829f014f38c7f71dfd9d081c8b947c8525d3",
+      "bytes": 14413
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q1\\05_知识图谱层\\entity_mentions.jsonl",
+      "sha256": "a1023f619749a053f690f1897e140f599707e94f2c13633e582f24427444c121",
+      "bytes": 2756614
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q1\\05_知识图谱层\\event_mentions.jsonl",
+      "sha256": "905aea33677d7a470872519b88d1f043c45a2e68af08dda4c13e535130efdfd0",
+      "bytes": 158650
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q1\\05_知识图谱层\\stage2_quality_report.json",
+      "sha256": "383eb3f830956f7eda2fcf34d0af773583d7c8429a05c9bdfb033a0ee3c96d0d",
+      "bytes": 2643
+    }
+  ],
+  "important_limitations": [
+    "This release is a high-precision deterministic extraction baseline, not an LLM semantic adjudication run.",
+    "CANDIDATE_REVIEW events must be reviewed before use as gold labels or supervised-training targets.",
+    "Legacy news candidate edges were not directly promoted into the canonical graph.",
+    "Financial values are deferred to the Attribute Layer; FinancialConcept nodes contain no numeric observation values."
+  ]
+}

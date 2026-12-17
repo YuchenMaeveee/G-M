@@ -1,0 +1,2 @@
+﻿reconciliation_id,attribute_id,metric_id,scope_key,period_key,primary_document_id,primary_value,secondary_document_id,secondary_value,unit,absolute_difference,allowed_tolerance,verdict,note,dataset_version
+RECON:c118fa87e5eb7553e8ee,ATTR:29fd4bb50ea74c90d8da,METRIC:TOTAL_REVENUE,COMPANY:NVDA,FY2025_Q1,DOC:NVDA:FY2025Q1:10Q,26044,DOC:NVDA:FY2025Q1:ECC,26000,USD_MILLIONS,44,600,MATCH,SEC precise value retained; earnings-call rounded value is corroborating evidence.,nvidia_fy2025_q1_attribute_layer_v1.0

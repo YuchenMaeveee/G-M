@@ -1,0 +1,186 @@
+{
+  "dataset_version": "nvidia_fy2025_q1_retrieval_v1.0",
+  "files": [
+    {
+      "relative_path": "07_社区层与四层整合/unified_node_registry.csv",
+      "role": "input",
+      "sha256": "6daed6d969b67f31b2ef52459ddd96d5990007d6a9899f2a66aef46d2b40601e",
+      "size_bytes": 64836
+    },
+    {
+      "relative_path": "07_社区层与四层整合/unified_edge_registry.csv",
+      "role": "input",
+      "sha256": "12699576fc797cafcfca31b07027b52e64e7ee56731bb24ecb4d8e21f07845ec",
+      "size_bytes": 383090
+    },
+    {
+      "relative_path": "07_社区层与四层整合/community_nodes.csv",
+      "role": "input",
+      "sha256": "ce05993dd1768e4338c8bd035dfc74241c06a4343c25d36cd7272ae9316d4590",
+      "size_bytes": 8160
+    },
+    {
+      "relative_path": "07_社区层与四层整合/community_document_edges.csv",
+      "role": "input",
+      "sha256": "2af2de72e7b227eb1659790e7e658f45a7ce85e5f71748d860869a4225f9d595",
+      "size_bytes": 10183
+    },
+    {
+      "relative_path": "07_社区层与四层整合/community_member_edges.csv",
+      "role": "input",
+      "sha256": "7862670f19ca403e73c1beb9d87706cc6e907a7979b49c5d74cbdc9f7d87ece3",
+      "size_bytes": 273145
+    },
+    {
+      "relative_path": "04_统一文档层/document_nodes.csv",
+      "role": "input",
+      "sha256": "edb14731d091e603050dcdf8f1c83e94aaa8b94c2a03e659e281153908ff06a0",
+      "size_bytes": 57348
+    },
+    {
+      "relative_path": "04_统一文档层/document_nodes.jsonl",
+      "role": "input",
+      "sha256": "ace1d735e4dd3df85019e7576a18a41e5e4f6c8e6538c6ee8a44b572b16d894d",
+      "size_bytes": 540572
+    },
+    {
+      "relative_path": "05_知识图谱层/entity_nodes.csv",
+      "role": "input",
+      "sha256": "81b5ea1e780459d68c7dab8ac8345c10b8cd1e2028184e960f0bb02eb144828b",
+      "size_bytes": 19107
+    },
+    {
+      "relative_path": "05_知识图谱层/entity_mentions.jsonl",
+      "role": "input",
+      "sha256": "a1023f619749a053f690f1897e140f599707e94f2c13633e582f24427444c121",
+      "size_bytes": 2756614
+    },
+    {
+      "relative_path": "05_知识图谱层/event_nodes.csv",
+      "role": "input",
+      "sha256": "9061a1ecef4f3232cd7cfba2d440dc85c925dffb0df4670bfe374ce7332e11b1",
+      "size_bytes": 31913
+    },
+    {
+      "relative_path": "05_知识图谱层/evidence_spans.csv",
+      "role": "input",
+      "sha256": "c5827a4fdbc06f93048895acef21b0d9f57f24b7a2dd7ed9bfd0d2887a407796",
+      "size_bytes": 67327
+    },
+    {
+      "relative_path": "05_知识图谱层/knowledge_edges.csv",
+      "role": "input",
+      "sha256": "414f42f198a4516784eee673089d67379a2c60f199810bf01281f9d10ff82ae9",
+      "size_bytes": 361176
+    },
+    {
+      "relative_path": "06_属性层/attribute_nodes.csv",
+      "role": "input",
+      "sha256": "18a8cce79ebd057c0ad28e66aae4abea1fb49a121742eae68dc7e5327483689d",
+      "size_bytes": 39861
+    },
+    {
+      "relative_path": "06_属性层/attribute_evidence_spans.csv",
+      "role": "input",
+      "sha256": "18ea5370f53397e6267bf5e1ab5e2cb1eda1d3a95af0b6efefd539067c705f49",
+      "size_bytes": 31729
+    },
+    {
+      "relative_path": "06_属性层/attribute_edges.csv",
+      "role": "input",
+      "sha256": "1db99287fc24164eed6f47599f70be6cdbd3e1a75b1cd5534a4ab04dd5786f13",
+      "size_bytes": 48738
+    },
+    {
+      "relative_path": "90_可复现代码/scripts/build_stage5_retrieval.py",
+      "role": "program",
+      "sha256": "95a21ff1541d066bf0aff101cba3fdd8d3d15966f70762a9296ec232270c6155",
+      "size_bytes": 37851
+    },
+    {
+      "relative_path": "90_可复现代码/scripts/quadgraph_retrieval.py",
+      "role": "program",
+      "sha256": "d6cfcce048e0507a162979b9e5b6ef29454aa9b3f3a359fdee8b791f8e879d9c",
+      "size_bytes": 15682
+    },
+    {
+      "relative_path": "00_配置与说明/retrieval_layer_config.json",
+      "role": "config",
+      "sha256": "b5940fbf4a74e7091937af52af1003e990d58304ca25cd0ad1beb38e1fea8479",
+      "size_bytes": 3682
+    },
+    {
+      "relative_path": "08_检索与图数据库接口/benchmark_expected_nodes.csv",
+      "role": "output",
+      "sha256": "ebe67174e0384c17af56d8e8293f533652ee100330877e98b979f57bda213111",
+      "size_bytes": 2463
+    },
+    {
+      "relative_path": "08_检索与图数据库接口/benchmark_queries.jsonl",
+      "role": "output",
+      "sha256": "7e14a314b7b375d31f4b4acf8bb1141088c2f3300c3a29c4d33a3ef30c051819",
+      "size_bytes": 3693
+    },
+    {
+      "relative_path": "08_检索与图数据库接口/benchmark_results.jsonl",
+      "role": "output",
+      "sha256": "8c524deb883d8c405f2ec0ccc987840b24c00d69ef37e059e97b1c2a8a2ce315",
+      "size_bytes": 3131322
+    },
+    {
+      "relative_path": "08_检索与图数据库接口/benchmark_retrieval_paths.csv",
+      "role": "output",
+      "sha256": "f47db8de22e2a17f29ca9f307f34af7dfebc7e4e861bd7456c14343ad5eb77db",
+      "size_bytes": 4297
+    },
+    {
+      "relative_path": "08_检索与图数据库接口/benchmark_summary.csv",
+      "role": "output",
+      "sha256": "462f05aab2f1a9593baad084680d99eba05bc3c43985f7854a843302ee61a789",
+      "size_bytes": 3877
+    },
+    {
+      "relative_path": "08_检索与图数据库接口/edge_query_index.csv",
+      "role": "output",
+      "sha256": "582f8efa5fcbfa1ff7270a820d3b1e4fb639f67e5915969afe025cee23f53cbd",
+      "size_bytes": 803168
+    },
+    {
+      "relative_path": "08_检索与图数据库接口/neo4j_constraints.cypher",
+      "role": "output",
+      "sha256": "303e12eee3cc0a47dd8e729ca4e3b2fe7e907c295b22dd16c7f16a85ffd50a61",
+      "size_bytes": 326
+    },
+    {
+      "relative_path": "08_检索与图数据库接口/neo4j_nodes.csv",
+      "role": "output",
+      "sha256": "db37a4fdb64c3505527d28b949755688a17b628f7816f8c451e7b3caee1775b4",
+      "size_bytes": 69151
+    },
+    {
+      "relative_path": "08_检索与图数据库接口/neo4j_relationships.csv",
+      "role": "output",
+      "sha256": "8760f68b08a88df5807d6872410f04b95c2b58f95182baef92a58714c3c0e4c5",
+      "size_bytes": 364047
+    },
+    {
+      "relative_path": "08_检索与图数据库接口/node_search_index.csv",
+      "role": "output",
+      "sha256": "109a94379a2cc72ed2b2966792a18bcbf5710f1f5b123f4956fe1a7df88dc80e",
+      "size_bytes": 592704
+    },
+    {
+      "relative_path": "08_检索与图数据库接口/README.md",
+      "role": "output",
+      "sha256": "7567b5272180440d2aa46e09fd51773299ded3aff890c4c8ef5f3ec5fca2bbc8",
+      "size_bytes": 2940
+    },
+    {
+      "relative_path": "08_检索与图数据库接口/stage5_quality_report.json",
+      "role": "output",
+      "sha256": "fbabf776a329ec39e6cb999b756b57501a39bd20ab55a19c01a49b4cdffad337",
+      "size_bytes": 2247
+    }
+  ],
+  "generated_at": "2026-10-21T07:32:49Z"
+}

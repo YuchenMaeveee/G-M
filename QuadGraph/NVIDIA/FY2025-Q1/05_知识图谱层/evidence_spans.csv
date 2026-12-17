@@ -1,0 +1,341 @@
+﻿evidence_id,subject_node_id,evidence_type,source_document_id,unit_id,evidence_text,unit_char_start,unit_char_end,document_char_start,document_char_end,available_time,provenance_locator,extraction_method,offset_verified,dataset_version
+EVIDENCE:03480470a7fccb65a263,EVENT:NVDA:4097e8699ad37eb38a6b,EVENT_EVIDENCE,NEWS:NVDA:20240201:56cfdac4963f,UNIT:NEWS:NVDA:20240201:56cfdac4963f:C001,"expanded bans on high-end chip exports, aiming to hamper China's ability to develop AI and sophisticated computers for its military.",396,528,396,528,2024-02-01 07:57:00,JSONL node_id NEWS:NVDA:20240201:56cfdac4963f; article characters 0-1809,TITLE_AI_HEURISTIC,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:0cbeb67cd9cc5cc9ac03,EVENT:NVDA:2b58c71163f5ca8c3589,EVENT_EVIDENCE,NEWS:NVDA:20240207:a2e1de87a1ae,UNIT:NEWS:NVDA:20240207:a2e1de87a1ae:C005,David Wolber at Gibson Dunn said one of the key goals of Washington’s export controls was to at least slow the development of China’s advanced AI capabilities relative to the US.,158,336,6995,7173,2024-02-07 00:00:00,JSONL node_id NEWS:NVDA:20240207:a2e1de87a1ae; article characters 6837-8615,TITLE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:e43a15353a6245d42188,EVENT:NVDA:67e29d5d8d0ec78f0139,EVENT_EVIDENCE,NEWS:NVDA:20240210:cb69f5d44cd5,UNIT:NEWS:NVDA:20240210:cb69f5d44cd5:C003,"In a typical arrangement, a design partner such as Nvidia would offer intellectual property and technology, but leave the chip fabrication, packaging and additional steps to Taiwan Semiconductor Manufacturing Co.",408,620,3787,3999,2024-02-09 22:12:00,JSONL node_id NEWS:NVDA:20240210:cb69f5d44cd5; article characters 3379-5427,VALIDATED_LEGACY_HINT,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:3bab37db7e16e214e684,EVENT:NVDA:a05d77a65beba215c1f3,EVENT_EVIDENCE,NEWS:NVDA:20240216:5759075b09c2,UNIT:NEWS:NVDA:20240216:5759075b09c2:C001,"Last year, Nvidia had said it would invest in it to speed up training of the Utah-based firm's AI models for drug discovery.",1348,1472,1348,1472,2024-02-15 19:04:00,JSONL node_id NEWS:NVDA:20240216:5759075b09c2; article characters 0-1809,TITLE_AI_HEURISTIC,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:12f6acc086c7c428a97b,EVENT:NVDA:e33daaeda1c4beb61d8d,EVENT_EVIDENCE,NEWS:NVDA:20240219:24aa64d7b27d,UNIT:NEWS:NVDA:20240219:24aa64d7b27d:C002,"Analysts currently project revenue just under $92 billion for the current fiscal year ending in January 2025, a 56% jump from the just-ended fiscal year.",1443,1596,3221,3374,2024-02-19 13:00:00,JSONL node_id NEWS:NVDA:20240219:24aa64d7b27d; article characters 1778-3620,VALIDATED_LEGACY_HINT,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:414a5b3df7eec4519192,EVENT:NVDA:23b4ab8e49ad7565f2fb,EVENT_EVIDENCE,NEWS:NVDA:20240220:ff65f5a6fd59,UNIT:NEWS:NVDA:20240220:ff65f5a6fd59:C002,"Although Home Depot’s quarterly sales surpassed Wall Street’s expectations, Americans’ continued wind-down of pandemic-era home-improvement projects contributed to a revenue decline.",1027,1209,2743,2925,2024-02-20 21:28:00,JSONL node_id NEWS:NVDA:20240220:ff65f5a6fd59; article characters 1716-3837,BODY_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:be76174815642e5908bc,EVENT:NVDA:16cb1b1d07bedfff1b14,EVENT_EVIDENCE,NEWS:NVDA:20240221:2e3a27806e5c,UNIT:NEWS:NVDA:20240221:2e3a27806e5c:C001,"By Feb. 21, 2024 7:13 am ET Listen (53 sec) Nokia NOKIA 0.61%increase; green up pointing triangle and Nvidia NVDA 1.75%increase; green up pointing triangle will work together to develop artificial intelligence solutions within mobile networks. The Finnish network gear maker said Wednesday that under the agreement, it will use Nvidia processors with its software to develop cloud network technology and explore how artificial intelligence can help transform the industry. “As AI is poised to change the landscape of telecommunications infrastructure and services within the mobile operator sector, this collaboration aims to deliver incremental value to end users through the introduction of innovative telco AI services,” it said in a statement. Advertisement",0,761,0,761,2024-02-21 12:13:00,JSONL node_id NEWS:NVDA:20240221:2e3a27806e5c; article characters 0-761,TITLE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:5fad073058f63a2184d3,EVENT:NVDA:fcc4dd5396cbe1786737,EVENT_EVIDENCE,NEWS:NVDA:20240221:2a3cd0f7ef7b,UNIT:NEWS:NVDA:20240221:2a3cd0f7ef7b:C002,Shares of Palo Alto Networks sank 28% after the cybersecurity company cut its revenue outlook for the full year.,934,1046,2681,2793,2024-02-21 21:46:00,JSONL node_id NEWS:NVDA:20240221:2a3cd0f7ef7b; article characters 1747-3157,VALIDATED_LEGACY_HINT,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:f3bd180d90ca3d8e4e75,EVENT:NVDA:b77bf58848e8d1e1b771,EVENT_EVIDENCE,NEWS:NVDA:20240222:2cd99347bd67,UNIT:NEWS:NVDA:20240222:2cd99347bd67:C001,"Instead, Nvidia’s earnings show the strength of spending on infrastructure by companies and countries determined not to be left behind while AI is still in development.",634,802,634,802,2024-02-22 00:50:00,JSONL node_id NEWS:NVDA:20240222:2cd99347bd67; article characters 0-1801,VALIDATED_LEGACY_HINT,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:fccf3c1663843aa1f544,EVENT:NVDA:b77bf58848e8d1e1b771,EVENT_EVIDENCE,NEWS:NVDA:20240223:45ef636cb0eb,UNIT:NEWS:NVDA:20240223:45ef636cb0eb:C002,") Back in the world of computer chips, Nvidia’s earnings show the strength of spending on infrastructure by companies and countries determined not to be left behind while AI is still in development, says the Lex column (for Premium subscribers).",1219,1464,2894,3139,2024-02-23 18:15:00,JSONL node_id NEWS:NVDA:20240223:45ef636cb0eb; article characters 1675-3666,VALIDATED_LEGACY_HINT,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:1b856d7c87ea7a6056dc,EVENT:NVDA:99eaf42802b2870c99f6,EVENT_EVIDENCE,NEWS:NVDA:20240222:e15838bd526b,UNIT:NEWS:NVDA:20240222:e15838bd526b:C002,” Nvidia is expected to share more about those products at its annual AI developers conference next month.,365,471,2240,2346,2024-02-22 05:00:00,JSONL node_id NEWS:NVDA:20240222:e15838bd526b; article characters 1875-4147,TITLE_AI_HEURISTIC,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:aeb33bb31f9ed9d29d1f,EVENT:NVDA:99eaf42802b2870c99f6,EVENT_EVIDENCE,NEWS:NVDA:20240222:a38611520f8c,UNIT:NEWS:NVDA:20240222:a38611520f8c:C001,"49%increase; green up pointing triangle, a Chinese AI chip developer, was up 10% in Shanghai trading, making it one of the top gainers in Asia among companies with market capitalization of more than $5 billion.",701,911,701,911,2024-02-22 06:17:00,JSONL node_id NEWS:NVDA:20240222:a38611520f8c; article characters 0-1846,TITLE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:a966d9d63549e3e6f09b,EVENT:NVDA:99eaf42802b2870c99f6,EVENT_EVIDENCE,NEWS:NVDA:20240222:4d7d713cdb18,UNIT:NEWS:NVDA:20240222:4d7d713cdb18:C001,"22, 2024 3:10 am ET Listen (6 min) Nvidia’s fourth-quarter results showed that massive spending to build artificial intelligence systems remains strong as the chip maker scrambles to meet demand.",16,211,16,211,2024-02-22 08:10:00,JSONL node_id NEWS:NVDA:20240222:4d7d713cdb18; article characters 0-1823,TITLE_AI_HEURISTIC,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:b4bfb1f60ebb37c6e606,EVENT:NVDA:99eaf42802b2870c99f6,EVENT_EVIDENCE,NEWS:NVDA:20240222:eab9aff5a637,UNIT:NEWS:NVDA:20240222:eab9aff5a637:C002,"He added sovereign nations including Japan, Canada and France were becoming larger Nvidia customers as they harness citizen data to create their own AI models.",1387,1546,3030,3189,2024-02-22 14:32:00,JSONL node_id NEWS:NVDA:20240222:eab9aff5a637; article characters 1643-3635,TITLE_AI_HEURISTIC,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:1b868983973f67ca83a2,EVENT:NVDA:99eaf42802b2870c99f6,EVENT_EVIDENCE,NEWS:NVDA:20240222:cdfd9b13093e,UNIT:NEWS:NVDA:20240222:cdfd9b13093e:C001,Meta Platforms Chief Executive Mark Zuckerberg boasted in January that he was planning to buy billions of dollars worth of AI chips from Nvidia this year.,1385,1539,1385,1539,2024-02-22 22:32:00,JSONL node_id NEWS:NVDA:20240222:cdfd9b13093e; article characters 0-1967,TITLE_AI_HEURISTIC,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:346712ad73f977995550,EVENT:NVDA:99eaf42802b2870c99f6,EVENT_EVIDENCE,NEWS:NVDA:20240223:070b12c63e12,UNIT:NEWS:NVDA:20240223:070b12c63e12:C006,"The in-house chips made by the big cloud companies, meanwhile, may cut into Nvidia’s business as they take on more of the work of training the companies’ own AI models.",159,327,8814,8982,2024-02-23 19:00:00,JSONL node_id NEWS:NVDA:20240223:070b12c63e12; article characters 8655-9966,TITLE_AI_HEURISTIC,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:26e0a63c45cae85e4711,EVENT:NVDA:99eaf42802b2870c99f6,EVENT_EVIDENCE,NEWS:NVDA:20240223:9acb5864df8e,UNIT:NEWS:NVDA:20240223:9acb5864df8e:C001,"On Wednesday, after Nvidia turned in a third straight quarter of forecast-beating results, company executives said that supplies were still tight and that a new generation of AI chips that is expected to be launched this year will be supply-constrained.",1414,1667,1414,1667,2024-02-23 21:25:00,JSONL node_id NEWS:NVDA:20240223:9acb5864df8e; article characters 0-1815,TITLE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:e5098bbfff86425e1099,EVENT:NVDA:99eaf42802b2870c99f6,EVENT_EVIDENCE,NEWS:NVDA:20240225:fdd3bf31114c,UNIT:NEWS:NVDA:20240225:fdd3bf31114c:C001,Nvidia built itself into a $2 trillion company by supplying the chips essential for the incredibly complicated work of training artificial-intelligence models.,227,386,227,386,2024-02-25 10:30:00,JSONL node_id NEWS:NVDA:20240225:fdd3bf31114c; article characters 0-1807,TITLE_AI_HEURISTIC,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:5313e7f46edf38a5e998,EVENT:NVDA:1dab3480c57f693e521d,EVENT_EVIDENCE,NEWS:NVDA:20240222:4b1008b1ff68,UNIT:NEWS:NVDA:20240222:4b1008b1ff68:C002,"Exclusive: Two of Goldman Sachs’s top investment bankers have threatened to leave after being excluded from a new operating committee established under chief executive David Solomon, according to people familiar with the matter.",1056,1284,2804,3032,2024-02-22 11:34:00,JSONL node_id NEWS:NVDA:20240222:4b1008b1ff68; article characters 1748-3647,BODY_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:4a154da27b0cff19fa9e,EVENT:NVDA:bf3a123910c73f25790f,EVENT_EVIDENCE,NEWS:NVDA:20240222:d3abf8ced409,UNIT:NEWS:NVDA:20240222:d3abf8ced409:C001,Stephen Witt joined the Nvidia CEO there for breakfast and reported for the New Yorker on Mr.,1130,1223,1130,1223,2024-02-22 21:15:00,JSONL node_id NEWS:NVDA:20240222:d3abf8ced409; article characters 0-1814,VALIDATED_LEGACY_HINT,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:2e426eecae2e45264e2e,EVENT:NVDA:0b7cf698637571825f45,EVENT_EVIDENCE,NEWS:NVDA:20240227:024c81921d9c,UNIT:NEWS:NVDA:20240227:024c81921d9c:C004,"The launch of ChatPG reflected preparation over the past four years, including investment in data foundations, an “AI factory” and the acquisition and development of the right talent, he said.",1318,1510,6615,6807,2024-02-27 11:00:00,JSONL node_id NEWS:NVDA:20240227:024c81921d9c; article characters 5297-7504,TITLE_INVESTMENT_HEURISTIC,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:3aabaaf65a7b53c7e486,EVENT:NVDA:e826b80cfa94298b5f1b,EVENT_EVIDENCE,NEWS:NVDA:20240229:0d47046aa4ac,UNIT:NEWS:NVDA:20240229:0d47046aa4ac:C001,"Microsoft, OpenAI and Nvidia are among the investors backing a Silicon Valley start-up that aims to introduce artificial intelligence-powered humanoid robots to the workforce and transform the global labour market.",0,214,0,214,2024-02-29 13:00:00,JSONL node_id NEWS:NVDA:20240229:0d47046aa4ac; article characters 0-1810,BODY_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:5605702053df8e710c5f,EVENT:NVDA:f7242a804c14c3e42a18,EVENT_EVIDENCE,NEWS:NVDA:20240229:fa57358e8d8a,UNIT:NEWS:NVDA:20240229:fa57358e8d8a:C001,"29, 2024 4:20 pm ET Listen (3 min) Jeff Bezos, Nvidia and Microsoft are betting a humanlike robot could be one of the hot new developments in artificial intelligence.",16,182,16,182,2024-02-29 21:20:00,JSONL node_id NEWS:NVDA:20240229:fa57358e8d8a; article characters 0-2262,TITLE_AI_HEURISTIC,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:ab6d86a991d224798dc5,EVENT:NVDA:89a074beeb20bce0d0df,EVENT_EVIDENCE,NEWS:NVDA:20240306:941706478d19,UNIT:NEWS:NVDA:20240306:941706478d19:C001,What’s next for Nvidia GPUs?,570,598,570,598,2024-03-06 10:30:00,JSONL node_id NEWS:NVDA:20240306:941706478d19; article characters 0-2395,TITLE_AI_HEURISTIC,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:fbf0d1883eaa199df732,EVENT:NVDA:89a074beeb20bce0d0df,EVENT_EVIDENCE,NEWS:NVDA:20240308:207b4cc21045,UNIT:NEWS:NVDA:20240308:207b4cc21045:C003,"to other market segments that are either mature and slow-growing or still dealing with inventory overhangs caused by over-ordering earlier in the pandemic. Even AMD has to contend with sluggish markets for PCs and videogame consoles. And Broadcom now generates 40% of its business from software, thanks to its acquisition of VMware last year. That sort of steady, recurring revenue will put the company in a better position to deal with the chip industry’s notorious cycles. That should come in handy—AI hype won’t last forever. Advertisement",0,542,3554,4096,2024-03-08 11:30:00,JSONL node_id NEWS:NVDA:20240308:207b4cc21045; article characters 3554-4096,TITLE_AI_HEURISTIC,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:75dc1ffd284288ca7555,EVENT:NVDA:89a074beeb20bce0d0df,EVENT_EVIDENCE,NEWS:NVDA:20240311:f54a5a6e8ecb,UNIT:NEWS:NVDA:20240311:f54a5a6e8ecb:C001,"75%increase; green up pointing triangle said its NeMo artificial intelligence platform was created in full compliance with copyright law, after a group of authors filed a class-action complaint saying that the chip maker used some of their books without permission to train its models.",59,344,59,344,2024-03-11 15:54:00,JSONL node_id NEWS:NVDA:20240311:f54a5a6e8ecb; article characters 0-1526,TITLE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:0b2fbf7b9ec5804d9e76,EVENT:NVDA:3a1a4015c5abbd45475f,EVENT_EVIDENCE,NEWS:NVDA:20240310:0435bdc4aec6,UNIT:NEWS:NVDA:20240310:0435bdc4aec6:C001,"Nvidia invested in about three dozen startups last year, according to Dealogic figures, more than tripling its activity from the previous year.",306,449,306,449,2024-03-10 13:00:00,JSONL node_id NEWS:NVDA:20240310:0435bdc4aec6; article characters 0-1805,TITLE_INVESTMENT_HEURISTIC,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:129a98aa2e96600e3d6a,EVENT:NVDA:94ace2645337c77199f5,EVENT_EVIDENCE,NEWS:NVDA:20240315:452d74e3b834,UNIT:NEWS:NVDA:20240315:452d74e3b834:C001,"The launch of the ChatGPT chatbot in late 2022, which captured the public’s attention, has been an undeniable factor given the computing horsepower needed by generative AI services.",457,638,457,638,2024-03-15 10:00:00,JSONL node_id NEWS:NVDA:20240315:452d74e3b834; article characters 0-1845,TITLE_AI_HEURISTIC,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:904c04121028ba630754,EVENT:NVDA:94ace2645337c77199f5,EVENT_EVIDENCE,NEWS:NVDA:20240319:d5f2f952b289,UNIT:NEWS:NVDA:20240319:d5f2f952b289:C003,"The company is releasing a new layer to its Cuda software called “NIM microservices”, which businesses can use to deploy a range of AI models that have been optimised to run on Nvidia’s chips.",154,346,3542,3734,2024-03-19 11:58:00,JSONL node_id NEWS:NVDA:20240319:d5f2f952b289; article characters 3388-5704,TITLE_AI_HEURISTIC,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:4575e75b4165eb1e60d8,EVENT:NVDA:94ace2645337c77199f5,EVENT_EVIDENCE,NEWS:NVDA:20240320:60f2ad5d0df2,UNIT:NEWS:NVDA:20240320:60f2ad5d0df2:C002,"The bigger risk for Nvidia—or at least to the incredible sales momentum it has been enjoying of late—is if the generative AI services being propagated by companies such as Microsoft, Google, Amazon, Meta Platforms and Adobe see tepid demand from consumers and business customers.",1114,1393,2926,3205,2024-03-20 10:00:00,JSONL node_id NEWS:NVDA:20240320:60f2ad5d0df2; article characters 1812-3647,TITLE_AI_HEURISTIC,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:10fd5871a78bf9c7ca9a,EVENT:NVDA:54988ab5d7d20fcde20c,EVENT_EVIDENCE,NEWS:NVDA:20240319:fa71afe3b237,UNIT:NEWS:NVDA:20240319:fa71afe3b237:C001,"O), opens new tab on Monday announced a hardware and software platform for building human-like robots that includes generative artificial intelligence features.",49,209,49,209,2024-03-18 22:08:00,JSONL node_id NEWS:NVDA:20240319:fa71afe3b237; article characters 0-1795,TITLE_AI_HEURISTIC,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:ff07694c31ebeb07b912,EVENT:NVDA:54988ab5d7d20fcde20c,EVENT_EVIDENCE,NEWS:NVDA:20240318:5948aa9bf4d5,UNIT:NEWS:NVDA:20240318:5948aa9bf4d5:C003,"” Nvidia has few competitors and a commanding market share in AI computation—more than 80% of it, according to some estimates—thanks to more than a decade of investment before demand exploded.",935,1127,4428,4620,2024-03-18 23:12:00,JSONL node_id NEWS:NVDA:20240318:5948aa9bf4d5; article characters 3493-5413,TITLE_AI_HEURISTIC,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:715b89fcb8eea9cac390,EVENT:NVDA:0d0b9a81ad6c56702437,EVENT_EVIDENCE,NEWS:NVDA:20240319:1f83f649f21c,UNIT:NEWS:NVDA:20240319:1f83f649f21c:C001,"75%increase; green up pointing triangle next generation of artificial-intelligence chips will be affordably priced to appeal to a wide group of customers, Chief Executive Jensen Huang said Tuesday as he gave a bullish view on AI’s growth.",68,306,68,306,2024-03-19 21:55:00,JSONL node_id NEWS:NVDA:20240319:1f83f649f21c; article characters 0-1864,TITLE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:6b05c0a53654b125659c,EVENT:NVDA:412597668ab39354a605,EVENT_EVIDENCE,NEWS:NVDA:20240320:a8caff418c21,UNIT:NEWS:NVDA:20240320:a8caff418c21:C001,"O), opens new tab stock climbed on Tuesday after the heavyweight chipmaker said its new flagship AI processor is expected to ship later this year and CEO Jensen Huang said he is chasing a data center market potentially greater than $250 billion.",58,303,58,303,2024-03-20 01:05:00,JSONL node_id NEWS:NVDA:20240320:a8caff418c21; article characters 0-1937,TITLE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:e6f75488362106d954f9,EVENT:NVDA:23c007c69bd90f39c42b,EVENT_EVIDENCE,NEWS:NVDA:20240320:17fb11bfe61d,UNIT:NEWS:NVDA:20240320:17fb11bfe61d:C001,"SK Hynix, a major Nvidia supplier, said Tuesday that it plans to supply HBM3E chips to clients from late March, likely ahead of its industry rivals.",1467,1615,1467,1615,2024-03-20 06:27:00,JSONL node_id NEWS:NVDA:20240320:17fb11bfe61d; article characters 0-2123,TITLE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:aa5755161263f4809e99,EVENT:NVDA:640c768bb4c5466b9168,EVENT_EVIDENCE,NEWS:NVDA:20240321:385276b9bad0,UNIT:NEWS:NVDA:20240321:385276b9bad0:C001,"Nvidia has unveiled its latest graphics processing unit (GPU) for artificial intelligence computing as the Silicon Valley company looks to cement its grip on the global market for AI chips, writes Nikkei Asia’s Yifan Yu.",1340,1560,1340,1560,2024-03-21 07:26:00,JSONL node_id NEWS:NVDA:20240321:385276b9bad0; article characters 0-1896,VALIDATED_LEGACY_HINT,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:8704edbba615718f1761,EVENT:NVDA:da7a791f0fe6c88ef858,EVENT_EVIDENCE,NEWS:NVDA:20240326:8afde322bdcd,UNIT:NEWS:NVDA:20240326:8afde322bdcd:C001,"It dominates in the so-called “high-bandwidth memory,” or HBM, market, with SK Hynix currently serving as the exclusive partner to Nvidia’s most advanced graphic-processor units.",1047,1225,1047,1225,2024-03-26 09:19:00,JSONL node_id NEWS:NVDA:20240326:8afde322bdcd; article characters 0-1914,TITLE_INVESTMENT_HEURISTIC,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:fd14b66efba58f28b251,EVENT:NVDA:29c529fdda9889da2791,EVENT_EVIDENCE,NEWS:NVDA:20240403:40fc608630e2,UNIT:NEWS:NVDA:20240403:40fc608630e2:C002,"Brian Edelman, president of the Purdue Research Foundation, said resource considerations also helped to close the SK Hynix deal.",1367,1495,3030,3158,2024-04-03 19:48:00,JSONL node_id NEWS:NVDA:20240403:40fc608630e2; article characters 1663-3655,TITLE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:afe9950d2bbe1ac321dc,EVENT:NVDA:7deb4462dadf26de6026,EVENT_EVIDENCE,NEWS:NVDA:20240418:35e47a1ab968,UNIT:NEWS:NVDA:20240418:35e47a1ab968:C002,"Nvidia’s AI-related chips rely heavily on CoWoS and account for about half of TSMC’s CoWoS capacity, according to research firm TrendForce.",373,512,2047,2186,2024-04-18 13:59:00,JSONL node_id NEWS:NVDA:20240418:35e47a1ab968; article characters 1674-3479,TITLE_AI_HEURISTIC,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:293f87866946bfff7ff7,EVENT:NVDA:564f3ff5fc863017b0a3,EVENT_EVIDENCE,NEWS:NVDA:20240507:3c030a011df0,UNIT:NEWS:NVDA:20240507:3c030a011df0:C001,"public roads since 2018, said the investment would help it fully develop and launch embodied AI products for production vehicles, enabling automakers to upgrade cars to higher levels of driving automation.",892,1097,892,1097,2024-05-07 10:46:00,JSONL node_id NEWS:NVDA:20240507:3c030a011df0; article characters 0-1736,TITLE_INVESTMENT_HEURISTIC,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:b31018e4e432c95b8dc2,EVENT:NVDA:823ad3d98f6469696a3e,EVENT_EVIDENCE,NEWS:NVDA:20240521:7099f7d318a5,UNIT:NEWS:NVDA:20240521:7099f7d318a5:C001,"Engineers at some of Nvidia’s biggest customers are taking aim at Cuda by helping to develop Triton, software that was first released by OpenAI in 2021 and designed to make code run software on a wide range of AI chips.",706,925,706,925,2024-05-21 04:00:00,JSONL node_id NEWS:NVDA:20240521:7099f7d318a5; article characters 0-1950,VALIDATED_LEGACY_HINT,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:dcee2920bbbab185d583,EVENT:NVDA:8fbf78962937aa8702f9,EVENT_EVIDENCE,NEWS:NVDA:20240521:13f6873ea14a,UNIT:NEWS:NVDA:20240521:13f6873ea14a:C002,Neither Amazon nor Nvidia would confirm the value of the future order.,533,603,2288,2358,2024-05-21 13:39:00,JSONL node_id NEWS:NVDA:20240521:13f6873ea14a; article characters 1755-4056,TITLE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:532f97201748b01ee09f,EVENT:NVDA:bf43f672422332b41fb5,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:ECC,UNIT:NVDA:FY2025Q1:ECC:P0774:C005,"We announced a new software product with the introduction of NVIDIA Inference Microservices, or NIM.",1631,1731,12614,12714,2024-05-22T23:38:30Z,DOCX paragraph 774; Presentation; speaker Colette Kress; characters 8528-10880,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:e1173441c2bfeba12189,EVENT:NVDA:bf43f672422332b41fb5,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P036:C001,NIM Inference Microservices ― to speed enterprise app development.,0,66,69839,69905,2024-05-29,PDF page 36; page-text characters 0-197,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:4f6f816a3fa8fd0ea27c,EVENT:NVDA:9ed485f0996089128d9e,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:ECC,UNIT:NVDA:FY2025Q1:ECC:P0774:C006,"AI21, Adept, Cohere, Getty Images, and Shutterstock, and open models from Google, Hugging Face, Meta, Microsoft, Mistral AI, Snowflake and Stability AI. NIMs will be offered as part of our NVIDIA AI enterprise software platform for production deployment in the cloud or on-prem.",0,278,13183,13461,2024-05-22T23:38:30Z,DOCX paragraph 774; Presentation; speaker Colette Kress; characters 10728-13001,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:2d51eeb2852cae44b8a0,EVENT:NVDA:9ed485f0996089128d9e,EVENT_EVIDENCE,NEWS:NVDA:20240523:cf08aa98f420,UNIT:NEWS:NVDA:20240523:cf08aa98f420:C002,"OpenAI used thousands of Nvidia’s AI chips to create ChatGPT, analysts say, and there are few alternatives for the computation-intensive job of creating and deploying such systems.",156,336,1852,2032,2024-05-23 10:29:00,JSONL node_id NEWS:NVDA:20240523:cf08aa98f420; article characters 1696-3712,TITLE_AI_HEURISTIC,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:ab92072f92c6087c81f5,EVENT:NVDA:9ed485f0996089128d9e,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P027:C001,"The Compute & Networking segment includes our Data Center accelerated computing platform; networking; automotive artiﬁcial
+intelligence, or AI, Cockpit, autonomous driving development agreements, and autonomous vehicle solutions; electric vehicle
+computing platforms; Jetson for robotics and other embedded platforms; NVIDIA AI Enterprise and other software; and DGX Cloud.",1489,1862,47481,47854,2024-05-29,PDF page 27; page-text characters 0-2227,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:1eb04e4d97620f214b18,EVENT:NVDA:9ed485f0996089128d9e,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P031:C002,"Fueled by the sustained
+demand for exceptional 3D graphics and the scale of the gaming market, NVIDIA has leveraged its GPU architecture to create
+platforms for scientiﬁc computing, AI, data science, autonomous vehicles, robotics, metaverse and 3D internet applications.",874,1144,56761,57031,2024-05-29,PDF page 31; page-text characters 2068-4307,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:ae218ee80130d737590f,EVENT:NVDA:55e58df1bc02c93f0965,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:ECC,UNIT:NVDA:FY2025Q1:ECC:P0774:C008,"GAAP and non-GAAP operating expenses are expected to be approximately $4 billion and $2.8 billion, respectively. Full year OpEx is expected to grow in the low 40% range.",238,407,17665,17834,2024-05-22T23:38:30Z,DOCX paragraph 774; Presentation; speaker Colette Kress; characters 14972-15842,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:abe4e5167e041eff69fb,EVENT:NVDA:55e58df1bc02c93f0965,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:ECC,UNIT:NVDA:FY2025Q1:ECC:P0774:C007,"Moving to automotive. Revenue was $329 million, up 17% sequentially and up 11% year-on-year. Sequential growth was driven by the ramp of AI Cockpit solutions with global OEM customers and strength in our self-driving platforms. Year-on-year growth was driven primarily by self-driving.",508,793,15808,16093,2024-05-22T23:38:30Z,DOCX paragraph 774; Presentation; speaker Colette Kress; characters 12845-15129,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:dd293bb5e3f4b2eb69c2,EVENT:NVDA:55e58df1bc02c93f0965,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:ECC,UNIT:NVDA:FY2025Q1:ECC:P0774:C006,"Moving to gaming and AI PCs. Gaming revenue of $2.65 billion was down 8% sequentially and up 18% year-on-year, consistent with our outlook for a seasonal decline. The GeForce RTX SUPER GPUs market reception is strong and end demand and channel inventory remained healthy across the product range.",280,576,13463,13759,2024-05-22T23:38:30Z,DOCX paragraph 774; Presentation; speaker Colette Kress; characters 10728-13001,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:bf5519a72122046e7e62,EVENT:NVDA:55e58df1bc02c93f0965,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:ECC,UNIT:NVDA:FY2025Q1:ECC:P0774:C001,"Starting with Data Center. Data Center revenue of $22.6 billion was a record, up 23% sequentially and up 427% year-on-year, driven by continued strong demand for the NVIDIA Hopper GPU computing platform. Compute revenue grew more than 5x and networking revenue more than 3x from last year.",163,452,2618,2907,2024-05-22T23:38:30Z,DOCX paragraph 774; Presentation; speaker Colette Kress; characters 0-2289,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:b5194b6b81fd802b03ff,EVENT:NVDA:55e58df1bc02c93f0965,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:ECC,UNIT:NVDA:FY2025Q1:ECC:P0774:C004,"H200 nearly doubles the inference performance of H100, delivering significant value for production deployments. For example, using Llama 3 with 700 billion parameters, a single NVIDIA HGX H200 server can deliver 24,000 tokens per second, supporting more than 2,400 users at the same time. That means for every $1 spent on NVIDIA HGX H200 servers at current prices per token, an API provider serving Llama 3 tokens can generate $7 in revenue over 4 years.",47,501,8826,9280,2024-05-22T23:38:30Z,DOCX paragraph 774; Presentation; speaker Colette Kress; characters 6324-8685,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:61547d00782756339570,EVENT:NVDA:55e58df1bc02c93f0965,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:ECC,UNIT:NVDA:FY2025Q1:ECC:P0774:C003,"From a product perspective, the vast majority of compute revenue was driven by our Hopper GPU architecture. Demand for Hopper during the quarter continues to increase. Thanks to CUDA algorithm innovations, we've been able to accelerate LLM inference on H100 by up to 3x, which can translate to a 3x cost reduction for serving popular models like Llama 3.",1564,1918,8237,8591,2024-05-22T23:38:30Z,DOCX paragraph 774; Presentation; speaker Colette Kress; characters 4218-6482,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:5c0cb5f166ce4955477a,EVENT:NVDA:55e58df1bc02c93f0965,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P018:C001,"Certain balance sheet components are as follows:
+Apr 28, 2024 Jan 28, 2024
+Inventories (1): (In millions)
+Raw materials $ 1,991 $ 1,719
+Work in process 1,625 1,505
+Finished goods 2,248 2,058
+Total inventories $ 5,864 $ 5,282
+(1) During the ﬁrst quarter of ﬁscal years 2025 and 2024, we recorded an inventory provision of $210 million and $105 million, respectively, in cost of revenue.",820,1205,30281,30666,2024-05-29,PDF page 18; page-text characters 0-1669,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:82ee0435a1ed7046c1e7,EVENT:NVDA:55e58df1bc02c93f0965,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P007:C001,"NVIDIA Corporation and Subsidiaries
+Condensed Consolidated Statements of Cash Flows
+(In millions)
+(Unaudited)
+Three Months Ended
+Apr 28, 2024 Apr 30, 2023
+Cash ﬂows from operating activities:
+Net income $ 14,881 $ 2,043
+Adjustments to reconcile net income to net cash provided by operating activities:
+Stock-based compensation expense 1,011 735
+Depreciation and amortization 410 384
+Realized and unrealized (gains) losses on investments in non-aﬃliated entities, net (69) 14
+Deferred income taxes (1,577) (1,135)
+Other (145) (34)
+Changes in operating assets and liabilities, net of acquisitions:
+Accounts receivable (2,366) (252)
+Inventories (577) 566
+Prepaid expenses and other assets (726) (215)
+Accounts payable (22) 11
+Accrued and other current liabilities 4,202 689
+Other long-term liabilities 323 105
+Net cash provided by operating activities 15,345 2,911
+Cash ﬂows from investing activities:
+Proceeds from maturities of marketable securities 4,004 2,512
+Proceeds from sales of marketable securities 149 —
+Purchases of marketable securities (9,303) (2,801)
+Purchases related to property and equipment and intangible assets (369) (248)
+Acquisitions, net of cash acquired (39) (83)
+Investments in non-aﬃliated entities (135) (221)
+Net cash used in investing activities (5,693) (841)
+Cash ﬂows from ﬁnancing activities:
+Proceeds related to employee stock plans 285 246
+Payments related to repurchases of common stock (7,740) —
+Payments related to tax on restricted stock units (1,752) (507)
+Dividends paid (98) (99)
+Principal payments on property and equipment and intangible assets (40) (20)
+Net cash used in ﬁnancing activities (9,345) (380)
+Change in cash and cash equivalents 307 1,690
+Cash and cash equivalents at beginning of period 7,280 3,389
+Cash and cash equivalents at end of period $ 7,587 $ 5,079
+See accompanying Notes to Condensed Consolidated Financial Statements.",0,1883,9760,11643,2024-05-29,PDF page 7; page-text characters 0-1885,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:8f1b41def02c42fe96b7,EVENT:NVDA:55e58df1bc02c93f0965,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P039:C002,Our overall gross margin increased to 78.4% for the ﬁrst quarter of ﬁscal year 2025 from 64.6% for the ﬁrst quarter of ﬁscal year,508,637,75106,75235,2024-05-29,PDF page 39; page-text characters 2079-3426,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:596dbda6601e03f80470,EVENT:NVDA:55e58df1bc02c93f0965,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P039:C001,"Operating Income by Reportable Segments
+Three Months Ended
+Apr 28, 2024 Apr 30, 2023 $
+Change
+%
+Change
+($ in millions)
+Compute & Networking $ 17,047 $ 2,160 $ 14,887 689 %
+Graphics 1,241 1,046 195 19 %
+All Other (1,379) (1,066) (313) 29 %
+Total $ 16,909 $ 2,140 $ 14,769 690 %
+Compute & Networking revenue ‒ The year-on-year increase was due to higher Data Center revenue.",0,372,72519,72891,2024-05-29,PDF page 39; page-text characters 0-2231,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:725e5ac14ac4c4b1503a,EVENT:NVDA:55e58df1bc02c93f0965,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P029:C001,"Sales to one direct customer, Customer A, represented 13% of total revenue and sales to a second direct customer, Customer B,
+represented 11% of total revenue for the ﬁrst quarter of ﬁscal year 2025, both of which were attributable to the Compute &
+Networking segment.",1227,1495,51094,51362,2024-05-29,PDF page 29; page-text characters 0-1969,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:9cef7bc210e4deab4cec,EVENT:NVDA:55e58df1bc02c93f0965,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P037:C001,"Gaming revenue for the ﬁrst quarter of ﬁscal year 2025 was $2.6 billion, up 18% from a year ago and down 8% from the previous",0,125,70053,70178,2024-05-29,PDF page 37; page-text characters 0-2430,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:45cd48265bc92f3c7dee,EVENT:NVDA:55e58df1bc02c93f0965,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P003:C001,"Net income $ 14,881 $ 2,043",660,687,6000,6027,2024-05-29,PDF page 3; page-text characters 0-917,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:d710af86f44915560dee,EVENT:NVDA:55e58df1bc02c93f0965,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P035:C002,"Large cloud providers continued to drive strong growth as they deploy and ramp NVIDIA AI
+infrastructure at scale, representing mid-40% of our Data Center revenue.",448,610,67877,68039,2024-05-29,PDF page 35; page-text characters 2118-4511,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:47e7a8bcb479862bbbc3,EVENT:NVDA:55e58df1bc02c93f0965,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P004:C001,"NVIDIA Corporation and Subsidiaries
+Condensed Consolidated Statements of Comprehensive Income
+(In millions)
+(Unaudited)
+Three Months Ended
+Apr 28, 2024 Apr 30, 2023
+Net income $ 14,881 $ 2,043
+Other comprehensive loss, net of tax
+Available-for-sale securities:
+Net change in unrealized gain (loss) (128) 17
+Cash ﬂow hedges:
+Net change in unrealized loss (4) (13)
+Reclassiﬁcation adjustments for net realized loss included in net income (4) (11)
+Net change in unrealized loss (8) (24)
+Other comprehensive loss, net of tax (136) (7)
+Total comprehensive income $ 14,745 $ 2,036
+See accompanying Notes to Condensed Consolidated Financial Statements.",0,645,6274,6919,2024-05-29,PDF page 4; page-text characters 0-647,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:43e834cbc690c43a4bcc,EVENT:NVDA:55e58df1bc02c93f0965,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P035:C001,"Revenue was $26.0 billion, up 262% from a year ago and up 18% sequentially.",1830,1905,67141,67216,2024-05-29,PDF page 35; page-text characters 0-2276,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:91fdddd2b2edad0667fe,EVENT:NVDA:55e58df1bc02c93f0965,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P019:C002,"recognized as revenue in future periods, was $1.3 billion as of April 28, 2024. We expect to recognize approximately 38% of this",546,674,33762,33890,2024-05-29,PDF page 19; page-text characters 2069-2915,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:8e5e3242a9ed1db06257,EVENT:NVDA:55e58df1bc02c93f0965,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P030:C001,"Net income $ 14,881 $ 2,043 $ 29,760 $ 4,368 $ 9,752",1116,1168,52969,53021,2024-05-29,PDF page 30; page-text characters 0-1949,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:3190071431d22f6d74b4,EVENT:NVDA:55e58df1bc02c93f0965,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P019:C001,"(2) During the ﬁrst quarter of ﬁscal years 2025 and 2024, we recorded an expense of approximately $183 million and $29 million, respectively, in cost of revenue for",824,988,31971,32135,2024-05-29,PDF page 19; page-text characters 0-2224,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:f75942913153a7fbeba7,EVENT:NVDA:55e58df1bc02c93f0965,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P042:C001,2024 due to growth in revenue. Our accounts receivable balance in the ﬁrst quarter of ﬁscal year 2025 reﬂected $429 million from,767,895,79490,79618,2024-05-29,PDF page 42; page-text characters 0-2250,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:4f34f2b50e818f8bc252,EVENT:NVDA:577c91748bacafe2b33f,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:ECC,UNIT:NVDA:FY2025Q1:ECC:P0774:C008,"GAAP and non-GAAP gross margins are expected to be 74.8% and 75.5%, respectively, plus or minus 50 basis points, consistent with our discussion last quarter. For the full year, we expect gross margins to be in the mid-70s percent range.",0,236,17427,17663,2024-05-22T23:38:30Z,DOCX paragraph 774; Presentation; speaker Colette Kress; characters 14972-15842,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:074546fde162137ecd1b,EVENT:NVDA:577c91748bacafe2b33f,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:ECC,UNIT:NVDA:FY2025Q1:ECC:P0774:C002,"enabling dramatically better autonomous driving capabilities and propelling significant growth for NVIDIA AI infrastructure across the automotive industry. We expect automotive to be our largest enterprise vertical within Data Center this year, driving a multibillion revenue opportunity across on-prem and cloud consumption.",0,325,4589,4914,2024-05-22T23:38:30Z,DOCX paragraph 774; Presentation; speaker Colette Kress; characters 2134-4361,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:4c809b8965fb21205dbd,EVENT:NVDA:577c91748bacafe2b33f,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:ECC,UNIT:NVDA:FY2025Q1:ECC:P0774:C001,"Thanks, Simona. Q1 was another record quarter. Revenue of $26 billion was up 18% sequentially and up 262% year-on-year and well above our outlook of $24 billion.",0,161,2455,2616,2024-05-22T23:38:30Z,DOCX paragraph 774; Presentation; speaker Colette Kress; characters 0-2289,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:271ad264768799f1d82c,EVENT:NVDA:577c91748bacafe2b33f,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:ECC,UNIT:NVDA:FY2025Q1:ECC:P0774:C007,"In Q1, we returned $7.8 billion to shareholders in the form of share repurchases and cash dividends. Today, we announced a 10-for-1 split of our shares with June 10 as the first day of trading on a split-adjusted basis. We are also increasing our dividend by 150%.",1693,1957,16993,17257,2024-05-22T23:38:30Z,DOCX paragraph 774; Presentation; speaker Colette Kress; characters 12845-15129,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:fb1890d7fc9b617c5245,EVENT:NVDA:577c91748bacafe2b33f,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:ECC,UNIT:NVDA:FY2025Q1:ECC:P0774:C004,"Strong networking year-on-year growth was driven by InfiniBand. We experienced a modest sequential decline, which was largely due to the timing of supply, with demand well ahead of what we were able to ship. We expect networking to return to sequential growth in Q2.",1740,2006,10519,10785,2024-05-22T23:38:30Z,DOCX paragraph 774; Presentation; speaker Colette Kress; characters 6324-8685,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:b26026282c105912ed8b,EVENT:NVDA:577c91748bacafe2b33f,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P040:C001,"For ﬁscal year 2025, we expect operating expenses to grow in the low-40% range.",931,1010,76893,76972,2024-05-29,PDF page 40; page-text characters 0-2715,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:5012de2ad9c6efb080a3,EVENT:NVDA:577c91748bacafe2b33f,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P039:C002,"For ﬁscal year 2025, we expect gross margins to be in the mid-70% range.",1272,1344,75870,75942,2024-05-29,PDF page 39; page-text characters 2079-3426,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:4862849a67e27c3313a6,EVENT:NVDA:577c91748bacafe2b33f,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P019:C002,"recognized as revenue in future periods, was $1.3 billion as of April 28, 2024. We expect to recognize approximately 38% of this",546,674,33762,33890,2024-05-29,PDF page 19; page-text characters 2069-2915,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:8c2c50840b9e60453cef,EVENT:NVDA:577c91748bacafe2b33f,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P035:C002,"previous quarter. In our trailing 4 quarters, we estimate that inference drove about 40% of our Data Center revenue. We unveiled",1896,2024,69325,69453,2024-05-29,PDF page 35; page-text characters 2118-4511,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:e266a1d450a6e497ffa9,EVENT:NVDA:40817c1a7abcef460ef3,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:ECC,UNIT:NVDA:FY2025Q1:ECC:P0774:C002,"From a geographic perspective, Data Center revenue continues to diversify as countries around the world invest in sovereign AI.",1622,1749,6211,6338,2024-05-22T23:38:30Z,DOCX paragraph 774; Presentation; speaker Colette Kress; characters 2134-4361,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:0be9e95590a1c18a1368,EVENT:NVDA:cbd3bd61b1eb3a039d04,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:ECC,UNIT:NVDA:FY2025Q1:ECC:P0774:C003,"providers or utilities. Others are sponsoring local cloud partners to provide a shared AI computing platform for public and private sector use. For example, Japan plans to invest more than $740 million in key digital infrastructure providers, including KDDI, Sakura Internet, and SoftBank to build out the nation's sovereign AI infrastructure. France-based Scaleway, a subsidiary of the Iliad Group, is building Europe's most powerful cloud native AI supercomputer. In Italy, Swisscom Group will build the nation's first and most powerful NVIDIA DGX-powered supercomputer to develop the first LLM natively trained in the Italian language. And in Singapore, the National Supercomputer Centre is getting upgraded with NVIDIA Hopper GPUs, while Singtel is building NVIDIA's accelerated AI factories across Southeast Asia.",0,818,6673,7491,2024-05-22T23:38:30Z,DOCX paragraph 774; Presentation; speaker Colette Kress; characters 4218-6482,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:615defd671efbe1723eb,EVENT:NVDA:0a02d4b083ae6197cd0b,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:ECC,UNIT:NVDA:FY2025Q1:ECC:P0774:C001,"Training and inferencing AI on NVIDIA CUDA is driving meaningful acceleration in cloud rental revenue growth, delivering an immediate and strong return on cloud providers' investment. For every $1 spent on NVIDIA AI infrastructure, cloud providers have an opportunity to earn $5 in GPU instant hosting revenue over 4 years.",761,1084,3216,3539,2024-05-22T23:38:30Z,DOCX paragraph 774; Presentation; speaker Colette Kress; characters 0-2289,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:76eb14f4aa4134a9c47c,EVENT:NVDA:8013943de8ac507f26c0,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:ECC,UNIT:NVDA:FY2025Q1:ECC:P0774:C006,"Yesterday, NVIDIA and Microsoft announced AI performance optimizations for Windows to help run LLMs up to 3x faster on NVIDIA GeForce RTX AI PCs.",1152,1297,14335,14480,2024-05-22T23:38:30Z,DOCX paragraph 774; Presentation; speaker Colette Kress; characters 10728-13001,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:dde7a7d2d8afb2326777,EVENT:NVDA:e852a42d8d0d6e131fe7,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:ECC,UNIT:NVDA:FY2025Q1:ECC:P0774:C007,"In Q1, we returned $7.8 billion to shareholders in the form of share repurchases and cash dividends. Today, we announced a 10-for-1 split of our shares with June 10 as the first day of trading on a split-adjusted basis. We are also increasing our dividend by 150%.",1693,1957,16993,17257,2024-05-22T23:38:30Z,DOCX paragraph 774; Presentation; speaker Colette Kress; characters 12845-15129,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:f7326e9d219a29b9c01c,EVENT:NVDA:e852a42d8d0d6e131fe7,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P027:C001,"speciﬁcations, to repurchase up to $14.5 billion additional shares of our common stock. Our share repurchase program aims to",421,545,46413,46537,2024-05-29,PDF page 27; page-text characters 0-2227,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:d60bdb77388789c81a32,EVENT:NVDA:e852a42d8d0d6e131fe7,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P044:C001,The U.S. Inﬂation Reduction Act of 2022 requires a 1% excise tax on certain share repurchases in excess of shares issued for,796,920,83647,83771,2024-05-29,PDF page 44; page-text characters 0-2218,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:bc4428b9e8cc92ec42a1,EVENT:NVDA:e852a42d8d0d6e131fe7,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P042:C001,"Cash used in ﬁnancing activities increased in the ﬁrst quarter of ﬁscal year 2025 compared to the ﬁrst quarter of ﬁscal year 2024,
+mainly due to higher share repurchases and higher tax payments related to RSUs.",1223,1433,79946,80156,2024-05-29,PDF page 42; page-text characters 0-2250,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:498cc1f0723ec0cfb946,EVENT:NVDA:e852a42d8d0d6e131fe7,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P042:C002,"Capital Return to Shareholders
+During the ﬁrst quarter of ﬁscal year 2025, we paid $98 million in quarterly cash dividends.",1247,1370,82068,82191,2024-05-29,PDF page 42; page-text characters 2098-3986,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:e09e366e64bd467fcc92,EVENT:NVDA:e852a42d8d0d6e131fe7,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P019:C001,"NVIDIA Corporation and Subsidiaries
+Notes to Condensed Consolidated Financial Statements (Continued)
+(Unaudited)
+Apr 28, 2024 Jan 28, 2024
+Accrued and Other Current Liabilities: (In millions)
+Taxes payable (1) $ 3,881 $ 296
+Customer program accruals 2,744 2,081
+Excess inventory purchase obligations (2) 1,684 1,655
+Deferred revenue (3) 845 764
+Product warranty and return provisions 643 415
+Accrued payroll and related expenses 639 675
+Unsettled share repurchases 262 187
+Operating leases 246 228
+Licenses and royalties 164 182
+Other 150 199
+Total accrued and other current liabilities $ 11,258 $ 6,682
+(1) We did not make any estimated federal or state tax payments in the ﬁrst quarter and expect our cash taxes to substantially increase in the second quarter as we will
+make two federal and state estimated tax payments.",0,823,31147,31970,2024-05-29,PDF page 19; page-text characters 0-2224,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:c40805caccad84a9edd7,EVENT:NVDA:e852a42d8d0d6e131fe7,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P030:C001,"On May 22, 2024, we also announced an increase in our quarterly cash dividend by 150% from $0.04 per share to $0.10 per share of",1637,1765,53490,53618,2024-05-29,PDF page 30; page-text characters 0-1949,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:572fc7e2d8ff33152c88,EVENT:NVDA:e852a42d8d0d6e131fe7,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P007:C001,"NVIDIA Corporation and Subsidiaries
+Condensed Consolidated Statements of Cash Flows
+(In millions)
+(Unaudited)
+Three Months Ended
+Apr 28, 2024 Apr 30, 2023
+Cash ﬂows from operating activities:
+Net income $ 14,881 $ 2,043
+Adjustments to reconcile net income to net cash provided by operating activities:
+Stock-based compensation expense 1,011 735
+Depreciation and amortization 410 384
+Realized and unrealized (gains) losses on investments in non-aﬃliated entities, net (69) 14
+Deferred income taxes (1,577) (1,135)
+Other (145) (34)
+Changes in operating assets and liabilities, net of acquisitions:
+Accounts receivable (2,366) (252)
+Inventories (577) 566
+Prepaid expenses and other assets (726) (215)
+Accounts payable (22) 11
+Accrued and other current liabilities 4,202 689
+Other long-term liabilities 323 105
+Net cash provided by operating activities 15,345 2,911
+Cash ﬂows from investing activities:
+Proceeds from maturities of marketable securities 4,004 2,512
+Proceeds from sales of marketable securities 149 —
+Purchases of marketable securities (9,303) (2,801)
+Purchases related to property and equipment and intangible assets (369) (248)
+Acquisitions, net of cash acquired (39) (83)
+Investments in non-aﬃliated entities (135) (221)
+Net cash used in investing activities (5,693) (841)
+Cash ﬂows from ﬁnancing activities:
+Proceeds related to employee stock plans 285 246
+Payments related to repurchases of common stock (7,740) —
+Payments related to tax on restricted stock units (1,752) (507)
+Dividends paid (98) (99)
+Principal payments on property and equipment and intangible assets (40) (20)
+Net cash used in ﬁnancing activities (9,345) (380)
+Change in cash and cash equivalents 307 1,690
+Cash and cash equivalents at beginning of period 7,280 3,389
+Cash and cash equivalents at end of period $ 7,587 $ 5,079
+See accompanying Notes to Condensed Consolidated Financial Statements.",0,1883,9760,11643,2024-05-29,PDF page 7; page-text characters 0-1885,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:c8adde08c71a0f52cfe0,EVENT:NVDA:e852a42d8d0d6e131fe7,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P006:C001,Cash dividends declared and paid ($0.04 per common share) — — — — (98) (98),697,772,9018,9093,2024-05-29,PDF page 6; page-text characters 0-1422,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:e25b618a800d10df9a12,EVENT:NVDA:cbd639559926c0fe06e9,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:ECC,UNIT:NVDA:FY2025Q1:ECC:P0774:C004,"H200 nearly doubles the inference performance of H100, delivering significant value for production deployments. For example, using Llama 3 with 700 billion parameters, a single NVIDIA HGX H200 server can deliver 24,000 tokens per second, supporting more than 2,400 users at the same time. That means for every $1 spent on NVIDIA HGX H200 servers at current prices per token, an API provider serving Llama 3 tokens can generate $7 in revenue over 4 years.",47,501,8826,9280,2024-05-22T23:38:30Z,DOCX paragraph 774; Presentation; speaker Colette Kress; characters 6324-8685,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:94ccf16ca3fee124d1d6,EVENT:NVDA:82e20dfa44a8e282c8ca,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:ECC,UNIT:NVDA:FY2025Q1:ECC:P0774:C003,We ramped new products designed specifically for China that don't require export control license.,1248,1345,7921,8018,2024-05-22T23:38:30Z,DOCX paragraph 774; Presentation; speaker Colette Kress; characters 4218-6482,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:4e40b01faf9e939dfdd2,EVENT:NVDA:82e20dfa44a8e282c8ca,EVENT_EVIDENCE,NEWS:NVDA:20240524:5b7eb6ed0734,UNIT:NEWS:NVDA:20240524:5b7eb6ed0734:C002,"""Our data centre revenue in China is down significantly from the level prior to the imposition of the new export control restrictions in October,"" said CFO Colette Kress.",454,624,2144,2314,2024-05-24 03:34:00,JSONL node_id NEWS:NVDA:20240524:5b7eb6ed0734; article characters 1690-3642,VALIDATED_LEGACY_HINT,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:b4853330d8d3f2d9bb78,EVENT:NVDA:82e20dfa44a8e282c8ca,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P033:C003,"and further subject a wider
+range of our products to export restrictions and licensing requirements, negatively impacting our business and ﬁnancial results.",0,156,63749,63905,2024-05-29,PDF page 33; page-text characters 4112-5638,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:8fb6cb357c366135734a,EVENT:NVDA:82e20dfa44a8e282c8ca,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P033:C002,licensing requirement for a subset of A100 and H100 products destined to,0,72,61697,61769,2024-05-29,PDF page 33; page-text characters 2060-4268,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:70b75bba2c89fcfd3bea,EVENT:NVDA:82e20dfa44a8e282c8ca,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P033:C001,"In August 2022, the U.S. government, or the USG, announced licensing requirements that, with certain exceptions, impact exports",1700,1827,61337,61464,2024-05-29,PDF page 33; page-text characters 0-2214,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:e3d7d934bb20396874b1,EVENT:NVDA:82e20dfa44a8e282c8ca,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P048:C002,"issues;
+• rapidly changing technology or customer requirements;
+• the availability of suﬃcient data center capacity and energy for customers to procure;
+• new product introductions and transitions resulting in less demand for existing products;
+• new or unexpected end-use cases;
+• increase in demand for competitive products ;
+• business decisions made by third parties;
+• the demand for accelerated computing or AI-related cloud services;
+• changes that impact the ecosystem for the architectures underlying our products and technologies;
+• the demand for our products; or
+• government actions or changes in governmental policies, such as export controls or increased restrictions on gaming
+usage.",0,699,92883,93582,2024-05-29,PDF page 48; page-text characters 2069-4031,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:4765f150fd2582f5149a,EVENT:NVDA:a40f1e6465d96b25bac2,EVENT_EVIDENCE,NEWS:NVDA:20240523:2da05d6b7a44,UNIT:NEWS:NVDA:20240523:2da05d6b7a44:C002,"Managing that growth will require Nvidia to keep its product transitions smooth, and deftly handle factors outside its control, such as the need for liquid cooling in data centers running the most advanced of the coming Blackwell lineup.",1213,1450,3090,3327,2024-05-23 11:00:00,JSONL node_id NEWS:NVDA:20240523:2da05d6b7a44; article characters 1877-4187,BODY_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:c6aa1e3b8ef8cf9f7899,EVENT:NVDA:1abdd7e0cb1f9c42a59b,EVENT_EVIDENCE,NEWS:NVDA:20240523:148bd2285637,UNIT:NEWS:NVDA:20240523:148bd2285637:C001,"Record sales of artificial intelligence chips sent Nvidia’s revenue soaring 262 per cent in the past quarter, beating lofty expectations, and its chief executive said its blockbuster growth was set to continue this year with the launch of a new line of chips.",0,259,0,259,2024-05-23 13:57:00,JSONL node_id NEWS:NVDA:20240523:148bd2285637; article characters 0-1837,TITLE_FINANCIAL_HEURISTIC,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:5ca517e8210cf8060d12,EVENT:NVDA:cfe4935fbf6406ee032f,EVENT_EVIDENCE,NEWS:NVDA:20240523:2abf4fd69b25,UNIT:NEWS:NVDA:20240523:2abf4fd69b25:C004,"For much of the first year of the AI boom, the focus of investment has been on building, or training, generative AI models, requiring enormous computing ability that is well suited to Nvidia’s chips.",266,465,5542,5741,2024-05-23 20:42:00,JSONL node_id NEWS:NVDA:20240523:2abf4fd69b25; article characters 5276-7142,VALIDATED_LEGACY_HINT,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:6cb9e51b41e3d8f92b7b,EVENT:NVDA:f089a31f23d092fb989e,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P007:C001,"NVIDIA Corporation and Subsidiaries
+Condensed Consolidated Statements of Cash Flows
+(In millions)
+(Unaudited)
+Three Months Ended
+Apr 28, 2024 Apr 30, 2023
+Cash ﬂows from operating activities:
+Net income $ 14,881 $ 2,043
+Adjustments to reconcile net income to net cash provided by operating activities:
+Stock-based compensation expense 1,011 735
+Depreciation and amortization 410 384
+Realized and unrealized (gains) losses on investments in non-aﬃliated entities, net (69) 14
+Deferred income taxes (1,577) (1,135)
+Other (145) (34)
+Changes in operating assets and liabilities, net of acquisitions:
+Accounts receivable (2,366) (252)
+Inventories (577) 566
+Prepaid expenses and other assets (726) (215)
+Accounts payable (22) 11
+Accrued and other current liabilities 4,202 689
+Other long-term liabilities 323 105
+Net cash provided by operating activities 15,345 2,911
+Cash ﬂows from investing activities:
+Proceeds from maturities of marketable securities 4,004 2,512
+Proceeds from sales of marketable securities 149 —
+Purchases of marketable securities (9,303) (2,801)
+Purchases related to property and equipment and intangible assets (369) (248)
+Acquisitions, net of cash acquired (39) (83)
+Investments in non-aﬃliated entities (135) (221)
+Net cash used in investing activities (5,693) (841)
+Cash ﬂows from ﬁnancing activities:
+Proceeds related to employee stock plans 285 246
+Payments related to repurchases of common stock (7,740) —
+Payments related to tax on restricted stock units (1,752) (507)
+Dividends paid (98) (99)
+Principal payments on property and equipment and intangible assets (40) (20)
+Net cash used in ﬁnancing activities (9,345) (380)
+Change in cash and cash equivalents 307 1,690
+Cash and cash equivalents at beginning of period 7,280 3,389
+Cash and cash equivalents at end of period $ 7,587 $ 5,079
+See accompanying Notes to Condensed Consolidated Financial Statements.",0,1883,9760,11643,2024-05-29,PDF page 7; page-text characters 0-1885,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:1bd61feb9c1b5f32626d,EVENT:NVDA:48dd892f9ce0a1faddb8,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P037:C001,"We introduced generative AI for digital humans, NVIDIA ACE for speech and animation, and new RTX technologies; and
+added support for new models.",135,279,70188,70332,2024-05-29,PDF page 37; page-text characters 0-2430,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:a4929eea20c30987d374,EVENT:NVDA:48dd892f9ce0a1faddb8,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P035:C001,"These increases reﬂect higher shipments of the NVIDIA Hopper GPU computing
+platform used for training and inferencing with large language models, recommendation engines, and generative AI applications.",2075,2276,67386,67587,2024-05-29,PDF page 35; page-text characters 0-2276,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:3b6d834d66423dd01a5f,EVENT:NVDA:ee43ccd341c36bb9cb9b,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P023:C001,"Note 12 - Commitments and Contingencies
+Purchase Obligations
+Our purchase obligations reﬂect our commitment to purchase components used to manufacture our products, including long-
+term supply and capacity agreements, certain software and technology licenses, other goods and services and long-lived assets.",279,586,37396,37703,2024-05-29,PDF page 23; page-text characters 0-2735,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:0e326bb68d88a1f9290e,EVENT:NVDA:75b9085692881390bc1e,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P025:C001,"NVIDIA Corporation and Subsidiaries
+Notes to Condensed Consolidated Financial Statements (Continued)
+(Unaudited)
+Litigation
+Securities Class Action and Derivative Lawsuits
+The plaintiﬀs in the putative securities class action lawsuit, captioned 4:18-cv-07669-HSG, initially ﬁled on December 21, 2018 in
+the United States District Court for the Northern District of California, and titled In Re NVIDIA Corporation Securities Litigation, ﬁled
+an amended complaint on May 13, 2020.",0,478,39898,40376,2024-05-29,PDF page 25; page-text characters 0-2212,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:29673c6996cdab317524,EVENT:NVDA:75b9085692881390bc1e,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P025:C002,"The putative derivative lawsuit pending in the United States District Court for the Northern District of California, captioned 4:19-cv-
+00341-HSG, initially ﬁled January 18, 2019 and titled In re NVIDIA Corporation Consolidated Derivative Litigation, was stayed
+pending resolution of the plaintiﬀs’ appeal in the In Re NVIDIA Corporation Securities Litigation action.",387,754,42340,42707,2024-05-29,PDF page 25; page-text characters 2055-4256,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:95e8b4c79f217bb3e7a3,EVENT:NVDA:a00966394d212ded9a21,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P036:C001,NIM Inference Microservices ― to speed enterprise app development. We announced that nine new supercomputers worldwide,0,118,69839,69957,2024-05-29,PDF page 36; page-text characters 0-197,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:8d81f71e16ea72c90195,EVENT:NVDA:67056b3b46447d5aae8a,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P023:C001,"Note 12 - Commitments and Contingencies
+Purchase Obligations
+Our purchase obligations reﬂect our commitment to purchase components used to manufacture our products, including long-
+term supply and capacity agreements, certain software and technology licenses, other goods and services and long-lived assets.",279,586,37396,37703,2024-05-29,PDF page 23; page-text characters 0-2735,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:56ee9e8ebfb41454cca2,EVENT:NVDA:1e8c95869b2c8f9cf5d7,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P033:C001,"The increasing frequency and complexity of newly introduced products could result in quality or
+production issues that could increase inventory provisions, warranty, or other costs or result in product delays.",403,612,60040,60249,2024-05-29,PDF page 33; page-text characters 0-2214,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:cd715a290b10fd99238e,EVENT:NVDA:218951a1370ca1eaa17c,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P046:C002,"We are not provided
+guaranteed wafer, component and capacity supply, and our supply deliveries and production may be non-linear within a quarter",2076,2220,90531,90675,2024-05-29,PDF page 46; page-text characters 2079-4299,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:97dd362bbdd57a4c9ea4,EVENT:NVDA:2412773d5a531410976d,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P039:C001,"Compute GPU grew 497%,
+due to higher shipments of the NVIDIA Hopper GPU computing platform used for training and inferencing with large language
+models, recommendation engines, and generative AI applications.",373,581,72892,73100,2024-05-29,PDF page 39; page-text characters 0-2231,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:046362a3cb85ea9dd96b,EVENT:NVDA:04c1266bd8e3ca9b6408,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P033:C003,"While we work to enhance the resiliency and redundancy of our supply chain, which is currently concentrated in the Asia-Paciﬁc
+region, new and existing export controls or changes to existing export controls could limit alternative manufacturing locations and
+negatively impact our business.",459,749,64208,64498,2024-05-29,PDF page 33; page-text characters 4112-5638,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:e00e95d5cab97a180cf5,EVENT:NVDA:919be6c8c416d23f0408,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P048:C001,"In periods of shortages impacting the semiconductor
+industry and/or limited supply or capacity in our supply chain, the lead times on orders for certain supply may be extended.",799,975,91613,91789,2024-05-29,PDF page 48; page-text characters 0-2221,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:05a71147fd8a7c8ef5da,EVENT:NVDA:12b0af8c5982caed41eb,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P031:C002,including the recently announced Blackwell GPU architecture. We have previously increased our supply and capacity purchases,1884,2007,57771,57894,2024-05-29,PDF page 31; page-text characters 2068-4307,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:6a7adedfa4cd990205c1,EVENT:NVDA:12b0af8c5982caed41eb,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P048:C002,including the recently announced Blackwell GPU architecture. We have previously increased our supply and capacity purchases,957,1080,93840,93963,2024-05-29,PDF page 48; page-text characters 2069-4031,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:5de4773650d3aab13505,EVENT:NVDA:d614c50b262162d86d23,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P031:C003,"The increased purchase
+volumes and number of suppliers and integration of new vendors into our supply chain may create more complexity and execution
+risk.",157,311,58127,58281,2024-05-29,PDF page 31; page-text characters 4151-5313,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:e2ed3c93de8494d137b2,EVENT:NVDA:3e40134625082884b1e2,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P040:C001,"9 %
+The increases in research and development expenses for the ﬁrst quarter of ﬁscal year 2025 were primarily driven by a $482 million
+increase in compensation and beneﬁts, including stock-based compensation, reﬂecting employee growth and compensation
+increases, and a $242 million increase in compute and infrastructure investments.",358,691,76320,76653,2024-05-29,PDF page 40; page-text characters 0-2715,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:0470ca50276d9481cbf1,EVENT:NVDA:1364bad7cb8b3433332a,EVENT_EVIDENCE,DOC:NVDA:FY2025Q1:10Q,UNIT:NVDA:FY2025Q1:10Q:P044:C001,stock. Our share repurchase program aims to oﬀset dilution from shares issued to employees. We may pursue additional share,410,532,83261,83383,2024-05-29,PDF page 44; page-text characters 0-2218,PRIMARY_SOURCE_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0
+EVIDENCE:49bc791c2e6f5c741f16,EVENT:NVDA:dce30986389b528cb1f4,EVENT_EVIDENCE,NEWS:NVDA:20240529:4e4efbdbcac8,UNIT:NEWS:NVDA:20240529:4e4efbdbcac8:C003,"” Dell also has a tight relationship with Nvidia, with Chief Executive Officer Jensen Huang joining Michael Dell onstage at Dell’s annual developer conference last week and singling him out from the audience during the keynote of his own big show in March.",510,766,3941,4197,2024-05-29 09:30:00,JSONL node_id NEWS:NVDA:20240529:4e4efbdbcac8; article characters 3431-4611,BODY_RULE,1,nvidia_fy2025_q1_knowledge_layer_v1.0

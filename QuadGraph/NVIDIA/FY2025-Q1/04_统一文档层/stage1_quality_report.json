@@ -1,0 +1,48 @@
+{
+  "checks": {
+    "actual_document_nodes": 50,
+    "chunks_are_graph_nodes": false,
+    "document_type_counts": {
+      "EARNINGS_CALL": 1,
+      "NEWS": 48,
+      "SEC_10Q": 1
+    },
+    "documents_with_units": 50,
+    "ecc_qa_rounds": 11,
+    "ecc_source_paragraph_range": [
+      768,
+      815
+    ],
+    "expected_document_nodes": 50,
+    "extraction_units": 275,
+    "future_nodes_after_graph_as_of": 0,
+    "sec_blank_pages": [
+      16,
+      22,
+      24,
+      26,
+      28,
+      41
+    ],
+    "sec_pdf_pages": 62,
+    "unique_document_node_ids": 50,
+    "unique_extraction_unit_ids": 275
+  },
+  "completed_at_utc": "2026-10-21T07:22:00.216604+00:00",
+  "dataset_version": "nvidia_fy2025_q1_document_layer_v1.0",
+  "errors": [],
+  "graph_as_of": "2024-05-29",
+  "news_details": {
+    "news_nodes": 48,
+    "temporal_role_counts": {
+      "DISCLOSURE_DAY": 1,
+      "IN_FISCAL_QUARTER": 39,
+      "POST_QUARTER_PRE_DISCLOSURE": 8
+    }
+  },
+  "schema_version": "1.0.0",
+  "status": "PASS",
+  "warnings": [
+    "SEC PDF contains visually verified blank pages: 16, 22, 24, 26, 28, 41"
+  ]
+}

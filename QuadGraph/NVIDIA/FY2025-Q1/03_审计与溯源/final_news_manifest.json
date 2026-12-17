@@ -1,0 +1,29 @@
+{
+  "files": [
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q1\\01_最终新闻节点\\nvidia_fy2025_q1_news_nodes.jsonl",
+      "sha256": "0f92b77ae2b1a2b54b6114800542d44a77ad05f214a376c7d0c2e6e6475ed68e",
+      "bytes": 328544
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q1\\01_最终新闻节点\\nvidia_fy2025_q1_news_nodes.csv",
+      "sha256": "899e827b05954707cbd69f269bf3e25d0f4b8ca544454a74b7cb6a80b9421a6d",
+      "bytes": 292585
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q1\\02_后续知识抽取\\news_relation_candidates.csv",
+      "sha256": "681318eb7cd44750aa8714e6b50177de7153aacd061328355caa4080c98a2f72",
+      "bytes": 48980
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q1\\03_审计与溯源\\final_news_selection_decisions.csv",
+      "sha256": "9a7493634fd8a99c0d1f393ab5361e670ac494b5878df3625723e62781536e56",
+      "bytes": 14267
+    },
+    {
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q1\\03_审计与溯源\\final_news_summary.json",
+      "sha256": "d3b7629022864de15dea178b4477c06cbd8199da308feba492f1fc1e08a0d108",
+      "bytes": 1299
+    }
+  ]
+}
