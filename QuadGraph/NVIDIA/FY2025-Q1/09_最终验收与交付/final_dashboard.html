@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NVIDIA FY2025 Q1 QuadGraph final delivery</title>
+<style>
+body{font-family:Arial,"Microsoft YaHei",sans-serif;margin:0;background:#f5f8fb;color:#173247}
+main{max-width:1180px;margin:0 auto;padding:36px 28px 64px} h1{font-size:30px;margin:0 0 8px}
+.sub{color:#5d7180;margin-bottom:24px} .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0 30px}
+.card{background:white;border:1px solid #dfe8ee;border-radius:12px;padding:18px} .card b{font-size:28px;display:block;margin-top:8px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px} figure{background:white;border:1px solid #dfe8ee;border-radius:12px;padding:14px;margin:0}
+img{width:100%;height:auto} table{width:100%;border-collapse:collapse;background:white;margin-top:18px}
+th,td{padding:10px 12px;border-bottom:1px solid #e5edf2;text-align:left;font-size:14px} th{background:#edf3f7}
+.ok{color:#237a57;font-weight:bold} .note{background:#fff4d7;border-left:4px solid #d49a21;padding:14px 16px;margin-top:24px}
+@media(max-width:800px){.cards,.grid{grid-template-columns:1fr}}
+</style></head><body><main>
+<h1>NVIDIA FY2025 Q1 QuadGraph final delivery</h1><div class="sub">News window: 2024-01-29 to the SEC filing date 2024-05-29. Post-quarter news is retained as pre-disclosure context. Graph cutoff: 2024-05-29 23:59:59 UTC.</div>
+<div class="cards"><div class="card">Nodes<b>271</b></div><div class="card">Edges<b>1,773</b></div><div class="card">Communities<b>11</b></div><div class="card">Checks passed<b class="ok">25/25</b></div></div>
+<div class="grid"><figure><img src="figures/01_four_layer_counts.png" alt="Four-layer node counts"></figure><figure><img src="figures/02_community_document_counts.png" alt="Community sizes"></figure><figure><img src="figures/03_retrieval_benchmark.png" alt="Retrieval benchmark"></figure><figure><img src="figures/04_representative_evidence_paths.png" alt="Evidence paths"></figure><figure><img src="figures/05_financial_four_layer_local_subgraph.png" alt="Real four-layer financial subgraph"></figure><figure><img src="figures/06_real_multidocument_quadgraph.png" alt="Real multi-document QuadGraph subgraph"></figure></div>
+<h2>Representative evidence paths</h2><table><thead><tr><th>ID</th><th>Question</th><th>Result</th><th>Status</th></tr></thead><tbody><tr><td>P01_FINANCIAL_RESULTS</td><td>What was NVIDIA&#x27;s FY2025 Q1 total revenue?</td><td>26044 USD_MILLIONS</td><td>SOURCE_VERIFIED</td></tr><tr><td>P02_REVENUE_GUIDANCE</td><td>What total revenue guidance did NVIDIA give for FY2025 Q2?</td><td>27440-28560 USD_MILLIONS</td><td>SOURCE_VERIFIED</td></tr><tr><td>P03_BLACKWELL_SUPPLY_CHAIN</td><td>What supply-chain change affected NVIDIA Blackwell?</td><td>Blackwell</td><td>AUTO_VERIFIED_PRIMARY_SOURCE</td></tr><tr><td>P04_EXPORT_CONTROLS</td><td>What export-control event affected NVIDIA during FY2025 Q1?</td><td>Export controls</td><td>AUTO_VERIFIED_MULTI_SOURCE</td></tr></tbody></table>
+<div class="note"><b>Interpretation boundary.</b> Community nodes are candidate retrieval structures. Candidate events remain marked for review. This delivery does not train a GFM, generate an LLM answer, or validate cross-company generalization.</div>
+</main></body></html>

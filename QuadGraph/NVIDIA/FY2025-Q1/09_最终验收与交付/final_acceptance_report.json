@@ -1,0 +1,64 @@
+{
+  "counts": {
+    "attribute_edges": 216,
+    "attribute_evidence_spans": 79,
+    "attributes": 78,
+    "benchmark_passed": 16,
+    "benchmark_queries": 16,
+    "candidate_events": 29,
+    "communities": 11,
+    "documents": 50,
+    "entities": 73,
+    "event_evidence_spans": 119,
+    "events": 59,
+    "evidence_spans": 198,
+    "extraction_units": 275,
+    "indexed_edges": 1773,
+    "indexed_nodes": 271,
+    "knowledge_edges": 1044,
+    "knowledge_nodes": 132,
+    "neo4j_edges": 1773,
+    "neo4j_nodes": 271,
+    "news_documents": 48,
+    "primary_documents": 2,
+    "representative_paths": 4,
+    "unified_edges": 1773,
+    "unified_nodes": 271
+  },
+  "delivery_version": "nvidia_fy2025_q1_delivery_v1.0",
+  "evidence_audit": {
+    "error_ids": [],
+    "errors": 0,
+    "total": 198
+  },
+  "generated_at": "2026-10-21T07:32:52Z",
+  "layer_counts": {
+    "ATTRIBUTE": 78,
+    "COMMUNITY": 11,
+    "DOCUMENT": 50,
+    "KNOWLEDGE": 132
+  },
+  "limitations": [
+    "Single-company, single-quarter validation only.",
+    "The retrieval benchmark is an in-domain functional smoke test, not a general QA accuracy estimate.",
+    "Community nodes are candidate retrieval structures and are not causal relations.",
+    "No GFM training, downstream G-Reasoner evaluation, or delisting prediction is included.",
+    "News spans the fiscal-period start through the SEC filing date; post-quarter records are context-only and excluded from current-quarter label training."
+  ],
+  "quality_checks": {
+    "passed": 25,
+    "total": 25
+  },
+  "representative_paths": [
+    "P01_FINANCIAL_RESULTS",
+    "P02_REVENUE_GUIDANCE",
+    "P03_BLACKWELL_SUPPLY_CHAIN",
+    "P04_EXPORT_CONTROLS"
+  ],
+  "retrieval_benchmark": {
+    "hit_rate": 1.0,
+    "passed": 16,
+    "total": 16
+  },
+  "verification_status": "VERIFIED"
+}

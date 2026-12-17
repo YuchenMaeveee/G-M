@@ -1,0 +1,367 @@
+{
+  "delivery_version": "nvidia_fy2025_q1_delivery_v1.0",
+  "excluded_volatile_files": [
+    "Stage-level source_manifest.json files",
+    "Stage-level stage*_quality_report.json files",
+    "These reports contain run timestamps and are independently checked by final_acceptance_report.json."
+  ],
+  "file_count": 59,
+  "files": [
+    {
+      "relative_path": "00_配置与说明/final_acceptance_config.json",
+      "role": "config",
+      "sha256": "ae7a12ce8d993ee65ce87d9f59d43cca6a206b3c290774e7d93a8d143d1667df",
+      "size_bytes": 1054
+    },
+    {
+      "relative_path": "04_统一文档层/README.md",
+      "role": "stage_artifact",
+      "sha256": "8d5c5a36dca4af3535de66c47a100683a5330a4ab02294a19b815b6e789dccf8",
+      "size_bytes": 1241
+    },
+    {
+      "relative_path": "04_统一文档层/document_nodes.csv",
+      "role": "stage_artifact",
+      "sha256": "edb14731d091e603050dcdf8f1c83e94aaa8b94c2a03e659e281153908ff06a0",
+      "size_bytes": 57348
+    },
+    {
+      "relative_path": "04_统一文档层/document_nodes.jsonl",
+      "role": "stage_artifact",
+      "sha256": "ace1d735e4dd3df85019e7576a18a41e5e4f6c8e6538c6ee8a44b572b16d894d",
+      "size_bytes": 540572
+    },
+    {
+      "relative_path": "04_统一文档层/extraction_units.jsonl",
+      "role": "stage_artifact",
+      "sha256": "20671839c363f600e8006aeab55633466da9e2acfc9ed24499e8c8bfa754579e",
+      "size_bytes": 726834
+    },
+    {
+      "relative_path": "05_知识图谱层/entity_mentions.jsonl",
+      "role": "stage_artifact",
+      "sha256": "a1023f619749a053f690f1897e140f599707e94f2c13633e582f24427444c121",
+      "size_bytes": 2756614
+    },
+    {
+      "relative_path": "05_知识图谱层/entity_nodes.csv",
+      "role": "stage_artifact",
+      "sha256": "81b5ea1e780459d68c7dab8ac8345c10b8cd1e2028184e960f0bb02eb144828b",
+      "size_bytes": 19107
+    },
+    {
+      "relative_path": "05_知识图谱层/event_mentions.jsonl",
+      "role": "stage_artifact",
+      "sha256": "905aea33677d7a470872519b88d1f043c45a2e68af08dda4c13e535130efdfd0",
+      "size_bytes": 158650
+    },
+    {
+      "relative_path": "05_知识图谱层/event_nodes.csv",
+      "role": "stage_artifact",
+      "sha256": "9061a1ecef4f3232cd7cfba2d440dc85c925dffb0df4670bfe374ce7332e11b1",
+      "size_bytes": 31913
+    },
+    {
+      "relative_path": "05_知识图谱层/evidence_spans.csv",
+      "role": "stage_artifact",
+      "sha256": "c5827a4fdbc06f93048895acef21b0d9f57f24b7a2dd7ed9bfd0d2887a407796",
+      "size_bytes": 67327
+    },
+    {
+      "relative_path": "05_知识图谱层/knowledge_edges.csv",
+      "role": "stage_artifact",
+      "sha256": "414f42f198a4516784eee673089d67379a2c60f199810bf01281f9d10ff82ae9",
+      "size_bytes": 361176
+    },
+    {
+      "relative_path": "05_知识图谱层/review_queue.csv",
+      "role": "stage_artifact",
+      "sha256": "40bb613049b1a0866bfa4d7f821e829f014f38c7f71dfd9d081c8b947c8525d3",
+      "size_bytes": 14413
+    },
+    {
+      "relative_path": "06_属性层/README.md",
+      "role": "stage_artifact",
+      "sha256": "efab9f2284dc6dcd0df3913385f676c49cf4d381020044e63324fd268bf4e4f4",
+      "size_bytes": 284
+    },
+    {
+      "relative_path": "06_属性层/attribute_assertions.jsonl",
+      "role": "stage_artifact",
+      "sha256": "843c25cf40986ecdcd985f46e310a28e3da071777c278553ddb95af1e34d1fda",
+      "size_bytes": 25147
+    },
+    {
+      "relative_path": "06_属性层/attribute_edges.csv",
+      "role": "stage_artifact",
+      "sha256": "1db99287fc24164eed6f47599f70be6cdbd3e1a75b1cd5534a4ab04dd5786f13",
+      "size_bytes": 48738
+    },
+    {
+      "relative_path": "06_属性层/attribute_evidence_spans.csv",
+      "role": "stage_artifact",
+      "sha256": "18ea5370f53397e6267bf5e1ab5e2cb1eda1d3a95af0b6efefd539067c705f49",
+      "size_bytes": 31729
+    },
+    {
+      "relative_path": "06_属性层/attribute_nodes.csv",
+      "role": "stage_artifact",
+      "sha256": "18a8cce79ebd057c0ad28e66aae4abea1fb49a121742eae68dc7e5327483689d",
+      "size_bytes": 39861
+    },
+    {
+      "relative_path": "06_属性层/metric_dictionary.csv",
+      "role": "stage_artifact",
+      "sha256": "2fdffb8f4887233e10995137bf8c3a604a1c42b548e1c706d0cff2eb15abf418",
+      "size_bytes": 12044
+    },
+    {
+      "relative_path": "06_属性层/reconciliation_report.csv",
+      "role": "stage_artifact",
+      "sha256": "2a9f0ba27354d12bb069434597a289492c2598c25d44c6c8a3dca65d67062f58",
+      "size_bytes": 511
+    },
+    {
+      "relative_path": "07_社区层与四层整合/community_document_edges.csv",
+      "role": "stage_artifact",
+      "sha256": "2af2de72e7b227eb1659790e7e658f45a7ce85e5f71748d860869a4225f9d595",
+      "size_bytes": 10183
+    },
+    {
+      "relative_path": "07_社区层与四层整合/community_evidence_links.csv",
+      "role": "stage_artifact",
+      "sha256": "7815c3426ad7346f95166a0ab4d0ec7adde431c61cadaa281707491d5e0f2502",
+      "size_bytes": 1500649
+    },
+    {
+      "relative_path": "07_社区层与四层整合/community_feature_summary.csv",
+      "role": "stage_artifact",
+      "sha256": "36c89356bcec28ce2d80d462fdb88824c9a3ec2327c48f4986802f9acbc5de71",
+      "size_bytes": 65556
+    },
+    {
+      "relative_path": "07_社区层与四层整合/community_member_edges.csv",
+      "role": "stage_artifact",
+      "sha256": "7862670f19ca403e73c1beb9d87706cc6e907a7979b49c5d74cbdc9f7d87ece3",
+      "size_bytes": 273145
+    },
+    {
+      "relative_path": "07_社区层与四层整合/community_nodes.csv",
+      "role": "stage_artifact",
+      "sha256": "ce05993dd1768e4338c8bd035dfc74241c06a4343c25d36cd7272ae9316d4590",
+      "size_bytes": 8160
+    },
+    {
+      "relative_path": "07_社区层与四层整合/community_relation_edges.csv",
+      "role": "stage_artifact",
+      "sha256": "c05a10e9faa9dd25648d82b7330037e2b406b4188ed74df62fe0030194b664a8",
+      "size_bytes": 12667
+    },
+    {
+      "relative_path": "07_社区层与四层整合/community_summaries.jsonl",
+      "role": "stage_artifact",
+      "sha256": "e309e8f43d25af7313c8c489f055702c27edf1ce72879f542dd7b600e7bcfa77",
+      "size_bytes": 15198
+    },
+    {
+      "relative_path": "07_社区层与四层整合/document_community_assignments.csv",
+      "role": "stage_artifact",
+      "sha256": "69b0470485022905f427a8111a0ad07f6e5ce4357499faaa832c9d17165fb9e9",
+      "size_bytes": 12193
+    },
+    {
+      "relative_path": "07_社区层与四层整合/document_similarity_edges.csv",
+      "role": "stage_artifact",
+      "sha256": "7e342cc4db9fe933eeb6570b38b4d75ebfbe4acb671f11c65dd7912e9bac1547",
+      "size_bytes": 352372
+    },
+    {
+      "relative_path": "07_社区层与四层整合/feature_catalog.jsonl",
+      "role": "stage_artifact",
+      "sha256": "3c4a9d24fa2a80755940bea840b4695458390b60c54701430919a098e29d1df3",
+      "size_bytes": 71271
+    },
+    {
+      "relative_path": "07_社区层与四层整合/unified_edge_registry.csv",
+      "role": "stage_artifact",
+      "sha256": "12699576fc797cafcfca31b07027b52e64e7ee56731bb24ecb4d8e21f07845ec",
+      "size_bytes": 383090
+    },
+    {
+      "relative_path": "07_社区层与四层整合/unified_node_registry.csv",
+      "role": "stage_artifact",
+      "sha256": "6daed6d969b67f31b2ef52459ddd96d5990007d6a9899f2a66aef46d2b40601e",
+      "size_bytes": 64836
+    },
+    {
+      "relative_path": "08_检索与图数据库接口/README.md",
+      "role": "stage_artifact",
+      "sha256": "7567b5272180440d2aa46e09fd51773299ded3aff890c4c8ef5f3ec5fca2bbc8",
+      "size_bytes": 2940
+    },
+    {
+      "relative_path": "08_检索与图数据库接口/benchmark_expected_nodes.csv",
+      "role": "stage_artifact",
+      "sha256": "ebe67174e0384c17af56d8e8293f533652ee100330877e98b979f57bda213111",
+      "size_bytes": 2463
+    },
+    {
+      "relative_path": "08_检索与图数据库接口/benchmark_queries.jsonl",
+      "role": "stage_artifact",
+      "sha256": "7e14a314b7b375d31f4b4acf8bb1141088c2f3300c3a29c4d33a3ef30c051819",
+      "size_bytes": 3693
+    },
+    {
+      "relative_path": "08_检索与图数据库接口/benchmark_results.jsonl",
+      "role": "stage_artifact",
+      "sha256": "8c524deb883d8c405f2ec0ccc987840b24c00d69ef37e059e97b1c2a8a2ce315",
+      "size_bytes": 3131322
+    },
+    {
+      "relative_path": "08_检索与图数据库接口/benchmark_retrieval_paths.csv",
+      "role": "stage_artifact",
+      "sha256": "f47db8de22e2a17f29ca9f307f34af7dfebc7e4e861bd7456c14343ad5eb77db",
+      "size_bytes": 4297
+    },
+    {
+      "relative_path": "08_检索与图数据库接口/benchmark_summary.csv",
+      "role": "stage_artifact",
+      "sha256": "462f05aab2f1a9593baad084680d99eba05bc3c43985f7854a843302ee61a789",
+      "size_bytes": 3877
+    },
+    {
+      "relative_path": "08_检索与图数据库接口/edge_query_index.csv",
+      "role": "stage_artifact",
+      "sha256": "582f8efa5fcbfa1ff7270a820d3b1e4fb639f67e5915969afe025cee23f53cbd",
+      "size_bytes": 803168
+    },
+    {
+      "relative_path": "08_检索与图数据库接口/neo4j_constraints.cypher",
+      "role": "stage_artifact",
+      "sha256": "303e12eee3cc0a47dd8e729ca4e3b2fe7e907c295b22dd16c7f16a85ffd50a61",
+      "size_bytes": 326
+    },
+    {
+      "relative_path": "08_检索与图数据库接口/neo4j_nodes.csv",
+      "role": "stage_artifact",
+      "sha256": "db37a4fdb64c3505527d28b949755688a17b628f7816f8c451e7b3caee1775b4",
+      "size_bytes": 69151
+    },
+    {
+      "relative_path": "08_检索与图数据库接口/neo4j_relationships.csv",
+      "role": "stage_artifact",
+      "sha256": "8760f68b08a88df5807d6872410f04b95c2b58f95182baef92a58714c3c0e4c5",
+      "size_bytes": 364047
+    },
+    {
+      "relative_path": "08_检索与图数据库接口/node_search_index.csv",
+      "role": "stage_artifact",
+      "sha256": "109a94379a2cc72ed2b2966792a18bcbf5710f1f5b123f4956fe1a7df88dc80e",
+      "size_bytes": 592704
+    },
+    {
+      "relative_path": "09_最终验收与交付/FINAL_COMPLETION_REPORT.md",
+      "role": "final_artifact",
+      "sha256": "e0492f252b633c9cc4dce30230e0f6ae0d3e7664c6b0d4327e35662e7b94be60",
+      "size_bytes": 3815
+    },
+    {
+      "relative_path": "09_最终验收与交付/README.md",
+      "role": "final_artifact",
+      "sha256": "dd11fd724e91d5fc64b02af1495b926c7e9d180d1c5c970db54eaae0b3f418d2",
+      "size_bytes": 479
+    },
+    {
+      "relative_path": "09_最终验收与交付/figures/01_four_layer_counts.png",
+      "role": "final_artifact",
+      "sha256": "fd249076f824e15e0625b08a0755e0a7220456a643d299d373d7730fb9cbcfe2",
+      "size_bytes": 53045
+    },
+    {
+      "relative_path": "09_最终验收与交付/figures/02_community_document_counts.png",
+      "role": "final_artifact",
+      "sha256": "ccd4419e0752f933b5b8bc484689de2380661c73604a5200d1da4bde4a11c883",
+      "size_bytes": 120933
+    },
+    {
+      "relative_path": "09_最终验收与交付/figures/03_retrieval_benchmark.png",
+      "role": "final_artifact",
+      "sha256": "e1162c3d5ee9421a01524885faed588270f7f5aab2c1c9fa1e45ec13b1c3e495",
+      "size_bytes": 115002
+    },
+    {
+      "relative_path": "09_最终验收与交付/figures/04_representative_evidence_paths.png",
+      "role": "final_artifact",
+      "sha256": "9536283a548a0b9b1c4988623abd949f3f47b9c6d26c9caf9fe69c5e8c5004fc",
+      "size_bytes": 226296
+    },
+    {
+      "relative_path": "09_最终验收与交付/figures/05_financial_four_layer_local_subgraph.png",
+      "role": "final_artifact",
+      "sha256": "31ba62ac57de52bd80ecbb2f293c84a61b2f9d28de1c00f0733f1cc0bd8cd9b4",
+      "size_bytes": 341620
+    },
+    {
+      "relative_path": "09_最终验收与交付/figures/06_real_multidocument_quadgraph.png",
+      "role": "final_artifact",
+      "sha256": "1029ee72a7a6d6c45032b6bcb1e03d267b7cf6974d2bd09c034583f044d7cf34",
+      "size_bytes": 411213
+    },
+    {
+      "relative_path": "09_最终验收与交付/final_acceptance_report.json",
+      "role": "final_artifact",
+      "sha256": "517af32141b6bcf5f3b0d25b2c44af16003ed77ff2e904a3466c56e13271db70",
+      "size_bytes": 1873
+    },
+    {
+      "relative_path": "09_最终验收与交付/final_dashboard.html",
+      "role": "final_artifact",
+      "sha256": "0a950c70d85c2b7df4f8644ec5cd7e64e39b659ac03219be68ae1b2e51f8a480",
+      "size_bytes": 3366
+    },
+    {
+      "relative_path": "09_最终验收与交付/final_quality_checks.csv",
+      "role": "final_artifact",
+      "sha256": "b5f0146f8e4737256f4569ff7b4648bd11e9a1c9b6c07eedc06b5cf18517ea94",
+      "size_bytes": 2173
+    },
+    {
+      "relative_path": "09_最终验收与交付/final_statistics.csv",
+      "role": "final_artifact",
+      "sha256": "88f29d78ffcd872e77d920f822300379eafd5ec07395e524568f1d758f2f5d41",
+      "size_bytes": 905
+    },
+    {
+      "relative_path": "09_最终验收与交付/representative_evidence_paths.csv",
+      "role": "final_artifact",
+      "sha256": "cbcc0551ffa54570c12577f593fa451786b0182c25817bc6881d51c1def221e0",
+      "size_bytes": 8098
+    },
+    {
+      "relative_path": "90_可复现代码/scripts/build_stage5_retrieval.py",
+      "role": "program",
+      "sha256": "95a21ff1541d066bf0aff101cba3fdd8d3d15966f70762a9296ec232270c6155",
+      "size_bytes": 37851
+    },
+    {
+      "relative_path": "90_可复现代码/scripts/build_stage6_delivery.py",
+      "role": "program",
+      "sha256": "8a85d3e91b5b09085123869c87bc96e661e2d42d4e38c4554e8d75e097d4da00",
+      "size_bytes": 42717
+    },
+    {
+      "relative_path": "90_可复现代码/scripts/quadgraph_retrieval.py",
+      "role": "program",
+      "sha256": "d6cfcce048e0507a162979b9e5b6ef29454aa9b3f3a359fdee8b791f8e879d9c",
+      "size_bytes": 15682
+    },
+    {
+      "relative_path": "90_可复现代码/scripts/render_nvidia_quadgraph.py",
+      "role": "program",
+      "sha256": "2fc1f58861d0958b8c4572e3d260e4872b248e0638a0fcfb13827adc35d72325",
+      "size_bytes": 11851
+    }
+  ],
+  "generated_at": "2026-10-21T07:32:52Z",
+  "verification_status": "VERIFIED"
+}
