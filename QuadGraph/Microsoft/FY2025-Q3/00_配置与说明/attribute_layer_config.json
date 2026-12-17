@@ -1,0 +1,40 @@
+{
+  "dataset_version": "microsoft_fy2025_q3_attribute_layer_v1.0",
+  "quarter_id": "MICROSOFT_FY2025_Q3",
+  "company_id": "COMPANY:MSFT",
+  "graph_as_of": "2025-04-30T23:59:59Z",
+  "inputs": {
+    "document_nodes": "04_统一文档层/document_nodes.jsonl",
+    "extraction_units": "04_统一文档层/extraction_units.jsonl",
+    "entity_nodes": "05_知识图谱层/entity_nodes.csv",
+    "event_nodes": "05_知识图谱层/event_nodes.csv"
+  },
+  "output_directory": "06_属性层",
+  "source_hierarchy": [
+    {"document_type": "SEC_10Q", "priority": 100, "use": "精确历史财务数值与资产负债数据"},
+    {"document_type": "EARNINGS_CALL", "priority": 80, "use": "交叉印证、管理层分部数据及下一季度指引"},
+    {"document_type": "NEWS", "priority": 0, "use": "不生成正式数值属性"}
+  ],
+  "normalization": {
+    "currency": "USD",
+    "monetary_unit": "USD_MILLIONS",
+    "share_count_unit": "SHARES_MILLIONS",
+    "percentage_unit": "PERCENT",
+    "per_share_unit": "USD_PER_SHARE",
+    "cash_outflow_policy": "以正数保存支出规模，并标注 OUTFLOW_POSITIVE_MAGNITUDE",
+    "guidance_policy": "范围保留上下限，定性指引保留原文"
+  },
+  "reconciliation": {
+    "monetary_absolute_tolerance_usd_millions": 600.0,
+    "percentage_absolute_tolerance": 0.2,
+    "per_share_absolute_tolerance": 0.011
+  },
+  "quality_gates": {
+    "require_exact_evidence_offsets": true,
+    "require_evidence_for_every_attribute": true,
+    "require_company_edge_for_every_attribute": true,
+    "reject_news_as_formal_attribute_source": true,
+    "reject_future_available_time": true,
+    "reject_orphan_edges": true
+  }
+}
