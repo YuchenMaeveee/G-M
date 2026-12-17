@@ -1,0 +1,21 @@
+{
+  "baseline": "None",
+  "checkpoint_path": "D:\\G-M\\outputs\\Baselines\\None\\02_predictions\\direct_checkpoint.jsonl",
+  "execution_mode": "direct",
+  "max_output_tokens": 512,
+  "model_id": "gpt-4o-mini-2024-07-18",
+  "parse_failures": 0,
+  "predictions": 1200,
+  "prompts": 1200,
+  "raw_parse_failures": 0,
+  "remaining": 0,
+  "repaired_json": 0,
+  "response_formats": [
+    "json_schema_strict"
+  ],
+  "retrieval_enabled": false,
+  "status": "COMPLETED",
+  "store": false,
+  "structured_outputs_applied_to_all": true,
+  "temperature": 0
+}

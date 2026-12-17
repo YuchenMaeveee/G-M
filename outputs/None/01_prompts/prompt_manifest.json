@@ -1,0 +1,8 @@
+{
+  "baseline": "None",
+  "path": "D:\\G-M\\outputs\\Baselines\\None\\01_prompts\\prompts.jsonl",
+  "prompts": 1200,
+  "repairs": 90,
+  "retrieval_enabled": false,
+  "status": "PROMPTS_BUILT_ONLY"
+}
