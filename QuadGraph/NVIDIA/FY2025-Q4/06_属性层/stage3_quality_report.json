@@ -1,0 +1,43 @@
+{
+  "dataset_version": "nvidia_fy2025_q4_attribute_layer_v1.0",
+  "verification_status": "VERIFIED",
+  "checks": {
+    "attributes_nonempty_and_unique": true,
+    "all_attributes_have_evidence": true,
+    "all_evidence_offsets_exact": true,
+    "all_attributes_have_company_edge": true,
+    "no_news_formal_attributes": true,
+    "no_orphan_edges": true,
+    "no_future_evidence": true,
+    "chunks_not_promoted_to_nodes": true
+  },
+  "counts": {
+    "attribute_nodes": 96,
+    "attribute_edges": 267,
+    "evidence_spans": 96,
+    "metric_definitions": 44,
+    "reconciliations": 0,
+    "news_sourced_formal_attributes": 0,
+    "by_category": {
+      "income_statement": 38,
+      "cash_flow": 18,
+      "balance_sheet": 22,
+      "market_platform_revenue": 4,
+      "management_guidance": 4,
+      "segment_revenue": 4,
+      "segment_operating_income": 4,
+      "capital_return": 1,
+      "product_revenue": 1
+    },
+    "by_scenario": {
+      "ACTUAL": 92,
+      "MANAGEMENT_GUIDANCE": 4
+    }
+  },
+  "notes": [
+    "SEC filing is canonical for precise historical values.",
+    "Earnings-call values provide quarter-only Q4 values, corroboration and management guidance.",
+    "News does not create formal numeric attributes.",
+    "Extraction units are processing artifacts, not graph nodes."
+  ]
+}

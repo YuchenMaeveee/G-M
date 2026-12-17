@@ -1,0 +1,40 @@
+{
+  "schema_version": "2.0.0",
+  "dataset_version": "nvda_fy2025_q4_news_disclosure_aligned_v1.0",
+  "finalized_at_utc": "2026-10-21T07:20:53.296510+00:00",
+  "quarter_id": "NVIDIA_FY2025_Q4",
+  "news_period_start": "2024-10-28",
+  "fiscal_period_end": "2025-01-26",
+  "news_period_end": "2025-02-26",
+  "news_temporal_scope": "FISCAL_START_TO_DISCLOSURE_DATE",
+  "selection_policy": "HIGH_PRECISION_EVENT_LEVEL_SELECTION_QUALITY_FIRST_NO_PADDING",
+  "auto_keep_pool_count": 52,
+  "authoritative_node_count": 27,
+  "dropped_after_precision_review": 25,
+  "relation_candidate_count": 86,
+  "retained_min_date": "2024-11-01",
+  "retained_max_date": "2025-02-26",
+  "temporal_role_counts": {
+    "IN_FISCAL_QUARTER": 24,
+    "POST_QUARTER_PRE_DISCLOSURE": 1,
+    "DISCLOSURE_DAY": 2
+  },
+  "training_eligibility_counts": {
+    "eligible": 24,
+    "context_only": 3
+  },
+  "selected_source_counts": {
+    "The Wall Street Journal": 14,
+    "Financial Times": 11,
+    "nbcnews.com": 1,
+    "ca.finance.yahoo.com": 1
+  },
+  "quality_checks": {
+    "node_ids_unique": true,
+    "raw_news_ids_unique": true,
+    "all_nodes_inside_news_window": true,
+    "all_post_quarter_nodes_context_only": true,
+    "all_nodes_have_about_company_edge": true
+  },
+  "status": "FINAL_NEWS_READY_FOR_DOCUMENT_LAYER"
+}

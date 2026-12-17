@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "nvidia_fy2025_q4_document_layer_v1.0",
+  "company": {"company_id": "COMPANY:NVDA", "ticker": "NVDA", "name": "NVIDIA Corporation"},
+  "quarter": {"quarter_id": "NVIDIA_FY2025_Q4", "fiscal_year": 2025, "fiscal_quarter": "Q4", "period_start": "2024-10-28", "period_end": "2025-01-26", "graph_as_of": "2025-02-27"},
+  "sources": {
+    "sec_10q": {"path": "D:\\G-M\\outputs\\SP100_Selected_Companies_SEC_Financial_Reports_PDF\\NVIDIA_Corporation\\2025\\2025-02-26_10-K_report-2025-01-26_0001045810-25-000023.pdf", "document_id": "DOC:NVDA:FY2025Q4:10K", "filing_date": "2025-02-26", "accession_number": "0001045810-25-000023", "form_type": "10-K", "expected_page_count": 128},
+    "ecc": {"path": "D:\\G-M\\outputs\\ECC_2020_2025\\NVIDIA Corporation_ECC.docx", "document_id": "DOC:NVDA:FY2025Q4:ECC", "target_heading": "Q4 2025 Earnings Call", "next_heading": "Q1 2026 Earnings Call", "event_time_utc": "2025-02-26T22:00:00Z", "transcript_created_utc": "2025-02-27T03:59:10Z", "transcript_id": "3385566", "keydev_id": "1929050594", "expected_heading_paragraph": 901},
+    "news": {"path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q4\\01_最终新闻节点\\nvidia_fy2025_q4_news_nodes.jsonl", "expected_nodes": 27, "temporal_scope": "FISCAL_START_TO_DISCLOSURE_DATE"}
+  },
+  "chunking": {
+    "sec_10q": {"target_chars": 2200, "max_chars": 2800, "overlap_chars": 160, "minimum_chars": 40},
+    "ecc": {"target_chars": 2200, "max_chars": 2800, "overlap_chars": 160, "minimum_chars": 40},
+    "news": {"target_chars": 1800, "max_chars": 2400, "overlap_chars": 160, "minimum_chars": 40}
+  },
+  "policy": {"chunks_are_graph_nodes": false, "retain_full_text_in_jsonl": true, "csv_contains_metadata_only": true, "ecc_available_time_basis": "transcript_created_utc", "raw_sources_are_immutable": true}
+}

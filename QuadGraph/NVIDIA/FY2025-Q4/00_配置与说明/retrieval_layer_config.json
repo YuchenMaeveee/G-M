@@ -1,0 +1,59 @@
+{
+  "dataset_version": "nvidia_fy2025_q4_retrieval_v1.0",
+  "source_graph_version": "nvidia_fy2025_q4_quadgraph_v1.0",
+  "quarter_id": "NVIDIA_FY2025_Q4",
+  "company_id": "COMPANY:NVDA",
+  "graph_as_of": "2025-02-27T03:59:10Z",
+  "inputs": {
+    "unified_nodes": "07_社区层与四层整合/unified_node_registry.csv",
+    "unified_edges": "07_社区层与四层整合/unified_edge_registry.csv",
+    "community_nodes": "07_社区层与四层整合/community_nodes.csv",
+    "community_documents": "07_社区层与四层整合/community_document_edges.csv",
+    "community_members": "07_社区层与四层整合/community_member_edges.csv",
+    "documents": "04_统一文档层/document_nodes.csv",
+    "documents_full": "04_统一文档层/document_nodes.jsonl",
+    "entities": "05_知识图谱层/entity_nodes.csv",
+    "entity_mentions": "05_知识图谱层/entity_mentions.jsonl",
+    "events": "05_知识图谱层/event_nodes.csv",
+    "event_evidence": "05_知识图谱层/evidence_spans.csv",
+    "knowledge_edges": "05_知识图谱层/knowledge_edges.csv",
+    "attributes": "06_属性层/attribute_nodes.csv",
+    "attribute_evidence": "06_属性层/attribute_evidence_spans.csv",
+    "attribute_edges": "06_属性层/attribute_edges.csv"
+  },
+  "output_directory": "08_检索与图数据库接口",
+  "retrieval": {
+    "vectorizer": "TF-IDF character n-grams", "ngram_min": 2, "ngram_max": 5,
+    "top_k_seeds": 12, "max_hops": 2, "max_neighbors_per_node": 12,
+    "minimum_seed_score": 0.015, "default_candidate_policy": "flag",
+    "community_temporal_policy": "A community is available only at graph_as_of because it was fitted on the complete-quarter graph.",
+    "edge_temporal_policy": "An edge is available at the later effective time of its endpoints; community-derived edges are available only at graph_as_of."
+  },
+  "layer_weights": {"COMMUNITY": 1.05, "DOCUMENT": 1.0, "KNOWLEDGE": 1.12, "ATTRIBUTE": 1.2},
+  "relation_priorities": {
+    "EVIDENCES": 1.0, "EVIDENCES_ATTRIBUTE": 1.0, "HAS_NUMERIC_EVIDENCE": 0.98,
+    "OBSERVES_FINANCIAL_CONCEPT": 0.95, "HAS_ATTRIBUTE": 0.92, "HAS_FINANCIAL_CONCEPT": 0.92,
+    "AFFECTS_PRODUCT": 0.9, "AFFECTS_SEGMENT": 0.9, "OCCURRED_IN_MARKET": 0.88,
+    "INVOLVES_POLICY_OR_TECHNOLOGY": 0.88, "INVOLVES_ORGANIZATION": 0.85,
+    "INVOLVES_PERSON": 0.82, "INVOLVES_COMPANY": 0.8, "MENTIONS": 0.7,
+    "CONTAINS_DOCUMENT": 0.65, "HAS_KNOWLEDGE_MEMBER": 0.6,
+    "HAS_ATTRIBUTE_MEMBER": 0.6, "RELATED_BY_DOCUMENT_SIMILARITY": 0.4
+  },
+  "bilingual_alias_groups": [
+    ["revenue","sales","收入","营收"],["net income","earnings","profit","净利润","盈利"],
+    ["gross margin","毛利率","毛利"],["guidance","outlook","指引","展望"],
+    ["data center","数据中心"],["Blackwell","布莱克韦尔"],["CUDA","加速计算平台"],
+    ["artificial intelligence","AI","人工智能"],["export controls","出口管制"],
+    ["share repurchase","buyback","股份回购","回购"],["capital expenditure","capex","资本支出"],
+    ["document","filing","transcript","文档","财报","电话会"],["quarter","quarterly","季度"],
+    ["financial results","earnings results","财务业绩","业绩"],
+    ["property and equipment","intangible assets","capital expenditure","capex","purchases","物业","设备","无形资产","资本支出","购买"]
+  ],
+  "quality_gates": {
+    "require_all_nodes_indexed": true, "require_all_edges_time_indexed": true,
+    "require_temporal_view_filter": true, "require_candidate_flags_preserved": true,
+    "require_neo4j_counts_match": true, "require_benchmark_hit_rate": 1.0,
+    "require_no_orphan_export_edges": true, "require_reproducible_core_outputs": true
+  }
+}
+

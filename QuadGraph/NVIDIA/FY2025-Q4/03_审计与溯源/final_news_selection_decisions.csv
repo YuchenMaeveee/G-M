@@ -1,0 +1,53 @@
+﻿final_decision,final_reason,publication_date,raw_news_id,source,title
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2024-11-01,RAWNEWS:NVDA:5d66e9e2147006c24981,The Wall Street Journal,Nvidia to Replace Intel in Dow Jones Industrial Average. Sherwin-Williams Also Joins.
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2024-11-04,RAWNEWS:NVDA:304f5ffb196f2bf691a9,Financial Times,Wall Street frenzy creates $11bn debt market for AI groups buying Nvidia chips
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2024-11-12,RAWNEWS:NVDA:d92467c754f3c6bb76ca,Financial Times,Amazon steps up effort to build AI chips that can rival Nvidia
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2024-11-14,RAWNEWS:NVDA:d84a69dd64efd8f75fb4,The Wall Street Journal,Nvidia Readies Jetson Thor Computers for Humanoid Robots in 2025
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2024-11-19,RAWNEWS:NVDA:e2990e6d1bb6c0691e57,benzinga.com,"Nvidia Shares To Climb Over $140+ Levels, Says Technical Analyst Ahead Of Q3 Results: '...Will Have To Beat Street Expectations For The Trend To Continue'"
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2024-11-20,RAWNEWS:NVDA:5ab6dcce15ad8e9458bb,Financial Times,Nvidia’s dizzying growth is now everyone’s business
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2024-11-20,RAWNEWS:NVDA:5019b9a1ddc591ff8cfa,The Wall Street Journal,Nvidia’s Sales Soar as AI Spending Boom Barrels Ahead
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2024-11-21,RAWNEWS:NVDA:29da7abf5bca4e954853,Financial Times,Nvidia’s revenue nearly doubles as AI chip demand remains strong
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2024-11-21,RAWNEWS:NVDA:815c38dd4ae23a7e81bd,The Wall Street Journal,Nvidia Is on Top but Does It Have Anywhere to Go but Down?
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2024-11-23,RAWNEWS:NVDA:b6d9f0748fdbbca5cc7a,The Wall Street Journal,AI’s Future and Nvidia’s Fortunes Ride on the Race to Pack More Chips Into One Place
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2024-11-25,RAWNEWS:NVDA:b023247f3462fdc4ceb3,benzinga.com,"Trump's Commerce Secretary Pick Howard Lutnick's Fund Owns $1.19B In Nvidia, $804M In Tesla: Here Is A Look At His Portfolio"
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2024-11-27,RAWNEWS:NVDA:fb5522b71a0d7e0131b3,americanbankingnews.com,DA Davidson Analysts Decrease Earnings Estimates for NVIDIA
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2024-11-27,RAWNEWS:NVDA:ef1f2293166ec830c9f9,investors.com,Coherent Holds An Nvidia-Like Gain. AI Is Just One Reason Why.
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2024-11-28,RAWNEWS:NVDA:58909bfe3c8c580afb5a,americanbankingnews.com,Gerber LLC Has $3.91 Million Stake in NVIDIA Co. (NASDAQ:NVDA)
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2024-11-29,RAWNEWS:NVDA:3b9ee70f67e98c48db5e,americanbankingnews.com,Venture Visionary Partners LLC Has $24.72 Million Stock Holdings in NVIDIA Co. (NASDAQ:NVDA)
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2024-11-29,RAWNEWS:NVDA:229e8cce54d09c230992,investors.com,Data Center Powerhouse And Nvidia Partner Vertiv Charges Higher Into Second Buy Zone Amid Hot AI Demand
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2024-12-01,RAWNEWS:NVDA:2b0992584a02060a15ff,americanbankingnews.com,Ariose Capital Management Ltd Purchases New Shares in NVIDIA Co. (NASDAQ:NVDA)
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2024-12-01,RAWNEWS:NVDA:33aa2afb8fb890bf2e3c,americanbankingnews.com,Community Trust & Investment Co. Has $78.24 Million Stock Holdings in NVIDIA Co. (NASDAQ:NVDA)
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2024-12-01,RAWNEWS:NVDA:814c2f31453d25f6bff2,americanbankingnews.com,"Plan Group Financial LLC Has $289,000 Stock Holdings in NVIDIA Co. (NASDAQ:NVDA)"
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2024-12-02,RAWNEWS:NVDA:f841c3279dc3f8f443f2,Financial Times,Former Yandex AI group raises $700mn from investors including Nvidia
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2024-12-06,RAWNEWS:NVDA:b34ff76df89c3c622a63,The Wall Street Journal,"Nvidia Partner Ooredoo Eyes Data Center Acquisitions Amid AI Push, CEO Says"
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2024-12-09,RAWNEWS:NVDA:c4cd910ecc504dc5ee62,Financial Times,China launches antitrust probe into Nvidia
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2024-12-09,RAWNEWS:NVDA:dec42375f4aa220e846e,The Wall Street Journal,Nvidia Probed in China Over Possible Antimonopoly Violations
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2024-12-09,RAWNEWS:NVDA:983ea128e0529a450392,americanbankingnews.com,"FSA Advisors Inc. Has $677,000 Position in NVIDIA Co. (NASDAQ:NVDA)"
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2024-12-09,RAWNEWS:NVDA:a7c4f1e7616d1e945b25,americanbankingnews.com,NVIDIA Co. (NASDAQ:NVDA) Holdings Lifted by Asahi Life Asset Management CO. LTD.
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2024-12-09,RAWNEWS:NVDA:3cc0bb5ae318b2e7453c,finance.yahoo.com,Nvidia stock slides as China opens antitrust probe against AI chip heavyweight
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2024-12-10,RAWNEWS:NVDA:fd54a2e2072ad7d8586c,Financial Times,Nvidia’s profit smorgasbord attracts an ant invasion
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2024-12-10,RAWNEWS:NVDA:034242cc879c59c7f862,borneobulletin.com.bn,Nvidia’s stock dips after China opens probe
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2024-12-10,RAWNEWS:NVDA:5e33dffc8d8422a98544,analyticsinsight.net,Top Tech News: Nvidia Faces China Probe Over AI Chip Deal; Top Tech Startup Funding Rounds of 2024
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2024-12-17,RAWNEWS:NVDA:f45b45c1a3935e3af3de,The Wall Street Journal,Broadcom’s AI Success Won’t All Come at Nvidia’s Expense
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2024-12-17,RAWNEWS:NVDA:89fc813637e5773c74ae,The Wall Street Journal,"Nvidia Introduces Device Aimed at Small Companies, Hobbyists for AI Use"
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2024-12-18,RAWNEWS:NVDA:b6860784b60c3cea1172,Financial Times,Microsoft acquires twice as many Nvidia AI chips as tech rivals
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2024-12-20,RAWNEWS:NVDA:7e4aa618cffa98c0cadf,The Wall Street Journal,EU Approves Nvidia’s Run:ai Takeover
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2024-12-23,RAWNEWS:NVDA:6d886640531d8146991d,benzinga.com,Analyzing NVIDIA In Comparison To Competitors In Semiconductors & Semiconductor Equipment Industry
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2024-12-26,RAWNEWS:NVDA:3459af2e468ccb396621,Financial Times,"AI phones could sustain chip sector if data centre spending slows, says Nvidia supplier"
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2024-12-26,RAWNEWS:NVDA:dec20c6cfb21a8aca9f0,fool.com,2 AI Stocks to Sell Before 2025 (Hint: Nvidia's Not One)
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2024-12-26,RAWNEWS:NVDA:7fa521b6a5b4aba988f2,benzinga.com,Competitor Analysis: Evaluating NVIDIA And Competitors In Semiconductors & Semiconductor Equipment Industry
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2024-12-29,RAWNEWS:NVDA:5897dc0fdbf87eb22479,Financial Times,Nvidia bets on robotics to drive future growth
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2025-01-07,RAWNEWS:NVDA:98a270ced17fef0e54e9,The Wall Street Journal,"Nvidia CEO Pitches Robotics, Cars as Growth Areas to Consumer-Electronics Audience"
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2025-01-08,RAWNEWS:NVDA:d57ec348153cc2135ac3,Financial Times,Samsung’s profit estimates disappoint as it fights for Nvidia’s AI business
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2025-01-08,RAWNEWS:NVDA:b8d20114d7e7a68949e4,The Wall Street Journal,Why Nvidia Needs to Appeal to a Bigger Crowd
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2025-01-11,RAWNEWS:NVDA:46bd4f2b0512c1b84e1e,zaman.co.at,AI Chip Boom: The Rise of Nvidia and TSMC! Tech Giants Amp Up Spending
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2025-01-12,RAWNEWS:NVDA:12f95b6826ddcd21660c,fool.com.au,Nvidia became one of the largest companies by market cap in 2024. Will its reign continue in 2025?
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2025-01-13,RAWNEWS:NVDA:171fad9ec2690b3c6e1d,The Wall Street Journal,"U.S. Targets China With New AI Curbs, Overriding Nvidia’s Objections"
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2025-02-01,RAWNEWS:NVDA:207913be9b352438b477,zaman.co.at,Why NVIDIA’s Future in AI and Data Centers Is Bright
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2025-02-17,RAWNEWS:NVDA:b2b4213507627810b3bf,The Wall Street Journal,DeepSeek Did Nvidia a Favor
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2025-02-21,RAWNEWS:NVDA:6c86caa5d1eede420896,qz.com,What Nvidia CEO Jensen Huang thinks about DeepSeek
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2025-02-26,RAWNEWS:NVDA:86ef0966f4661784edda,ca.finance.yahoo.com,"Stock market today: Stocks forfeit gains as Dow, bitcoin lead markets lower with all eyes on Nvidia earnings"
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2025-02-26,RAWNEWS:NVDA:2294e57ad892a6f603d9,theprint.in,Wall St flutters as European stocks hit record; Nvidia earnings in focus
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2025-02-26,RAWNEWS:NVDA:468e2e08e6129c589407,ca.finance.yahoo.com,Nvidia sales surge in the fourth quarter on demand for AI chips
+KEEP,DIRECT_NVIDIA_EVENT_OR_MATERIAL_BUSINESS_CONTEXT,2025-02-26,RAWNEWS:NVDA:70e1f7756e3423d8a56a,nbcnews.com,"Aftering waiting with bated breath, Wall Street absorbs Nvidia's latest earnings"
+DROP,LOWER_TIER_SOURCE_WITHOUT_UNIQUE_EARNINGS_EVIDENCE,2025-02-26,RAWNEWS:NVDA:2cfab1f90480500ed41d,au.finance.yahoo.com,"Asian Shares Set to Fall, Nvidia Gains on Forecast: Markets Wrap"

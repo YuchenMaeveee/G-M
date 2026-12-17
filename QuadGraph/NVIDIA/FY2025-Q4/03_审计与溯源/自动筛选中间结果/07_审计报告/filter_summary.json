@@ -1,0 +1,78 @@
+{
+  "all_noise_type_counts": {
+    "DEAL_OR_DISCOUNT": 8,
+    "HOW_TO": 7,
+    "INSTITUTIONAL_HOLDINGS": 44,
+    "LISTICLE": 12,
+    "NEWS_ROUNDUP": 2,
+    "PRESS_RELEASE_REPRINT": 3,
+    "PRODUCT_REVIEW": 26,
+    "RUMOR": 83,
+    "STOCK_COMMENTARY": 19
+  },
+  "completed_at_utc": "2026-10-21T07:19:16.682631+00:00",
+  "config": {
+    "disclosure_start": "2025-01-27",
+    "graph_as_of": "2025-02-26",
+    "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q4\\00_配置与说明\\news_filter_config.json",
+    "period_end": "2025-01-26",
+    "period_start": "2024-10-28",
+    "quarter_id": "NVIDIA_FY2025_Q4",
+    "sha256": "ce534e0e84b82d637f433017162e92ff6580620ba442f1ba4927df0dab4524ce"
+  },
+  "counts": {
+    "audit_sample": 168,
+    "candidate_edges": 167,
+    "duplicate_clusters": 614,
+    "formal_news_nodes": 52,
+    "review_queue": 18,
+    "scoped_rows": 643,
+    "selection_status": {
+      "AUTO_KEEP": 52,
+      "DUPLICATE": 29,
+      "REJECT": 544,
+      "REVIEW": 18
+    },
+    "temporal_roles": {
+      "EARNINGS_DISCLOSURE": 134,
+      "IN_FISCAL_QUARTER": 509
+    }
+  },
+  "formal_event_type_counts": {
+    "ACQUISITION_OR_DIVESTITURE": 13,
+    "EXECUTIVE_OR_GOVERNANCE_CHANGE": 1,
+    "FINANCIAL_PERFORMANCE_CHANGE": 14,
+    "GUIDANCE_CHANGE": 4,
+    "INVESTMENT_OR_CAPEX": 18,
+    "LITIGATION_OR_LEGAL_DISPUTE": 1,
+    "MARKET_EXPANSION_OR_EXIT": 3,
+    "PARTNERSHIP_OR_AGREEMENT": 10,
+    "PRICING_OR_PLATFORM_POLICY_CHANGE": 1,
+    "PRODUCT_OR_SERVICE_LAUNCH": 5,
+    "REGULATORY_ACTION": 6,
+    "SUPPLY_CHAIN_EVENT": 3,
+    "TARIFF_OR_TRADE_IMPACT": 6
+  },
+  "input": {
+    "invalid_json_rows": 0,
+    "path": "D:\\G-M\\outputs\\Apple_Microsoft_news_2020_2025\\NVIDIA_Corporation_news.jsonl.gz",
+    "rows": 8047,
+    "sha256": "d059c660a940f4309ca58031247bad930e5d07bf430a7a2dbbe8bb70e44c8fb0"
+  },
+  "interpretation": {
+    "AUTO_KEEP": "Formal local-filter NewsDocument node, pending sample audit.",
+    "DUPLICATE": "Near-duplicate non-representative; retained outside the formal graph.",
+    "REJECT": "Not selected for the formal graph; retained in the audit ledger.",
+    "REVIEW": "Borderline candidate; not part of the formal graph yet.",
+    "candidate_edges": "These are local relation candidates, not canonical KG edges."
+  },
+  "quality_checks": {
+    "all_scoped_rows_have_one_disposition": true,
+    "formal_node_ids_unique": true,
+    "formal_nodes_have_meaningful_edge_candidate": true,
+    "no_formal_node_after_graph_as_of": true
+  },
+  "schema_version": "1.0.0",
+  "started_at_utc": "2026-10-21T07:19:10.853197+00:00",
+  "warnings": []
+}

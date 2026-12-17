@@ -1,0 +1,16 @@
+{"as_of": "2025-02-27T03:59:10Z", "base_id": "Q01_TOTAL_REVENUE", "candidate_policy": "flag", "language": "en", "query": "What was NVIDIA total revenue for FY2025 Q4?", "query_id": "Q01_TOTAL_REVENUE_EN"}
+{"as_of": "2025-02-27T03:59:10Z", "base_id": "Q01_TOTAL_REVENUE", "candidate_policy": "flag", "language": "zh", "query": "英伟达2025财年第四季度的总收入是多少？", "query_id": "Q01_TOTAL_REVENUE_ZH"}
+{"as_of": "2025-02-27T03:59:10Z", "base_id": "Q02_REVENUE_GUIDANCE", "candidate_policy": "flag", "language": "en", "query": "What total revenue guidance did NVIDIA give for FY2026 Q1?", "query_id": "Q02_REVENUE_GUIDANCE_EN"}
+{"as_of": "2025-02-27T03:59:10Z", "base_id": "Q02_REVENUE_GUIDANCE", "candidate_policy": "flag", "language": "zh", "query": "英伟达对2026财年第一季度给出的总收入指引是什么？", "query_id": "Q02_REVENUE_GUIDANCE_ZH"}
+{"as_of": "2025-02-27T03:59:10Z", "base_id": "Q03_CAPEX", "candidate_policy": "flag", "language": "en", "query": "How much did NVIDIA spend on property equipment and intangible assets in full-year FY2025?", "query_id": "Q03_CAPEX_EN"}
+{"as_of": "2025-02-27T03:59:10Z", "base_id": "Q03_CAPEX", "candidate_policy": "flag", "language": "zh", "query": "英伟达2025财年全年购买物业、设备和无形资产的现金支出是多少？", "query_id": "Q03_CAPEX_ZH"}
+{"as_of": "2025-02-27T03:59:10Z", "base_id": "Q04_DATA_CENTER", "candidate_policy": "flag", "language": "en", "query": "What was NVIDIA Data Center revenue in FY2025 Q4?", "query_id": "Q04_DATA_CENTER_EN"}
+{"as_of": "2025-02-27T03:59:10Z", "base_id": "Q04_DATA_CENTER", "candidate_policy": "flag", "language": "zh", "query": "英伟达数据中心业务在2025财年第四季度的收入是多少？", "query_id": "Q04_DATA_CENTER_ZH"}
+{"as_of": "2025-02-27T03:59:10Z", "base_id": "Q05_BLACKWELL_AI", "candidate_policy": "flag", "language": "en", "query": "What did NVIDIA disclose about Blackwell and AI product development?", "query_id": "Q05_BLACKWELL_AI_EN"}
+{"as_of": "2025-02-27T03:59:10Z", "base_id": "Q05_BLACKWELL_AI", "candidate_policy": "flag", "language": "zh", "query": "英伟达披露了哪些与Blackwell和人工智能产品研发有关的信息？", "query_id": "Q05_BLACKWELL_AI_ZH"}
+{"as_of": "2025-02-27T03:59:10Z", "base_id": "Q06_OFFICIAL_RESULTS_DOCUMENTS", "candidate_policy": "flag", "language": "en", "query": "Which official documents reported NVIDIA FY2025 Q4 financial results?", "query_id": "Q06_OFFICIAL_RESULTS_DOCUMENTS_EN"}
+{"as_of": "2025-02-27T03:59:10Z", "base_id": "Q06_OFFICIAL_RESULTS_DOCUMENTS", "candidate_policy": "flag", "language": "zh", "query": "哪些官方文档披露了英伟达2025财年第四季度的财务业绩？", "query_id": "Q06_OFFICIAL_RESULTS_DOCUMENTS_ZH"}
+{"as_of": "2025-02-27T03:59:10Z", "base_id": "Q07_BLACKWELL_SUPPLY", "candidate_policy": "flag", "language": "en", "query": "What supply chain events affected NVIDIA Blackwell?", "query_id": "Q07_BLACKWELL_SUPPLY_EN"}
+{"as_of": "2025-02-27T03:59:10Z", "base_id": "Q07_BLACKWELL_SUPPLY", "candidate_policy": "flag", "language": "zh", "query": "哪些供应链事件影响了英伟达Blackwell产品？", "query_id": "Q07_BLACKWELL_SUPPLY_ZH"}
+{"as_of": "2025-02-27T03:59:10Z", "base_id": "Q08_SHARE_REPURCHASE", "candidate_policy": "flag", "language": "en", "query": "How much cash did NVIDIA use to repurchase common stock in full-year FY2025?", "query_id": "Q08_SHARE_REPURCHASE_EN"}
+{"as_of": "2025-02-27T03:59:10Z", "base_id": "Q08_SHARE_REPURCHASE", "candidate_policy": "flag", "language": "zh", "query": "英伟达在2025财年全年用于回购普通股的现金是多少？", "query_id": "Q08_SHARE_REPURCHASE_ZH"}

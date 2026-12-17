@@ -1,0 +1,146 @@
+{
+  "checks": {
+    "all_communities_marked_candidate": true,
+    "all_unified_edge_endpoints_exist": true,
+    "assignment_matches_document_edges": true,
+    "candidate_review_flags_propagated": true,
+    "community_document_counts_exact": true,
+    "community_evidence_exact_copy": true,
+    "community_member_counts_exact": true,
+    "community_similarity_projection_connected": true,
+    "every_document_assigned_once": true,
+    "every_member_edge_has_provenance": true,
+    "exactly_four_layers": true,
+    "financial_community_has_attributes": true,
+    "minimum_community_size": true,
+    "no_future_nodes": true,
+    "positive_silhouette": true,
+    "primary_sources_share_financial_community": true,
+    "provenance_matches_assignment": true,
+    "selected_cluster_count_matches": true,
+    "similarity_edges_are_thresholded": true,
+    "unified_edge_layers_match_registry": true,
+    "unique_community_evidence_links": true,
+    "unique_community_ids": true,
+    "unique_unified_edge_ids": true,
+    "unique_unified_node_ids": true
+  },
+  "clustering_candidates": [
+    {
+      "adjusted_score": 0.04918629,
+      "cluster_count": 6,
+      "maximum_cluster_size": 20,
+      "minimum_cluster_size": 1,
+      "silhouette": 0.06297939,
+      "undersized_cluster_count": 0
+    },
+    {
+      "adjusted_score": 0.08492915,
+      "cluster_count": 7,
+      "maximum_cluster_size": 15,
+      "minimum_cluster_size": 1,
+      "silhouette": 0.09527398,
+      "undersized_cluster_count": 0
+    },
+    {
+      "adjusted_score": 0.09359037,
+      "cluster_count": 8,
+      "maximum_cluster_size": 12,
+      "minimum_cluster_size": 1,
+      "silhouette": 0.10186623,
+      "undersized_cluster_count": 0
+    },
+    {
+      "adjusted_score": 0.15273023,
+      "cluster_count": 9,
+      "maximum_cluster_size": 12,
+      "minimum_cluster_size": 1,
+      "silhouette": 0.16100609,
+      "undersized_cluster_count": 0
+    },
+    {
+      "adjusted_score": 0.15837462,
+      "cluster_count": 10,
+      "maximum_cluster_size": 10,
+      "minimum_cluster_size": 1,
+      "silhouette": 0.16527117,
+      "undersized_cluster_count": 0
+    },
+    {
+      "adjusted_score": 0.16079899,
+      "cluster_count": 11,
+      "maximum_cluster_size": 9,
+      "minimum_cluster_size": 1,
+      "silhouette": 0.16700589,
+      "undersized_cluster_count": 0
+    },
+    {
+      "adjusted_score": 0.22382103,
+      "cluster_count": 12,
+      "maximum_cluster_size": 7,
+      "minimum_cluster_size": 1,
+      "silhouette": 0.22864862,
+      "undersized_cluster_count": 0
+    }
+  ],
+  "community_sizes": {
+    "COMM:NVDA:0c2159c86eaf554522f6": 2,
+    "COMM:NVDA:193b9cc6f5402965e827": 1,
+    "COMM:NVDA:5d5b3597ad8eb8b53d57": 3,
+    "COMM:NVDA:7268e98313b7bcd9873f": 3,
+    "COMM:NVDA:987bdc90d1a4ce7ff4d7": 2,
+    "COMM:NVDA:af7ad2fd8f29b4fd5e6e": 1,
+    "COMM:NVDA:b5115a5a8b35928b7e6e": 7,
+    "COMM:NVDA:b566746919ec2b643570": 2,
+    "COMM:NVDA:cd613586b1ce0abb2de1": 3,
+    "COMM:NVDA:ce01b7afdc46e9c33739": 2,
+    "COMM:NVDA:ce4f769dc238ae1409cc": 1,
+    "COMM:NVDA:d623a614b2fe92c71c96": 2
+  },
+  "counts": {
+    "assigned_documents": 29,
+    "community_document_edges": 29,
+    "community_evidence_links": 3619,
+    "community_member_edges": 429,
+    "community_nodes": 12,
+    "community_relation_edges": 43,
+    "document_similarity_edges": 271,
+    "unassigned_documents": 0,
+    "unified_edges": 1606,
+    "unified_nodes": 308
+  },
+  "dataset_version": "nvidia_fy2025_q4_quadgraph_v1.0",
+  "generated_at": "2026-10-21T07:27:17Z",
+  "limitations": [
+    "This is a single-company, single-quarter community layer; community stability across firms and time is not yet evaluated.",
+    "Community titles are deterministic summaries of graph features and are not independently verified factual claims.",
+    "The selected number of communities is optimized within the configured range of 6 to 12 only."
+  ],
+  "method_notes": [
+    "Communities represent similarity among disclosures, not causal or business relations.",
+    "NVIDIA itself is excluded as a clustering feature because it occurs in nearly every document.",
+    "Candidate event flags propagate to community review metadata.",
+    "All community member links retain source-document provenance.",
+    "Single-document communities are retained when the optimized partition isolates a disclosure; no document is discarded."
+  ],
+  "runtime": {
+    "numpy": "1.26.4",
+    "python": "3.12.4",
+    "scikit_learn": "1.5.0"
+  },
+  "selected_clustering": {
+    "adjusted_score": 0.22382103,
+    "cluster_count": 12,
+    "maximum_cluster_size": 7,
+    "minimum_cluster_size": 1,
+    "silhouette": 0.22864862,
+    "undersized_cluster_count": 0
+  },
+  "unified_node_counts_by_layer": {
+    "ATTRIBUTE": 96,
+    "COMMUNITY": 12,
+    "DOCUMENT": 29,
+    "KNOWLEDGE": 171
+  },
+  "verification_status": "VERIFIED"
+}
