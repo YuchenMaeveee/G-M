@@ -1,0 +1,59 @@
+{
+  "completed_at_utc": "2026-10-12T06:45:55.805126+00:00",
+  "counts": {
+    "document_nodes": 57,
+    "document_type_counts": {
+      "EARNINGS_CALL": 1,
+      "NEWS": 55,
+      "SEC_10Q": 1
+    },
+    "extraction_units": 270
+  },
+  "dataset_version": "nvidia_fy2025_q3_document_layer_v1.0",
+  "outputs": [
+    {
+      "bytes": 67759,
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\04_统一文档层\\document_nodes.csv",
+      "sha256": "2414968fda0a126021bc5a6a1c76653a6833a9e610886dbbd3f4815be46623c3"
+    },
+    {
+      "bytes": 553830,
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\04_统一文档层\\document_nodes.jsonl",
+      "sha256": "eafd49f47740650bb2adf64e32bcfa6a2a63952d0340a140596bf4ca9382c3eb"
+    },
+    {
+      "bytes": 714780,
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\04_统一文档层\\extraction_units.jsonl",
+      "sha256": "b564cc0a922e70ebda6c29ac777a4f80522cc2dc7c56ecc82274809b23bbe208"
+    },
+    {
+      "bytes": 1103,
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\04_统一文档层\\stage1_quality_report.json",
+      "sha256": "b98755e864005613c966191c12fb7e068567744e144ed18156b9afe3a3ffbfba"
+    },
+    {
+      "bytes": 1378,
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\04_统一文档层\\README.md",
+      "sha256": "af2e9b518de678036f5a6311eb364463c31f1926cae8d7138c0fb9375d9e8c4d"
+    }
+  ],
+  "raw_sources_immutable": true,
+  "schema_version": "1.0.0",
+  "sources": {
+    "ecc": {
+      "bytes": 473945,
+      "path": "D:\\G-M\\outputs\\ECC_2020_2025\\NVIDIA Corporation_ECC.docx",
+      "sha256": "c837cf065dd5655bf67380e73eeab2158f2a41e81eca288198462962be3f9c6e"
+    },
+    "news": {
+      "bytes": 339974,
+      "path": "D:\\G-M\\outputs\\NVIDIA_QuadGraph\\FY2025_Q3\\01_最终新闻节点\\nvidia_fy2025_q3_news_nodes.jsonl",
+      "sha256": "666ed6edbbc289deb4bdf163421bf7db51dcef506581d5bd2647761132233a03"
+    },
+    "sec_10q": {
+      "bytes": 2173949,
+      "path": "D:\\G-M\\outputs\\Apple_Microsoft_SEC_Financial_Reports_2020_2025_PDF\\NVIDIA_Corporation\\2024\\2024-11-20_10-Q_report-2024-10-27_0001045810-24-000316.pdf",
+      "sha256": "e503e5608911b05e745891c59e29a776d76663a7c01a34c60817765eb67ff776"
+    }
+  }
+}

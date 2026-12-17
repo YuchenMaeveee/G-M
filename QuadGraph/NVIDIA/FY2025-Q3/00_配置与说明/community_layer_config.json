@@ -1,0 +1,53 @@
+{
+  "dataset_version": "nvidia_fy2025_q3_quadgraph_v1.0",
+  "quarter_id": "NVIDIA_FY2025_Q3",
+  "company_id": "COMPANY:NVDA",
+  "graph_as_of": "2024-11-21T05:01:24Z",
+  "inputs": {
+    "document_nodes": "04_统一文档层/document_nodes.csv",
+    "document_nodes_full": "04_统一文档层/document_nodes.jsonl",
+    "entity_nodes": "05_知识图谱层/entity_nodes.csv",
+    "event_nodes": "05_知识图谱层/event_nodes.csv",
+    "knowledge_edges": "05_知识图谱层/knowledge_edges.csv",
+    "entity_mentions": "05_知识图谱层/entity_mentions.jsonl",
+    "event_evidence": "05_知识图谱层/evidence_spans.csv",
+    "attribute_nodes": "06_属性层/attribute_nodes.csv",
+    "attribute_edges": "06_属性层/attribute_edges.csv",
+    "attribute_evidence": "06_属性层/attribute_evidence_spans.csv",
+    "metric_dictionary": "06_属性层/metric_dictionary.csv"
+  },
+  "output_directory": "07_社区层与四层整合",
+  "method": {
+    "community_semantics": "披露内容相似社区；不表示公司间业务关系、因果关系或风险传染",
+    "feature_projection": "由文档—实体、文档—事件和文档—属性证据构建 TF-IDF 加权向量",
+    "clustering": "确定性平均链接层次聚类，在6至12个社区中按惩罚后 silhouette 选择",
+    "candidate_k_min": 6,
+    "candidate_k_max": 12,
+    "minimum_community_documents": 1,
+    "feature_min_document_frequency": 1,
+    "feature_max_document_ratio": 0.8,
+    "similarity_edge_threshold": 0.01,
+    "global_features_excluded": ["COMPANY:NVDA"],
+    "chunks_are_graph_nodes": false,
+    "single_membership": true
+  },
+  "feature_weights": {
+    "event_node": 7.0, "event_type": 3.0, "attribute_metric": 2.0, "attribute_category": 1.0,
+    "attribute_scope": 1.0, "entity_Product": 1.2, "entity_BusinessSegment": 1.4,
+    "entity_PolicyOrTechnology": 1.8, "entity_Company": 1.2, "entity_Organization": 1.4,
+    "entity_FinancialConcept": 1.3, "entity_Geography": 0.8, "entity_Person": 0.8
+  },
+  "review_policy": {
+    "community_nodes_are_candidate_aggregations": true,
+    "propagate_candidate_event_flags": true,
+    "do_not_convert_community_summary_to_fact": true,
+    "preserve_exact_member_provenance": true
+  },
+  "relation_schema": ["CONTAINS_DOCUMENT","HAS_KNOWLEDGE_MEMBER","HAS_ATTRIBUTE_MEMBER","RELATED_BY_DOCUMENT_SIMILARITY"],
+  "quality_gates": {
+    "require_every_document_assigned_once": true, "require_minimum_community_size": true,
+    "require_exact_member_counts": true, "require_provenance_for_every_member_edge": true,
+    "require_all_unified_edge_endpoints": true, "require_exactly_four_layers": true,
+    "require_no_future_nodes": true, "require_candidate_warning": true, "require_reproducible_core_outputs": true
+  }
+}

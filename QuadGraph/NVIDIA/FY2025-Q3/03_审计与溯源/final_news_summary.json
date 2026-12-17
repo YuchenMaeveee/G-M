@@ -1,0 +1,54 @@
+{
+  "schema_version": "2.0.0",
+  "dataset_version": "nvda_fy2025_q3_news_disclosure_aligned_v2.0",
+  "finalized_at_utc": "2026-10-12T06:44:47.100858+00:00",
+  "quarter_id": "NVIDIA_FY2025_Q3",
+  "news_period_start": "2024-07-29",
+  "fiscal_period_end": "2024-10-27",
+  "news_period_end": "2024-11-20",
+  "news_temporal_scope": "FISCAL_START_TO_DISCLOSURE_DATE",
+  "selection_policy": "HIGH_PRECISION_EVENT_LEVEL_SELECTION_WITH_STABLE_GLOBAL_NEWS_ID",
+  "selection_mode_for_added_window": "MODEL_ASSISTED_POST_PERIOD_REVIEW",
+  "pre_rescreen_node_count": 55,
+  "retained_core_node_count": 50,
+  "added_post_quarter_node_count": 5,
+  "authoritative_node_count": 55,
+  "relation_candidate_count": 145,
+  "retained_min_date": "2024-07-30",
+  "retained_max_date": "2024-11-20",
+  "temporal_role_counts": {
+    "DISCLOSURE_DAY": 1,
+    "IN_FISCAL_QUARTER": 50,
+    "POST_QUARTER_PRE_DISCLOSURE": 4
+  },
+  "training_eligibility_counts": {
+    "eligible": 50,
+    "context_only": 5
+  },
+  "selected_source_counts": {
+    "Financial Times": 25,
+    "Reuters": 11,
+    "The Wall Street Journal": 19
+  },
+  "selected_event_type_counts": {
+    "ACQUISITION_OR_DIVESTITURE": 6,
+    "FINANCIAL_PERFORMANCE_CHANGE": 5,
+    "GUIDANCE_CHANGE": 1,
+    "INVESTMENT_OR_CAPEX": 16,
+    "MARKET_EXPANSION_OR_EXIT": 4,
+    "PARTNERSHIP_OR_AGREEMENT": 14,
+    "PRODUCT_OR_SERVICE_LAUNCH": 5,
+    "REGULATORY_ACTION": 2,
+    "SUPPLY_CHAIN_EVENT": 1,
+    "TARIFF_OR_TRADE_IMPACT": 4
+  },
+  "quality_checks": {
+    "node_ids_unique": true,
+    "raw_news_ids_unique": true,
+    "all_nodes_inside_news_window": true,
+    "all_post_quarter_nodes_context_only": true,
+    "all_nodes_have_about_company_edge": true
+  },
+  "status": "RESCREENED_FINAL_NEWS_READY_FOR_DOWNSTREAM_QUADGRAPH_REBUILD",
+  "note": "Post-quarter news is available context but is excluded from quarter-label training."
+}

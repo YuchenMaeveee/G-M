@@ -1,0 +1,699 @@
+﻿cluster_size,cluster_source_count,date,duplicate_cluster_id,is_representative,raw_news_id,representative_raw_news_id,source,title
+1,1,2024-07-29,NEWSCLUSTER:1c42fb1dbcce1c0953e2,1,RAWNEWS:NVDA:36932919b7c9661644c4,RAWNEWS:NVDA:36932919b7c9661644c4,The Wall Street Journal,It’s a Cruel Summer for Big Tech Stocks
+1,1,2024-07-29,NEWSCLUSTER:e0106dbec2ea0666090e,1,RAWNEWS:NVDA:bc4b77685a02482aca83,RAWNEWS:NVDA:bc4b77685a02482aca83,The Wall Street Journal,The U.S. Wanted to Knock Down Huawei. It’s Only Getting Stronger.
+1,1,2024-07-30,NEWSCLUSTER:454bc7f31f7bbbe03f0c,1,RAWNEWS:NVDA:06f12b1f1e61dacd9a30,RAWNEWS:NVDA:06f12b1f1e61dacd9a30,Financial Times,The global chip war could turn into a cloud war
+1,1,2024-07-30,NEWSCLUSTER:20ab771909f72948ab5f,1,RAWNEWS:NVDA:7c28a7f130899c9c000e,RAWNEWS:NVDA:7c28a7f130899c9c000e,Financial Times,Big Tech as big tail risk
+1,1,2024-07-30,NEWSCLUSTER:065404a810a7a446be14,1,RAWNEWS:NVDA:9b7d3edbad11aee3c2c3,RAWNEWS:NVDA:9b7d3edbad11aee3c2c3,Financial Times,Management consultants find sweet spot in the AI boom
+1,1,2024-07-30,NEWSCLUSTER:57b4e99d5dd81fdb2cda,1,RAWNEWS:NVDA:70c3217cc0e20b91c858,RAWNEWS:NVDA:70c3217cc0e20b91c858,The Wall Street Journal,"Big Tech Stocks Keep Falling Ahead of Earnings Deluge, Fed Meeting"
+1,1,2024-07-30,NEWSCLUSTER:73311be7e6839c066645,1,RAWNEWS:NVDA:5c777e169272053b67ce,RAWNEWS:NVDA:5c777e169272053b67ce,seekingalpha.com,SCHG: Time To Buy The Dip In Big Tech
+1,1,2024-07-30,NEWSCLUSTER:fc4c467b8922671698f2,1,RAWNEWS:NVDA:43104f87d33959e4c726,RAWNEWS:NVDA:43104f87d33959e4c726,fool.com,4 Reasons to Buy Meta Stock Before July 31
+1,1,2024-07-30,NEWSCLUSTER:222a1a7f1e4d96f2b09d,1,RAWNEWS:NVDA:22e10b1e56c799610277,RAWNEWS:NVDA:22e10b1e56c799610277,fool.com,"When You Look Back in 5 Years, You'll Wish You'd Bought This $2 Trillion Artificial Intelligence (AI) Stock"
+1,1,2024-07-30,NEWSCLUSTER:f04de00601714e432a07,1,RAWNEWS:NVDA:2489d835b54a5698f81b,RAWNEWS:NVDA:2489d835b54a5698f81b,seekingalpha.com,Wall Street Breakfast Podcast: U.S. Debt Tops $35T
+1,1,2024-07-30,NEWSCLUSTER:fa5e54cd38d3c01f6d29,1,RAWNEWS:NVDA:09c75bf214b9390586c4,RAWNEWS:NVDA:09c75bf214b9390586c4,fool.com,Is Taiwan Semiconductor Manufacturing (TSMC) a Buy on the Dip?
+1,1,2024-07-30,NEWSCLUSTER:38abb79e63f8a8321b31,1,RAWNEWS:NVDA:6445340d0051c127c66e,RAWNEWS:NVDA:6445340d0051c127c66e,fool.com,Could Bit Digital Become the Next Marathon Digital?
+1,1,2024-07-30,NEWSCLUSTER:85c62131584e1953c4f2,1,RAWNEWS:NVDA:7379fd2f04567f2a5f24,RAWNEWS:NVDA:7379fd2f04567f2a5f24,seekingalpha.com,Vertiv Is Finally Cheap Again - Buy The Meltdown
+1,1,2024-07-30,NEWSCLUSTER:3bbba217e961ad3d8dad,1,RAWNEWS:NVDA:296203269563d2224c71,RAWNEWS:NVDA:296203269563d2224c71,fool.com,"Down Between 17% and 35% From Their 52-Week Highs, Should You Buy the Dip on Nvidia, Broadcom, and AMD?"
+1,1,2024-07-30,NEWSCLUSTER:3138348a535f7877b749,1,RAWNEWS:NVDA:752fd586976416292d04,RAWNEWS:NVDA:752fd586976416292d04,kiplinger.com,The Best Large-Cap Stocks to Buy
+1,1,2024-07-30,NEWSCLUSTER:6866bd3a3652b7217572,1,RAWNEWS:NVDA:dd95b70734a4a8d0436a,RAWNEWS:NVDA:dd95b70734a4a8d0436a,The Wall Street Journal,Samsung’s Net Profit Surges Nearly Sixfold on Strength in Chip Business
+1,1,2024-07-31,NEWSCLUSTER:69e8918a5705253cdd52,1,RAWNEWS:NVDA:bff26a3fb794a8aa7057,RAWNEWS:NVDA:bff26a3fb794a8aa7057,Reuters,AMD raises forecast for AI chip revenue and sees supplies remaining tight
+1,1,2024-07-31,NEWSCLUSTER:9f6cae124fe7a620182d,1,RAWNEWS:NVDA:fb2e31f80c798fe2e612,RAWNEWS:NVDA:fb2e31f80c798fe2e612,Financial Times,London loses its historic grip on global mining sector listings
+1,1,2024-07-31,NEWSCLUSTER:e19e553546d90f4a0e46,1,RAWNEWS:NVDA:6896e21174fe7422a2e5,RAWNEWS:NVDA:6896e21174fe7422a2e5,Financial Times,Nvidia shares close down 7% as tech sell-off reignites
+1,1,2024-07-31,NEWSCLUSTER:e0dc78bd074a63b899fd,1,RAWNEWS:NVDA:15ed330602003bc8cd79,RAWNEWS:NVDA:15ed330602003bc8cd79,Financial Times,Microsoft’s AI spending plans should stack up
+1,1,2024-07-31,NEWSCLUSTER:74e65556a8c4cd292515,1,RAWNEWS:NVDA:c7a6d10061760a997185,RAWNEWS:NVDA:c7a6d10061760a997185,The Wall Street Journal,Microsoft’s AI Dreams Make for an Expensive Reality
+1,1,2024-07-31,NEWSCLUSTER:5b8abeee20b554a84e62,1,RAWNEWS:NVDA:15f24f65c2854a393e1e,RAWNEWS:NVDA:15f24f65c2854a393e1e,Financial Times,FirstFT: Iran vows revenge for killing of Hamas chief Ismail Haniyeh
+1,1,2024-07-31,NEWSCLUSTER:f3c521e8a31a048ddf14,1,RAWNEWS:NVDA:18feafb646e883503363,RAWNEWS:NVDA:18feafb646e883503363,Financial Times,Mass-market brands suffer as consumer strength declines
+1,1,2024-07-31,NEWSCLUSTER:2dc5e9d311f419eb515c,1,RAWNEWS:NVDA:0d5b7932b11d6c8a3463,RAWNEWS:NVDA:0d5b7932b11d6c8a3463,Financial Times,Nvidia and chip shares soar as Microsoft increases AI spending
+1,1,2024-07-31,NEWSCLUSTER:534c234f308bb7460539,1,RAWNEWS:NVDA:cbece9f71e6a4922fc6d,RAWNEWS:NVDA:cbece9f71e6a4922fc6d,The Wall Street Journal,"Stocks, Bonds Climb After Fed Meeting"
+1,1,2024-07-31,NEWSCLUSTER:79e0684656d4547cc5d7,1,RAWNEWS:NVDA:ad707375ee87214293d3,RAWNEWS:NVDA:ad707375ee87214293d3,fool.com,Should Investors Buy AI Stock Nvidia Before Aug. 28?
+1,1,2024-07-31,NEWSCLUSTER:5c858b7e99630b5bfef7,1,RAWNEWS:NVDA:240c5e447b09eec55909,RAWNEWS:NVDA:240c5e447b09eec55909,finance.yahoo.com,This Is the Best Stock-Split AI Stock to Buy Right Now
+1,1,2024-07-31,NEWSCLUSTER:2d2948553de73e49f27a,1,RAWNEWS:NVDA:34e50ee0363cb7583e18,RAWNEWS:NVDA:34e50ee0363cb7583e18,fool.com,Micron Rival's Comments on Artificial Intelligence (AI) Suggest a Monster Year Is Coming
+1,1,2024-07-31,NEWSCLUSTER:7cd706587530d0e0c19d,1,RAWNEWS:NVDA:67814bfcd6adc325e0d5,RAWNEWS:NVDA:67814bfcd6adc325e0d5,fool.com,3 No-Brainer Stocks to Buy With $500 Right Now
+1,1,2024-07-31,NEWSCLUSTER:d38ec8aeb6c7de314a4f,1,RAWNEWS:NVDA:058ebf598c69b1a176e2,RAWNEWS:NVDA:058ebf598c69b1a176e2,finance.yahoo.com,Nvidia Stock Just Dropped More Than 18% In 15 Days. Should Investors Be Worried?
+1,1,2024-07-31,NEWSCLUSTER:69f2396654fbd58c777d,1,RAWNEWS:NVDA:de1635d97da8dcc3dcf3,RAWNEWS:NVDA:de1635d97da8dcc3dcf3,fool.com,Wall Street Analysts Are Bullish on This Artificial Intelligence (AI) Stock. Here's Why I'm Not.
+1,1,2024-07-31,NEWSCLUSTER:70c31daac1b17966560d,1,RAWNEWS:NVDA:2acf108b4ed550f58263,RAWNEWS:NVDA:2acf108b4ed550f58263,fool.com,"Instead of Buying the Dip on ""Magnificent Seven"" Stocks Like Nvidia and Tesla, Consider These 3 Growth Stocks"
+1,1,2024-07-31,NEWSCLUSTER:c1d3716618a49a893fee,1,RAWNEWS:NVDA:05bd03d25c749a0bdde8,RAWNEWS:NVDA:05bd03d25c749a0bdde8,fool.com,Should You Buy Meta Platforms and Google Parent Company Alphabet Now That They Are Cheaper Than Coca-Cola Stock?
+1,1,2024-07-31,NEWSCLUSTER:efb587ab8fe688908b5d,1,RAWNEWS:NVDA:844226007a6195ab3bad,RAWNEWS:NVDA:844226007a6195ab3bad,ca.finance.yahoo.com,The real 'winners' of AI trade are energy companies
+1,1,2024-07-31,NEWSCLUSTER:cedc6c73a8bff9771aee,1,RAWNEWS:NVDA:0a3c96c21cde2b59d40b,RAWNEWS:NVDA:0a3c96c21cde2b59d40b,ca.finance.yahoo.com,"Insurance costs, student debt relief, AI trade: Wealth!"
+1,1,2024-07-31,NEWSCLUSTER:0bf543262f4e5a9d89b7,1,RAWNEWS:NVDA:330b83cf12256c4c9727,RAWNEWS:NVDA:330b83cf12256c4c9727,financialpost.com,It pays to be a lazy investor — but for how long?
+1,1,2024-08-01,NEWSCLUSTER:0291d00bd31dd1963f32,1,RAWNEWS:NVDA:7e84c73eb1658c67dfbb,RAWNEWS:NVDA:7e84c73eb1658c67dfbb,The Wall Street Journal,Meta’s Ad Strength Gives Its AI Spending Some Cover
+1,1,2024-08-01,NEWSCLUSTER:dcbf89de14d6888bae39,1,RAWNEWS:NVDA:f83145783cc2fc83c7ee,RAWNEWS:NVDA:f83145783cc2fc83c7ee,The Wall Street Journal,Intel to Cut Jobs and Suspend Dividend in Cost-Saving Push
+1,1,2024-08-01,NEWSCLUSTER:f83cf17b5e0f3f61f874,1,RAWNEWS:NVDA:8270e240b6587e822bd9,RAWNEWS:NVDA:8270e240b6587e822bd9,finance.yahoo.com,Tech Market Sell-Off: 2 Stocks to Buy in 2024 Before It's Too late
+1,1,2024-08-01,NEWSCLUSTER:46a6ad5bb4a8f56d6212,1,RAWNEWS:NVDA:60dbc350d803c3b25fac,RAWNEWS:NVDA:60dbc350d803c3b25fac,cnbc.com,New bill proposals aim to make it easier for disabled individuals to save money
+1,1,2024-08-01,NEWSCLUSTER:b49ba664531a1470fa64,1,RAWNEWS:NVDA:b0e7d20167a8744112c6,RAWNEWS:NVDA:b0e7d20167a8744112c6,theprint.in,"European shares lower on earnings, bonds boosted after Fed, BoE"
+1,1,2024-08-01,NEWSCLUSTER:875d111678c2a34a5e0f,1,RAWNEWS:NVDA:704930e607b01bbf1491,RAWNEWS:NVDA:704930e607b01bbf1491,investorplace.com,The Top 3 Russell 2000 Stocks to Buy Now: Summer 2024
+1,1,2024-08-01,NEWSCLUSTER:8e47d7c580e344c6ce10,1,RAWNEWS:NVDA:6394cf76b1536f7a3942,RAWNEWS:NVDA:6394cf76b1536f7a3942,fool.com,Is Nvidia's Momentum Over? Here's What History Says.
+1,1,2024-08-01,NEWSCLUSTER:a38ba4089fa6a2fef191,1,RAWNEWS:NVDA:dd6d070c78097b7a315c,RAWNEWS:NVDA:dd6d070c78097b7a315c,ca.finance.yahoo.com,"AI capex will be pivotal figure in tech, chip earnings"
+1,1,2024-08-02,NEWSCLUSTER:378aad315e9cdbbde8ae,1,RAWNEWS:NVDA:68ca895c309903bd8ffc,RAWNEWS:NVDA:68ca895c309903bd8ffc,Reuters,"US Justice Dept. is investigating Nvidia's acquisition of AI startup, Politico reports"
+1,1,2024-08-02,NEWSCLUSTER:e14af6b38be7dcf66157,1,RAWNEWS:NVDA:484f920cbbc4cf029752,RAWNEWS:NVDA:484f920cbbc4cf029752,Reuters,Stocks slump in August kick-off as data reignites slowdown worries
+1,1,2024-08-02,NEWSCLUSTER:bf889e2878c6528e1876,1,RAWNEWS:NVDA:97b0c426d780dae31309,RAWNEWS:NVDA:97b0c426d780dae31309,Financial Times,US probes Nvidia’s acquisition of Israeli AI start-up
+1,1,2024-08-02,NEWSCLUSTER:7c763026f3c19a4e2a11,1,RAWNEWS:NVDA:82f5862a27243356b26d,RAWNEWS:NVDA:82f5862a27243356b26d,Financial Times,RIP semiconductor rally?
+1,1,2024-08-02,NEWSCLUSTER:4657ff81be5eaf0f22ca,1,RAWNEWS:NVDA:82da396225bea20a624a,RAWNEWS:NVDA:82da396225bea20a624a,Financial Times,Intel’s drastic cuts will not fix its fundamental flaws
+1,1,2024-08-02,NEWSCLUSTER:2e709e7928fd5b953ea6,1,RAWNEWS:NVDA:1a73329690907765ea37,RAWNEWS:NVDA:1a73329690907765ea37,The Wall Street Journal,Big Tech’s AI Race Has One Main Winner: Nvidia
+1,1,2024-08-02,NEWSCLUSTER:5d4495dc333386a80d9d,1,RAWNEWS:NVDA:e73d2c85c34cfcd88d1d,RAWNEWS:NVDA:e73d2c85c34cfcd88d1d,The Wall Street Journal,AI Is Learning to Predict the Weather
+1,1,2024-08-02,NEWSCLUSTER:2c70c27822e9f89814fd,1,RAWNEWS:NVDA:c139b59b9fc29c13464d,RAWNEWS:NVDA:c139b59b9fc29c13464d,Financial Times,Elliott says Nvidia is in a ‘bubble’ and AI is ‘overhyped’
+1,1,2024-08-02,NEWSCLUSTER:d809b553b2f28464ddf7,1,RAWNEWS:NVDA:dbe459103b18c410dc7a,RAWNEWS:NVDA:dbe459103b18c410dc7a,Financial Times,Why bond yields matter for equities
+1,1,2024-08-02,NEWSCLUSTER:a930e6914d3fab8aa95c,1,RAWNEWS:NVDA:c9757e463a89e093ddaa,RAWNEWS:NVDA:c9757e463a89e093ddaa,Financial Times,"Intel shares fall 26% on plans to cut 15,000 jobs"
+1,1,2024-08-02,NEWSCLUSTER:6b6899ea1a35367be004,1,RAWNEWS:NVDA:904a3254aca4e03535b3,RAWNEWS:NVDA:904a3254aca4e03535b3,Financial Times,Big Tech groups say their $100bn AI spending spree is just beginning
+1,1,2024-08-02,NEWSCLUSTER:5c5d0c6f20547519afc9,1,RAWNEWS:NVDA:9417d69a09bfeeef7da6,RAWNEWS:NVDA:9417d69a09bfeeef7da6,The Wall Street Journal,"The Score: CrowdStrike, Apple, Intel and More Stocks That Defined the Week"
+1,1,2024-08-02,NEWSCLUSTER:26e75e3ef65e2954c03e,1,RAWNEWS:NVDA:fc2037dc616a14e51eca,RAWNEWS:NVDA:fc2037dc616a14e51eca,The Wall Street Journal,Intel CEO Pat Gelsinger’s Dream Job Takes a Nightmarish Turn
+1,1,2024-08-02,NEWSCLUSTER:f4ea619856d4a17942a9,1,RAWNEWS:NVDA:ed284f2b87bc5c872c4c,RAWNEWS:NVDA:ed284f2b87bc5c872c4c,The Wall Street Journal,"Intel Disappointed Investors. For Corporate Customers, It’s Still Good Enough."
+1,1,2024-08-04,NEWSCLUSTER:8d546f69e7105788de2a,1,RAWNEWS:NVDA:076600b632f74e1e279c,RAWNEWS:NVDA:076600b632f74e1e279c,Financial Times,Surging AI power demand boosts utility stocks
+1,1,2024-08-04,NEWSCLUSTER:bdf44bb2c670e14fe9fc,1,RAWNEWS:NVDA:0b79e8ddc55a34130d3f,RAWNEWS:NVDA:0b79e8ddc55a34130d3f,Financial Times,A rollercoaster earnings season for tech stocks
+1,1,2024-08-04,NEWSCLUSTER:9a4c58e648a6033c8e1e,1,RAWNEWS:NVDA:83c76ec7fc92fbe87913,RAWNEWS:NVDA:83c76ec7fc92fbe87913,The Wall Street Journal,Stock Funds Are Up 12.6% in 2024
+1,1,2024-08-04,NEWSCLUSTER:68df2d84e92c62421e93,1,RAWNEWS:NVDA:322da29b4dbbc3f57185,RAWNEWS:NVDA:322da29b4dbbc3f57185,hindustantimes.com,"Tax defaults in India skyrocket by 1000% over last 10 years, litigations double: Report"
+1,1,2024-08-04,NEWSCLUSTER:53bd7be03a6869eb2371,1,RAWNEWS:NVDA:718660589bb6eb1cc99f,RAWNEWS:NVDA:718660589bb6eb1cc99f,seekingalpha.com,Corsair Gaming: A Deeper Component Sales Disaster In Q2
+1,1,2024-08-05,NEWSCLUSTER:002b3240a1cd632e8dee,1,RAWNEWS:NVDA:2cb4df9a8b2c4c810161,RAWNEWS:NVDA:2cb4df9a8b2c4c810161,Financial Times,Bill Ackman’s grand vision unravels
+1,1,2024-08-05,NEWSCLUSTER:08edb651296057edf24e,1,RAWNEWS:NVDA:ae52d9ae75806eec2edd,RAWNEWS:NVDA:ae52d9ae75806eec2edd,Reuters,Global stock traders face dip-buying dilemma after crushing selloff
+1,1,2024-08-05,NEWSCLUSTER:388de627c25d226d24f6,1,RAWNEWS:NVDA:21f3adbd9d3a77fbff9d,RAWNEWS:NVDA:21f3adbd9d3a77fbff9d,Financial Times,AI chip start-up Groq’s value rises to $2.8bn as it takes on Nvidia
+1,1,2024-08-05,NEWSCLUSTER:425561e8b073572a266a,1,RAWNEWS:NVDA:b041a8c17858af7813d5,RAWNEWS:NVDA:b041a8c17858af7813d5,The Wall Street Journal,Colleges Race to Ready Students for the AI Workplace
+1,1,2024-08-05,NEWSCLUSTER:8de8823325d067d15f3f,1,RAWNEWS:NVDA:8f5cdbc9580c0260ec3f,RAWNEWS:NVDA:8f5cdbc9580c0260ec3f,Financial Times,What is driving the global stock sell-off?
+1,1,2024-08-05,NEWSCLUSTER:4a8f6e20c9c709b49445,1,RAWNEWS:NVDA:84f1611e1e095942a418,RAWNEWS:NVDA:84f1611e1e095942a418,Financial Times,Production issues threaten to delay next generation of Nvidia AI chips
+1,1,2024-08-05,NEWSCLUSTER:19df5478c8833e926f7b,1,RAWNEWS:NVDA:c10cc79a516a5b932e34,RAWNEWS:NVDA:c10cc79a516a5b932e34,Financial Times,Retail brokers hit by outages during US stock sell-off
+1,1,2024-08-05,NEWSCLUSTER:cd6e6ce9c132c2ee87ab,1,RAWNEWS:NVDA:05993486cb4e5d024dbf,RAWNEWS:NVDA:05993486cb4e5d024dbf,Financial Times,US stocks finish sharply lower to close out global market rout
+1,1,2024-08-05,NEWSCLUSTER:e002efc5a08f5797d16e,1,RAWNEWS:NVDA:1790a038ddb1ccb0a668,RAWNEWS:NVDA:1790a038ddb1ccb0a668,The Wall Street Journal,Unraveling Trades Fuel Global Market Rout
+1,1,2024-08-05,NEWSCLUSTER:d947056c4bef1c3c8ac0,1,RAWNEWS:NVDA:9d04a50767e6f8485f73,RAWNEWS:NVDA:9d04a50767e6f8485f73,The Wall Street Journal,Is This 1987 All Over Again? What’s Driving the Market Meltdown?
+1,1,2024-08-05,NEWSCLUSTER:668ff89972dbe3d6ec78,1,RAWNEWS:NVDA:4ba086a18fb2d4e87fb9,RAWNEWS:NVDA:4ba086a18fb2d4e87fb9,The Wall Street Journal,What to Do With Your Money if You’re Worried About the Market
+1,1,2024-08-05,NEWSCLUSTER:a637764f973278a6e186,1,RAWNEWS:NVDA:f17fa9c6f5c5a3233a36,RAWNEWS:NVDA:f17fa9c6f5c5a3233a36,ynetnews.com,Billionaire blues: The private jet scam that fooled Israel’s rich
+1,1,2024-08-06,NEWSCLUSTER:4794e02dbba31fad33e2,1,RAWNEWS:NVDA:d2b41f10cbaf650413f1,RAWNEWS:NVDA:d2b41f10cbaf650413f1,Financial Times,Global markets throw a ‘tantrum’
+1,1,2024-08-06,NEWSCLUSTER:63c73adc82fc4e3d21a0,1,RAWNEWS:NVDA:89b5d98305f58fe744e1,RAWNEWS:NVDA:89b5d98305f58fe744e1,Financial Times,Anatomy of a rout
+1,1,2024-08-06,NEWSCLUSTER:64154206f630c9b6eaec,1,RAWNEWS:NVDA:060e5c012a7d05bff3ad,RAWNEWS:NVDA:060e5c012a7d05bff3ad,Reuters,"Tech sell-off creates opportunities to buy cheaper, HSBC Wealth CIO says"
+1,1,2024-08-06,NEWSCLUSTER:60694ee53d0254f6c4ea,1,RAWNEWS:NVDA:4c16443a8ff2132d03e1,RAWNEWS:NVDA:4c16443a8ff2132d03e1,Financial Times,The Federal Reserve will not let markets dictate a rate cut
+1,1,2024-08-06,NEWSCLUSTER:68e6d51ef9a8cf423482,1,RAWNEWS:NVDA:3f17dce08bd9626661cf,RAWNEWS:NVDA:3f17dce08bd9626661cf,The Wall Street Journal,Stocks Claw Back Losses After Global Selloff
+1,1,2024-08-06,NEWSCLUSTER:e70d5116d68e5b4b6a3b,1,RAWNEWS:NVDA:7c44e6bb202a8157760e,RAWNEWS:NVDA:7c44e6bb202a8157760e,zerohedge.com,What Is The Relationship Between Tech Innovation And Investor Euphoria
+1,1,2024-08-06,NEWSCLUSTER:ce87d79e4c05d8908563,1,RAWNEWS:NVDA:3d686345145f57110d98,RAWNEWS:NVDA:3d686345145f57110d98,nbcdfw.com,Bitcoin miner Core Scientific rides AI from bankruptcy to $6.7 billion partnership in eight months
+1,1,2024-08-06,NEWSCLUSTER:0a4bbc3e19fe3655a0a2,1,RAWNEWS:NVDA:835fe7ef40c64bdacea1,RAWNEWS:NVDA:835fe7ef40c64bdacea1,arise.tv,"Nigerian Stock Exchange Joins Global Slump as NGX ASI Falls, Investors Trade with Caution"
+1,1,2024-08-06,NEWSCLUSTER:cf47fa5e338cd4896f5c,1,RAWNEWS:NVDA:4f4e1f709d2325dbacad,RAWNEWS:NVDA:4f4e1f709d2325dbacad,seekingalpha.com,Why The Stock Market Just Had Its Worst Day In 2 Years
+1,1,2024-08-06,NEWSCLUSTER:a9661f2988a336b9c80f,1,RAWNEWS:NVDA:fba57934de089094a13a,RAWNEWS:NVDA:fba57934de089094a13a,finance.yahoo.com,"The classic signs of a stock-market bottom aren’t yet in. Here’s what to watch, says JPMorgan"
+1,1,2024-08-06,NEWSCLUSTER:ca9da357a79ed2dc7160,1,RAWNEWS:NVDA:c49e5763a60b13c4edfa,RAWNEWS:NVDA:c49e5763a60b13c4edfa,finance.yahoo.com,Stock market news today: Stocks set for bounce back after 3-day rout as tech leads futures higher
+1,1,2024-08-06,NEWSCLUSTER:8c9e38b7b3f9de6087b7,1,RAWNEWS:NVDA:b6ba5b7910167a28636b,RAWNEWS:NVDA:b6ba5b7910167a28636b,finance.yahoo.com,Stock market news today: US stocks bounce back after 3-day rout
+1,1,2024-08-06,NEWSCLUSTER:48dfb8a91eab9a9ee3e4,1,RAWNEWS:NVDA:fd521acc0f9e0fe356c5,RAWNEWS:NVDA:fd521acc0f9e0fe356c5,citizen.co.za,Global market jitters shake investor confidence
+1,1,2024-08-06,NEWSCLUSTER:7496d95513c28c86804b,1,RAWNEWS:NVDA:cf69a492ddb153151274,RAWNEWS:NVDA:cf69a492ddb153151274,seekingalpha.com,Looking For Bargains During Market Uncertainty With Steven Cress
+1,1,2024-08-07,NEWSCLUSTER:5abadd2ede044b0a75a9,1,RAWNEWS:NVDA:705066b000ec225cc40f,RAWNEWS:NVDA:705066b000ec225cc40f,Financial Times,In charts: the summer storm rocking global financial markets
+1,1,2024-08-07,NEWSCLUSTER:f92e5c709937248636ad,1,RAWNEWS:NVDA:8971564bc9b628f92a9f,RAWNEWS:NVDA:8971564bc9b628f92a9f,Reuters,Belgium's imec reports breakthroughs with new ASML chip printing machine
+1,1,2024-08-07,NEWSCLUSTER:e8e5f5fbf49cdcf7285e,1,RAWNEWS:NVDA:95e762c4d708906e478f,RAWNEWS:NVDA:95e762c4d708906e478f,The Wall Street Journal,SoftBank’s Latest Big Purchase Could Be One of Its Best
+1,1,2024-08-07,NEWSCLUSTER:dedc38abf7e91d887110,1,RAWNEWS:NVDA:1adda21423fce89cbb8b,RAWNEWS:NVDA:1adda21423fce89cbb8b,seekingalpha.com,LRT Capital Management July 2024 Investor Update
+1,1,2024-08-07,NEWSCLUSTER:f48278a2f4b166ebcc59,1,RAWNEWS:NVDA:5eb11ca247d16dc7a68b,RAWNEWS:NVDA:5eb11ca247d16dc7a68b,investorplace.com,Nvidia Options Trade: Get Paid More When the Stock Goes Down!
+1,1,2024-08-08,NEWSCLUSTER:72a40fd3ff53cd97e9c5,1,RAWNEWS:NVDA:181835de5b424aa49822,RAWNEWS:NVDA:181835de5b424aa49822,Financial Times,HP’s China shift and Infineon in Malaysia
+1,1,2024-08-09,NEWSCLUSTER:bcd2a75706cf36977c5c,1,RAWNEWS:NVDA:73b8447532902a00a2b4,RAWNEWS:NVDA:73b8447532902a00a2b4,Financial Times,Letter: Why AI workhorse is no high-level decision maker
+1,1,2024-08-09,NEWSCLUSTER:b358489921a8844acdaf,1,RAWNEWS:NVDA:5ffd767501a45a1a4dc4,RAWNEWS:NVDA:5ffd767501a45a1a4dc4,Financial Times,Investors snap up bargains in tech stock carnage
+1,1,2024-08-09,NEWSCLUSTER:b6a0aaf2771d159be004,1,RAWNEWS:NVDA:21fc0480d3a2faddf4b0,RAWNEWS:NVDA:21fc0480d3a2faddf4b0,Financial Times,Perplexity’s popularity surges as AI search start-up takes on Google
+1,1,2024-08-09,NEWSCLUSTER:57253424bcd7309eb13f,1,RAWNEWS:NVDA:180390a5b25faf2528de,RAWNEWS:NVDA:180390a5b25faf2528de,Financial Times,What ordinary investors can learn from this week’s market meltdown
+1,1,2024-08-09,NEWSCLUSTER:fbb258952c0b2c4a15f1,1,RAWNEWS:NVDA:c595065a16f7f2b7ba69,RAWNEWS:NVDA:c595065a16f7f2b7ba69,Financial Times,The meaning of the market sell-off
+1,1,2024-08-09,NEWSCLUSTER:3c19df1162708d1dceb1,1,RAWNEWS:NVDA:fd1cccbf447faf76f560,RAWNEWS:NVDA:fd1cccbf447faf76f560,The Wall Street Journal,"The Score: Apple, Walt Disney, Eli Lilly and More Stocks That Defined the Week"
+1,1,2024-08-09,NEWSCLUSTER:1031a85445e932a8ab7e,1,RAWNEWS:NVDA:c9cd3c0c965492382869,RAWNEWS:NVDA:c9cd3c0c965492382869,seekingalpha.com,What I Wish I Knew Before Investing For Financial Independence
+2,1,2024-08-09,NEWSCLUSTER:e16b74f382c5c14fe60b,0,RAWNEWS:NVDA:cba6f2d065532061dc4b,RAWNEWS:NVDA:8bb826fb02945509a949,yakimaherald.com,"Wall Street is clawing back more losses to close its wild, whipsaw week. More tests loom next week"
+2,1,2024-08-09,NEWSCLUSTER:e16b74f382c5c14fe60b,1,RAWNEWS:NVDA:8bb826fb02945509a949,RAWNEWS:NVDA:8bb826fb02945509a949,yakimaherald.com,"Wall Street is waffling as it closes its wild, whipsaw week. More tests loom next week"
+1,1,2024-08-09,NEWSCLUSTER:34885ad120a2d242a2c0,1,RAWNEWS:NVDA:7f3f968f169d665f9263,RAWNEWS:NVDA:7f3f968f169d665f9263,seekingalpha.com,InterDigital: Growing Fast By Monetizing AI For Video
+1,1,2024-08-09,NEWSCLUSTER:bbf0470d0506c3e087e5,1,RAWNEWS:NVDA:c3f79d608fd8a1158045,RAWNEWS:NVDA:c3f79d608fd8a1158045,forbes.com,These Once Red-Hot Stocks Are Struggling As ‘AI Tourists’ Sell
+1,1,2024-08-09,NEWSCLUSTER:04832c47c00da9171d3a,1,RAWNEWS:NVDA:9811fd639617b37dc9d4,RAWNEWS:NVDA:9811fd639617b37dc9d4,seekingalpha.com,S&P 500: It's A Dead Cat Bounce - Sell The Rally
+1,1,2024-08-09,NEWSCLUSTER:b73be1777496df1ea6b7,1,RAWNEWS:NVDA:a6ac230674178a2d86bc,RAWNEWS:NVDA:a6ac230674178a2d86bc,yakimaherald.com,"Wall Street rises as it closes its wild, whipsaw week. More tests loom next week"
+1,1,2024-08-09,NEWSCLUSTER:7a34a84173b7702cade3,1,RAWNEWS:NVDA:26858bda0a50f8f637f4,RAWNEWS:NVDA:26858bda0a50f8f637f4,The Wall Street Journal,Why Every Big Tech Company Has Failed to Dethrone Nvidia as King of AI
+1,1,2024-08-10,NEWSCLUSTER:872ef8faddb9394666f9,1,RAWNEWS:NVDA:3db7f741abb4df88e3d7,RAWNEWS:NVDA:3db7f741abb4df88e3d7,The Wall Street Journal,Market Turmoil Revives Age-Old Question: Should You Buy the Dip?
+1,1,2024-08-10,NEWSCLUSTER:8e17da0f4a1a6fcc43ff,1,RAWNEWS:NVDA:9310d04e00f5d5e644cb,RAWNEWS:NVDA:9310d04e00f5d5e644cb,The Wall Street Journal,"Intel: Too Big to Turn, Too Vital to Fail"
+1,1,2024-08-10,NEWSCLUSTER:b799a607e22d9180af75,1,RAWNEWS:NVDA:dff3fd31c38e56d1b1f4,RAWNEWS:NVDA:dff3fd31c38e56d1b1f4,seekingalpha.com,VOOG: The Summer Swoon May Persist In Growth Stocks
+1,1,2024-08-10,NEWSCLUSTER:27a41adae567e3a1c2c8,1,RAWNEWS:NVDA:e9b501dd71ecf7f74582,RAWNEWS:NVDA:e9b501dd71ecf7f74582,fool.com,Think Nvidia Stock Is Expensive? This Chart Might Change Your Mind.
+1,1,2024-08-10,NEWSCLUSTER:f39cd1f58a562e817121,1,RAWNEWS:NVDA:8bdf6b1e2e1c2eee2df2,RAWNEWS:NVDA:8bdf6b1e2e1c2eee2df2,seekingalpha.com,Super Micro Computer Q4: Risk-On Alpha Potential In FY 25
+1,1,2024-08-10,NEWSCLUSTER:1e238e66b7dc22687c4c,1,RAWNEWS:NVDA:d2208da624be2e42ca09,RAWNEWS:NVDA:d2208da624be2e42ca09,ca.finance.yahoo.com,Earnings Growth in US Finally Showing Up Outside Tech Megacaps
+1,1,2024-08-10,NEWSCLUSTER:eacf5af6abc900b1bb06,1,RAWNEWS:NVDA:0b9b9296714513e0f64c,RAWNEWS:NVDA:0b9b9296714513e0f64c,fool.com,Stock-Split Watch: 2 AI Stocks That Look Ready to Split
+1,1,2024-08-10,NEWSCLUSTER:bde8177eddaa58158791,1,RAWNEWS:NVDA:32eef02bbc5d65a4ff76,RAWNEWS:NVDA:32eef02bbc5d65a4ff76,finance.yahoo.com,Where Will Nvidia Stock Be in 1 Year?
+1,1,2024-08-10,NEWSCLUSTER:1a31f267331a555cb6ae,1,RAWNEWS:NVDA:f6cbd0ad961923c567fd,RAWNEWS:NVDA:f6cbd0ad961923c567fd,fool.com,Better Artificial Intelligence Stock: Nvidia vs. Intel
+1,1,2024-08-10,NEWSCLUSTER:97591c6bdcadef6f7ec2,1,RAWNEWS:NVDA:ae80e9c2307bb2e37bce,RAWNEWS:NVDA:ae80e9c2307bb2e37bce,seekingalpha.com,Market Commentary: Regime Change
+1,1,2024-08-10,NEWSCLUSTER:debdde9f48d7157300ec,1,RAWNEWS:NVDA:45aadaf3025044bf84a7,RAWNEWS:NVDA:45aadaf3025044bf84a7,seekingalpha.com,Microsoft: Its Overvaluation Finally Bites Back After The Pullback
+1,1,2024-08-10,NEWSCLUSTER:132b26884d19e6175bc3,1,RAWNEWS:NVDA:c982f718ddbc226f1abe,RAWNEWS:NVDA:c982f718ddbc226f1abe,seekingalpha.com,Super Micro Computer: Sell-Off Is Warranted - Finally Nearing The Buy Zone
+1,1,2024-08-10,NEWSCLUSTER:3e330149172eb6195009,1,RAWNEWS:NVDA:d99de826d80cd5115929,RAWNEWS:NVDA:d99de826d80cd5115929,seekingalpha.com,"Walmart, Home Depot, And Alibaba Earnings Put Retail On The Hot Seat"
+1,1,2024-08-10,NEWSCLUSTER:fdb4467844c43b02a9c3,1,RAWNEWS:NVDA:277c96800ef07f879253,RAWNEWS:NVDA:277c96800ef07f879253,seekingalpha.com,SoftBank Group Corp. (SFTBY) Q1 2024 Earnings Call Transcript
+1,1,2024-08-10,NEWSCLUSTER:fd4145a862c47a401086,1,RAWNEWS:NVDA:dd6d4d895b2811e4c7b4,RAWNEWS:NVDA:dd6d4d895b2811e4c7b4,fool.com,3 Stock-Split Stocks to Buy Hand Over Fist Before They Soar as Much as 204% According to Select Wall Street Analysts
+1,1,2024-08-11,NEWSCLUSTER:ebc2f57ebf2c8550d6d4,1,RAWNEWS:NVDA:fb1e139885055f958e7c,RAWNEWS:NVDA:fb1e139885055f958e7c,The Wall Street Journal,Novel Ideas to Cool Data Centers: Liquid in Pipes or a Dunking Bath
+1,1,2024-08-11,NEWSCLUSTER:cc5ccbeecac604c3ee59,1,RAWNEWS:NVDA:b25c66c5f6a777905579,RAWNEWS:NVDA:b25c66c5f6a777905579,Reuters,Wall St Week Ahead: Wild week in US stocks leaves investors braced for more
+1,1,2024-08-11,NEWSCLUSTER:1eaf6bd7c393fd86b7dc,1,RAWNEWS:NVDA:177584c9af8f90068007,RAWNEWS:NVDA:177584c9af8f90068007,seekingalpha.com,Innodata Inc. (INOD) Q2 2024 Earnings Call Transcript
+1,1,2024-08-11,NEWSCLUSTER:772e52221f4d36cc98a4,1,RAWNEWS:NVDA:c2ab630a5d1006d6da1a,RAWNEWS:NVDA:c2ab630a5d1006d6da1a,finance.yahoo.com,"Prediction: 1 Unstoppable Stock Could Join Microsoft, Apple, Nvidia, Alphabet, Amazon, and Meta in the $1 Trillion Club by 2034"
+1,1,2024-08-11,NEWSCLUSTER:f5f1ed5a4b0ae6f1e64e,1,RAWNEWS:NVDA:b0b42f2825a6b94028c8,RAWNEWS:NVDA:b0b42f2825a6b94028c8,fool.com,Forget Intel: Consider These 2 Millionaire-Maker Stocks to Buy Instead
+1,1,2024-08-11,NEWSCLUSTER:916fbc434951c2a1d1a3,1,RAWNEWS:NVDA:7092304e966ede0426d1,RAWNEWS:NVDA:7092304e966ede0426d1,seekingalpha.com,"Earnings Week Ahead: Walmart, Home Depot, Alibaba, Cisco and more"
+1,1,2024-08-11,NEWSCLUSTER:116c643cc9f0ea011a0f,1,RAWNEWS:NVDA:c18e9834bcbbf416387e,RAWNEWS:NVDA:c18e9834bcbbf416387e,ca.finance.yahoo.com,Recession? Really? Come on...: Morning Brief
+1,1,2024-08-11,NEWSCLUSTER:65e67f68f5ca7c3d4659,1,RAWNEWS:NVDA:a41700e1b6fde82fab8a,RAWNEWS:NVDA:a41700e1b6fde82fab8a,seekingalpha.com,"JEPQ: Yield Near 10%, How High It Could Rise (Rating Upgrade)"
+1,1,2024-08-11,NEWSCLUSTER:e681840e3c10cb948d93,1,RAWNEWS:NVDA:e46f336e8c9744799951,RAWNEWS:NVDA:e46f336e8c9744799951,benzinga.com,Warren Buffett Declares Shift: Selling Apple Stock To Invest In This 'Magnificent' Megacap – Here's Why
+1,1,2024-08-11,NEWSCLUSTER:a7b907967033d382d31f,1,RAWNEWS:NVDA:48216cec186a9c54eda6,RAWNEWS:NVDA:48216cec186a9c54eda6,benzinga.com,"Consumer Tech News (Aug 7-Aug 10): Walt Disney & Palantir Report Earnings, CrowdStrike Sued For Global Outage & More"
+1,1,2024-08-11,NEWSCLUSTER:f999cc5c04d6ce0592ca,1,RAWNEWS:NVDA:7f5ac74499fcb1f7a295,RAWNEWS:NVDA:7f5ac74499fcb1f7a295,cnbc.com,"On paper the stock market should be great, not on a knife's edge. But that's the opportunity"
+1,1,2024-08-12,NEWSCLUSTER:c8f3fdce66f493508568,1,RAWNEWS:NVDA:900a4ecf44fd2d315378,RAWNEWS:NVDA:900a4ecf44fd2d315378,Financial Times,What are the biggest stock market baggers of all time?
+1,1,2024-08-12,NEWSCLUSTER:b4b4fbd0c5d0ed3258ad,1,RAWNEWS:NVDA:2e1a2830c51d22e0bf6b,RAWNEWS:NVDA:2e1a2830c51d22e0bf6b,The Wall Street Journal,S&P 500 Holds Steady Ahead of Fresh Economic Data
+1,1,2024-08-12,NEWSCLUSTER:1e955f31509be33bdcb3,1,RAWNEWS:NVDA:b64a52d6902a7628d41c,RAWNEWS:NVDA:b64a52d6902a7628d41c,The Wall Street Journal,5 Big Takeaways From This Earnings Season
+1,1,2024-08-13,NEWSCLUSTER:0f00723abf1d8f2438a2,1,RAWNEWS:NVDA:c5c60e9bfec7e5eafd40,RAWNEWS:NVDA:c5c60e9bfec7e5eafd40,The Wall Street Journal,Stocks Rally After Mild Inflation Data
+1,1,2024-08-13,NEWSCLUSTER:63fa844ea53a31953514,1,RAWNEWS:NVDA:4192828efed61e8d29cd,RAWNEWS:NVDA:4192828efed61e8d29cd,seekingalpha.com,Core Scientific: Deserves Better As HPC Moves Into High Gear
+1,1,2024-08-15,NEWSCLUSTER:44feb21191bbd9c650dd,1,RAWNEWS:NVDA:fd05a621111b7ec80c6b,RAWNEWS:NVDA:fd05a621111b7ec80c6b,Financial Times,SoftBank discussed AI chips tie-up with Intel to rival Nvidia
+1,1,2024-08-15,NEWSCLUSTER:f8f96e9c728070cf7c52,1,RAWNEWS:NVDA:ffad2ae74f19d1ba0771,RAWNEWS:NVDA:ffad2ae74f19d1ba0771,Financial Times,FirstFT: SoftBank discussed AI chips tie-up with Intel to challenge Nvidia
+1,1,2024-08-15,NEWSCLUSTER:e50e7271e3031890735e,1,RAWNEWS:NVDA:992af0664f0d6484d35a,RAWNEWS:NVDA:992af0664f0d6484d35a,Reuters,Summer market shock not quite over as investors brace for more turmoil
+1,1,2024-08-15,NEWSCLUSTER:b4c68d1be5fc3e749ad6,1,RAWNEWS:NVDA:2dd70198ad8246bd3e67,RAWNEWS:NVDA:2dd70198ad8246bd3e67,Financial Times,Citadel and DE Shaw slashed Nvidia holdings ahead of market rout
+1,1,2024-08-15,NEWSCLUSTER:46d77f2398634ba595ef,1,RAWNEWS:NVDA:b49a5ae5dcd90ab1010e,RAWNEWS:NVDA:b49a5ae5dcd90ab1010e,Financial Times,FirstFT: US relaxes tech restrictions to boost Aukus security pact
+1,1,2024-08-16,NEWSCLUSTER:db6f55e8eb52e0a24ffa,1,RAWNEWS:NVDA:ce7ad0f8e4dc27f97614,RAWNEWS:NVDA:ce7ad0f8e4dc27f97614,Financial Times,When the CEO works from the beach
+1,1,2024-08-16,NEWSCLUSTER:82bca2f6d17a97b656a9,1,RAWNEWS:NVDA:109a36538090a9c5241f,RAWNEWS:NVDA:109a36538090a9c5241f,Financial Times,Junior Isa rich kids are sitting on pots of gold
+1,1,2024-08-16,NEWSCLUSTER:fc5edec8a9ab8df720cc,1,RAWNEWS:NVDA:9f5c78f67875a4ca7764,RAWNEWS:NVDA:9f5c78f67875a4ca7764,Financial Times,Spot the Dog reveals fund under-achievers
+1,1,2024-08-16,NEWSCLUSTER:8a9337086317684d8dc5,1,RAWNEWS:NVDA:6ebe8a85f7fd9182fc90,RAWNEWS:NVDA:6ebe8a85f7fd9182fc90,zerohedge.com,Will The Fed Get Kamala Elected?
+1,1,2024-08-16,NEWSCLUSTER:d34949b49c9f458e60a7,1,RAWNEWS:NVDA:e0321af2a0a04d208c48,RAWNEWS:NVDA:e0321af2a0a04d208c48,seekingalpha.com,SP500: The Bounce Is Likely Exhausted
+1,1,2024-08-17,NEWSCLUSTER:d1b05eca9989266ce306,1,RAWNEWS:NVDA:3b085fd985b6934f7cec,RAWNEWS:NVDA:3b085fd985b6934f7cec,Financial Times,Retail investors are not panicking
+1,1,2024-08-17,NEWSCLUSTER:1f68228a7f0f2db8d30f,1,RAWNEWS:NVDA:1ebe63d08578aa7c3af4,RAWNEWS:NVDA:1ebe63d08578aa7c3af4,seekingalpha.com,Weekly Commentary: Unstable
+1,1,2024-08-17,NEWSCLUSTER:3a7c5c7a1a5a997d832c,1,RAWNEWS:NVDA:63bc89622eff8a92f43a,RAWNEWS:NVDA:63bc89622eff8a92f43a,fool.com,Could Evolv Technologies Become the Next SoundHound AI?
+1,1,2024-08-18,NEWSCLUSTER:cef4e1ee1e394ef4ca5f,1,RAWNEWS:NVDA:18160dcb4f9f74839ba6,RAWNEWS:NVDA:18160dcb4f9f74839ba6,seekingalpha.com,Armada Hoffler: Capture Up To 7.5% Yield From This Diversified REIT
+1,1,2024-08-19,NEWSCLUSTER:d0f446c8070af1bccb7a,1,RAWNEWS:NVDA:9035d77cd089b3485f3e,RAWNEWS:NVDA:9035d77cd089b3485f3e,Financial Times,AMD signs $4.9bn deal to challenge Nvidia’s AI infrastructure lead
+1,1,2024-08-19,NEWSCLUSTER:6de71a03d811981be66e,1,RAWNEWS:NVDA:3e6879bbf9604077cf65,RAWNEWS:NVDA:3e6879bbf9604077cf65,The Wall Street Journal,AMD Deal Shows AI Chip Business Isn’t Just About Chips
+1,1,2024-08-19,NEWSCLUSTER:c15f104baad3aae04afb,1,RAWNEWS:NVDA:57357521c6cd137d2723,RAWNEWS:NVDA:57357521c6cd137d2723,Financial Times,Shipping waters incident highlights wider US-China tensions
+1,1,2024-08-19,NEWSCLUSTER:cfd94c0f58de85393779,1,RAWNEWS:NVDA:d98eb2d98e64cb6ef009,RAWNEWS:NVDA:d98eb2d98e64cb6ef009,benzinga.com,"Bit Digital, Inc. Announces Second Quarter of Fiscal Year 2024 Financial Results"
+1,1,2024-08-20,NEWSCLUSTER:146633bf6f089588de31,1,RAWNEWS:NVDA:6f0951be98818dc173af,RAWNEWS:NVDA:6f0951be98818dc173af,Financial Times,FTAV’s further reading
+1,1,2024-08-20,NEWSCLUSTER:38055ccea4ffe76d265b,1,RAWNEWS:NVDA:d2023c20bb3bccf5e51b,RAWNEWS:NVDA:d2023c20bb3bccf5e51b,seekingalpha.com,AMD Stock Is An Expensive And Unprofitable Play
+1,1,2024-08-20,NEWSCLUSTER:3a5840e3abf34dcf618e,1,RAWNEWS:NVDA:c6af03dae828219715e7,RAWNEWS:NVDA:c6af03dae828219715e7,fool.com,Billionaire Paul Singer Just Sold Nvidia to Buy This Chip Stock
+1,1,2024-08-20,NEWSCLUSTER:997114a43ef083ffb7c2,1,RAWNEWS:NVDA:5cf95a5856707389af4a,RAWNEWS:NVDA:5cf95a5856707389af4a,fool.com,Is MicroStrategy a Buy?
+1,1,2024-08-20,NEWSCLUSTER:baf014131aca7454e606,1,RAWNEWS:NVDA:63c8e2e74ddde63018e3,RAWNEWS:NVDA:63c8e2e74ddde63018e3,ivpressonline.com,Stock market today: Wall Street hangs near its records after an 8-day winning streak
+1,1,2024-08-20,NEWSCLUSTER:a8a04aed516b6825bce8,1,RAWNEWS:NVDA:3586ec1527ce1a6079ea,RAWNEWS:NVDA:3586ec1527ce1a6079ea,seekingalpha.com,PayPal: Why I Think The Bears Are Getting It Wrong
+1,1,2024-08-20,NEWSCLUSTER:6c52ac61021dd04b6e89,1,RAWNEWS:NVDA:7132511032a321f37750,RAWNEWS:NVDA:7132511032a321f37750,globenewswire.com,Fabric Cryptography raises $33m to unleash advanced cryptography with a new kind of chip
+1,1,2024-08-20,NEWSCLUSTER:0ac00baecaa362249efe,1,RAWNEWS:NVDA:3e7cb081f35d456bd068,RAWNEWS:NVDA:3e7cb081f35d456bd068,ivpressonline.com,Stock market today: Wall Street slips and breaks an 8-day winning streak
+1,1,2024-08-21,NEWSCLUSTER:8bac1a9b37caadd3c2f7,1,RAWNEWS:NVDA:53a564c1c4847373e58c,RAWNEWS:NVDA:53a564c1c4847373e58c,Reuters,"S&P 500 to end 2024 near current level, suggests AI rally fizzling out"
+1,1,2024-08-21,NEWSCLUSTER:61f691a2a5b4d764eaae,1,RAWNEWS:NVDA:8e7c7f8cdaca9b4a3aa5,RAWNEWS:NVDA:8e7c7f8cdaca9b4a3aa5,Financial Times,Vietnam pushes for high tech as investors pivot from China
+1,1,2024-08-21,NEWSCLUSTER:d4b3d727110a63e195ca,1,RAWNEWS:NVDA:dd4815c291d5e09b0b89,RAWNEWS:NVDA:dd4815c291d5e09b0b89,The Wall Street Journal,"Alibaba, Tencent Cast Wide Net for AI Upstarts"
+1,1,2024-08-21,NEWSCLUSTER:9d23261eadf63a1c2856,1,RAWNEWS:NVDA:0e9c2b2934557911ebac,RAWNEWS:NVDA:0e9c2b2934557911ebac,fool.com,1 Beaten-Down S&P 500 Artificial Intelligence (AI) Stock Down 30% to Buy Hand Over Fist Now
+1,1,2024-08-21,NEWSCLUSTER:822ad4f1b547098ae78d,1,RAWNEWS:NVDA:d9519ea41c0b0b482f90,RAWNEWS:NVDA:d9519ea41c0b0b482f90,seekingalpha.com,Nvidia Q2 Preview: Blackwell And Liquid Cooling Could Form Killer Combination
+1,1,2024-08-21,NEWSCLUSTER:bbb4f88d7d81a7302f27,1,RAWNEWS:NVDA:e5516b5fc5c173e8e711,RAWNEWS:NVDA:e5516b5fc5c173e8e711,finance.yahoo.com,2 Recent Artificial Intelligence (AI) Stock-Split Stocks to Buy During the Nasdaq Sell-Off
+1,1,2024-08-21,NEWSCLUSTER:df1c4da7278b84602142,1,RAWNEWS:NVDA:022beb2894dc5e54796c,RAWNEWS:NVDA:022beb2894dc5e54796c,seekingalpha.com,Applied Materials: Buy (The Leading Semi Indicator) For 2025
+1,1,2024-08-21,NEWSCLUSTER:53a140f31ef1c0c1f89b,1,RAWNEWS:NVDA:2cdff142d9510d1eaa38,RAWNEWS:NVDA:2cdff142d9510d1eaa38,seekingalpha.com,What I Bought When The Market Dipped: Google And Visa
+1,1,2024-08-21,NEWSCLUSTER:f74a6507808583738d87,1,RAWNEWS:NVDA:3261018f51aa6aff03e6,RAWNEWS:NVDA:3261018f51aa6aff03e6,benzinga.com,Comparing Broadcom With Industry Competitors In Semiconductors & Semiconductor Equipment Industry
+1,1,2024-08-21,NEWSCLUSTER:4cb1e73c479307f9d06c,1,RAWNEWS:NVDA:61b660d91072738521a1,RAWNEWS:NVDA:61b660d91072738521a1,ca.finance.yahoo.com,Nvidia has a Buy rating from 66 analysts. Here's why
+1,1,2024-08-21,NEWSCLUSTER:5d288d803ef1f9019c99,1,RAWNEWS:NVDA:37271a9e0f7029e43bcd,RAWNEWS:NVDA:37271a9e0f7029e43bcd,seekingalpha.com,Here Is Why Nvidia Is A Buy Ahead Of Earnings
+1,1,2024-08-21,NEWSCLUSTER:1002eba8cbde4a5cb368,1,RAWNEWS:NVDA:04768523cd92650a8529,RAWNEWS:NVDA:04768523cd92650a8529,fool.com,1 Wall Street Analyst Thinks Nvidia Stock Is Going to $160. Is It a Buy?
+1,1,2024-08-21,NEWSCLUSTER:375c00a2fe14b494ef65,1,RAWNEWS:NVDA:e500167352bad87f8654,RAWNEWS:NVDA:e500167352bad87f8654,seekingalpha.com,180 Degree Capital Q2 2024 Shareholder Letter
+1,1,2024-08-21,NEWSCLUSTER:b62d57dddf872641fe83,1,RAWNEWS:NVDA:e38b1592ba791c15555e,RAWNEWS:NVDA:e38b1592ba791c15555e,fool.com,This Little-Known Artificial Intelligence (AI) Stock Is Up 50% in 2024. The Company Is an Nvidia Partner With Rising Profitability.
+1,1,2024-08-22,NEWSCLUSTER:8bec509185acb427166a,1,RAWNEWS:NVDA:7cc4f68f117b896b54f9,RAWNEWS:NVDA:7cc4f68f117b896b54f9,Financial Times,China becomes a player in console games
+1,1,2024-08-22,NEWSCLUSTER:ed57a669b2e34a65ef51,1,RAWNEWS:NVDA:1167bb4602ad418cd984,RAWNEWS:NVDA:1167bb4602ad418cd984,Financial Times,Hedge funds are consciously uncoupling from the Mag7
+1,1,2024-08-22,NEWSCLUSTER:d77dac363d157c74b111,1,RAWNEWS:NVDA:cee998d720738ee9d8e5,RAWNEWS:NVDA:cee998d720738ee9d8e5,finance.yahoo.com,"Forget the Fed: Thanks to Nvidia, Aug. 28 Might be an Even Bigger Day for the Stock Market"
+1,1,2024-08-23,NEWSCLUSTER:d32616461ea3706d878a,1,RAWNEWS:NVDA:46dda030fe17a900810b,RAWNEWS:NVDA:46dda030fe17a900810b,Reuters,Perplexity AI to launch ads on search platform by fourth quarter
+1,1,2024-08-23,NEWSCLUSTER:80060626092180370057,1,RAWNEWS:NVDA:8cc4f3adcc1f70429ac6,RAWNEWS:NVDA:8cc4f3adcc1f70429ac6,Reuters,Wall St ends lower as tech shares weigh; Jackson Hole in focus
+1,1,2024-08-23,NEWSCLUSTER:1e584292771931eb4af8,1,RAWNEWS:NVDA:f3208c984069f30c736f,RAWNEWS:NVDA:f3208c984069f30c736f,Financial Times,Will M&A in Japan ever be the same?
+1,1,2024-08-23,NEWSCLUSTER:aa2515dff7779bd65cfb,1,RAWNEWS:NVDA:00751c6d5b8e5d661cd3,RAWNEWS:NVDA:00751c6d5b8e5d661cd3,Reuters,China's robot makers chase Tesla to deliver humanoid workers
+1,1,2024-08-23,NEWSCLUSTER:80218b0b176d88852228,1,RAWNEWS:NVDA:df5d5fcca75fa2d38b0e,RAWNEWS:NVDA:df5d5fcca75fa2d38b0e,The Wall Street Journal,"Chips or Not, Chinese AI Pushes Ahead"
+1,1,2024-08-23,NEWSCLUSTER:b74dab5ed6ce2e148c2c,1,RAWNEWS:NVDA:5674ec18f03cc1a4a6a9,RAWNEWS:NVDA:5674ec18f03cc1a4a6a9,The Wall Street Journal,"Nvidia Is Up 2,000% Since 2019. These WSJ Readers Invested Early."
+1,1,2024-08-23,NEWSCLUSTER:199dd8b62f35ae78b962,1,RAWNEWS:NVDA:a19a078336e354ac7ec7,RAWNEWS:NVDA:a19a078336e354ac7ec7,Reuters,Morning Bid: Dollar stuck in a Hole as Powell speaks
+1,1,2024-08-23,NEWSCLUSTER:d75282ad71394e8767ed,1,RAWNEWS:NVDA:ecc5db577a59453ad065,RAWNEWS:NVDA:ecc5db577a59453ad065,Reuters,List of Chinese entities who have turned to the cloud for access to restricted US tech
+1,1,2024-08-23,NEWSCLUSTER:74acd68d05434af2e95c,1,RAWNEWS:NVDA:8bfd21497f4b00f65f90,RAWNEWS:NVDA:8bfd21497f4b00f65f90,Reuters,"Exclusive: Chinese entities turn to Amazon cloud and its rivals to access high-end US chips, AI"
+1,1,2024-08-24,NEWSCLUSTER:dee2197666322309de44,1,RAWNEWS:NVDA:3193ad8b06789c15bfc4,RAWNEWS:NVDA:3193ad8b06789c15bfc4,Reuters,Wall St Week Ahead 'Super Bowl' Nvidia earnings stand to test searing AI trade
+1,1,2024-08-24,NEWSCLUSTER:c07e2d5ebf328a251267,1,RAWNEWS:NVDA:04dc65ca622002a5a08e,RAWNEWS:NVDA:04dc65ca622002a5a08e,Reuters,Wall Street ends sharply higher as Powell cements September rate cut hopes
+1,1,2024-08-25,NEWSCLUSTER:84652cd10c724ad779cd,1,RAWNEWS:NVDA:95db0027344722614831,RAWNEWS:NVDA:95db0027344722614831,Financial Times,Private astronauts in space and Nvidia reports Q2 earnings
+1,1,2024-08-25,NEWSCLUSTER:c3750984910b5ac4201e,1,RAWNEWS:NVDA:18bde0ef02ae29a929d8,RAWNEWS:NVDA:18bde0ef02ae29a929d8,fool.com,1 Warren Buffett Stock to Hedge Against an Overheated Market
+1,1,2024-08-25,NEWSCLUSTER:ec49a5bc4027fe0b7d2a,1,RAWNEWS:NVDA:a801fef93d914c5b3e73,RAWNEWS:NVDA:a801fef93d914c5b3e73,The Wall Street Journal,China’s AI Engineers Are Secretly Accessing Banned Nvidia Chips
+1,1,2024-08-26,NEWSCLUSTER:7807e8ed840ea9f2bb84,1,RAWNEWS:NVDA:74ba47bbf432fb029573,RAWNEWS:NVDA:74ba47bbf432fb029573,Reuters,"Asia shares edge up before inflation tests, oil gains"
+1,1,2024-08-26,NEWSCLUSTER:f3ba3bfe783a01627923,1,RAWNEWS:NVDA:f94809067e26af98d2d4,RAWNEWS:NVDA:f94809067e26af98d2d4,Financial Times,China’s tech giants splash out on AI despite US restrictions
+1,1,2024-08-26,NEWSCLUSTER:a600d5e3da2a910ab198,1,RAWNEWS:NVDA:019d8ec3ac74a8fb7cd8,RAWNEWS:NVDA:019d8ec3ac74a8fb7cd8,Financial Times,Nvidia results to show Wall Street how AI chip boom is faring
+1,1,2024-08-26,NEWSCLUSTER:c2af52020b9da745afc3,1,RAWNEWS:NVDA:ab82bad2ef1b634e2ec3,RAWNEWS:NVDA:ab82bad2ef1b634e2ec3,Reuters,Morning Bid: Markets reassured by the Powell put
+1,1,2024-08-26,NEWSCLUSTER:0516e727d7c5b045e6a9,1,RAWNEWS:NVDA:a2369aadbd92103a6367,RAWNEWS:NVDA:a2369aadbd92103a6367,Financial Times,FirstFT: Defence groups set to rake in record cash as military spending soars
+1,1,2024-08-27,NEWSCLUSTER:146a12288a6306efbbce,1,RAWNEWS:NVDA:68888535031895f04b81,RAWNEWS:NVDA:68888535031895f04b81,Reuters,"Nvidia second-quarter sales likely to double, even a slight miss may hurt shares"
+1,1,2024-08-27,NEWSCLUSTER:b55e2101b4183b814c94,1,RAWNEWS:NVDA:0cf9f44cf01e1a68af84,RAWNEWS:NVDA:0cf9f44cf01e1a68af84,Reuters,"Stocks edge lower, oil jumps on supply concerns over Mideast, Libya"
+1,1,2024-08-27,NEWSCLUSTER:078deb81be0d39066d9e,1,RAWNEWS:NVDA:95a5f2dc7d0eb2cc29a9,RAWNEWS:NVDA:95a5f2dc7d0eb2cc29a9,Reuters,Morning Bid: Tiptoeing nervously along US rate path
+1,1,2024-08-27,NEWSCLUSTER:3202b65336a0ad7b06ba,1,RAWNEWS:NVDA:7dccb9072b5564b3b502,RAWNEWS:NVDA:7dccb9072b5564b3b502,Reuters,"S&P 500 ends lower, weighed down by Nvidia dip"
+1,1,2024-08-27,NEWSCLUSTER:9df8cc38d8353dc7cf0c,1,RAWNEWS:NVDA:30daa551a7cb138d28e7,RAWNEWS:NVDA:30daa551a7cb138d28e7,Reuters,Morning Bid: Rate-cut relief doused by geopolitics
+1,1,2024-08-27,NEWSCLUSTER:e3da7da2191220ffd424,1,RAWNEWS:NVDA:bf1455a3c75a94916f00,RAWNEWS:NVDA:bf1455a3c75a94916f00,Financial Times,Greedflation and groceries
+1,1,2024-08-27,NEWSCLUSTER:6f05ebba43c2f972a844,1,RAWNEWS:NVDA:5fc52f21857eb9feb84a,RAWNEWS:NVDA:5fc52f21857eb9feb84a,Financial Times,Curbs on tech exports are not all they are cracked up to be
+1,1,2024-08-27,NEWSCLUSTER:46524ae4f835190e690f,1,RAWNEWS:NVDA:d06f42e593dd30d09714,RAWNEWS:NVDA:d06f42e593dd30d09714,Reuters,Morning Bid: Pre-Nvidia hesitation obscures record high
+1,1,2024-08-27,NEWSCLUSTER:5a5b34e4555b90281eee,1,RAWNEWS:NVDA:3c05e2a7c73dfa0564c5,RAWNEWS:NVDA:3c05e2a7c73dfa0564c5,Reuters,Hindenburg takes aim at AI server maker Super Micro with short position
+1,1,2024-08-27,NEWSCLUSTER:1e5f80c08f766565dd8c,1,RAWNEWS:NVDA:f404f039447068f26fb1,RAWNEWS:NVDA:f404f039447068f26fb1,Reuters,Intel board member quit after differences over chipmaker's revival plan
+1,1,2024-08-27,NEWSCLUSTER:1a6aef2bcaf1e5865ad5,1,RAWNEWS:NVDA:c04429f86974221b53f7,RAWNEWS:NVDA:c04429f86974221b53f7,Financial Times,Chip challengers try to break Nvidia’s grip on AI market
+1,1,2024-08-27,NEWSCLUSTER:6b0274a279456f1ad5ab,1,RAWNEWS:NVDA:63edec1ca60c7fe9eeb6,RAWNEWS:NVDA:63edec1ca60c7fe9eeb6,Financial Times,Hindenburg hits Super Micro
+1,1,2024-08-27,NEWSCLUSTER:226d5246f8f3cfba9b26,1,RAWNEWS:NVDA:8886397dda8344d1f18a,RAWNEWS:NVDA:8886397dda8344d1f18a,Financial Times,The gold rally
+1,1,2024-08-27,NEWSCLUSTER:eea5964e45ba5ee9aebf,1,RAWNEWS:NVDA:7cc645e6e4bd8adff3a5,RAWNEWS:NVDA:7cc645e6e4bd8adff3a5,theprint.in,Asian stocks slip as geopolitical fears sap confidence
+1,1,2024-08-27,NEWSCLUSTER:ab0229bf7a158990b89f,1,RAWNEWS:NVDA:c06c968566a82584f5f1,RAWNEWS:NVDA:c06c968566a82584f5f1,finance.yahoo.com,Stocks Waver in Thin Trading Before Nvidia Reports: Markets Wrap
+1,1,2024-08-27,NEWSCLUSTER:6080d22aa32cf4bc8b13,1,RAWNEWS:NVDA:2a06aa1a4109667c5e6d,RAWNEWS:NVDA:2a06aa1a4109667c5e6d,seekingalpha.com,The Broad Market Has Not Participated In This Rally
+1,1,2024-08-27,NEWSCLUSTER:84f72e43e4b7322bcf6a,1,RAWNEWS:NVDA:21e05a90b20c064bc326,RAWNEWS:NVDA:21e05a90b20c064bc326,finance.yahoo.com,"Investors on Edge Before Nvidia Earnings, US Data: Markets Wrap"
+1,1,2024-08-28,NEWSCLUSTER:6e0b01a2dfe2250ed013,1,RAWNEWS:NVDA:d44eb7aed6b015cccd28,RAWNEWS:NVDA:d44eb7aed6b015cccd28,Reuters,Cerebras launches AI inference tool to challenge Nvidia
+1,1,2024-08-28,NEWSCLUSTER:31af1e5de6b4b5082939,1,RAWNEWS:NVDA:87dd6e40b1a4c017b9a8,RAWNEWS:NVDA:87dd6e40b1a4c017b9a8,Reuters,"Nvidia results could spur record $300 billion swing in shares, options show"
+1,1,2024-08-28,NEWSCLUSTER:f74f2d5f836d1f71f173,1,RAWNEWS:NVDA:483b7a2a7d1da52d21bc,RAWNEWS:NVDA:483b7a2a7d1da52d21bc,Reuters,"Shares climb, oil slips amid Mideast risks and looming Nvidia earnings"
+1,1,2024-08-28,NEWSCLUSTER:d58aac0bf6d58cb7749d,1,RAWNEWS:NVDA:89d044eb9d0aeb573f00,RAWNEWS:NVDA:89d044eb9d0aeb573f00,Reuters,"Morning Bid: Looking local as US macro, Nvidia shadows linger"
+1,1,2024-08-28,NEWSCLUSTER:e34bbce08708d7d1cd32,1,RAWNEWS:NVDA:690826fc625fb7287781,RAWNEWS:NVDA:690826fc625fb7287781,Reuters,Wall Street ends up as investors focus on Nvidia results
+1,1,2024-08-28,NEWSCLUSTER:09a1b6c055fd88af33d8,1,RAWNEWS:NVDA:e1fc7456b39a4cef512e,RAWNEWS:NVDA:e1fc7456b39a4cef512e,Financial Times,Letter: Future of AI must hinge on sustainably sourced data
+1,1,2024-08-28,NEWSCLUSTER:71348dea09009ea1e6f4,1,RAWNEWS:NVDA:5848f375976aff5a75da,RAWNEWS:NVDA:5848f375976aff5a75da,Financial Times,What is greedflation anyway?
+1,1,2024-08-28,NEWSCLUSTER:3560bb35f05ef823b676,1,RAWNEWS:NVDA:4301bfbd4d394d668df9,RAWNEWS:NVDA:4301bfbd4d394d668df9,Financial Times,FirstFT: US prosecutors file revised charges against Donald Trump in 2020 election case
+1,1,2024-08-28,NEWSCLUSTER:2be507562654997aeb64,1,RAWNEWS:NVDA:89eadbaa10ceb8091d78,RAWNEWS:NVDA:89eadbaa10ceb8091d78,The Wall Street Journal,Super Micro Computer Selloff Deepens on Delayed 10-K Filing
+1,1,2024-08-28,NEWSCLUSTER:7014f46b21237a40980d,1,RAWNEWS:NVDA:4f410ed2d00faec01cda,RAWNEWS:NVDA:4f410ed2d00faec01cda,Financial Times,Nvidia earnings now rival US jobs report for impact on markets
+1,1,2024-08-28,NEWSCLUSTER:e8f425dceba26f64842b,1,RAWNEWS:NVDA:2fcf5e49ed37687d00c7,RAWNEWS:NVDA:2fcf5e49ed37687d00c7,Financial Times,Nvidia revenue more than doubles as demand for AI chips remains strong
+1,1,2024-08-28,NEWSCLUSTER:316d1c4fb10bb9618b3b,1,RAWNEWS:NVDA:c754deef17b0d0458d4d,RAWNEWS:NVDA:c754deef17b0d0458d4d,Financial Times,OpenAI in talks to raise fresh funds at a valuation of more than $100bn
+1,1,2024-08-28,NEWSCLUSTER:da7e49e13d3b9a5865e3,1,RAWNEWS:NVDA:b831371a59243fb5c6ab,RAWNEWS:NVDA:b831371a59243fb5c6ab,The Wall Street Journal,"‘Nvidia Day’ Inspires Watch Parties and Memes, but the Fanfare Doesn’t Last"
+1,1,2024-08-28,NEWSCLUSTER:51a40ec4d85e79733856,1,RAWNEWS:NVDA:a70f68168e9eb42f7f19,RAWNEWS:NVDA:a70f68168e9eb42f7f19,Financial Times,Nvidia results spoil world’s first Nvidia results party
+1,1,2024-08-28,NEWSCLUSTER:ed3f349ba082355084d5,1,RAWNEWS:NVDA:4d9969e0e7d7f2d49b44,RAWNEWS:NVDA:4d9969e0e7d7f2d49b44,fool.com,"Authors in August: David Eagleman's ""Sum"""
+1,1,2024-08-28,NEWSCLUSTER:be978871ae9ba5bb6e00,1,RAWNEWS:NVDA:894aa6059a03403e58dc,RAWNEWS:NVDA:894aa6059a03403e58dc,nypost.com,Nvidia’s rise a testament to American success — and why government should get out of the way
+1,1,2024-08-28,NEWSCLUSTER:e4964bcd4161df09b883,1,RAWNEWS:NVDA:5b4eea30c3e1298d56da,RAWNEWS:NVDA:5b4eea30c3e1298d56da,The Wall Street Journal,Nvidia Reports Strong Quarter Amid Investor Jitters Over AI Boom’s Staying Power
+1,1,2024-08-29,NEWSCLUSTER:01eda6d4a9ee8a57516e,1,RAWNEWS:NVDA:9fd641fad19414ed0753,RAWNEWS:NVDA:9fd641fad19414ed0753,Reuters,"Musk's xAI operating gas turbines without permits at data center, environmental group says"
+1,1,2024-08-29,NEWSCLUSTER:d9cae3d26eaa88f49d71,1,RAWNEWS:NVDA:7e02aa2df9803ca0d9c1,RAWNEWS:NVDA:7e02aa2df9803ca0d9c1,Reuters,Super Micro shares slammed following delay in annual filing
+1,1,2024-08-29,NEWSCLUSTER:5d894a2595a79b0dffdf,1,RAWNEWS:NVDA:b9c717bde8da711d7172,RAWNEWS:NVDA:b9c717bde8da711d7172,Reuters,Warren Buffett's Berkshire Hathaway closes above $1 trillion market value
+1,1,2024-08-29,NEWSCLUSTER:234a551fe98a88020ed3,1,RAWNEWS:NVDA:03a13959ce84e8addca1,RAWNEWS:NVDA:03a13959ce84e8addca1,Reuters,"Stocks fall, Nvidia down 3% after the bell despite strong earnings"
+1,1,2024-08-29,NEWSCLUSTER:417935bcba4981425054,1,RAWNEWS:NVDA:c7b9142cf5766f9a91cc,RAWNEWS:NVDA:c7b9142cf5766f9a91cc,Reuters,SK Hynix develops sixth-gen DRAM chip that uses less power
+1,1,2024-08-29,NEWSCLUSTER:b74df29d023c73ed50b6,1,RAWNEWS:NVDA:23d36530933791c60de0,RAWNEWS:NVDA:23d36530933791c60de0,Reuters,"Nvidia fails to impress growth-hungry investors, shares fall"
+1,1,2024-08-29,NEWSCLUSTER:edc9400e491cef4b7831,1,RAWNEWS:NVDA:4c54c0c73a3ff5ab0936,RAWNEWS:NVDA:4c54c0c73a3ff5ab0936,Financial Times,Eugene Scalia: Big Law’s new superstar
+1,1,2024-08-29,NEWSCLUSTER:b8f73b6789ab9e1165c0,1,RAWNEWS:NVDA:390b765208df0511f90c,RAWNEWS:NVDA:390b765208df0511f90c,Financial Times,Nvidia seals a market regime change
+1,1,2024-08-29,NEWSCLUSTER:2294e3848c596ef7cf52,1,RAWNEWS:NVDA:5beb39f64aaf413f5c24,RAWNEWS:NVDA:5beb39f64aaf413f5c24,The Wall Street Journal,"Asian Chip Stocks Retreat, Following Nvidia Lower"
+1,1,2024-08-29,NEWSCLUSTER:d2c7e6b5d4bbc620203d,1,RAWNEWS:NVDA:9089f55f96c6e03cbe93,RAWNEWS:NVDA:9089f55f96c6e03cbe93,Financial Times,Nvidia brings out the crowd but not the fireworks
+1,1,2024-08-29,NEWSCLUSTER:997d35d32988bb963b6a,1,RAWNEWS:NVDA:62e19e0a612ffecb5eba,RAWNEWS:NVDA:62e19e0a612ffecb5eba,Financial Times,Nvidia faces looming test on use of chips
+1,1,2024-08-29,NEWSCLUSTER:29bf62126febb117f8ca,1,RAWNEWS:NVDA:b5622a0afa6ac8ab4236,RAWNEWS:NVDA:b5622a0afa6ac8ab4236,Financial Times,India’s iPhone hopes and South Korea’s EV concerns
+1,1,2024-08-29,NEWSCLUSTER:e4ddbd3ed7f8695b93a7,1,RAWNEWS:NVDA:b944ccfcc0f8f86e888e,RAWNEWS:NVDA:b944ccfcc0f8f86e888e,The Wall Street Journal,Nvidia Can’t Escape Shadow of AI Spending Fears
+1,1,2024-08-29,NEWSCLUSTER:b275a8b69d73a76c789a,1,RAWNEWS:NVDA:55e1a356b888aa64ba3c,RAWNEWS:NVDA:55e1a356b888aa64ba3c,Financial Times,FirstFT: Nvidia shares fall despite blockbuster earnings report
+1,1,2024-08-29,NEWSCLUSTER:abdc5e58145d7f659bc4,1,RAWNEWS:NVDA:1df2d1a3559c3056154e,RAWNEWS:NVDA:1df2d1a3559c3056154e,Financial Times,Nvidia chief vows flagship AI chips each year despite delays
+1,1,2024-08-29,NEWSCLUSTER:ef40720466003e9f732d,1,RAWNEWS:NVDA:6a99b1847f3d1d8a2ec3,RAWNEWS:NVDA:6a99b1847f3d1d8a2ec3,The Wall Street Journal,"Apple, Nvidia Are in Talks to Invest in OpenAI"
+1,1,2024-08-29,NEWSCLUSTER:cddf066bc12525682662,1,RAWNEWS:NVDA:2a19b1e77d7cce7c9dde,RAWNEWS:NVDA:2a19b1e77d7cce7c9dde,Financial Times,Nvidia valuation falls almost $200bn after earnings
+1,1,2024-08-29,NEWSCLUSTER:45ade74d041c82f60e49,1,RAWNEWS:NVDA:cc9b7955e340f2f994ad,RAWNEWS:NVDA:cc9b7955e340f2f994ad,news.sky.com,Garden centre operator Dobbies digs up plan for rent cuts
+1,1,2024-08-29,NEWSCLUSTER:4983417f96084ba5f303,1,RAWNEWS:NVDA:af1fa67bbafa089a9453,RAWNEWS:NVDA:af1fa67bbafa089a9453,benzinga.com,"iLearningEngines Shares Fall On Short Report, Company Responds To 'Artificial Intelligence SPAC With Artificial Partners' Allegations"
+1,1,2024-08-30,NEWSCLUSTER:4691bc723bb563aa7224,1,RAWNEWS:NVDA:e38cdfbdbd3831fdc2d3,RAWNEWS:NVDA:e38cdfbdbd3831fdc2d3,The Wall Street Journal,Nvidia’s Future Relies on Chips That Push Technology’s Limits
+1,1,2024-08-30,NEWSCLUSTER:51f17ca32b98f8df24d4,1,RAWNEWS:NVDA:2a3760efca91b7dd7a0c,RAWNEWS:NVDA:2a3760efca91b7dd7a0c,Financial Times,We’re officially on slowdown watch
+1,1,2024-08-30,NEWSCLUSTER:e61018784a5397617005,1,RAWNEWS:NVDA:d28ecc14c1911d44eba8,RAWNEWS:NVDA:d28ecc14c1911d44eba8,Financial Times,Why a cooling of the Nvidia party might be no bad thing for US stocks
+1,1,2024-08-30,NEWSCLUSTER:b2b7aff56f7ca62faf5d,1,RAWNEWS:NVDA:5e1fa400f0df1cad94ce,RAWNEWS:NVDA:5e1fa400f0df1cad94ce,Financial Times,OpenAI weighs changes to corporate structure amid latest funding talks
+1,1,2024-08-30,NEWSCLUSTER:a9149fb8bb533773e6b2,1,RAWNEWS:NVDA:a9b2ce94f3916f15de0c,RAWNEWS:NVDA:a9b2ce94f3916f15de0c,Financial Times,S&P’s tilt at record high held back by US tech giants
+1,1,2024-08-30,NEWSCLUSTER:3c593408b3bd6c20ff03,1,RAWNEWS:NVDA:2ae1c6181a84e864a240,RAWNEWS:NVDA:2ae1c6181a84e864a240,The Wall Street Journal,"The Score: Nvidia, Super Micro Computer, Dollar General and More Stocks That Defined the Week"
+1,1,2024-08-30,NEWSCLUSTER:091fe08f4097e315affe,1,RAWNEWS:NVDA:818d393c8fbf05a423e7,RAWNEWS:NVDA:818d393c8fbf05a423e7,cnbc.com,Europe markets set to open mixed ahead of key inflation data
+1,1,2024-08-30,NEWSCLUSTER:2b091f2c3d1198aaf9dc,1,RAWNEWS:NVDA:8c6b457f2c367a315ac3,RAWNEWS:NVDA:8c6b457f2c367a315ac3,rutlandherald.com,AP Business SummaryBrief at 2:58 a.m. EDT
+1,1,2024-08-30,NEWSCLUSTER:fc90d001d6501eb939b1,1,RAWNEWS:NVDA:b707a43319300f48e56e,RAWNEWS:NVDA:b707a43319300f48e56e,postguam.com,"S&P 500 rally loses steam, but most US stocks gain"
+1,1,2024-08-30,NEWSCLUSTER:fb8b98474b3ec950adbb,1,RAWNEWS:NVDA:aa53dde1488da39276db,RAWNEWS:NVDA:aa53dde1488da39276db,zerohedge.com,Futures Rise Ahead Of Fed's Favorite Inflation Print
+1,1,2024-08-30,NEWSCLUSTER:f6a9b78a5e0c8d7c377c,1,RAWNEWS:NVDA:c6fc510dd6234df9d1a4,RAWNEWS:NVDA:c6fc510dd6234df9d1a4,americanbankingnews.com,NVIDIA Co. (NVDA) To Go Ex-Dividend on September 12th
+1,1,2024-08-30,NEWSCLUSTER:de1a1607a58d52d9975a,1,RAWNEWS:NVDA:40ab9a24e48c99a0ad51,RAWNEWS:NVDA:40ab9a24e48c99a0ad51,fool.com,2 Artificial Intelligence (AI) Stocks to Buy Hand Over Fist in August
+1,1,2024-08-30,NEWSCLUSTER:13d604b6cdba383b1ad3,1,RAWNEWS:NVDA:2a652e514ec11c9d151f,RAWNEWS:NVDA:2a652e514ec11c9d151f,cnbc.com,We're adding to a stock that benefits from the rollout of Nvidia's newest AI chips
+1,1,2024-08-30,NEWSCLUSTER:d5a23cd4626e832f1452,1,RAWNEWS:NVDA:3261a3eb55bd1dc5de49,RAWNEWS:NVDA:3261a3eb55bd1dc5de49,seekingalpha.com,Intel: Is The Moat Still Intact?
+1,1,2024-08-30,NEWSCLUSTER:51d8be583b8485d45883,1,RAWNEWS:NVDA:47275fb05ace38a7da1e,RAWNEWS:NVDA:47275fb05ace38a7da1e,americanbankingnews.com,NVIDIA’s (NVDA) “Buy” Rating Reiterated at Rosenblatt Securities
+1,1,2024-08-30,NEWSCLUSTER:8d7519ca333f31b4e8c4,1,RAWNEWS:NVDA:a871c3b8153a81234e60,RAWNEWS:NVDA:a871c3b8153a81234e60,kiplinger.com,Why Ulta Beauty Stock Is Still a Buy After Earnings
+1,1,2024-08-30,NEWSCLUSTER:16623c1d0b251ed85818,1,RAWNEWS:NVDA:e30607efd8dde4588f69,RAWNEWS:NVDA:e30607efd8dde4588f69,seekingalpha.com,"Intel gains on spin-off report, but chips mixed as sector digests Nvidia results"
+1,1,2024-08-30,NEWSCLUSTER:ad2dcf64fb568623d2ff,1,RAWNEWS:NVDA:e8ea3cc0f24bcc60597b,RAWNEWS:NVDA:e8ea3cc0f24bcc60597b,benzinga.com,Nvidia Continues To Lead The Way But Competition Is Intensifying
+1,1,2024-08-30,NEWSCLUSTER:102aacd0f48a3fb03086,1,RAWNEWS:NVDA:deba1b774a6caa52230a,RAWNEWS:NVDA:deba1b774a6caa52230a,seekingalpha.com,Here's A Reality Check On AMD Vs. Nvidia That May Surprise You (AMD Upgrade)
+1,1,2024-08-30,NEWSCLUSTER:d1afe987a471163da32b,1,RAWNEWS:NVDA:7221440a696551b49c2a,RAWNEWS:NVDA:7221440a696551b49c2a,thehindubusinessline.com,Warren Buffett turned 94 recently. Here is some enduring wisdom from the legend
+1,1,2024-08-30,NEWSCLUSTER:3b1e802f71915fec5027,1,RAWNEWS:NVDA:c15728ab9cf0cbafeb8b,RAWNEWS:NVDA:c15728ab9cf0cbafeb8b,ca.finance.yahoo.com,These catalysts can improve consumer conditions: Strategist
+1,1,2024-08-30,NEWSCLUSTER:958372e28e620d3c820f,1,RAWNEWS:NVDA:f8c9ea725effd22c4ce9,RAWNEWS:NVDA:f8c9ea725effd22c4ce9,benzinga.com,What's Going On With Brenmiller Energy Shares Friday?
+1,1,2024-08-30,NEWSCLUSTER:611694d1a50c2df93a99,1,RAWNEWS:NVDA:ad8b1597cf8ecb6dc839,RAWNEWS:NVDA:ad8b1597cf8ecb6dc839,benzinga.com,Nvidia's Blackwell Chip Potential Signals Strong Future Growth: Analysts
+1,1,2024-08-30,NEWSCLUSTER:6ac6a788591cd69e5c1a,1,RAWNEWS:NVDA:296edba8c3e7eb5c691f,RAWNEWS:NVDA:296edba8c3e7eb5c691f,seekingalpha.com,Why I Keep Buying Meta Platforms And Booking Holdings
+1,1,2024-08-30,NEWSCLUSTER:048e88aa4e12ff3b91ff,1,RAWNEWS:NVDA:cf04db0bc7b28f9c4e65,RAWNEWS:NVDA:cf04db0bc7b28f9c4e65,seekingalpha.com,"Catalyst Watch: August Jobs Report, Intel event, Broadcom earnings, and Costco sales"
+1,1,2024-08-30,NEWSCLUSTER:a9684c18a2f457adb058,1,RAWNEWS:NVDA:f43f03b6ec68312d4fa4,RAWNEWS:NVDA:f43f03b6ec68312d4fa4,investorplace.com,4 Reasons Why a Stock May Pull Back After Earnings
+1,1,2024-08-30,NEWSCLUSTER:5c9bff4bf6fa09947585,1,RAWNEWS:NVDA:b123f9a0b354f0e2f78c,RAWNEWS:NVDA:b123f9a0b354f0e2f78c,benzinga.com,"US Economy Roars In Q2, Dow Jones Smashes Records, Nvidia Fails To Amaze: This Week In The Market"
+1,1,2024-08-30,NEWSCLUSTER:553ff147e9cd561f61e3,1,RAWNEWS:NVDA:dbf0d7557af125870677,RAWNEWS:NVDA:dbf0d7557af125870677,dailymail.co.uk,Top US investor slams Britain for lack of tech champions
+1,1,2024-08-30,NEWSCLUSTER:89d6c8c709af4fbd02e6,1,RAWNEWS:NVDA:4fc3c2bc3ba15bf95a10,RAWNEWS:NVDA:4fc3c2bc3ba15bf95a10,dailymail.co.uk,FIGHTING FUNDS: Put a rocket under your returns
+1,1,2024-08-30,NEWSCLUSTER:3f030f5c7770e70fdb45,1,RAWNEWS:NVDA:4053d6236811809d18b7,RAWNEWS:NVDA:4053d6236811809d18b7,dailymail.co.uk,Confidence in Tesla shares remains thanks to energy storage business
+1,1,2024-08-30,NEWSCLUSTER:1a5aa7f211e2f47623ac,1,RAWNEWS:NVDA:cde71a24a88711fa29a8,RAWNEWS:NVDA:cde71a24a88711fa29a8,techcrunch.com,Investors are already valuing OpenAI at over $100B on the secondaries market
+1,1,2024-08-30,NEWSCLUSTER:84a520ebcbb02816277e,1,RAWNEWS:NVDA:0905b003bb9e5ae82650,RAWNEWS:NVDA:0905b003bb9e5ae82650,fool.com,Is Taiwan Semiconductor Manufacturing a Millionaire-Maker Stock?
+1,1,2024-08-30,NEWSCLUSTER:c6d652adf696d99dafd7,1,RAWNEWS:NVDA:6ca543cca7638401a8ce,RAWNEWS:NVDA:6ca543cca7638401a8ce,bangkokpost.com,Shares boosted by growing hopes for a soft landing
+1,1,2024-08-30,NEWSCLUSTER:32d31e37300c8d043c0a,1,RAWNEWS:NVDA:27dee73026377d91c6aa,RAWNEWS:NVDA:27dee73026377d91c6aa,richmondregister.com,Stock market today: Wall Street climbs as S&P 500 closes out fourth straight winning month
+1,1,2024-08-30,NEWSCLUSTER:038111e250102418d250,1,RAWNEWS:NVDA:695786da73bf2c8d04cc,RAWNEWS:NVDA:695786da73bf2c8d04cc,seekingalpha.com,Stop Overthinking And Buy XLK
+1,1,2024-08-30,NEWSCLUSTER:7ebbb95d001e7d688be6,1,RAWNEWS:NVDA:ae5379968b1ab4b0ad15,RAWNEWS:NVDA:ae5379968b1ab4b0ad15,ca.finance.yahoo.com,"Stocks close higher, what's in store for September: Market Domination Overtime"
+1,1,2024-08-30,NEWSCLUSTER:77c3967c800c58fc657a,1,RAWNEWS:NVDA:33aff85200da1c820b83,RAWNEWS:NVDA:33aff85200da1c820b83,ca.finance.yahoo.com,U.S. stock rally broadens as investors await Fed
+1,1,2024-08-30,NEWSCLUSTER:243f793ac9ab3088711d,1,RAWNEWS:NVDA:33e8093b01c09432a41d,RAWNEWS:NVDA:33e8093b01c09432a41d,sg.finance.yahoo.com,"Top Stock Market Highlights of the Week: US Interest Rates, Nvidia and Berkshire Hathaway"
+1,1,2024-08-30,NEWSCLUSTER:0ad8360e3748decf87d9,1,RAWNEWS:NVDA:96a87bd19e19da159256,RAWNEWS:NVDA:96a87bd19e19da159256,channelnewsasia.com,"OpenAI names political veteran Lehane as head of global policy, NYT reports"
+1,1,2024-08-30,NEWSCLUSTER:e17cbd90cacb160a2664,1,RAWNEWS:NVDA:d14ae7301398c898b34b,RAWNEWS:NVDA:d14ae7301398c898b34b,The Wall Street Journal,The Threat to OpenAI Is Growing
+1,1,2024-08-31,NEWSCLUSTER:8d72a49ec334262a8443,1,RAWNEWS:NVDA:0062514575b6de811ac5,RAWNEWS:NVDA:0062514575b6de811ac5,fool.com,Thinking of Selling Nvidia Stock? This Larry Page Quote May Change Your Mind
+1,1,2024-08-31,NEWSCLUSTER:4572278d30324f0e0cac,1,RAWNEWS:NVDA:df28e7d0bdb99e1015b8,RAWNEWS:NVDA:df28e7d0bdb99e1015b8,seekingalpha.com,Trending stocks this week as turbulent August comes to end
+1,1,2024-08-31,NEWSCLUSTER:84fcd17a603b783cf241,1,RAWNEWS:NVDA:a3b3d170945c79370a4b,RAWNEWS:NVDA:a3b3d170945c79370a4b,fool.com,Where Will Broadcom Be in 3 Years?
+1,1,2024-08-31,NEWSCLUSTER:26622896c6a977b000b6,1,RAWNEWS:NVDA:64a6572a4b2f239ad343,RAWNEWS:NVDA:64a6572a4b2f239ad343,fool.com,"After Chipotle and Nvidia, Is Costco the Next Big Stock-Split Stock? (And Should You Care?)"
+1,1,2024-08-31,NEWSCLUSTER:5355185404ab9666a252,1,RAWNEWS:NVDA:208e9c3b2e0ac85374dc,RAWNEWS:NVDA:208e9c3b2e0ac85374dc,benzinga.com,Tax Incentives And Federal Land: Kamala Harris' Housing Plan Under The Microscope As Real Estate Experts Analyze The Proposal
+1,1,2024-08-31,NEWSCLUSTER:b4625a35a409087608db,1,RAWNEWS:NVDA:e42d22c665e5328005fa,RAWNEWS:NVDA:e42d22c665e5328005fa,dailymail.co.uk,"As he turns 94, it STILL feels right to follow Warren Buffett's singular approach"
+1,1,2024-09-01,NEWSCLUSTER:890d4fb13de4b90ad784,1,RAWNEWS:NVDA:fa58241c961e6fd95501,RAWNEWS:NVDA:fa58241c961e6fd95501,The Wall Street Journal,How to Lose Money on the World’s Most Popular Investment Theme
+1,1,2024-09-01,NEWSCLUSTER:a9ed85f8801ac594e33a,1,RAWNEWS:NVDA:e3712e65f8a201c7611f,RAWNEWS:NVDA:e3712e65f8a201c7611f,Financial Times,Will US jobs data push the Fed into a deeper rate cut?
+1,1,2024-09-01,NEWSCLUSTER:1b62895c24335f116969,1,RAWNEWS:NVDA:756cbc222e2a4548dee8,RAWNEWS:NVDA:756cbc222e2a4548dee8,necn.com,These 10 restaurant chains filed for bankruptcy this year
+1,1,2024-09-02,NEWSCLUSTER:a1f63f1d6f79af0d014a,1,RAWNEWS:NVDA:080480075ddea75100df,RAWNEWS:NVDA:080480075ddea75100df,The Wall Street Journal,Nvidia Takes an Added Role Amid AI Craze: Data-Center Designer
+1,1,2024-09-03,NEWSCLUSTER:0a2180fa948e2653d6cc,1,RAWNEWS:NVDA:5751c12746bd7e6786a4,RAWNEWS:NVDA:5751c12746bd7e6786a4,Financial Times,Huawei’s bug-ridden software hampers China’s efforts to replace Nvidia in AI
+1,1,2024-09-03,NEWSCLUSTER:f4a65ca4aa2272c07203,1,RAWNEWS:NVDA:272228bbb804d3d05f09,RAWNEWS:NVDA:272228bbb804d3d05f09,The Wall Street Journal,"Americans Are Really, Really Bullish on Stocks"
+1,1,2024-09-03,NEWSCLUSTER:2cb4ec41855610bda044,1,RAWNEWS:NVDA:7a2086052fa18d225fe1,RAWNEWS:NVDA:7a2086052fa18d225fe1,Financial Times,"FirstFT: US steel should be ‘American owned and American operated’, says Harris"
+1,1,2024-09-03,NEWSCLUSTER:34969ab543fb460a2004,1,RAWNEWS:NVDA:5f9a7dca6ef3072b0215,RAWNEWS:NVDA:5f9a7dca6ef3072b0215,Financial Times,HMRC to allow fractional shares in Isas ahead of rule change
+1,1,2024-09-03,NEWSCLUSTER:3cd2df85e3a5894dd070,1,RAWNEWS:NVDA:e2a467b5d4f9e9b9b432,RAWNEWS:NVDA:e2a467b5d4f9e9b9b432,Financial Times,Nvidia leads US market sell-off as weak data feeds slowdown fears
+1,1,2024-09-03,NEWSCLUSTER:a440dc259015d06fa07c,1,RAWNEWS:NVDA:64fbf94fcc15dada7028,RAWNEWS:NVDA:64fbf94fcc15dada7028,The Wall Street Journal,Fears of Economic Slowdown Spark Stock-Market Selloff
+1,1,2024-09-03,NEWSCLUSTER:02798be3927c4eb51a81,1,RAWNEWS:NVDA:05264a2110a7e3bf2d86,RAWNEWS:NVDA:05264a2110a7e3bf2d86,benzinga.com,"Bitcoin, Ethereum, And Dogecoin Surge On Labor Day; Cathay Pacific Reports 15 Airbus A350 Aircraft Requiring Engine Part Replacements - Top Headlines Today While US Slept"
+1,1,2024-09-04,NEWSCLUSTER:abe660b2068a118ee50b,1,RAWNEWS:NVDA:b38fb124f4fdb4af5639,RAWNEWS:NVDA:b38fb124f4fdb4af5639,Reuters,"Morning Bid: Growth fears, tech slump bring on September blues"
+1,1,2024-09-04,NEWSCLUSTER:ffc476ce03edda2154e0,1,RAWNEWS:NVDA:8c6fbf5e2448db5ca726,RAWNEWS:NVDA:8c6fbf5e2448db5ca726,The Wall Street Journal,"Asian Chip Stocks Stumble as Recession Fears Resurface, Nvidia Slides"
+1,1,2024-09-04,NEWSCLUSTER:74f7b26ff84f798b93b9,1,RAWNEWS:NVDA:e2b32895f95e4430c952,RAWNEWS:NVDA:e2b32895f95e4430c952,Financial Times,Star manager Rob Arnott launches ETF to buy up index ‘rejects’
+1,1,2024-09-04,NEWSCLUSTER:bff160697983e37671e7,1,RAWNEWS:NVDA:685bca2546a3e6252fdb,RAWNEWS:NVDA:685bca2546a3e6252fdb,The Wall Street Journal,"European Markets Follow Asia, U.S. Lower, Led by Falls in Chip Stocks"
+1,1,2024-09-04,NEWSCLUSTER:a9c95846d5fb35376ab8,1,RAWNEWS:NVDA:77cad9995256be393a33,RAWNEWS:NVDA:77cad9995256be393a33,Financial Times,US manufacturing is not a recession red flag
+1,1,2024-09-04,NEWSCLUSTER:650b10261d4ffdf6ebe8,1,RAWNEWS:NVDA:a3735e1cc3872fcf96c8,RAWNEWS:NVDA:a3735e1cc3872fcf96c8,The Wall Street Journal,Companies’ AI Bets Are Reaching Astronomical Heights. Why the C-Suite Likes Its Odds Anyway.
+1,1,2024-09-04,NEWSCLUSTER:dab4daeb6e2e965890e3,1,RAWNEWS:NVDA:6a4f36734bc7c8a6bdd7,RAWNEWS:NVDA:6a4f36734bc7c8a6bdd7,Reuters,Intel's Dow status under threat as struggling chipmaker's shares plunge
+1,1,2024-09-04,NEWSCLUSTER:e6e3e77c2fb93291e3eb,1,RAWNEWS:NVDA:cdf12cc30ade2e6149bd,RAWNEWS:NVDA:cdf12cc30ade2e6149bd,Financial Times,Global stocks slide as fears mount over US growth
+1,1,2024-09-04,NEWSCLUSTER:649b5d983f7308599f7f,1,RAWNEWS:NVDA:a66a3cc649fd95174153,RAWNEWS:NVDA:a66a3cc649fd95174153,The Wall Street Journal,Investors Are In a Love-Hate Relationship With the Stock Market
+1,1,2024-09-04,NEWSCLUSTER:4c14868fa8dfbf70611b,1,RAWNEWS:NVDA:b289ad917d251fd48755,RAWNEWS:NVDA:b289ad917d251fd48755,theage.com.au,The new billionaire behind one of the biggest deals in Australian history
+1,1,2024-09-04,NEWSCLUSTER:2638763f6e768437a3aa,1,RAWNEWS:NVDA:86f17b24f6530e467ba5,RAWNEWS:NVDA:86f17b24f6530e467ba5,news.sky.com,Insurer Wefox's board sounds fresh alarm over possible collapse
+1,1,2024-09-04,NEWSCLUSTER:825dc54a1e2fa1205de4,1,RAWNEWS:NVDA:2a954e07fd9225f59f4b,RAWNEWS:NVDA:2a954e07fd9225f59f4b,fool.com,Is the Temu Hype Warranted?
+1,1,2024-09-04,NEWSCLUSTER:e3b99898d57bf916d27e,1,RAWNEWS:NVDA:f327e3e0c5636243bbdf,RAWNEWS:NVDA:f327e3e0c5636243bbdf,The Wall Street Journal,Nvidia Invests in Japanese AI Company’s $100 Million Funding Round
+1,1,2024-09-05,NEWSCLUSTER:b17a8f689d7c0ef9e945,1,RAWNEWS:NVDA:b38bd2fc0bf0e7f08d06,RAWNEWS:NVDA:b38bd2fc0bf0e7f08d06,Reuters,"Wall Street ends slightly down after weak labor market data, dovish Fed comments"
+1,1,2024-09-05,NEWSCLUSTER:6dd98a5ec414a62e3fd8,1,RAWNEWS:NVDA:ded57cf7f36f50a1ecfe,RAWNEWS:NVDA:ded57cf7f36f50a1ecfe,Financial Times,All about chips
+1,1,2024-09-05,NEWSCLUSTER:f24570e99d474b08d468,1,RAWNEWS:NVDA:6ea2babfb52d0c2c9da0,RAWNEWS:NVDA:6ea2babfb52d0c2c9da0,The Wall Street Journal,"Volvo Car Waters Down Targets on Uncertainty in Auto Market, Trade Wars"
+1,1,2024-09-05,NEWSCLUSTER:bd7cb7178dc810330d41,1,RAWNEWS:NVDA:5382bda267f7adb91f2f,RAWNEWS:NVDA:5382bda267f7adb91f2f,The Wall Street Journal,Apple Needs Time to Be on Its Side for AI iPhones
+1,1,2024-09-05,NEWSCLUSTER:5c43db5bd3286107766d,1,RAWNEWS:NVDA:ac14bf47efc39cae6d23,RAWNEWS:NVDA:ac14bf47efc39cae6d23,The Wall Street Journal,Nvidia and Other Investors Back Applied Digital With $160 Million in Funding
+1,1,2024-09-05,NEWSCLUSTER:442a44a8572559e2e6a0,1,RAWNEWS:NVDA:3214b0ee903c86fa9377,RAWNEWS:NVDA:3214b0ee903c86fa9377,Financial Times,AI start-up hopes contrast with pullback in hype for listed stocks
+1,1,2024-09-06,NEWSCLUSTER:2d50afe1a6078df09236,1,RAWNEWS:NVDA:f2cbea9fc47cc6925ef3,RAWNEWS:NVDA:f2cbea9fc47cc6925ef3,Financial Times,Intel in crisis: chipmaker considers drastic change to catch AI rivals
+1,1,2024-09-06,NEWSCLUSTER:3663c7010162e1b05565,1,RAWNEWS:NVDA:80a0995be277910103a5,RAWNEWS:NVDA:80a0995be277910103a5,Financial Times,Nvidia’s AI chips are cheaper to rent in China than US
+1,1,2024-09-06,NEWSCLUSTER:2dc3dc4a7e8009a3fefd,1,RAWNEWS:NVDA:0f695bc6a187e9a2dc70,RAWNEWS:NVDA:0f695bc6a187e9a2dc70,Financial Times,FirstFT: US sanctions fail to stop flow of chips to China
+1,1,2024-09-06,NEWSCLUSTER:72995b73a4cfa529a347,1,RAWNEWS:NVDA:a68e8ab325b01b2dc087,RAWNEWS:NVDA:a68e8ab325b01b2dc087,Financial Times,Being boring now is paying off for UK stocks
+1,1,2024-09-06,NEWSCLUSTER:4b5b9a55209e2fe788bd,1,RAWNEWS:NVDA:602e7283696ec9b7b7eb,RAWNEWS:NVDA:602e7283696ec9b7b7eb,ca.finance.yahoo.com,The US economy may be on 'thinner' ice than investors think
+1,1,2024-09-06,NEWSCLUSTER:8838183bdd5fc72d4238,1,RAWNEWS:NVDA:32d47c8c8410f35dc52f,RAWNEWS:NVDA:32d47c8c8410f35dc52f,citizentribune.com,AP Business SummaryBrief at 11:31 a.m. EDT
+1,1,2024-09-08,NEWSCLUSTER:41af4de10b479382077e,1,RAWNEWS:NVDA:5a6268806eaef620c05b,RAWNEWS:NVDA:5a6268806eaef620c05b,The Wall Street Journal,Nvidia Draws Antitrust Scrutiny as Enforcers Signal Early Interest in AI
+1,1,2024-09-08,NEWSCLUSTER:a5824e6e94ab34b73e9a,1,RAWNEWS:NVDA:a116fb61236256436f91,RAWNEWS:NVDA:a116fb61236256436f91,The Wall Street Journal,Musk’s xAI Has Discussed Deal for Share of Future Tesla Revenue
+1,1,2024-09-09,NEWSCLUSTER:56c4f79bb90c4115d30b,1,RAWNEWS:NVDA:78cf8a435e76de742ecf,RAWNEWS:NVDA:78cf8a435e76de742ecf,Financial Times,"AI exuberance masks broad weakness in tech sector, say investors"
+1,1,2024-09-09,NEWSCLUSTER:fd978cfd3804e28b375a,1,RAWNEWS:NVDA:2660667a866470220613,RAWNEWS:NVDA:2660667a866470220613,The Wall Street Journal,September Is Once Again a Tough Month for Stocks
+1,1,2024-09-09,NEWSCLUSTER:5b1381cd33461ddfd35a,1,RAWNEWS:NVDA:8e27bb6951794c9b79b4,RAWNEWS:NVDA:8e27bb6951794c9b79b4,Financial Times,Remain calm
+1,1,2024-09-09,NEWSCLUSTER:d2a2ffa19367317f99da,1,RAWNEWS:NVDA:54b6c4657e5736ddb4ca,RAWNEWS:NVDA:54b6c4657e5736ddb4ca,Financial Times,Apple pins hopes on AI to boost flagging iPhone sales
+1,1,2024-09-09,NEWSCLUSTER:1430b9ee116926edffea,1,RAWNEWS:NVDA:220e37269e2f10e71048,RAWNEWS:NVDA:220e37269e2f10e71048,Financial Times,GPU couture
+1,1,2024-09-09,NEWSCLUSTER:edc3772b400960739af0,1,RAWNEWS:NVDA:517f47b0038ce7e1847e,RAWNEWS:NVDA:517f47b0038ce7e1847e,The Wall Street Journal,The Boom in Zero-Day Options Is Coming for Tesla and Nvidia
+1,1,2024-09-10,NEWSCLUSTER:a4320bb720f71c9aecf0,1,RAWNEWS:NVDA:c175f08613d87222f18f,RAWNEWS:NVDA:c175f08613d87222f18f,Financial Times,The curious case of Apple
+1,1,2024-09-10,NEWSCLUSTER:cd3cbd97c8d973eb1de5,1,RAWNEWS:NVDA:95cfb6a696e0236af670,RAWNEWS:NVDA:95cfb6a696e0236af670,The Wall Street Journal,Oracle’s Missteps in Cloud Computing Are Paying Dividends in AI
+1,1,2024-09-10,NEWSCLUSTER:23d2c513e61e71fdd0b8,1,RAWNEWS:NVDA:24d8e20156c4f1412edb,RAWNEWS:NVDA:24d8e20156c4f1412edb,benzinga.com,Michael Saylor Says One Political Party Has A 'Very Pro-Crypto Stance'
+1,1,2024-09-10,NEWSCLUSTER:d9b3ead30eaa6d46798d,1,RAWNEWS:NVDA:b45958b11deb4561c7cb,RAWNEWS:NVDA:b45958b11deb4561c7cb,analyticsinsight.net,Inside the Mind of Jensen Huang: Nvidia’s AI and Gaming King
+1,1,2024-09-10,NEWSCLUSTER:86bff498f0eafb1c58fd,1,RAWNEWS:NVDA:b85a85fa72ac32d5d9d1,RAWNEWS:NVDA:b85a85fa72ac32d5d9d1,finance.yahoo.com,Does Super Micro Computer's Delayed Filing Change Its Investment Thesis?
+1,1,2024-09-10,NEWSCLUSTER:2fcfe02330e84cca990b,1,RAWNEWS:NVDA:e3756703e01a16219f99,RAWNEWS:NVDA:e3756703e01a16219f99,seekingalpha.com,Broadcom: Solid Earnings - Buy The Dip
+1,1,2024-09-10,NEWSCLUSTER:6d187fa5b94c68aaedad,1,RAWNEWS:NVDA:3961dd49d2e9d436e0cd,RAWNEWS:NVDA:3961dd49d2e9d436e0cd,finance.yahoo.com,"Stock market today: Nasdaq rises, Dow falls in whipsaw trading action as inflation report looms"
+1,1,2024-09-10,NEWSCLUSTER:09be53d462d4f56282db,1,RAWNEWS:NVDA:6a24f9f7ec4109a20f7b,RAWNEWS:NVDA:6a24f9f7ec4109a20f7b,seekingalpha.com,Wall Street Lunch: U.S. Banking Giants To Face 9% Capital Hike
+1,1,2024-09-10,NEWSCLUSTER:1ebf1a6792f050ed431b,1,RAWNEWS:NVDA:bfed5875ef3183dbaf9a,RAWNEWS:NVDA:bfed5875ef3183dbaf9a,seekingalpha.com,AMD: Accelerating Revenue Growth Ahead
+1,1,2024-09-10,NEWSCLUSTER:625499f1a5212c1d84c9,1,RAWNEWS:NVDA:70d98cd14d0f40558702,RAWNEWS:NVDA:70d98cd14d0f40558702,seekingalpha.com,QQQ: My In-Depth Look At The Nasdaq-100 Fundamentals
+1,1,2024-09-10,NEWSCLUSTER:d2c0072413522d3a3500,1,RAWNEWS:NVDA:09e6a6c505a56c34477e,RAWNEWS:NVDA:09e6a6c505a56c34477e,seekingalpha.com,VIG: Not Enough Yield To Be Interesting
+1,1,2024-09-10,NEWSCLUSTER:e769fe89893bea58e5ad,1,RAWNEWS:NVDA:85b579c41c12d01381a4,RAWNEWS:NVDA:85b579c41c12d01381a4,seekingalpha.com,Intel: Foundry Spinoff Won't Stop Sell Pressure (Technical Analysis)
+1,1,2024-09-10,NEWSCLUSTER:8f7ccca3dbb0bfaa9120,1,RAWNEWS:NVDA:15ea0ef8e04e3440eb9d,RAWNEWS:NVDA:15ea0ef8e04e3440eb9d,ca.finance.yahoo.com,"Nvidia, Apple, and Oracle—How to navigate tech sluggishness"
+1,1,2024-09-10,NEWSCLUSTER:62ee9d7ae9ad624222f1,1,RAWNEWS:NVDA:0100e691c837d8e39111,RAWNEWS:NVDA:0100e691c837d8e39111,capjournal.com,Analysts overhaul Oracle stock price targets as shares hit record high
+1,1,2024-09-10,NEWSCLUSTER:0d225a6a7309d1fdd5e3,1,RAWNEWS:NVDA:8755dc723eeb40cb217b,RAWNEWS:NVDA:8755dc723eeb40cb217b,seekingalpha.com,Alphabet Inc. (GOOG) Goldman Sachs 2024 Communacopia and Technology Conference (Transcript)
+1,1,2024-09-11,NEWSCLUSTER:ac516475eac8dacc7fc1,1,RAWNEWS:NVDA:32bd6f90d2d2526e349c,RAWNEWS:NVDA:32bd6f90d2d2526e349c,Financial Times,What does Robinhood want to be when it grows up?
+1,1,2024-09-11,NEWSCLUSTER:f8527c3006faf57b6415,1,RAWNEWS:NVDA:dc15f802d5fa602d2709,RAWNEWS:NVDA:dc15f802d5fa602d2709,Financial Times,The FT top 15 in-house legal leaders
+1,1,2024-09-11,NEWSCLUSTER:4e8f5b8369bb6b52462a,1,RAWNEWS:NVDA:b3ccf5960b17b43b55dc,RAWNEWS:NVDA:b3ccf5960b17b43b55dc,Financial Times,OpenAI aims to raise at least $5bn at $150bn valuation
+1,1,2024-09-11,NEWSCLUSTER:2ac193c9752c61ecbfb9,1,RAWNEWS:NVDA:389055425ba9e57e2dd9,RAWNEWS:NVDA:389055425ba9e57e2dd9,Financial Times,US inflation falls to 2.5% in August
+1,1,2024-09-11,NEWSCLUSTER:79a6e9273d71e66edaaa,1,RAWNEWS:NVDA:cd09b1418138ee3e4ae3,RAWNEWS:NVDA:cd09b1418138ee3e4ae3,Financial Times,FirstFT: Donald Trump’s campaign reels after poor debate performance
+1,1,2024-09-12,NEWSCLUSTER:c41c17ac8659420c289d,1,RAWNEWS:NVDA:f6f01173720af046654b,RAWNEWS:NVDA:f6f01173720af046654b,Financial Times,Europe’s most notorious banking dealmaker returns
+1,1,2024-09-12,NEWSCLUSTER:c9b82b5a830793b9c091,1,RAWNEWS:NVDA:c455293298b0cd97d52b,RAWNEWS:NVDA:c455293298b0cd97d52b,Financial Times,Inflation is still dead
+1,1,2024-09-12,NEWSCLUSTER:429bf18f5170ff7ea2c3,1,RAWNEWS:NVDA:80d5f547f2da4dfa5f00,RAWNEWS:NVDA:80d5f547f2da4dfa5f00,Financial Times,Export clampdowns and a smartphone face-off
+1,1,2024-09-12,NEWSCLUSTER:50ec44251433e7edd4e6,1,RAWNEWS:NVDA:c7062089d9148910cb23,RAWNEWS:NVDA:c7062089d9148910cb23,Financial Times,The $200bn man: Larry Ellison’s wealth rebounds as Oracle joins AI boom
+1,1,2024-09-12,NEWSCLUSTER:2e091059d915c86519ab,1,RAWNEWS:NVDA:e296760c66c0bbd4f0fc,RAWNEWS:NVDA:e296760c66c0bbd4f0fc,mankatofreepress.com,AP Business SummaryBrief at 4:48 p.m. EDT
+1,1,2024-09-13,NEWSCLUSTER:712f008aca5a2e0cbbf9,1,RAWNEWS:NVDA:c585681819821ad5dd69,RAWNEWS:NVDA:c585681819821ad5dd69,The Wall Street Journal,What’s Left to Be ETF’d?
+1,1,2024-09-13,NEWSCLUSTER:c50a8fb5300964794c71,1,RAWNEWS:NVDA:3945379999b4e9d40028,RAWNEWS:NVDA:3945379999b4e9d40028,The Wall Street Journal,Berkshire Hathaway’s Stock Is So Rich Even Berkshire Is Buying Less of It
+1,1,2024-09-14,NEWSCLUSTER:427daf01663da1ef483c,1,RAWNEWS:NVDA:59620d815737097c6524,RAWNEWS:NVDA:59620d815737097c6524,The Wall Street Journal,Google’s Breakup Is Starting to Get Priced In
+1,1,2024-09-14,NEWSCLUSTER:8fca1965fb00767a3290,1,RAWNEWS:NVDA:a6312daf8227701eeb3e,RAWNEWS:NVDA:a6312daf8227701eeb3e,fool.com,Is Nvidia Stock Recession-Proof? The Answer Might Surprise You.
+1,1,2024-09-16,NEWSCLUSTER:e735af7e4e33bd29a65f,1,RAWNEWS:NVDA:32827486defbee3d845c,RAWNEWS:NVDA:32827486defbee3d845c,The Wall Street Journal,Why Europe Is Embracing the New American Growth Model
+1,1,2024-09-16,NEWSCLUSTER:d0a70536db22a71d152b,1,RAWNEWS:NVDA:ebd3dfc85ccff6a89bd6,RAWNEWS:NVDA:ebd3dfc85ccff6a89bd6,Financial Times,Electricity infrastructure is the next play for AI investors
+1,1,2024-09-16,NEWSCLUSTER:23f1c9c4d8597d4774ff,1,RAWNEWS:NVDA:863a9073e0fb99a2bbf6,RAWNEWS:NVDA:863a9073e0fb99a2bbf6,The Wall Street Journal,Intel CEO Moves to Further Cut Costs and Separate Chip Making and Design
+1,1,2024-09-16,NEWSCLUSTER:5bcaa611dcae04ba6a06,1,RAWNEWS:NVDA:34c98ba58b21c611f490,RAWNEWS:NVDA:34c98ba58b21c611f490,Financial Times,Intel outlines plans to cut costs and boost chip business in turnaround push
+1,1,2024-09-17,NEWSCLUSTER:59dd4c1d7d6548cb95fd,1,RAWNEWS:NVDA:092593e951369fe11e96,RAWNEWS:NVDA:092593e951369fe11e96,Financial Times,BlackRock and Microsoft plan $30bn fund to invest in AI infrastructure
+1,1,2024-09-17,NEWSCLUSTER:b28cca567a9a25dd567d,1,RAWNEWS:NVDA:21a6e14685cec1757d8c,RAWNEWS:NVDA:21a6e14685cec1757d8c,punchng.com,"S&P gains, Nasdaq declines ahead of Fed decision"
+1,1,2024-09-18,NEWSCLUSTER:bbcbcce1775bca1bf2d3,1,RAWNEWS:NVDA:dfef677342e466342132,RAWNEWS:NVDA:dfef677342e466342132,Reuters,"Microsoft, BlackRock to launch $30 billion fund for AI infrastructure"
+1,1,2024-09-18,NEWSCLUSTER:e60f712510440a8675df,1,RAWNEWS:NVDA:8caf21623ee686071e9e,RAWNEWS:NVDA:8caf21623ee686071e9e,Financial Times,The $8.5bn legal battle shaking the US fashion industry
+1,1,2024-09-18,NEWSCLUSTER:b18f346aa58615d55e10,1,RAWNEWS:NVDA:88099d238bfef7f89ab5,RAWNEWS:NVDA:88099d238bfef7f89ab5,Financial Times,FirstFT: Hizbollah vows to retaliate against Israel over pager explosions
+1,1,2024-09-19,NEWSCLUSTER:4402292076b5382757eb,1,RAWNEWS:NVDA:ef537d203d328469ea55,RAWNEWS:NVDA:ef537d203d328469ea55,The Wall Street Journal,"Dow, S&P 500 Hit Records After Rate Cut"
+1,1,2024-09-20,NEWSCLUSTER:df5988b659dc63ef385d,1,RAWNEWS:NVDA:981d741d55ca3d2a0984,RAWNEWS:NVDA:981d741d55ca3d2a0984,Financial Times,Amazon says workers need to be in the office. Most of Silicon Valley disagrees.
+1,1,2024-09-20,NEWSCLUSTER:8836cf2b023c98ef1f25,1,RAWNEWS:NVDA:c4d25ba32167a4385f93,RAWNEWS:NVDA:c4d25ba32167a4385f93,Financial Times,Three big investment questions I’m asking now — and so should you
+1,1,2024-09-20,NEWSCLUSTER:e6ecfa0b8e5117606b57,1,RAWNEWS:NVDA:f1548b1df5cd2c2d0c27,RAWNEWS:NVDA:f1548b1df5cd2c2d0c27,Financial Times,Investors pile into OpenAI’s $6bn funding round in unprecedented bet
+1,1,2024-09-20,NEWSCLUSTER:64d791da6547a6f776d5,1,RAWNEWS:NVDA:775dec41fa4d622d76cf,RAWNEWS:NVDA:775dec41fa4d622d76cf,The Wall Street Journal,Qualcomm Approached Intel About a Takeover in Recent Days
+1,1,2024-09-20,NEWSCLUSTER:9fe246e25f73532b6196,1,RAWNEWS:NVDA:ae1bcb8711838e41937b,RAWNEWS:NVDA:ae1bcb8711838e41937b,benzinga.com,Taiwan Semiconductor Unusual Options Activity For September 20
+1,1,2024-09-20,NEWSCLUSTER:0be1c511446d48b27ae1,1,RAWNEWS:NVDA:2d6b9b50f00d4036d36d,RAWNEWS:NVDA:2d6b9b50f00d4036d36d,ca.finance.yahoo.com,"Qualcomm & Intel, triple witching: Market Domination Overtime"
+1,1,2024-09-21,NEWSCLUSTER:37dd23b232987fb19af7,1,RAWNEWS:NVDA:fb674c4f9cf37e2dcc06,RAWNEWS:NVDA:fb674c4f9cf37e2dcc06,The Wall Street Journal,How Intel Fell From Global Chip Champion to Takeover Target
+1,1,2024-09-21,NEWSCLUSTER:14df293abac24c72d8ea,1,RAWNEWS:NVDA:b5525b63930f5a9773dc,RAWNEWS:NVDA:b5525b63930f5a9773dc,Financial Times,Qualcomm has approached Intel about takeover bid
+1,1,2024-09-22,NEWSCLUSTER:cbdda5319ae5bb8a447e,1,RAWNEWS:NVDA:d84aa8e4bb91cb34bcae,RAWNEWS:NVDA:d84aa8e4bb91cb34bcae,The Wall Street Journal,"As AI Matures, Chip Industry Will Look Beyond GPUs, AMD Chief Says"
+1,1,2024-09-23,NEWSCLUSTER:5dac23afeef459afc5ff,1,RAWNEWS:NVDA:707fbda1952e02944115,RAWNEWS:NVDA:707fbda1952e02944115,Financial Times,Toyota and Volkswagen fall further behind in the software race
+1,1,2024-09-23,NEWSCLUSTER:ce1f1df4360dc99200eb,1,RAWNEWS:NVDA:43e76b265ab131fc7bc3,RAWNEWS:NVDA:43e76b265ab131fc7bc3,Financial Times,Steve Cohen’s next innings
+1,1,2024-09-23,NEWSCLUSTER:74a8e0fbb1c5c04ded80,1,RAWNEWS:NVDA:f88dbdc1ec7a2b53dbaf,RAWNEWS:NVDA:f88dbdc1ec7a2b53dbaf,The Wall Street Journal,Micron Needs a New Memory Boost
+1,1,2024-09-23,NEWSCLUSTER:89cafb337fb45901a33e,1,RAWNEWS:NVDA:226fa7a68eba850bc782,RAWNEWS:NVDA:226fa7a68eba850bc782,ca.finance.yahoo.com,Why this strategist is steering clear of Intel for now
+1,1,2024-09-24,NEWSCLUSTER:936c6e9ff517b534a151,1,RAWNEWS:NVDA:c6f90a52e0ac6a4aee5c,RAWNEWS:NVDA:c6f90a52e0ac6a4aee5c,Financial Times,What if the Fed doesn’t matter?
+1,1,2024-09-24,NEWSCLUSTER:1ba23540bb78a7046900,1,RAWNEWS:NVDA:21b75f00f20be99e0590,RAWNEWS:NVDA:21b75f00f20be99e0590,Financial Times,UAE president meets Joe Biden in push for more US AI technology
+1,1,2024-09-24,NEWSCLUSTER:e537e57217fbf757c7b7,1,RAWNEWS:NVDA:04ed1219428f27c9f2b0,RAWNEWS:NVDA:04ed1219428f27c9f2b0,Financial Times,Qatar’s Ooredoo wades into Gulf’s AI data centre rivalry
+1,1,2024-09-24,NEWSCLUSTER:fd5a43537224c037c23a,1,RAWNEWS:NVDA:d53e3b6e08bd0428a3e1,RAWNEWS:NVDA:d53e3b6e08bd0428a3e1,Financial Times,How to make European industrial policy work
+1,1,2024-09-25,NEWSCLUSTER:ec6e331b372e92765b7f,1,RAWNEWS:NVDA:c63fc8127c4470c578f1,RAWNEWS:NVDA:c63fc8127c4470c578f1,Financial Times,Meta unveils augmented reality glasses prototype ‘Orion’
+1,1,2024-09-25,NEWSCLUSTER:75847d9b1cc350d43d48,1,RAWNEWS:NVDA:10343989d00bacf67348,RAWNEWS:NVDA:10343989d00bacf67348,benzinga.com,What's Going On With Stitch Fix Shares Wednesday?
+1,1,2024-09-25,NEWSCLUSTER:00021b3726f45039bd0f,1,RAWNEWS:NVDA:a60f7e57582235953169,RAWNEWS:NVDA:a60f7e57582235953169,The Wall Street Journal,OpenAI to Become For-Profit Company
+1,1,2024-09-26,NEWSCLUSTER:bbbc4142a05201e90053,1,RAWNEWS:NVDA:43c98a4e52e1d46c5a75,RAWNEWS:NVDA:43c98a4e52e1d46c5a75,Reuters,Shares of Donald Trump's media company bounce back
+1,1,2024-09-26,NEWSCLUSTER:83596a39356a0c85e89d,1,RAWNEWS:NVDA:7c3ece3be2a48a860d91,RAWNEWS:NVDA:7c3ece3be2a48a860d91,The Wall Street Journal,Justice Department Probes Server Maker Super Micro Computer
+1,1,2024-09-26,NEWSCLUSTER:9f631f21b4bfb0a3cadc,1,RAWNEWS:NVDA:608c0decbabd72ee963d,RAWNEWS:NVDA:608c0decbabd72ee963d,seekingalpha.com,Pioneer Equity Premium Income Fund Q2 2024 Performance And Market Commentary
+1,1,2024-09-26,NEWSCLUSTER:99db94c9f444ecbc4d2c,1,RAWNEWS:NVDA:11eda5a51867b90c3cfb,RAWNEWS:NVDA:11eda5a51867b90c3cfb,cnbc.com,"Stocks making the biggest moves premarket: Micron Technology, Starbucks, CarMax and more"
+1,1,2024-09-26,NEWSCLUSTER:c3c6826677134bb0bf5b,1,RAWNEWS:NVDA:8f36f115b2b8a72113f8,RAWNEWS:NVDA:8f36f115b2b8a72113f8,benzinga.com,Competitor Analysis: Evaluating Micron Technology And Competitors In Semiconductors & Semiconductor Equipment Industry
+1,1,2024-09-27,NEWSCLUSTER:51f1518d03b0a2cf167e,1,RAWNEWS:NVDA:a9631ae77d46fff6eb54,RAWNEWS:NVDA:a9631ae77d46fff6eb54,Reuters,"US Justice Department probes Super Micro Computer, WSJ reports"
+1,1,2024-09-27,NEWSCLUSTER:c5679aab52487981c59e,1,RAWNEWS:NVDA:8c5cd920a80135fbac6a,RAWNEWS:NVDA:8c5cd920a80135fbac6a,Reuters,OpenAI chair says board has discussed equity compensation for CEO Sam Altman
+1,1,2024-09-27,NEWSCLUSTER:5ec38ff8582a4e3bd7a2,1,RAWNEWS:NVDA:a7f6ca427bd08b4dcaea,RAWNEWS:NVDA:a7f6ca427bd08b4dcaea,Reuters,"Intel rejects Arm's approach for product division, Bloomberg News reports"
+1,1,2024-09-27,NEWSCLUSTER:93e887d13c8ecbc909ba,1,RAWNEWS:NVDA:2491fba59128456a7608,RAWNEWS:NVDA:2491fba59128456a7608,Reuters,"Intel and US to finalise $8.5 bln in chips funding by year-end, FT reports"
+1,1,2024-09-27,NEWSCLUSTER:9351b28c5dc3f02276a8,1,RAWNEWS:NVDA:4461d933abbd743782e0,RAWNEWS:NVDA:4461d933abbd743782e0,Financial Times,What kind of rally is this anyway?
+1,1,2024-09-27,NEWSCLUSTER:7b0e038064119781bdff,1,RAWNEWS:NVDA:16b1ccf7b848318e82c4,RAWNEWS:NVDA:16b1ccf7b848318e82c4,The Wall Street Journal,Turning OpenAI Into a Real Business Is Tearing It Apart
+1,1,2024-09-27,NEWSCLUSTER:e8dbad7295240a9e4f95,1,RAWNEWS:NVDA:59f915864a47ceafec40,RAWNEWS:NVDA:59f915864a47ceafec40,The Wall Street Journal,"The Score: Costco, Micron, EchoStar and More Stocks That Defined the Week"
+1,1,2024-09-27,NEWSCLUSTER:926105104630f8913696,1,RAWNEWS:NVDA:d939c3b6e4324213f13c,RAWNEWS:NVDA:d939c3b6e4324213f13c,zerohedge.com,"Futures Flat Ahead Of Core PCE, China Caps Best Week Since 2008 After Firing Stimulus Bazooka"
+1,1,2024-09-27,NEWSCLUSTER:3f45748b659c60347b87,1,RAWNEWS:NVDA:934675ae23d691b1a336,RAWNEWS:NVDA:934675ae23d691b1a336,benzinga.com,Exploring The Competitive Space: NVIDIA Versus Industry Peers In Semiconductors & Semiconductor Equipment
+1,1,2024-09-27,NEWSCLUSTER:f30450d2dfdfb593392e,1,RAWNEWS:NVDA:a36d658d715494e2d75e,RAWNEWS:NVDA:a36d658d715494e2d75e,edition.cnn.com,What fueled this week’s record-breaking stock rally
+1,1,2024-09-27,NEWSCLUSTER:4f88aedaf858047e9acc,1,RAWNEWS:NVDA:ffdfd64eccf018eff78c,RAWNEWS:NVDA:ffdfd64eccf018eff78c,ca.finance.yahoo.com,"Dow closes at a new record, how to view international markets: Market Domination Overtime"
+1,1,2024-09-27,NEWSCLUSTER:ed860b650e156d7e7561,1,RAWNEWS:NVDA:5bb8e41d85b9d5e81016,RAWNEWS:NVDA:5bb8e41d85b9d5e81016,The Wall Street Journal,Apple No Longer in Talks to Join OpenAI Investment Round
+1,1,2024-09-28,NEWSCLUSTER:19c8522c33526f985fcb,1,RAWNEWS:NVDA:1f29c455ee315e9313a9,RAWNEWS:NVDA:1f29c455ee315e9313a9,Reuters,"Apple drops out of talks to join OpenAI investment round, WSJ says"
+1,1,2024-09-28,NEWSCLUSTER:3c9534d3ccbe057e5216,1,RAWNEWS:NVDA:8110cbf967ad036c58de,RAWNEWS:NVDA:8110cbf967ad036c58de,seekingalpha.com,TCW Select Equities Fund Q2 2024 Commentary
+1,1,2024-09-28,NEWSCLUSTER:0940b4ca7c9cd5260909,1,RAWNEWS:NVDA:45f3446d007e34cdbe34,RAWNEWS:NVDA:45f3446d007e34cdbe34,cnbc.com,Bull market enters fourth quarter with just about everything going its way
+3,3,2024-09-28,NEWSCLUSTER:577a4f0942067386f62c,1,RAWNEWS:NVDA:0d8d877cce9c2d503b72,RAWNEWS:NVDA:0d8d877cce9c2d503b72,ca.finance.yahoo.com,Riskiest Real Estate Bonds Are Beating Nvidia’s Returns
+3,3,2024-09-29,NEWSCLUSTER:577a4f0942067386f62c,0,RAWNEWS:NVDA:bd8a92eff9155f03e72c,RAWNEWS:NVDA:0d8d877cce9c2d503b72,hindustantimes.com,Riskiest real estate bonds are beating Nvidia’s returns
+3,3,2024-09-29,NEWSCLUSTER:577a4f0942067386f62c,0,RAWNEWS:NVDA:7ded70829613b2097544,RAWNEWS:NVDA:0d8d877cce9c2d503b72,thestar.com.my,Previously risky real estate bonds are beating Nvidia’s returns
+1,1,2024-09-29,NEWSCLUSTER:11cab485876a2f169895,1,RAWNEWS:NVDA:787fdf60890f7472950a,RAWNEWS:NVDA:787fdf60890f7472950a,The Wall Street Journal,OpenAI’s Complex Path to Becoming a For-Profit Company
+1,1,2024-09-30,NEWSCLUSTER:460e515ac9ec31787087,1,RAWNEWS:NVDA:1b4efb509b8e8800af85,RAWNEWS:NVDA:1b4efb509b8e8800af85,The Wall Street Journal,How Nvidia’s Monster Rally Broke Your Tech ETF
+1,1,2024-09-30,NEWSCLUSTER:705382d31d4ba1430093,1,RAWNEWS:NVDA:105564b82f72428fbf53,RAWNEWS:NVDA:105564b82f72428fbf53,The Wall Street Journal,The Stock Market Isn’t All About AI Anymore
+1,1,2024-09-30,NEWSCLUSTER:13647060e17c5b99d4ec,1,RAWNEWS:NVDA:14898b1ffe7f0f9a1fdd,RAWNEWS:NVDA:14898b1ffe7f0f9a1fdd,seekingalpha.com,Growth & Total Return Bi-Weekly Chat 09/30/2024
+1,1,2024-09-30,NEWSCLUSTER:916e038aa6d3c1ef0ec2,1,RAWNEWS:NVDA:d238ffbe9c5a2476793c,RAWNEWS:NVDA:d238ffbe9c5a2476793c,zerohedge.com,"US Futures, European Markets Slide Even As China Soars Most Since 2008"
+1,1,2024-09-30,NEWSCLUSTER:9747bad6a2286bf72a11,1,RAWNEWS:NVDA:66fdc04a6a8b9594b782,RAWNEWS:NVDA:66fdc04a6a8b9594b782,seekingalpha.com,Lazard Managed Equity Volatility Portfolio Q2 2024 Commentary
+1,1,2024-09-30,NEWSCLUSTER:c29f88ce01e2c2b34042,1,RAWNEWS:NVDA:cf1587a6d6ace51f7848,RAWNEWS:NVDA:cf1587a6d6ace51f7848,benzinga.com,Comparing Taiwan Semiconductor With Industry Competitors In Semiconductors & Semiconductor Equipment Industry
+1,1,2024-09-30,NEWSCLUSTER:010a787fe68f7360da78,1,RAWNEWS:NVDA:2d41cae6a009e68d1b97,RAWNEWS:NVDA:2d41cae6a009e68d1b97,techbullion.com,Stock Market Crash: Is it coming?
+1,1,2024-09-30,NEWSCLUSTER:f4228eae60a2637f3193,1,RAWNEWS:NVDA:95d57317e8405d6d4655,RAWNEWS:NVDA:95d57317e8405d6d4655,benzinga.com,"Powell Says Future Interest Rate Cuts Hinge On Data, Stocks Slip: 'Economy Is In Solid Shape, We Intend To Use Our Tools To Keep It There'"
+1,1,2024-09-30,NEWSCLUSTER:0e83031ab423c141a5df,1,RAWNEWS:NVDA:ac21e02864c53da15de0,RAWNEWS:NVDA:ac21e02864c53da15de0,analyticsinsight.net,"ETFSwap (ETFS) To Rise From $0.03846 To $20 By 2025, Eclipsing Neiro (NEIRO), Render (RENDER), And Aave (AAVE)"
+1,1,2024-10-01,NEWSCLUSTER:95154404c5525f3946ed,1,RAWNEWS:NVDA:e5cb08384e78b93e0c3c,RAWNEWS:NVDA:e5cb08384e78b93e0c3c,Reuters,"Foxconn says execs from Nvidia, Google, BMW will speak at its annual forum"
+1,1,2024-10-01,NEWSCLUSTER:64ffa5922a78ee619e9e,1,RAWNEWS:NVDA:2ca3c8fa63648ff547bb,RAWNEWS:NVDA:2ca3c8fa63648ff547bb,Financial Times,A test case of the AI frenzy
+1,1,2024-10-01,NEWSCLUSTER:e878f866e43fdb5c87a2,1,RAWNEWS:NVDA:5ffacf28dcb5ff7441dd,RAWNEWS:NVDA:5ffacf28dcb5ff7441dd,Financial Times,OpenAI bets on AI agents becoming mainstream by 2025
+1,1,2024-10-01,NEWSCLUSTER:9fca5605e2c16ffed55b,1,RAWNEWS:NVDA:54feac9d5731f790bbf2,RAWNEWS:NVDA:54feac9d5731f790bbf2,americanbankingnews.com,"Fairhaven Wealth Management LLC Purchases 15,425 Shares of NVIDIA Co. (NASDAQ:NVDA)"
+1,1,2024-10-01,NEWSCLUSTER:65d6fb4a34b37b9d7a8b,1,RAWNEWS:NVDA:7a4b5113dbb974d24c27,RAWNEWS:NVDA:7a4b5113dbb974d24c27,americanbankingnews.com,Retireful LLC Has $2.49 Million Stock Holdings in NVIDIA Co. (NASDAQ:NVDA)
+1,1,2024-10-01,NEWSCLUSTER:d9617ec8f14c514ca35f,1,RAWNEWS:NVDA:fde02d9aebdfe686c0d5,RAWNEWS:NVDA:fde02d9aebdfe686c0d5,americanbankingnews.com,Clearview Wealth Advisors LLC Raises Stock Holdings in NVIDIA Co. (NASDAQ:NVDA)
+1,1,2024-10-01,NEWSCLUSTER:7d1607950f213e623e37,1,RAWNEWS:NVDA:f72f6f6a129c8fd62631,RAWNEWS:NVDA:f72f6f6a129c8fd62631,americanbankingnews.com,JPL Wealth Management LLC Boosts Holdings in NVIDIA Co. (NASDAQ:NVDA)
+1,1,2024-10-01,NEWSCLUSTER:e7dc3f95cc31ca9c61c4,1,RAWNEWS:NVDA:1d036eaf6fe7e67a87da,RAWNEWS:NVDA:1d036eaf6fe7e67a87da,americanbankingnews.com,Fielder Capital Group LLC Increases Stock Position in NVIDIA Co. (NASDAQ:NVDA)
+1,1,2024-10-01,NEWSCLUSTER:6d8f295c624f3f8db0de,1,RAWNEWS:NVDA:a51e3f03027e80759bd6,RAWNEWS:NVDA:a51e3f03027e80759bd6,americanbankingnews.com,NVIDIA Co. (NASDAQ:NVDA) Shares Acquired by Bellwether Advisors LLC
+1,1,2024-10-01,NEWSCLUSTER:52136c18e85c6f3003cc,1,RAWNEWS:NVDA:516b00000c45c78a43f0,RAWNEWS:NVDA:516b00000c45c78a43f0,americanbankingnews.com,"Privium Fund Management B.V. Buys 51,000 Shares of NVIDIA Co. (NASDAQ:NVDA)"
+1,1,2024-10-01,NEWSCLUSTER:2d6ea90373be77456b8f,1,RAWNEWS:NVDA:2f336c78f055e18fb63f,RAWNEWS:NVDA:2f336c78f055e18fb63f,fool.com,How to Fix Stitch Fix
+1,1,2024-10-01,NEWSCLUSTER:6206a54d2f19f5b57394,1,RAWNEWS:NVDA:1264004718c6817c89e0,RAWNEWS:NVDA:1264004718c6817c89e0,hellenicshippingnews.com,Yen thrills and oil spills in Q3’s market rollercoaster
+1,1,2024-10-02,NEWSCLUSTER:fbca0a6b7b3554617434,1,RAWNEWS:NVDA:80575b593f100a571803,RAWNEWS:NVDA:80575b593f100a571803,Financial Times,Raspberry Pi has charmed its way to a UK computer revival
+1,1,2024-10-02,NEWSCLUSTER:805b402efb2bb3643f2e,1,RAWNEWS:NVDA:eea0a7c7b85a8ded44b9,RAWNEWS:NVDA:eea0a7c7b85a8ded44b9,Financial Times,Can Eli Lilly become the first $1tn drugmaker?
+1,1,2024-10-02,NEWSCLUSTER:eb7aa82d258df555188b,1,RAWNEWS:NVDA:76906a5838053b35bd44,RAWNEWS:NVDA:76906a5838053b35bd44,Financial Times,OpenAI asks investors not to back rival start-ups such as Elon Musk’s xAI
+1,1,2024-10-02,NEWSCLUSTER:79286801bcf851cf58d2,1,RAWNEWS:NVDA:c5712317682b5adc579e,RAWNEWS:NVDA:c5712317682b5adc579e,The Wall Street Journal,OpenAI Nearly Doubles Valuation to $157 Billion in Funding Round
+1,1,2024-10-03,NEWSCLUSTER:312e3cb13bea4a56625e,1,RAWNEWS:NVDA:7ed85f63c0f2507c5951,RAWNEWS:NVDA:7ed85f63c0f2507c5951,Financial Times,OpenAI poses new investors an intelligence test
+1,1,2024-10-03,NEWSCLUSTER:cd66108660107e923265,1,RAWNEWS:NVDA:63518f0171665dc26b45,RAWNEWS:NVDA:63518f0171665dc26b45,Financial Times,Nvidia is a single-stock active management wrecking ball
+1,1,2024-10-04,NEWSCLUSTER:25c4fe11d43710f02fe1,1,RAWNEWS:NVDA:abdfaee0108dec7e2c0c,RAWNEWS:NVDA:abdfaee0108dec7e2c0c,Reuters,OpenAI secures $4 billion credit line after big funding round
+1,1,2024-10-04,NEWSCLUSTER:1e6c6742ca6a1efb8435,1,RAWNEWS:NVDA:dc872772539717a0cfe0,RAWNEWS:NVDA:dc872772539717a0cfe0,Financial Times,Active ETFs triumph over passives in fees from new flows
+1,1,2024-10-04,NEWSCLUSTER:6f79b8b9359a620acb07,1,RAWNEWS:NVDA:46390f24fab857bf65cf,RAWNEWS:NVDA:46390f24fab857bf65cf,Reuters,"Cisco set to invest in CoreWeave at $23 bln valuation, Bloomberg News reports"
+1,1,2024-10-05,NEWSCLUSTER:8d1da8a130090a59af59,1,RAWNEWS:NVDA:43fb238f68770b38aa15,RAWNEWS:NVDA:43fb238f68770b38aa15,Reuters,Citron's Andrew Left asks judge to dismiss SEC's fraud case
+1,1,2024-10-05,NEWSCLUSTER:a054f6bcf1b0ebffc534,1,RAWNEWS:NVDA:06b155a121c6ad807a23,RAWNEWS:NVDA:06b155a121c6ad807a23,Financial Times,China’s stock rally for the ages shows power of crowds
+1,1,2024-10-05,NEWSCLUSTER:a2f246e1e509f30f4625,1,RAWNEWS:NVDA:2beb0a9ac0dded39ad6d,RAWNEWS:NVDA:2beb0a9ac0dded39ad6d,Reuters,Foxconn beats estimates with record third-quarter revenue on AI demand
+1,1,2024-10-06,NEWSCLUSTER:b0ba57123777709d0025,1,RAWNEWS:NVDA:e936ae5593a74dfcf85d,RAWNEWS:NVDA:e936ae5593a74dfcf85d,The Wall Street Journal,A Tried-and-True Investing Pattern Has Lost Its Shape
+1,1,2024-10-06,NEWSCLUSTER:8bd23f9e6ec633c1da6d,1,RAWNEWS:NVDA:402aa4474e071ee6a5a8,RAWNEWS:NVDA:402aa4474e071ee6a5a8,The Wall Street Journal,Corporate Insiders Are Sitting Out the 2024 Stock-Market Rally
+1,1,2024-10-06,NEWSCLUSTER:30809e2183c72b21a537,1,RAWNEWS:NVDA:37da2f52262e70155409,RAWNEWS:NVDA:37da2f52262e70155409,The Wall Street Journal,Microsoft’s AI Story Is Getting Complicated
+1,1,2024-10-06,NEWSCLUSTER:25e1aad01dd620205734,1,RAWNEWS:NVDA:f2ee4c57a57e8c86776b,RAWNEWS:NVDA:f2ee4c57a57e8c86776b,The Wall Street Journal,Stock Funds Gained 16.1% Through Third Quarter
+1,1,2024-10-06,NEWSCLUSTER:c5b1da62e139e831c2bd,1,RAWNEWS:NVDA:d54bdccd5ab164c5d0ba,RAWNEWS:NVDA:d54bdccd5ab164c5d0ba,The Wall Street Journal,"The Top Stock Mutual Funds Have a Familiar, Tech-Heavy Feel"
+1,1,2024-10-06,NEWSCLUSTER:88dd62300f93398c8389,1,RAWNEWS:NVDA:1f8840f15b56b481dce6,RAWNEWS:NVDA:1f8840f15b56b481dce6,The Wall Street Journal,One Small-Stock Fund Crashes the Big-Tech Party
+1,1,2024-10-07,NEWSCLUSTER:817385de14c42036c4cf,1,RAWNEWS:NVDA:978773ce7a9b39a128bd,RAWNEWS:NVDA:978773ce7a9b39a128bd,Financial Times,Cerebras IPO is a bet that bigger is not better
+1,1,2024-10-07,NEWSCLUSTER:051b9e1a3835e4784ac0,1,RAWNEWS:NVDA:6e22706c461d338636cb,RAWNEWS:NVDA:6e22706c461d338636cb,benzinga.com,"Bitcoin, Ethereum, Dogecoin Climb After Strong Jobs Data; Nvidia's GPU Sales At Risk As China Pushes Local AI Chips In Retaliation - Top Headlines Today While US Slept"
+1,1,2024-10-07,NEWSCLUSTER:3b5bed0ab2ffa6147d9a,1,RAWNEWS:NVDA:f6659afef9e1624baa31,RAWNEWS:NVDA:f6659afef9e1624baa31,postregister.com,Stock market today: Wall Street slides after Treasury yields climb back above 4% and oil rises
+1,1,2024-10-07,NEWSCLUSTER:0c9b4c9cd06cf88fc492,1,RAWNEWS:NVDA:829efa1fcf5db365d926,RAWNEWS:NVDA:829efa1fcf5db365d926,ca.finance.yahoo.com,"Tengler's 12 best ideas, Trump Media stock surges: Market Domination Overtime"
+1,1,2024-10-07,NEWSCLUSTER:605b1763a6535be32e32,1,RAWNEWS:NVDA:5d1629746c48024115b6,RAWNEWS:NVDA:5d1629746c48024115b6,The Wall Street Journal,Samsung Apologizes for Expected Earnings Miss Amid Chip Challenges
+1,1,2024-10-08,NEWSCLUSTER:e937c4242c434aafda07,1,RAWNEWS:NVDA:1e91aa8e8c6a0dfd97d5,RAWNEWS:NVDA:1e91aa8e8c6a0dfd97d5,Reuters,"Super Micro shares surge as AI boom drives 100,000 quarterly GPU shipments"
+1,1,2024-10-08,NEWSCLUSTER:8686f751d4a97a959521,1,RAWNEWS:NVDA:83ec29e4962f607abbac,RAWNEWS:NVDA:83ec29e4962f607abbac,Financial Times,Samsung issues public apology after falling behind on AI
+1,1,2024-10-08,NEWSCLUSTER:d4e83960e7eaad57e7af,1,RAWNEWS:NVDA:41fa247227b1122fff8c,RAWNEWS:NVDA:41fa247227b1122fff8c,Financial Times,$300bn in ETFs affected by S&P indices reshuffle
+1,1,2024-10-08,NEWSCLUSTER:00a27be988498c68430c,1,RAWNEWS:NVDA:5b8d3e0bb7590958a755,RAWNEWS:NVDA:5b8d3e0bb7590958a755,Reuters,"Vodafone, Google deepen AI ties across Europe, Africa"
+1,1,2024-10-08,NEWSCLUSTER:a9f6ca93ab424ee4553a,1,RAWNEWS:NVDA:a49c6bf9420b89e1ca2b,RAWNEWS:NVDA:a49c6bf9420b89e1ca2b,Financial Times,Nvidia supplier Foxconn to make Blackwell AI servers in Mexico
+1,1,2024-10-08,NEWSCLUSTER:2a2dd497135f6f2ea5a4,1,RAWNEWS:NVDA:884a4746c9a5631e8e19,RAWNEWS:NVDA:884a4746c9a5631e8e19,The Wall Street Journal,Samsung Apologizes for Falling Behind in AI Chips Race
+1,1,2024-10-08,NEWSCLUSTER:50c8d0daefa185e43d71,1,RAWNEWS:NVDA:c0f9790392d3b00df21f,RAWNEWS:NVDA:c0f9790392d3b00df21f,The Wall Street Journal,A Less Glamorous Group of Stocks Steps Into the Spotlight
+1,1,2024-10-08,NEWSCLUSTER:3c2f246956779f35ca32,1,RAWNEWS:NVDA:08ef107969a4310a13cf,RAWNEWS:NVDA:08ef107969a4310a13cf,americanbankingnews.com,NVIDIA Co. (NASDAQ:NVDA) Shares Acquired by Northwest Wealth Management LLC
+1,1,2024-10-08,NEWSCLUSTER:be5ebc8d31855864af88,1,RAWNEWS:NVDA:f37c748239f716653f48,RAWNEWS:NVDA:f37c748239f716653f48,americanbankingnews.com,Parkside Financial Bank & Trust Has $11.87 Million Stake in NVIDIA Co. (NASDAQ:NVDA)
+1,1,2024-10-08,NEWSCLUSTER:cf7d3862ddb2f256884f,1,RAWNEWS:NVDA:96598f975028aac98784,RAWNEWS:NVDA:96598f975028aac98784,benzinga.com,Samsung Warns Of Q3 Profit Drop Due To AI Chip Delays; PepsiCo Lowers 2024 Revenue Outlook After Mixed Q3 Results - Top Headlines Today While US Slept
+1,1,2024-10-09,NEWSCLUSTER:c7ee355d51d4c5ee8156,1,RAWNEWS:NVDA:afdd93b80f966f75d8bc,RAWNEWS:NVDA:afdd93b80f966f75d8bc,Reuters,TSMC's third-quarter revenue easily beats market forecast
+1,1,2024-10-09,NEWSCLUSTER:a39c9d15af45f72dce1e,1,RAWNEWS:NVDA:3f44c61092b05e90c705,RAWNEWS:NVDA:3f44c61092b05e90c705,The Wall Street Journal,Internet Hype in the ’90s Stoked a Power-Generation Bubble. Could It Happen Again With AI?
+1,1,2024-10-09,NEWSCLUSTER:be9da3a73850cdbbb4a7,1,RAWNEWS:NVDA:cbc49bfe183530b364ef,RAWNEWS:NVDA:cbc49bfe183530b364ef,fool.com,Like Fantasy Football? Here Are 3 Sleeper Stocks for Your Portfolio.
+1,1,2024-10-10,NEWSCLUSTER:e645c0c39514936bba19,1,RAWNEWS:NVDA:ef377abc2ed3e1c21755,RAWNEWS:NVDA:ef377abc2ed3e1c21755,Financial Times,Is there an obesity drug bubble?
+1,1,2024-10-10,NEWSCLUSTER:40941cb0b07bf474078f,1,RAWNEWS:NVDA:750287de9f00a414ef9f,RAWNEWS:NVDA:750287de9f00a414ef9f,Financial Times,AMD rolls out new AI chip to rival Nvidia
+1,1,2024-10-10,NEWSCLUSTER:5517a2eb046017305a6a,1,RAWNEWS:NVDA:96be7d5131653b2e66b3,RAWNEWS:NVDA:96be7d5131653b2e66b3,techbullion.com,AMD Launches New AI Chip
+1,1,2024-10-11,NEWSCLUSTER:83895e95f2421882e628,1,RAWNEWS:NVDA:24028d317d8c4b36e59a,RAWNEWS:NVDA:24028d317d8c4b36e59a,Reuters,AMD sees next AI chip in mass production later this year
+1,1,2024-10-11,NEWSCLUSTER:2bc94994374d5a466326,1,RAWNEWS:NVDA:32964461ae94df6eb5ea,RAWNEWS:NVDA:32964461ae94df6eb5ea,Reuters,Tesla's robotaxi push hinges on 'black box' AI gamble
+1,1,2024-10-11,NEWSCLUSTER:d375f24f0a8357df64ef,1,RAWNEWS:NVDA:e948c61aca53968237c7,RAWNEWS:NVDA:e948c61aca53968237c7,The Wall Street Journal,AMD’s Second AI Act Faces a Tougher Crowd
+1,1,2024-10-11,NEWSCLUSTER:f384d061330746999b75,1,RAWNEWS:NVDA:6f23696e7ecbfb1277cf,RAWNEWS:NVDA:6f23696e7ecbfb1277cf,investorplace.com,Why This Earnings Season Could Send Stocks Soaring
+1,1,2024-10-13,NEWSCLUSTER:58a5868868fe8e8d8344,1,RAWNEWS:NVDA:ace4464d491a79f0844e,RAWNEWS:NVDA:ace4464d491a79f0844e,The Wall Street Journal,Fate of Lina Khan’s Bid to Reshape Antitrust Comes Down to Election
+1,1,2024-10-14,NEWSCLUSTER:01916df04846d5accc1f,1,RAWNEWS:NVDA:cbe6533be4ec0d8978d6,RAWNEWS:NVDA:cbe6533be4ec0d8978d6,Reuters,TSMC third-quarter profit seen jumping 40% on strong AI chip demand
+1,1,2024-10-14,NEWSCLUSTER:584013d594f802779e45,1,RAWNEWS:NVDA:57d7425d414a8e53f1db,RAWNEWS:NVDA:57d7425d414a8e53f1db,Financial Times,Nvidia hits new record as US ‘soft landing’ hopes drive tech rebound
+1,1,2024-10-15,NEWSCLUSTER:bd4e858524331f65ff1f,1,RAWNEWS:NVDA:1ef06bb8504a90ae18d7,RAWNEWS:NVDA:1ef06bb8504a90ae18d7,Reuters,"Morning Bid: Tokyo reopens to S&P 500 record, yuan down"
+1,1,2024-10-15,NEWSCLUSTER:fbb1456490ca69c3b30d,1,RAWNEWS:NVDA:a502b9ed91d15fe800b0,RAWNEWS:NVDA:a502b9ed91d15fe800b0,Reuters,"S&P 500 ends at fresh record high, as Dow scales 43k for first time"
+1,1,2024-10-15,NEWSCLUSTER:4b2b9e3505562bf9efbe,1,RAWNEWS:NVDA:e6c1fa818e1cc689c376,RAWNEWS:NVDA:e6c1fa818e1cc689c376,Reuters,"US mulls capping Nvidia AI chips exports to some countries, Bloomberg News reports"
+1,1,2024-10-15,NEWSCLUSTER:7a6a29bda1a7e1e83c06,1,RAWNEWS:NVDA:9670d426859fd9e82a17,RAWNEWS:NVDA:9670d426859fd9e82a17,Financial Times,Head of Saudi tech institute pledges to limit China AI collaboration
+1,1,2024-10-15,NEWSCLUSTER:94e749acb20489e47308,1,RAWNEWS:NVDA:07631fb686000f9c629f,RAWNEWS:NVDA:07631fb686000f9c629f,Financial Times,Meet Alex Gerko: ‘king of the geeks’
+1,1,2024-10-15,NEWSCLUSTER:d52ec404d16bdcf090ff,1,RAWNEWS:NVDA:3bead2275ca703bdbd80,RAWNEWS:NVDA:3bead2275ca703bdbd80,Reuters,Morning Bid: Nvidia makes new push for Apple's mantle
+1,1,2024-10-15,NEWSCLUSTER:204eb6d7e18253be8208,1,RAWNEWS:NVDA:9be88bdc327f660e59b7,RAWNEWS:NVDA:9be88bdc327f660e59b7,Reuters,"Nvidia notches record close, could unseat Apple as most valuable company"
+1,1,2024-10-15,NEWSCLUSTER:5d290bb871ae1bfabc7c,1,RAWNEWS:NVDA:41aac1485848543d3f42,RAWNEWS:NVDA:41aac1485848543d3f42,Financial Times,FirstFT: Israel grapples with shortage of air defence missiles
+1,1,2024-10-15,NEWSCLUSTER:96fa43f049e011878b8a,1,RAWNEWS:NVDA:8bc66255e8d4c2541682,RAWNEWS:NVDA:8bc66255e8d4c2541682,Reuters,"Morning Bid: Tech, banks spark new US records as China relapses"
+1,1,2024-10-15,NEWSCLUSTER:e979c33c44ee4a258189,1,RAWNEWS:NVDA:919d2b23534f6fc968e7,RAWNEWS:NVDA:919d2b23534f6fc968e7,Financial Times,ASML shares drop sharply after warning on semiconductor recovery
+1,1,2024-10-15,NEWSCLUSTER:1145d5e8ff5e0b76c894,1,RAWNEWS:NVDA:62e01f1a18bf19902dc1,RAWNEWS:NVDA:62e01f1a18bf19902dc1,The Wall Street Journal,Everyone Is Under Investigation
+1,1,2024-10-15,NEWSCLUSTER:3c980c6c0b6d83a93f35,1,RAWNEWS:NVDA:50162f02d79e02e9e02d,RAWNEWS:NVDA:50162f02d79e02e9e02d,ca.finance.yahoo.com,"Stock market today: Stocks retreat from records as Nvidia, ASML lead chipmakers lower"
+1,1,2024-10-15,NEWSCLUSTER:41dce853fc33126a4c67,1,RAWNEWS:NVDA:498918629ed4d22690c1,RAWNEWS:NVDA:498918629ed4d22690c1,ca.finance.yahoo.com,"Stock market today: Nasdaq leads stock declines as Nvidia, chip stocks sell off"
+1,1,2024-10-16,NEWSCLUSTER:320eeeecf17e3a0f9935,1,RAWNEWS:NVDA:d9c31fc24e79832c9f88,RAWNEWS:NVDA:d9c31fc24e79832c9f88,Reuters,"Chip stocks fall on ASML forecast cut, potential US AI chip export cap"
+1,1,2024-10-16,NEWSCLUSTER:da82db919807a2453b4f,1,RAWNEWS:NVDA:782b0109716253c5e55b,RAWNEWS:NVDA:782b0109716253c5e55b,Reuters,"Morning Bid: Triple dose of central banks as tech, oil slump"
+1,1,2024-10-16,NEWSCLUSTER:4c148b869ba36896a489,1,RAWNEWS:NVDA:8772d0a27c852f3e0bbd,RAWNEWS:NVDA:8772d0a27c852f3e0bbd,Reuters,"Wall Street indexes end lower as chip, oil stocks drop"
+1,1,2024-10-16,NEWSCLUSTER:a4489f9ca037249da726,1,RAWNEWS:NVDA:5c14de37b712afff8c6d,RAWNEWS:NVDA:5c14de37b712afff8c6d,Reuters,Chip stocks fall as ASML's weak outlook raises concerns of non-AI chip demand
+1,1,2024-10-16,NEWSCLUSTER:ed1e939ac27ed37b997d,1,RAWNEWS:NVDA:e2a8e7fee063cfaad6d1,RAWNEWS:NVDA:e2a8e7fee063cfaad6d1,Reuters,"Morning Bid: Stocks stunned by ASML curveball, pound plunges"
+1,1,2024-10-16,NEWSCLUSTER:fa4558258632bd99836c,1,RAWNEWS:NVDA:9f3d11196092a1bd7747,RAWNEWS:NVDA:9f3d11196092a1bd7747,Reuters,"Photonic startup Lightmatter raises $400 million amid AI datacenter boom, eyes IPO next"
+1,1,2024-10-16,NEWSCLUSTER:4f788acc7edc38a48db6,1,RAWNEWS:NVDA:7aa097cd511f31dda7ca,RAWNEWS:NVDA:7aa097cd511f31dda7ca,Reuters,"ASML's lowered forecast suggests factory overcapacity, not chip doom"
+1,1,2024-10-16,NEWSCLUSTER:0ebc7d9b8282970a228c,1,RAWNEWS:NVDA:2f5f8dabb43ddfcd81fd,RAWNEWS:NVDA:2f5f8dabb43ddfcd81fd,Financial Times,ASML pours vinegar on investors’ chips banquet
+1,1,2024-10-17,NEWSCLUSTER:8b3ebfdbd18a59620364,1,RAWNEWS:NVDA:468f59387e3854a647bc,RAWNEWS:NVDA:468f59387e3854a647bc,Reuters,ASML draws investor scrutiny after warning shocks global chip markets
+1,1,2024-10-17,NEWSCLUSTER:b808eb4b5d0037d847dc,1,RAWNEWS:NVDA:bb57d9fb5db0394b5bf0,RAWNEWS:NVDA:bb57d9fb5db0394b5bf0,Reuters,"Dow ends at another record high as Wall Street buoyed by banks, small-caps"
+1,1,2024-10-17,NEWSCLUSTER:b980c05b59a0b30c3a1a,1,RAWNEWS:NVDA:876eb6b1b66d9e524d79,RAWNEWS:NVDA:876eb6b1b66d9e524d79,Reuters,"Morning Bid: Inflation cools, TSMC offers AI weather vane"
+1,1,2024-10-17,NEWSCLUSTER:5822876e6a378d0e3d9b,1,RAWNEWS:NVDA:300bb2910e6c0640aae6,RAWNEWS:NVDA:300bb2910e6c0640aae6,Financial Times,Self-powered suppliers and China’s start-up slowdown
+1,1,2024-10-17,NEWSCLUSTER:fb6cd4308d94a08b263e,1,RAWNEWS:NVDA:0fa113b0890e199f2800,RAWNEWS:NVDA:0fa113b0890e199f2800,Financial Times,TSMC profits jump 54% on back of AI chip boom
+1,1,2024-10-17,NEWSCLUSTER:936e514972bcf3254e42,1,RAWNEWS:NVDA:ee25e89fa5aef6c06037,RAWNEWS:NVDA:ee25e89fa5aef6c06037,Reuters,"Morning Bid: TSMC steadies chip ship, ECB set to ease"
+1,1,2024-10-17,NEWSCLUSTER:b188e9e894cbbfa59e85,1,RAWNEWS:NVDA:61c4c5964c44d2011f08,RAWNEWS:NVDA:61c4c5964c44d2011f08,Reuters,TSMC bullish on outlook as AI boom blows Q3 profit past forecasts
+1,1,2024-10-17,NEWSCLUSTER:da33aabadda50bc74f70,1,RAWNEWS:NVDA:aad4e70156fdce516384,RAWNEWS:NVDA:aad4e70156fdce516384,The Wall Street Journal,AI Honeymoon Is Over for Chip Equipment Industry
+1,1,2024-10-17,NEWSCLUSTER:78a31ac300a9f2070c7b,1,RAWNEWS:NVDA:c15032e1b08280986de9,RAWNEWS:NVDA:c15032e1b08280986de9,Financial Times,The tech sector should brace for further turbulence
+1,1,2024-10-17,NEWSCLUSTER:1a040a0aadbe5c9e95b7,1,RAWNEWS:NVDA:90b98382350d0c7ed498,RAWNEWS:NVDA:90b98382350d0c7ed498,ca.finance.yahoo.com,"Netflix earnings, Mark Cuban: Market Domination Overtime"
+1,1,2024-10-18,NEWSCLUSTER:90f883b90994b7727e31,1,RAWNEWS:NVDA:4022edf46a0416ee6acb,RAWNEWS:NVDA:4022edf46a0416ee6acb,Reuters,Nvidia hits record high as chip stocks rally on TSMC's rosy AI-powered outlook
+1,1,2024-10-18,NEWSCLUSTER:ac9cd0591dea55338bbb,1,RAWNEWS:NVDA:30b5061f7abe95d5f7f9,RAWNEWS:NVDA:30b5061f7abe95d5f7f9,Reuters,"Dow closes at another record high as chip stocks, retail data support"
+1,1,2024-10-18,NEWSCLUSTER:6b938710aade9850c0db,1,RAWNEWS:NVDA:bb35cb99fcd86b159271,RAWNEWS:NVDA:bb35cb99fcd86b159271,Financial Times,A beginner’s guide to US earnings season
+1,1,2024-10-18,NEWSCLUSTER:1f9d3967be6dc11925e1,1,RAWNEWS:NVDA:a8e73f8e3db6b2c0e8f3,RAWNEWS:NVDA:a8e73f8e3db6b2c0e8f3,Reuters,"Morning Bid: Lots of China news, little clarity"
+1,1,2024-10-18,NEWSCLUSTER:f1bbb1faa8ed54823aa5,1,RAWNEWS:NVDA:3938d24618ab09525be1,RAWNEWS:NVDA:3938d24618ab09525be1,Reuters,"Exclusive: Samsung delays taking deliveries of ASML chip gear for its new US factory, sources say"
+1,1,2024-10-18,NEWSCLUSTER:d2e2113474ee01fdaa75,1,RAWNEWS:NVDA:76780682c8186822cb54,RAWNEWS:NVDA:76780682c8186822cb54,Reuters,Wall St Week Ahead: Wall Street zeroes in on semiconductors after turbulent week
+1,1,2024-10-18,NEWSCLUSTER:7046875749abcbc09413,1,RAWNEWS:NVDA:37ed4f40f334466c109d,RAWNEWS:NVDA:37ed4f40f334466c109d,Reuters,TSMC stock hits new high after forecast-beating earnings
+1,1,2024-10-18,NEWSCLUSTER:c9fd6dd648d441d63c09,1,RAWNEWS:NVDA:23d12e184db846299789,RAWNEWS:NVDA:23d12e184db846299789,Financial Times,"Nvidia is cheap, actually"
+1,1,2024-10-18,NEWSCLUSTER:7fb2bacbb4750f290836,1,RAWNEWS:NVDA:26d349ad6b12fa455506,RAWNEWS:NVDA:26d349ad6b12fa455506,The Wall Street Journal,"The Score: Netflix, Morgan Stanley, TSMC and More Stocks That Defined the Week"
+1,1,2024-10-18,NEWSCLUSTER:e9c843b3a0f47fe3d134,1,RAWNEWS:NVDA:c87192bcd0dba7dfc9ce,RAWNEWS:NVDA:c87192bcd0dba7dfc9ce,fool.com,3 Leading Tech Stocks to Buy in 2024 and Beyond
+1,1,2024-10-18,NEWSCLUSTER:a0418d392f23bbdec702,1,RAWNEWS:NVDA:29b0af777738c62c6d7a,RAWNEWS:NVDA:29b0af777738c62c6d7a,fool.com,Dan Ives Expect $1 Trillion in Artificial Intelligence (AI) Infrastructure Spending in the Next 3 Years. Here's My Top Pick to Benefit
+1,1,2024-10-19,NEWSCLUSTER:103612856ad5c29468ea,1,RAWNEWS:NVDA:356c9e9f9112504055f2,RAWNEWS:NVDA:356c9e9f9112504055f2,Reuters,"Dow and S&P end at fresh record highs, lifted by Netflix earnings and tech stocks"
+2,1,2024-10-19,NEWSCLUSTER:8932a2038433a316a675,1,RAWNEWS:NVDA:3da92d339aec2106d201,RAWNEWS:NVDA:3da92d339aec2106d201,Reuters,HEDGE FLOW Hedge funds snap up tech stocks at fastest pace in five months
+2,1,2024-10-19,NEWSCLUSTER:8932a2038433a316a675,0,RAWNEWS:NVDA:dae025c649764add40a0,RAWNEWS:NVDA:3da92d339aec2106d201,Reuters,Hedge funds snap up tech stocks at fastest pace in five months
+1,1,2024-10-19,NEWSCLUSTER:abf49164921677837bd8,1,RAWNEWS:NVDA:87c358e401923027d665,RAWNEWS:NVDA:87c358e401923027d665,Financial Times,Chinese AI groups get creative to drive down cost of models
+1,1,2024-10-19,NEWSCLUSTER:fa5755510f1698dbde15,1,RAWNEWS:NVDA:266696f7cca8da481efb,RAWNEWS:NVDA:266696f7cca8da481efb,fool.com,"If I Could Only Buy 1 Stock Right Now, This Stock-Split Stock Would Be It."
+1,1,2024-10-20,NEWSCLUSTER:2a5a15447dcf1fe18d9c,1,RAWNEWS:NVDA:4e99007d59f72d7ddb54,RAWNEWS:NVDA:4e99007d59f72d7ddb54,The Wall Street Journal,AI Can’t Teach AI New Tricks
+1,1,2024-10-20,NEWSCLUSTER:def9a2c71141792b2583,1,RAWNEWS:NVDA:eb09804ce1730d3f5ee6,RAWNEWS:NVDA:eb09804ce1730d3f5ee6,analyticsinsight.net,Best GPU Deals for Gamers
+1,1,2024-10-20,NEWSCLUSTER:a09e9f29db64caea367d,1,RAWNEWS:NVDA:ff6244d2cbe4bba74dd2,RAWNEWS:NVDA:ff6244d2cbe4bba74dd2,cnbc.com,Here are the 5 things that could move the stock market in the week ahead
+1,1,2024-10-21,NEWSCLUSTER:1a113141e97f8005c88b,1,RAWNEWS:NVDA:da75bd428be485967b52,RAWNEWS:NVDA:da75bd428be485967b52,Reuters,"Perplexity AI in funding talks to more than double valuation to $8 billion, WSJ reports"
+1,1,2024-10-21,NEWSCLUSTER:676170ac4ce11bd67e16,1,RAWNEWS:NVDA:9de5554a665bb6512c17,RAWNEWS:NVDA:9de5554a665bb6512c17,Financial Times,AI search start-up Perplexity targets $8bn valuation in new funding round
+1,1,2024-10-21,NEWSCLUSTER:e326d5fe6f340219a47b,1,RAWNEWS:NVDA:fbb8d9b153c1048bbad2,RAWNEWS:NVDA:fbb8d9b153c1048bbad2,Financial Times,How Susquehanna’s Jeff Yass mastered the options game
+1,1,2024-10-21,NEWSCLUSTER:8c1af80f8243302f1517,1,RAWNEWS:NVDA:c8063623cb10fe80e792,RAWNEWS:NVDA:c8063623cb10fe80e792,Financial Times,Norway’s $2tn man
+1,1,2024-10-21,NEWSCLUSTER:4071054eb7ead396ad98,1,RAWNEWS:NVDA:cffecf42b795b8732045,RAWNEWS:NVDA:cffecf42b795b8732045,The Wall Street Journal,Crises at Boeing and Intel Are a National Emergency
+1,1,2024-10-21,NEWSCLUSTER:578ccc660f8e311f679a,1,RAWNEWS:NVDA:37122678c76d66fc6075,RAWNEWS:NVDA:37122678c76d66fc6075,Reuters,IBM releases new AI models for businesses as genAI competition heats up
+1,1,2024-10-21,NEWSCLUSTER:6b54ccd2ae3aea07c7d3,1,RAWNEWS:NVDA:20629eaec9a4ee71ffac,RAWNEWS:NVDA:20629eaec9a4ee71ffac,ritholtz.com,"Transcript: Brian Higgins, King Street"
+1,1,2024-10-22,NEWSCLUSTER:7960194c152a504acbcf,1,RAWNEWS:NVDA:7492286143c2edb0ecb1,RAWNEWS:NVDA:7492286143c2edb0ecb1,Reuters,"Dow, S&P end down as Treasury yields rise, investors eye earnings"
+1,1,2024-10-22,NEWSCLUSTER:4f8ace223979da9e06fc,1,RAWNEWS:NVDA:84271a274e92147e52e5,RAWNEWS:NVDA:84271a274e92147e52e5,Reuters,"AI firm Nebius, split from Russia's Yandex, gains in volatile Nasdaq debut"
+1,1,2024-10-22,NEWSCLUSTER:baf82ca4af7c8e5f802a,1,RAWNEWS:NVDA:c1b7acb08a4f182c499c,RAWNEWS:NVDA:c1b7acb08a4f182c499c,Reuters,Stocks lose ground amid cautious trading with gold at record high
+1,1,2024-10-22,NEWSCLUSTER:63af0fc8fd3b8b408d1d,1,RAWNEWS:NVDA:8a84d6e830a7c020382d,RAWNEWS:NVDA:8a84d6e830a7c020382d,Financial Times,"If you want your company’s stock to go up, hire wonkier IT people"
+1,1,2024-10-22,NEWSCLUSTER:bfc7664e2cf7f448acb6,1,RAWNEWS:NVDA:cadcdb7dcf3923b0ed86,RAWNEWS:NVDA:cadcdb7dcf3923b0ed86,Reuters,Investors flee thematic ETFs as stock benchmarks soar
+1,1,2024-10-22,NEWSCLUSTER:f80495066ff4adbfdea8,1,RAWNEWS:NVDA:176201ba20be263a7288,RAWNEWS:NVDA:176201ba20be263a7288,Reuters,"ASML expects growth in 2026, US-China row to continue, CEO says"
+1,1,2024-10-22,NEWSCLUSTER:aa3528c43c4b3414b181,1,RAWNEWS:NVDA:514169dfcaceba1cfaca,RAWNEWS:NVDA:514169dfcaceba1cfaca,The Wall Street Journal,Nvidia Chief Makes Case for AI-First Companies
+1,1,2024-10-22,NEWSCLUSTER:0804808311b0ae72d231,1,RAWNEWS:NVDA:87d1fdb8fd772ab7fcf8,RAWNEWS:NVDA:87d1fdb8fd772ab7fcf8,zerohedge.com,Is AI Smarter Than A 1-Year-Old? Can You Train AI With AI?
+1,1,2024-10-23,NEWSCLUSTER:6f7772c76e01017686b1,1,RAWNEWS:NVDA:c4679ab8a57e8741b8dc,RAWNEWS:NVDA:c4679ab8a57e8741b8dc,Financial Times,Arm cancels Qualcomm’s chip design licence amid legal dispute
+1,1,2024-10-23,NEWSCLUSTER:efd5df46a2235ed25649,1,RAWNEWS:NVDA:f61d99776c5d1f31d1cf,RAWNEWS:NVDA:f61d99776c5d1f31d1cf,The Wall Street Journal,Mixed Earnings Extend Stocks’ Pullback From Highs
+1,1,2024-10-23,NEWSCLUSTER:efc50bb0772d4becf474,1,RAWNEWS:NVDA:ed62f91327144355de1c,RAWNEWS:NVDA:ed62f91327144355de1c,The Wall Street Journal,SK Hynix Profit Momentum Continues on AI-Chip Demand
+1,1,2024-10-24,NEWSCLUSTER:e858d5d5a029817e9f3c,1,RAWNEWS:NVDA:728564d8158849d567ff,RAWNEWS:NVDA:728564d8158849d567ff,Financial Times,Investors give funds aligned to Paris Agreement a wider berth
+1,1,2024-10-24,NEWSCLUSTER:7042381b4c6a2ae3aad0,1,RAWNEWS:NVDA:0e7e2b304ef0d317b4e0,RAWNEWS:NVDA:0e7e2b304ef0d317b4e0,Financial Times,"Bond yields rise, stocks don’t care"
+1,1,2024-10-24,NEWSCLUSTER:2193dc107ddca328bfd4,1,RAWNEWS:NVDA:dce5ed0fa76e85661b30,RAWNEWS:NVDA:dce5ed0fa76e85661b30,Financial Times,Chip fortunes diverge and Tesla catches a break
+1,1,2024-10-24,NEWSCLUSTER:0f2fa1d55e3aa9b1825f,1,RAWNEWS:NVDA:9ce20db5f2e6de66e3e4,RAWNEWS:NVDA:9ce20db5f2e6de66e3e4,Financial Times,Corporate wizards out-magic the muggles
+1,1,2024-10-24,NEWSCLUSTER:95462498940995b7f33c,1,RAWNEWS:NVDA:1617993ef11672796256,RAWNEWS:NVDA:1617993ef11672796256,Financial Times,"The mystifying, acrimonious battle between Arm and Qualcomm"
+1,1,2024-10-24,NEWSCLUSTER:a641999997d3a524d52e,1,RAWNEWS:NVDA:e5b0963a01e6327f4b44,RAWNEWS:NVDA:e5b0963a01e6327f4b44,The Wall Street Journal,A More Profitable Tesla Is Still a Pricey Ride
+1,1,2024-10-24,NEWSCLUSTER:10aba0e310a2de13662a,1,RAWNEWS:NVDA:065a774ff9d2bdf71f93,RAWNEWS:NVDA:065a774ff9d2bdf71f93,cnbctv18.com,Newsletter | Jensen Huang's fireside chat with Mukesh Ambani; Madhabi Puri Buch skips parl panel meeting & more
+1,1,2024-10-24,NEWSCLUSTER:ba610ee0dba24cf287b0,1,RAWNEWS:NVDA:3247ae65fb0a7e515e8a,RAWNEWS:NVDA:3247ae65fb0a7e515e8a,seekingalpha.com,Wall Street Breakfast: Margins Impress
+1,1,2024-10-24,NEWSCLUSTER:537994cdfaaa455523e4,1,RAWNEWS:NVDA:c3dcb657adc74e93e1db,RAWNEWS:NVDA:c3dcb657adc74e93e1db,benzinga.com,In-Depth Analysis: ON Semiconductor Versus Competitors In Semiconductors & Semiconductor Equipment Industry
+1,1,2024-10-24,NEWSCLUSTER:17cd558cda969b67d6ee,1,RAWNEWS:NVDA:cd9507be8615ea3eda78,RAWNEWS:NVDA:cd9507be8615ea3eda78,benzinga.com,Evaluating Micron Technology Against Peers In Semiconductors & Semiconductor Equipment Industry
+1,1,2024-10-25,NEWSCLUSTER:32be709a24f017a08213,1,RAWNEWS:NVDA:49c7b5140ae0ac806216,RAWNEWS:NVDA:49c7b5140ae0ac806216,Financial Times,Tech boom forces US funds to dump shares to avoid breach of tax rules
+1,1,2024-10-25,NEWSCLUSTER:4792e4359b797458c9c2,1,RAWNEWS:NVDA:c5be3b549f6a1d942af9,RAWNEWS:NVDA:c5be3b549f6a1d942af9,Financial Times,Nasdaq hits record high as tech stocks rebound from summer sell-off
+1,1,2024-10-25,NEWSCLUSTER:f1cff242db6bf3113ea2,1,RAWNEWS:NVDA:134add629339512543ad,RAWNEWS:NVDA:134add629339512543ad,nbcsandiego.com,This is why David Einhorn thinks Peloton could be worth five times what it is now
+1,1,2024-10-25,NEWSCLUSTER:a085c1dff238710dec97,1,RAWNEWS:NVDA:b701d407d4b9bf820e5d,RAWNEWS:NVDA:b701d407d4b9bf820e5d,zerohedge.com,Futures Rise As Yields Fall Despite Growing Trumpflation Concerns
+1,1,2024-10-25,NEWSCLUSTER:f6a659a73d33306e1e4c,1,RAWNEWS:NVDA:219c17bb6fddb53279b9,RAWNEWS:NVDA:219c17bb6fddb53279b9,seekingalpha.com,Artisan Global Value Fund Q3 2024 Commentary
+1,1,2024-10-25,NEWSCLUSTER:a598f92c62b1b90fec8c,1,RAWNEWS:NVDA:a1b8b4fc5bb5ec51b221,RAWNEWS:NVDA:a1b8b4fc5bb5ec51b221,cnbc.com,"Spirit Airlines stock jumps 25% after struggling budget carrier said it will sell planes, cut jobs"
+1,1,2024-10-25,NEWSCLUSTER:3db01b31d9fd0a009f14,1,RAWNEWS:NVDA:c2aa13e5057edc729f5c,RAWNEWS:NVDA:c2aa13e5057edc729f5c,benzinga.com,Comparing NVIDIA With Industry Competitors In Semiconductors & Semiconductor Equipment Industry
+1,1,2024-10-25,NEWSCLUSTER:43fad56189b3043342f5,1,RAWNEWS:NVDA:d80a2a36a5cb36c9387d,RAWNEWS:NVDA:d80a2a36a5cb36c9387d,The Wall Street Journal,Every Company Needs to Put on a Show Like Apple
+1,1,2024-10-26,NEWSCLUSTER:d32629b43cef7d4355ad,1,RAWNEWS:NVDA:62079d59cf0898be515a,RAWNEWS:NVDA:62079d59cf0898be515a,finance.yahoo.com,"Billionaires Are Buying This Cryptocurrency That Could Soar 200% Over the Next 12 Months, According to an Investment Firm"
+1,1,2024-10-26,NEWSCLUSTER:9467206c38475b95439a,1,RAWNEWS:NVDA:72388630a34dfd049bfa,RAWNEWS:NVDA:72388630a34dfd049bfa,dailymail.co.uk,"Trump victory would be good for shares - but bad for bonds, says HAMISH MCRAE"
+1,1,2024-10-27,NEWSCLUSTER:c35917a4481024695cb2,1,RAWNEWS:NVDA:388d180a183b5e54e869,RAWNEWS:NVDA:388d180a183b5e54e869,Financial Times,Meet the salad hawkers that are valued like tech stocks
+1,1,2024-10-27,NEWSCLUSTER:5f12725f22f3abb76041,1,RAWNEWS:NVDA:316863ef77d8cc5624de,RAWNEWS:NVDA:316863ef77d8cc5624de,The Wall Street Journal,"Stocks Look to Extend Record Run Ahead of Tech Earnings, Election"
+1,1,2024-10-27,NEWSCLUSTER:664204a2cf5b42339887,1,RAWNEWS:NVDA:23dde6b499633e0b623d,RAWNEWS:NVDA:23dde6b499633e0b623d,Financial Times,UK’s long-awaited Budget Day arrives
+1,1,2024-10-27,NEWSCLUSTER:9483ad5da5001953ef22,1,RAWNEWS:NVDA:7cbcb69438277c206088,RAWNEWS:NVDA:7cbcb69438277c206088,hindustantimes.com,AI bubble inflated by SoftBank CEO who once threatened to set himself on fire for...
+1,1,2024-10-28,NEWSCLUSTER:894339a9f24a14e7eae2,1,RAWNEWS:NVDA:8ffe83877643903d1638,RAWNEWS:NVDA:8ffe83877643903d1638,Financial Times,BlackRock changes the subject
+1,1,2024-10-28,NEWSCLUSTER:66b763a6bab22e5216a8,1,RAWNEWS:NVDA:564f98fccb55d171c70b,RAWNEWS:NVDA:564f98fccb55d171c70b,nbcsandiego.com,JPMorgan begins suing customers who allegedly stole thousands of dollars in ‘infinite money glitch'
+1,1,2024-10-28,NEWSCLUSTER:bbdfe79ebc3dfad4ef70,1,RAWNEWS:NVDA:0576ab0c6518ffc923c9,RAWNEWS:NVDA:0576ab0c6518ffc923c9,benzinga.com,"Harris-Trump Race Tightens; Bitcoin, Ethereum Rise As Israel Avoids Iran's Oil, Analyst Predicts $90K Bitcoin By New Year - Top Headlines Today While US Slept"
+1,1,2024-10-28,NEWSCLUSTER:89f3de975bcf9fab1f36,1,RAWNEWS:NVDA:d2513633d80089c2d067,RAWNEWS:NVDA:d2513633d80089c2d067,benzinga.com,Comparative Study: Taiwan Semiconductor And Industry Competitors In Semiconductors & Semiconductor Equipment Industry
+1,1,2024-10-28,NEWSCLUSTER:6d83cdef30b96d6e9d4a,1,RAWNEWS:NVDA:1ada72101efd64dbf4e9,RAWNEWS:NVDA:1ada72101efd64dbf4e9,seekingalpha.com,Wall Street Lunch: Putting Your Money Where Your Vote Is
+1,1,2024-10-29,NEWSCLUSTER:90d608539c2b17048c56,1,RAWNEWS:NVDA:d0ea46c752f1bfe18f55,RAWNEWS:NVDA:d0ea46c752f1bfe18f55,Financial Times,Battleshares ETFs aim to pit innovators against legacy peers
+1,1,2024-10-29,NEWSCLUSTER:cd01ee18cb4ca8066a67,1,RAWNEWS:NVDA:eb66fab084c923528ac8,RAWNEWS:NVDA:eb66fab084c923528ac8,Financial Times,The Magnificent 7: place your bets
+1,1,2024-10-29,NEWSCLUSTER:eb1a2b822f18f7da4df4,1,RAWNEWS:NVDA:eb813339139d36ed83bf,RAWNEWS:NVDA:eb813339139d36ed83bf,Financial Times,Peter Thiel’s Founders Fund leads $500mn fundraising for AI cloud group Crusoe Energy
+1,1,2024-10-29,NEWSCLUSTER:e8f76190dbe1aa32b2c0,1,RAWNEWS:NVDA:0c0ea98adbf8750088c9,RAWNEWS:NVDA:0c0ea98adbf8750088c9,The Wall Street Journal,Elon Musk’s xAI in Talks to Raise Funding Valuing It at $40 Billion
+1,1,2024-10-29,NEWSCLUSTER:7faa18ffab75c388e0a4,1,RAWNEWS:NVDA:52ae857470063fc66d3f,RAWNEWS:NVDA:52ae857470063fc66d3f,Financial Times,Google’s strong earnings boosted by cloud computing growth
+1,1,2024-10-29,NEWSCLUSTER:2b4fe8a47f3cb4f2e9ad,1,RAWNEWS:NVDA:a76331bb4e8d3260adeb,RAWNEWS:NVDA:a76331bb4e8d3260adeb,seekingalpha.com,Parnassus Growth Equity Fund Q3 2024 Commentary
+1,1,2024-10-29,NEWSCLUSTER:4b680371496d60032c9c,1,RAWNEWS:NVDA:168168c8cb95ff0cd3b5,RAWNEWS:NVDA:168168c8cb95ff0cd3b5,zerohedge.com,"Futures Drop, Yields Rise As Tech Giant Earnings Start With Google On Deck"
+1,1,2024-10-30,NEWSCLUSTER:74b03065ca6fa3f64279,1,RAWNEWS:NVDA:42034e59fc046e28c21f,RAWNEWS:NVDA:42034e59fc046e28c21f,Financial Times,How Arm could be the unexpected winner of the AI investment boom
+1,1,2024-10-30,NEWSCLUSTER:6e7ed56c8bbf506f364f,1,RAWNEWS:NVDA:14a52d1ea07fc04f9fc8,RAWNEWS:NVDA:14a52d1ea07fc04f9fc8,Financial Times,Learn from those missed investment opportunities
+1,1,2024-10-30,NEWSCLUSTER:a379b4b66f6dc98fe995,1,RAWNEWS:NVDA:1eaf4dde727ff0a73728,RAWNEWS:NVDA:1eaf4dde727ff0a73728,The Wall Street Journal,Google Looks More to What It Can Control
+1,1,2024-10-30,NEWSCLUSTER:179a975fe54d2a8caf39,1,RAWNEWS:NVDA:fa19d8e2db5f906415d7,RAWNEWS:NVDA:fa19d8e2db5f906415d7,Financial Times,Super Micro Computer shares drop by one-third after EY resigns as auditor
+1,1,2024-10-30,NEWSCLUSTER:756ec72f8df211e722d6,1,RAWNEWS:NVDA:70d7be95617b935dbea1,RAWNEWS:NVDA:70d7be95617b935dbea1,Financial Times,Microsoft’s revenue beats estimates on strong cloud demand from AI boom
+1,1,2024-10-30,NEWSCLUSTER:cd4fa5f3d378ad0756fb,1,RAWNEWS:NVDA:88d0914ebe74464b3bc2,RAWNEWS:NVDA:88d0914ebe74464b3bc2,Financial Times,Meta and Microsoft pass their quarterly sanity-check
+1,1,2024-10-30,NEWSCLUSTER:47d83fa0f4d610ee1ca8,1,RAWNEWS:NVDA:371e18b561d43015d038,RAWNEWS:NVDA:371e18b561d43015d038,seekingalpha.com,"AI, Data Centers And Energy Demand"
+1,1,2024-10-30,NEWSCLUSTER:61d74b93992a5821828f,1,RAWNEWS:NVDA:a94ec32a2547e3f97950,RAWNEWS:NVDA:a94ec32a2547e3f97950,nbcphiladelphia.com,Ray Dalio is concerned about America post-election: ‘Both candidates worry me'
+1,1,2024-10-30,NEWSCLUSTER:ec19cb0f658eb8103491,1,RAWNEWS:NVDA:1bb9376e11d755edac4d,RAWNEWS:NVDA:1bb9376e11d755edac4d,nbcsandiego.com,Carvana raises 2024 earnings guidance after topping Wall Street's Q3 expectations
+1,1,2024-10-30,NEWSCLUSTER:8c24ad96606192fb93d5,1,RAWNEWS:NVDA:d7f6d051f334b65cdc4d,RAWNEWS:NVDA:d7f6d051f334b65cdc4d,theprint.in,"Stocks slip as investors weigh US election risk, earnings"
+1,1,2024-10-30,NEWSCLUSTER:41db3897b5f47205c12f,1,RAWNEWS:NVDA:5508d6aca7381abec998,RAWNEWS:NVDA:5508d6aca7381abec998,benzinga.com,Understanding Broadcom's Position In Semiconductors & Semiconductor Equipment Industry Compared To Competitors
+1,1,2024-10-30,NEWSCLUSTER:f41e428b58e44f960570,1,RAWNEWS:NVDA:40f9f000ea07a29d8784,RAWNEWS:NVDA:40f9f000ea07a29d8784,theprint.in,Stocks rise as Alphabet gains after results; gold hits record high
+1,1,2024-10-30,NEWSCLUSTER:ed06d7e71c5515db023e,1,RAWNEWS:NVDA:47791232fef6f5b2083c,RAWNEWS:NVDA:47791232fef6f5b2083c,ritholtz.com,At the Money: Shareholder Yield
+1,1,2024-10-31,NEWSCLUSTER:631584294f5d4d8a5c59,1,RAWNEWS:NVDA:dd162ff7c85e5d4794e9,RAWNEWS:NVDA:dd162ff7c85e5d4794e9,Financial Times,Samsung falls short of expectations as chipmaker fails to reap AI benefits
+1,1,2024-10-31,NEWSCLUSTER:d00f0f3ad524e6c6b431,1,RAWNEWS:NVDA:8afb9928b3cdd05d85f4,RAWNEWS:NVDA:8afb9928b3cdd05d85f4,The Wall Street Journal,Samsung Sees Progress in Memory Chips for AI After Delays
+1,1,2024-10-31,NEWSCLUSTER:085a563b867734cb3142,1,RAWNEWS:NVDA:e2069d8db16505f43e86,RAWNEWS:NVDA:e2069d8db16505f43e86,The Wall Street Journal,STMicroelectronics Cuts Guidance Again Amid Chip Demand Downturn
+1,1,2024-10-31,NEWSCLUSTER:6e5eb23daf5791e7de8a,1,RAWNEWS:NVDA:fc80084596f39c17c84a,RAWNEWS:NVDA:fc80084596f39c17c84a,The Wall Street Journal,American Drone Startup Notches Rare Victory in Ukraine
+1,1,2024-10-31,NEWSCLUSTER:d47393f7828870f908de,1,RAWNEWS:NVDA:e4e136c97401037945f0,RAWNEWS:NVDA:e4e136c97401037945f0,The Wall Street Journal,Meta and Microsoft: AI’s Spending Champs Won’t Be Tapping the Brakes
+1,1,2024-10-31,NEWSCLUSTER:a7dc89dd8a0e1f8e2f3d,1,RAWNEWS:NVDA:421d5725146909a6052f,RAWNEWS:NVDA:421d5725146909a6052f,The Wall Street Journal,Big Tech Earnings Drag Down Stocks
+1,1,2024-10-31,NEWSCLUSTER:3613b0acf891bf04c22a,1,RAWNEWS:NVDA:97d1f2ced3754154ff81,RAWNEWS:NVDA:97d1f2ced3754154ff81,benzinga.com,Michael Saylor Says Bitcoin Remedy To Fix Unhealthy Balance Sheets As MicroStrategy Unveils Massive $42B BTC Purchase Plan
+1,1,2024-10-31,NEWSCLUSTER:7378f377bbb33a14532c,1,RAWNEWS:NVDA:0c03854c32af54ef5d80,RAWNEWS:NVDA:0c03854c32af54ef5d80,zerohedge.com,"Futures Slide Dragged By Meta, Microsoft"
+1,1,2024-11-01,NEWSCLUSTER:e08f91ce35ff44a62416,1,RAWNEWS:NVDA:4db56afddf05582c0fd0,RAWNEWS:NVDA:4db56afddf05582c0fd0,Reuters,Wall St ends lower as megacaps highlight AI costs
+1,1,2024-11-01,NEWSCLUSTER:4586d4fb114033b90c57,1,RAWNEWS:NVDA:d0e5e3d2cd82dd9c073f,RAWNEWS:NVDA:d0e5e3d2cd82dd9c073f,Financial Times,Inflation vs consumption
+1,1,2024-11-01,NEWSCLUSTER:6d071cb1dd35b25449ee,1,RAWNEWS:NVDA:5d66e9e2147006c24981,RAWNEWS:NVDA:5d66e9e2147006c24981,The Wall Street Journal,Nvidia to Replace Intel in Dow Jones Industrial Average. Sherwin-Williams Also Joins.
+1,1,2024-11-01,NEWSCLUSTER:ac24bcb38d6c1b96fab7,1,RAWNEWS:NVDA:794c21cbf55b24519bbb,RAWNEWS:NVDA:794c21cbf55b24519bbb,nbcphiladelphia.com,"Higher taxes will make it harder for Britain to build ‘the next Nvidia,' tech execs say"
+1,1,2024-11-01,NEWSCLUSTER:cde0427caddd51d427e9,1,RAWNEWS:NVDA:44158194449b2a5a5e33,RAWNEWS:NVDA:44158194449b2a5a5e33,nbcsandiego.com,Apple commits $1.5 billion to Globalstar for expanded iPhone satellite services
+1,1,2024-11-01,NEWSCLUSTER:b7c652fd032e73cfdc93,1,RAWNEWS:NVDA:35672a88733e721a424c,RAWNEWS:NVDA:35672a88733e721a424c,benzinga.com,"Tim Cook Underscores 'Several Positive Signs' In Apple's China Performance, Refrains From Talking About Economic Stimulus: 'Don't Want To Ad-Lib On The Effect Of It'"
+1,1,2024-11-01,NEWSCLUSTER:25ff63d0084ceccf4ce0,1,RAWNEWS:NVDA:965d9c1ab91621baa122,RAWNEWS:NVDA:965d9c1ab91621baa122,finance.yahoo.com,Verizon Communications Stock: Bargain Buy or Value Trap?
+1,1,2024-11-01,NEWSCLUSTER:663fb99648b08f3e73e0,1,RAWNEWS:NVDA:33316f0e6084d93f28d5,RAWNEWS:NVDA:33316f0e6084d93f28d5,nbcsandiego.com,"The No. 1 move to improve your finances in 5 minutes, according to CFPs"
+1,1,2024-11-01,NEWSCLUSTER:bb1eb3e41752ade07559,1,RAWNEWS:NVDA:d9df7cc74dce1a346c5a,RAWNEWS:NVDA:d9df7cc74dce1a346c5a,zerohedge.com,Futures Rise Ahead Of Payrolls As Tech Stocks Rebound
+1,1,2024-11-01,NEWSCLUSTER:187e653a8a9ea78e2933,1,RAWNEWS:NVDA:ed1c216f9c3db65b75b3,RAWNEWS:NVDA:ed1c216f9c3db65b75b3,benzinga.com,Michael Saylor Calls MicroStrategy The 'Public Equity Play On Bitcoin Maximalism': Here's Who's Following This Approach
+1,1,2024-11-01,NEWSCLUSTER:15585a0ef80c890a7c8a,1,RAWNEWS:NVDA:86c8bb508e01b34aad72,RAWNEWS:NVDA:86c8bb508e01b34aad72,benzinga.com,Comparative Study: Advanced Micro Devices And Industry Competitors In Semiconductors & Semiconductor Equipment Industry
+1,1,2024-11-01,NEWSCLUSTER:3829eba72f9d0267e84c,1,RAWNEWS:NVDA:1f9a547eafea9a5d211f,RAWNEWS:NVDA:1f9a547eafea9a5d211f,finance.yahoo.com,AMD Stock Is Getting Hammered This Week: What's Going On?
+1,1,2024-11-01,NEWSCLUSTER:d2632f3753d86714ce51,1,RAWNEWS:NVDA:1f199e00601cbd0babc2,RAWNEWS:NVDA:1f199e00601cbd0babc2,The Wall Street Journal,The Giant Supercomputer Built to Transform an Entire Country—and Paid For by Ozempic
+6,3,2024-11-02,NEWSCLUSTER:ee59efa678e3ba89ab64,1,RAWNEWS:NVDA:217d3192d052d942a82e,RAWNEWS:NVDA:217d3192d052d942a82e,ivpressonline.com,AP Business SummaryBrief at 10:45 a.m. EDT
+6,3,2024-11-02,NEWSCLUSTER:ee59efa678e3ba89ab64,0,RAWNEWS:NVDA:f5368c161a30b5449f9a,RAWNEWS:NVDA:217d3192d052d942a82e,ivpressonline.com,AP Business SummaryBrief at 4:02 p.m. EDT
+6,3,2024-11-02,NEWSCLUSTER:ee59efa678e3ba89ab64,0,RAWNEWS:NVDA:073e86d56843c821fe56,RAWNEWS:NVDA:217d3192d052d942a82e,ivpressonline.com,AP Business SummaryBrief at 7:47 p.m. EDT
+6,3,2024-11-03,NEWSCLUSTER:ee59efa678e3ba89ab64,0,RAWNEWS:NVDA:a031f04cac69d4873a49,RAWNEWS:NVDA:217d3192d052d942a82e,ivpressonline.com,AP Business SummaryBrief at 10:13 p.m. EDT
+6,3,2024-11-03,NEWSCLUSTER:ee59efa678e3ba89ab64,0,RAWNEWS:NVDA:c56d0d9ba2813e265743,RAWNEWS:NVDA:217d3192d052d942a82e,citizentribune.com,AP Business SummaryBrief at 11:39 p.m. EDT
+6,3,2024-11-03,NEWSCLUSTER:ee59efa678e3ba89ab64,0,RAWNEWS:NVDA:224db3cec0a6a899667e,RAWNEWS:NVDA:217d3192d052d942a82e,mankatofreepress.com,AP Business SummaryBrief at 1:54 a.m. EDT
+1,1,2024-11-03,NEWSCLUSTER:264b7e89c9006893aa7e,1,RAWNEWS:NVDA:e5bdad8860569bab9a6c,RAWNEWS:NVDA:e5bdad8860569bab9a6c,The Wall Street Journal,The Vote Is In: Stock Funds Are Up 14.9% in 2024
+1,1,2024-11-04,NEWSCLUSTER:a13120a5f3820e6ba3b3,1,RAWNEWS:NVDA:304f5ffb196f2bf691a9,RAWNEWS:NVDA:304f5ffb196f2bf691a9,Financial Times,Wall Street frenzy creates $11bn debt market for AI groups buying Nvidia chips
+1,1,2024-11-04,NEWSCLUSTER:e7a222d947d5d21cad26,1,RAWNEWS:NVDA:aae4191bd64f5324f027,RAWNEWS:NVDA:aae4191bd64f5324f027,Financial Times,FirstFT: Harris and Trump make final pitches to undecided voters
+1,1,2024-11-04,NEWSCLUSTER:da75120fcfc930b7a193,1,RAWNEWS:NVDA:11b12bcd6abbdf507fd8,RAWNEWS:NVDA:11b12bcd6abbdf507fd8,The Wall Street Journal,"Stocks, Treasury Yields Fall Ahead of Tuesday’s Vote"
+1,1,2024-11-05,NEWSCLUSTER:df06997958b83f3fc6fe,1,RAWNEWS:NVDA:91eb986d35ea34eb8d81,RAWNEWS:NVDA:91eb986d35ea34eb8d81,Financial Times,Wall Street tribes hunt for election victory
+1,1,2024-11-05,NEWSCLUSTER:2b4ccea3cca2a84e6361,1,RAWNEWS:NVDA:fa19a0350a327c1f2657,RAWNEWS:NVDA:fa19a0350a327c1f2657,Financial Times,What the US election means for corporate America
+1,1,2024-11-05,NEWSCLUSTER:466ed532477a9d82f402,1,RAWNEWS:NVDA:0a259d39892804daf29c,RAWNEWS:NVDA:0a259d39892804daf29c,Financial Times,Capital investment is meh
+1,1,2024-11-05,NEWSCLUSTER:3e59edf9d317585879b1,1,RAWNEWS:NVDA:5710cfd9a99491b693d4,RAWNEWS:NVDA:5710cfd9a99491b693d4,The Wall Street Journal,Mystery Surrounds Discovery of TSMC Tech Inside Huawei AI Chips
+1,1,2024-11-05,NEWSCLUSTER:621948e26f505457cf99,1,RAWNEWS:NVDA:cd7c4d2c80ba88364170,RAWNEWS:NVDA:cd7c4d2c80ba88364170,Financial Times,Super Micro says review found ‘no evidence’ of fraud after auditor resigned
+1,1,2024-11-05,NEWSCLUSTER:54eebb299cae785939c1,1,RAWNEWS:NVDA:1e77865f330b5b335643,RAWNEWS:NVDA:1e77865f330b5b335643,The Wall Street Journal,AI Startup Perplexity to Triple Valuation to $9 Billion in New Funding Round
+1,1,2024-11-06,NEWSCLUSTER:b753a5d42ad92f27f6ab,1,RAWNEWS:NVDA:f6967f35cc6b66022065,RAWNEWS:NVDA:f6967f35cc6b66022065,The Wall Street Journal,Super Micro Is Coming Up Too Short
+1,1,2024-11-06,NEWSCLUSTER:6c0b00cea252b8e4bdf4,1,RAWNEWS:NVDA:65b14ce5c7dd9484ed70,RAWNEWS:NVDA:65b14ce5c7dd9484ed70,The Wall Street Journal,The Winners and Losers From the ‘Trump Trade’ Gripping Markets
+1,1,2024-11-07,NEWSCLUSTER:a9fedd91905a4ce7e80f,1,RAWNEWS:NVDA:254a392025d52864c890,RAWNEWS:NVDA:254a392025d52864c890,Financial Times,Apple’s AI server hopes and TSMC’s extreme machines
+1,1,2024-11-08,NEWSCLUSTER:d33d6c0d8259138bc28f,1,RAWNEWS:NVDA:fe918521e8c965733c8e,RAWNEWS:NVDA:fe918521e8c965733c8e,Financial Times,What Trump means for your money
+1,1,2024-11-08,NEWSCLUSTER:a4771853637b3f1b25c6,1,RAWNEWS:NVDA:22148aa5b8ae98dfbe60,RAWNEWS:NVDA:22148aa5b8ae98dfbe60,Financial Times,Why it’s way easier to call US elections than pick stocks
+1,1,2024-11-08,NEWSCLUSTER:449a268693f019d51898,1,RAWNEWS:NVDA:8730482930d7b5c506ae,RAWNEWS:NVDA:8730482930d7b5c506ae,Financial Times,TSMC to close door on producing advanced AI chips for China from Monday
+1,1,2024-11-09,NEWSCLUSTER:b08270c6497ba810da0e,1,RAWNEWS:NVDA:08beb7c16c39956c19fb,RAWNEWS:NVDA:08beb7c16c39956c19fb,benzinga.com,Qualcomm Delivers Upbeat Results That Show Its Diversification Efforts Are Working
+1,1,2024-11-10,NEWSCLUSTER:d24ba48d10e61fb4886a,1,RAWNEWS:NVDA:59c43933f85c0dae3f65,RAWNEWS:NVDA:59c43933f85c0dae3f65,Financial Times,Inside the murky new AI chip economy
+1,1,2024-11-11,NEWSCLUSTER:1fc7f64771b0643f9586,1,RAWNEWS:NVDA:010eee921d5f1ee3db3a,RAWNEWS:NVDA:010eee921d5f1ee3db3a,Financial Times,Fund manager Terry Smith’s pay falls to £28mn
+1,1,2024-11-11,NEWSCLUSTER:f9a86ab133ba138f021b,1,RAWNEWS:NVDA:0611d501b369f71b97d3,RAWNEWS:NVDA:0611d501b369f71b97d3,Financial Times,The ‘Tesla-financial complex’ roars back to life
+1,1,2024-11-12,NEWSCLUSTER:c05836fbde96495d4264,1,RAWNEWS:NVDA:d92467c754f3c6bb76ca,RAWNEWS:NVDA:d92467c754f3c6bb76ca,Financial Times,Amazon steps up effort to build AI chips that can rival Nvidia
+1,1,2024-11-12,NEWSCLUSTER:ed17dd5aa89a714d042a,1,RAWNEWS:NVDA:4cfd5a49b5b0584b17fe,RAWNEWS:NVDA:4cfd5a49b5b0584b17fe,Financial Times,SoftBank returns to profit as Indian IPOs boost Vision Fund gains
+1,1,2024-11-12,NEWSCLUSTER:944bfb866a62fe3e19ec,1,RAWNEWS:NVDA:ab8a278aa22d2dc3d93e,RAWNEWS:NVDA:ab8a278aa22d2dc3d93e,The Wall Street Journal,Infineon Forecasts Sales Decline Amid Weak Chip Market
+1,1,2024-11-12,NEWSCLUSTER:6698270ef2287783a42c,1,RAWNEWS:NVDA:d6dc4584e5f5d8812761,RAWNEWS:NVDA:d6dc4584e5f5d8812761,Financial Times,FirstFT: Meet Trump’s hawkish foreign policy team
+1,1,2024-11-13,NEWSCLUSTER:2eae09a34d5e5a010b02,1,RAWNEWS:NVDA:23dfc75a0a62c79a94f0,RAWNEWS:NVDA:23dfc75a0a62c79a94f0,Financial Times,Ukraine’s plan to win over Trump
+1,1,2024-11-13,NEWSCLUSTER:aad0426d5de084581f5e,1,RAWNEWS:NVDA:9b0e072edd9a8cd021ca,RAWNEWS:NVDA:9b0e072edd9a8cd021ca,Financial Times,Mean reversion: has AI abolished gravity for share prices?
+1,1,2024-11-13,NEWSCLUSTER:f91aa8de35d8e5962344,1,RAWNEWS:NVDA:3d8d643bff978e7d0a0c,RAWNEWS:NVDA:3d8d643bff978e7d0a0c,seekingalpha.com,Short + Long Strategies And What Alpha's Really All About
+1,1,2024-11-14,NEWSCLUSTER:1dae5230595921a1770e,1,RAWNEWS:NVDA:e03394717d0550ee19a2,RAWNEWS:NVDA:e03394717d0550ee19a2,Financial Times,Nvidia’s message to global chipmakers
+1,1,2024-11-14,NEWSCLUSTER:470e3597d7c025c2848f,1,RAWNEWS:NVDA:d84a69dd64efd8f75fb4,RAWNEWS:NVDA:d84a69dd64efd8f75fb4,The Wall Street Journal,Nvidia Readies Jetson Thor Computers for Humanoid Robots in 2025
+1,1,2024-11-14,NEWSCLUSTER:eb7c62438a6be1e47066,1,RAWNEWS:NVDA:127128a8b01d0a582c08,RAWNEWS:NVDA:127128a8b01d0a582c08,The Wall Street Journal,ASML Sticks to Long-Term Growth Targets Amid AI Frenzy
+1,1,2024-11-14,NEWSCLUSTER:8d810fb8c218bad91d50,1,RAWNEWS:NVDA:f4a511e1544a36e4d58a,RAWNEWS:NVDA:f4a511e1544a36e4d58a,The Wall Street Journal,Foxconn Profit Beats on Robust AI Server Demand
+1,1,2024-11-14,NEWSCLUSTER:f0f683bcf3e784e3a0e5,1,RAWNEWS:NVDA:f16104f58bf77a4aa54c,RAWNEWS:NVDA:f16104f58bf77a4aa54c,nbcsandiego.com,"Capri and Tapestry abandon plans to merge, citing regulatory hurdles"
+1,1,2024-11-15,NEWSCLUSTER:6ec8f50ab0b26f621533,1,RAWNEWS:NVDA:b486909ecfcd4409e000,RAWNEWS:NVDA:b486909ecfcd4409e000,Financial Times,TSMC secures $11.6bn in funding as US Chips Act faces uncertain future
+1,1,2024-11-16,NEWSCLUSTER:fe23d7ab94bd92d9462c,1,RAWNEWS:NVDA:dbe1cb24082395877016,RAWNEWS:NVDA:dbe1cb24082395877016,Financial Times,Roaring Donald: Trump’s Truth Social emerges as a meme stock darling
+1,1,2024-11-17,NEWSCLUSTER:f7bb7980f50d102fbe92,1,RAWNEWS:NVDA:a4b07e5fdd12ab70e01d,RAWNEWS:NVDA:a4b07e5fdd12ab70e01d,The Wall Street Journal,Investors Are Betting on a Market Melt-Up
+1,1,2024-11-17,NEWSCLUSTER:d67879c61a2e28f76a57,1,RAWNEWS:NVDA:01dc613a3821f7488440,RAWNEWS:NVDA:01dc613a3821f7488440,Financial Times,G20 leaders gather in Rio while COP29 delegates seek deal in Baku
+1,1,2024-11-18,NEWSCLUSTER:708e9e98ae335b0942a0,1,RAWNEWS:NVDA:20fc7c6e40603e109f61,RAWNEWS:NVDA:20fc7c6e40603e109f61,Financial Times,Samsung shares rise on ‘desperate’ buyback plan
+1,1,2024-11-18,NEWSCLUSTER:5e2d866297f2d389c9b8,1,RAWNEWS:NVDA:6ff690490667eb10c21e,RAWNEWS:NVDA:6ff690490667eb10c21e,Financial Times,Chinese tech groups build AI teams in Silicon Valley
+1,1,2024-11-18,NEWSCLUSTER:d7fa70e31bb7678b074a,1,RAWNEWS:NVDA:908fcfab146ea7bc09a3,RAWNEWS:NVDA:908fcfab146ea7bc09a3,zerohedge.com,"Key Events This Week: PMIs, Philly Fed And Trump Treasury Pick"
+1,1,2024-11-19,NEWSCLUSTER:d5acc674ff18f2dcc6d9,1,RAWNEWS:NVDA:788c55ab67ea061f2924,RAWNEWS:NVDA:788c55ab67ea061f2924,Financial Times,Asian arms makers lead defence stock rally in bet on global rearmament
+1,1,2024-11-19,NEWSCLUSTER:170c3f1cf3c22c449e70,1,RAWNEWS:NVDA:a1023e1984a84b616ee1,RAWNEWS:NVDA:a1023e1984a84b616ee1,Financial Times,FirstFT: Chinese tech groups grow AI teams in Silicon Valley
+1,1,2024-11-19,NEWSCLUSTER:c1717d410185c61f2171,1,RAWNEWS:NVDA:417c3c7a2bcf6ba2c391,RAWNEWS:NVDA:417c3c7a2bcf6ba2c391,Financial Times,US markets in 2049
+1,1,2024-11-19,NEWSCLUSTER:bb44eb8406c5e4b573b8,1,RAWNEWS:NVDA:7b34f174691976a9859b,RAWNEWS:NVDA:7b34f174691976a9859b,The Wall Street Journal,It Isn’t Just Data Centers—AI’s Plumbing Needs an Upgrade
+1,1,2024-11-19,NEWSCLUSTER:754b270e8b10cf75746e,1,RAWNEWS:NVDA:9825d96a22f4150331ed,RAWNEWS:NVDA:9825d96a22f4150331ed,Financial Times,European stocks fall as Ukraine war escalation unsettles markets
+1,1,2024-11-19,NEWSCLUSTER:301df4961029c3c00b17,1,RAWNEWS:NVDA:7c5221933af452776280,RAWNEWS:NVDA:7c5221933af452776280,americanbankingnews.com,Investment Advisory Group LLC Increases Stock Position in NVIDIA Co. (NASDAQ:NVDA)
+1,1,2024-11-19,NEWSCLUSTER:038bfbd65449bf3ccc5d,1,RAWNEWS:NVDA:ef8aae88f91e1a282754,RAWNEWS:NVDA:ef8aae88f91e1a282754,americanbankingnews.com,Keystone Wealth Services LLC Raises Holdings in NVIDIA Co. (NASDAQ:NVDA)
+1,1,2024-11-19,NEWSCLUSTER:e0ec9eee74c9800b8580,1,RAWNEWS:NVDA:ef8c91bc0d1f2f7fdd41,RAWNEWS:NVDA:ef8c91bc0d1f2f7fdd41,americanbankingnews.com,Lynch & Associates IN Purchases 882 Shares of NVIDIA Co. (NASDAQ:NVDA)
+1,1,2024-11-19,NEWSCLUSTER:6770654efcb8bd574ac7,1,RAWNEWS:NVDA:e7d45121a706ae604f5c,RAWNEWS:NVDA:e7d45121a706ae604f5c,americanbankingnews.com,NVIDIA Co. (NASDAQ:NVDA) Shares Purchased by Petredis Investment Advisors LLC
+1,1,2024-11-19,NEWSCLUSTER:bae0caa42cfe46bf57fd,1,RAWNEWS:NVDA:027fdf565e68b7562f77,RAWNEWS:NVDA:027fdf565e68b7562f77,americanbankingnews.com,NVIDIA Co. (NASDAQ:NVDA) Shares Sold by Prospect Financial Services LLC
+1,1,2024-11-19,NEWSCLUSTER:6920e766c44c1b478d9c,1,RAWNEWS:NVDA:e2990e6d1bb6c0691e57,RAWNEWS:NVDA:e2990e6d1bb6c0691e57,benzinga.com,"Nvidia Shares To Climb Over $140+ Levels, Says Technical Analyst Ahead Of Q3 Results: '...Will Have To Beat Street Expectations For The Trend To Continue'"
+1,1,2024-11-19,NEWSCLUSTER:179da68180d11fd3a2fd,1,RAWNEWS:NVDA:dae28db0c35142e487a0,RAWNEWS:NVDA:dae28db0c35142e487a0,joplinglobe.com,AP Business SummaryBrief at 5:07 a.m. EST
+1,1,2024-11-19,NEWSCLUSTER:e0e277f3e591dedf3578,1,RAWNEWS:NVDA:21730703f246f2230c68,RAWNEWS:NVDA:21730703f246f2230c68,ivpressonline.com,Stock market today: Wall Street drifts in mixed trading as Walmart's profit impresses
+1,1,2024-11-19,NEWSCLUSTER:1b2307a3d62f42c4c151,1,RAWNEWS:NVDA:798b5c8bc82ec2f7fe59,RAWNEWS:NVDA:798b5c8bc82ec2f7fe59,perthnow.com.au,Wall St dips as Russia-Ukraine tensions cause jitters
+1,1,2024-11-20,NEWSCLUSTER:e3caa97cf0167d7b909e,1,RAWNEWS:NVDA:38ea01cf535ff2132867,RAWNEWS:NVDA:38ea01cf535ff2132867,Financial Times,Even brands built to last need a nimble strategy to thrive and endure
+1,1,2024-11-20,NEWSCLUSTER:d9bc081a43c9fe36f78e,1,RAWNEWS:NVDA:a38314b4852ace749861,RAWNEWS:NVDA:a38314b4852ace749861,Financial Times,Palantir becomes a ‘Trump trade’ as investors bet on higher defence spending
+1,1,2024-11-20,NEWSCLUSTER:cc8e8a526396180999ac,1,RAWNEWS:NVDA:fc0e509e16d34970387f,RAWNEWS:NVDA:fc0e509e16d34970387f,Financial Times,FirstFT: Apollo’s Marc Rowan top contender for Treasury job
+1,1,2024-11-20,NEWSCLUSTER:cce84605d3dc4b164988,1,RAWNEWS:NVDA:9c79099dde8977bbb898,RAWNEWS:NVDA:9c79099dde8977bbb898,The Wall Street Journal,Elon Musk’s xAI Startup Is Valued at $50 Billion in New Funding Round
+1,1,2024-11-20,NEWSCLUSTER:ed356d211975c1990bf5,1,RAWNEWS:NVDA:5ab6dcce15ad8e9458bb,RAWNEWS:NVDA:5ab6dcce15ad8e9458bb,Financial Times,Nvidia’s dizzying growth is now everyone’s business
+1,1,2024-11-20,NEWSCLUSTER:00ada85b527169106757,1,RAWNEWS:NVDA:5019b9a1ddc591ff8cfa,RAWNEWS:NVDA:5019b9a1ddc591ff8cfa,The Wall Street Journal,Nvidia’s Sales Soar as AI Spending Boom Barrels Ahead
