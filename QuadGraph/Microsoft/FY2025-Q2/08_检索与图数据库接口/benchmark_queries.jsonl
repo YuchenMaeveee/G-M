@@ -1,0 +1,16 @@
+{"as_of": "2025-01-30T23:59:59Z", "base_id": "Q01_TOTAL_REVENUE", "candidate_policy": "flag", "language": "en", "query": "What was Microsoft's total revenue for FY2025 Q2?", "query_id": "Q01_TOTAL_REVENUE_EN"}
+{"as_of": "2025-01-30T23:59:59Z", "base_id": "Q01_TOTAL_REVENUE", "candidate_policy": "flag", "language": "zh", "query": "微软2025财年第二季度的总收入是多少？", "query_id": "Q01_TOTAL_REVENUE_ZH"}
+{"as_of": "2025-01-30T23:59:59Z", "base_id": "Q02_AZURE_GUIDANCE", "candidate_policy": "flag", "language": "en", "query": "What Azure revenue growth guidance did Microsoft give for FY2025 Q3?", "query_id": "Q02_AZURE_GUIDANCE_EN"}
+{"as_of": "2025-01-30T23:59:59Z", "base_id": "Q02_AZURE_GUIDANCE", "candidate_policy": "flag", "language": "zh", "query": "微软对2025财年第三季度给出的Azure收入增长指引是什么？", "query_id": "Q02_AZURE_GUIDANCE_ZH"}
+{"as_of": "2025-01-30T23:59:59Z", "base_id": "Q03_CAPEX", "candidate_policy": "flag", "language": "en", "query": "How much cash did Microsoft pay for property and equipment in FY2025 Q2?", "query_id": "Q03_CAPEX_EN"}
+{"as_of": "2025-01-30T23:59:59Z", "base_id": "Q03_CAPEX", "candidate_policy": "flag", "language": "zh", "query": "微软2025财年第二季度为物业和设备支付了多少现金？", "query_id": "Q03_CAPEX_ZH"}
+{"as_of": "2025-01-30T23:59:59Z", "base_id": "Q04_MICROSOFT_CLOUD", "candidate_policy": "flag", "language": "en", "query": "What was Microsoft Cloud revenue in FY2025 Q2?", "query_id": "Q04_MICROSOFT_CLOUD_EN"}
+{"as_of": "2025-01-30T23:59:59Z", "base_id": "Q04_MICROSOFT_CLOUD", "candidate_policy": "flag", "language": "zh", "query": "微软云在2025财年第二季度的收入是多少？", "query_id": "Q04_MICROSOFT_CLOUD_ZH"}
+{"as_of": "2025-01-30T23:59:59Z", "base_id": "Q05_AI_DEVELOPMENT", "candidate_policy": "flag", "language": "en", "query": "What did Microsoft disclose about Azure and AI product development?", "query_id": "Q05_AI_DEVELOPMENT_EN"}
+{"as_of": "2025-01-30T23:59:59Z", "base_id": "Q05_AI_DEVELOPMENT", "candidate_policy": "flag", "language": "zh", "query": "微软披露了哪些与Azure和人工智能产品研发有关的信息？", "query_id": "Q05_AI_DEVELOPMENT_ZH"}
+{"as_of": "2025-01-30T23:59:59Z", "base_id": "Q06_OFFICIAL_RESULTS_DOCUMENTS", "candidate_policy": "flag", "language": "en", "query": "Which official documents reported Microsoft's FY2025 Q2 financial results?", "query_id": "Q06_OFFICIAL_RESULTS_DOCUMENTS_EN"}
+{"as_of": "2025-01-30T23:59:59Z", "base_id": "Q06_OFFICIAL_RESULTS_DOCUMENTS", "candidate_policy": "flag", "language": "zh", "query": "哪些官方文档披露了微软2025财年第二季度的财务业绩？", "query_id": "Q06_OFFICIAL_RESULTS_DOCUMENTS_ZH"}
+{"as_of": "2025-01-30T23:59:59Z", "base_id": "Q07_OPENAI_PARTNERSHIP", "candidate_policy": "flag", "language": "en", "query": "What partnership or integration events involved Microsoft and OpenAI?", "query_id": "Q07_OPENAI_PARTNERSHIP_EN"}
+{"as_of": "2025-01-30T23:59:59Z", "base_id": "Q07_OPENAI_PARTNERSHIP", "candidate_policy": "flag", "language": "zh", "query": "微软与OpenAI之间有哪些合作或集成事件？", "query_id": "Q07_OPENAI_PARTNERSHIP_ZH"}
+{"as_of": "2025-01-30T23:59:59Z", "base_id": "Q08_SHARE_REPURCHASE", "candidate_policy": "flag", "language": "en", "query": "How much Microsoft common stock was repurchased in FY2025 Q2?", "query_id": "Q08_SHARE_REPURCHASE_EN"}
+{"as_of": "2025-01-30T23:59:59Z", "base_id": "Q08_SHARE_REPURCHASE", "candidate_policy": "flag", "language": "zh", "query": "微软在2025财年第二季度回购了多少普通股？", "query_id": "Q08_SHARE_REPURCHASE_ZH"}
