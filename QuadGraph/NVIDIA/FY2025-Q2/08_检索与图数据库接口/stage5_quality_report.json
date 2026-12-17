@@ -1,0 +1,58 @@
+{
+  "benchmark": {
+    "hit_rate": 1.0,
+    "passed": 16,
+    "required_hit_rate": 1.0,
+    "total": 16
+  },
+  "checks": {
+    "all_edge_times_within_graph_cutoff": true,
+    "all_edges_time_indexed": true,
+    "all_node_times_within_graph_cutoff": true,
+    "all_nodes_indexed": true,
+    "benchmark_hit_rate_met": true,
+    "candidate_flags_preserved": true,
+    "community_temporal_leakage_blocked": true,
+    "every_benchmark_path_found": true,
+    "historical_view_probe_passed": true,
+    "neo4j_edge_count_matches": true,
+    "neo4j_node_count_matches": true,
+    "no_orphan_export_edges": true,
+    "reproducible_core_outputs": true
+  },
+  "core_fingerprints": {
+    "edge_query_index": "8e2942079a678575ef1760cbc26b79db63849d8736ee9a18242478d251f1870f",
+    "neo4j_nodes": "0b10c1ac97d0430a898a959675d403f58af513e26947ff49deadfc8b25786227",
+    "neo4j_relationships": "355f1e4814f1d7c411e73970d3795217fbf56066aed966150409a8b32e6de656",
+    "node_search_index": "c76ddd7026ce8d45de48188525477efdf8899aafc3b6f744d19f31ea1033a4ac"
+  },
+  "counts": {
+    "benchmark_passed": 16,
+    "benchmark_queries": 16,
+    "candidate_nodes": 33,
+    "edges": 2016,
+    "neo4j_edges": 2016,
+    "neo4j_nodes": 377,
+    "nodes": 377,
+    "review_nodes": 27
+  },
+  "dataset_version": "nvidia_fy2025_q2_retrieval_v1.0",
+  "generated_at": "2026-10-12T06:47:14Z",
+  "limitations": [
+    "The benchmark is a small, in-domain smoke test and is not an estimate of general QA accuracy.",
+    "Community nodes are complete-quarter retrieval structures and are disabled before graph_as_of.",
+    "Candidate/review nodes remain visible only with explicit status flags; retrieval does not verify them."
+  ],
+  "source_graph_version": "nvidia_fy2025_q2_quadgraph_v1.0",
+  "temporal_probe": {
+    "candidate_policy": "flag",
+    "community_nodes_enabled": false,
+    "effective_as_of": "2024-07-15T23:59:59Z",
+    "eligible_edges": 30,
+    "eligible_nodes": 40,
+    "graph_as_of_cap_applied": false,
+    "requested_as_of": "2024-07-15T23:59:59Z",
+    "temporal_rule": "A community is available only at graph_as_of because it was fitted on the complete-quarter graph."
+  },
+  "verification_status": "VERIFIED"
+}
