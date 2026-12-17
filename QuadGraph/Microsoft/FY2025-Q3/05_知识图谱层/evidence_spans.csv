@@ -1,0 +1,815 @@
+﻿evidence_id,subject_node_id,evidence_type,source_document_id,unit_id,evidence_text,unit_char_start,unit_char_end,document_char_start,document_char_end,available_time,provenance_locator,extraction_method,offset_verified,dataset_version
+EVIDENCE:34ac58881afab608709f,EVENT:MSFT:29fc38b67df50e7988d8,EVENT_EVIDENCE,NEWS:MSFT:20250107:3d9d92d23bc1,UNIT:NEWS:MSFT:20250107:3d9d92d23bc1:C001,"By Jan. 7, 2025 4:37 am ET Listen (1 min) Microsoft MSFT 0.04%increase; green up pointing triangle plans to spend $3 billion over the next two years to expand its cloud and artificial-intelligence infrastructure in India, the latest in a string of investment pledges by U.S. tech giants amid booming AI computing needs. Microsoft Chief Executive Satya Nadella said at an event in Bengaluru, India, on Tuesday that the investment marks the company’s single largest expansion in the country to date.",0,497,0,497,2025-01-07 09:37:00,JSONL node_id NEWS:MSFT:20250107:3d9d92d23bc1; article characters 0-497,TITLE_INVESTMENT_HEURISTIC,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:706daa5e05bf9f632a64,EVENT:MSFT:485dfeb214bb5e40bc8e,EVENT_EVIDENCE,NEWS:MSFT:20250114:07f12530e081,UNIT:NEWS:MSFT:20250114:07f12530e081:C004,"one,"" he noted in emailed comments. Microsoft's January 2025 update is in stark contrast to January 2024's update when the company disclosed just 49 CVEs. According to data from Automox, the company issued patches for 150 CVEs in April 2024, and for 142 in July. Jai Vijayan is a seasoned technology reporter with over 20 years of experience in IT trade journalism. He was most recently a Senior Editor at Computerworld, where he covered information security and data privacy issues for the publication. Over the course of his 20-year career at Computerworld, Jai also covered a variety of other technology topics, including big data, Hadoop, Internet of Things, e-voting, and data analytics. Prior to Computerworld, Jai covered technology issues for The Economic Times in Bangalore, India. Jai has a Master's degree in Statistics and lives in Naperville, Ill.",0,860,5364,6224,2025-01-14T22:56:16Z,JSONL node_id NEWS:MSFT:20250114:07f12530e081; article characters 5364-6224,VALIDATED_LEGACY_HINT,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:df5ee51978185634e3b1,EVENT:MSFT:5592951350af586faa7d,EVENT_EVIDENCE,NEWS:MSFT:20250124:d1529ea2bf1f,UNIT:NEWS:MSFT:20250124:d1529ea2bf1f:C001,"(“Tevogen Bio” or “Company”) (Nasdaq: TVGN ), a clinical-stage specialty immunotherapy biotech developing off-the-shelf, genetically unmodified T-cell therapeutics for infectious diseases and cancers, announced today that it has broadened its relationship with Microsoft (Nasdaq: MSFT ) to broaden its AI-focused collaboration and build its PredicTcell technology.",74,438,74,438,2025-01-24T22:36:16Z,JSONL node_id NEWS:MSFT:20250124:d1529ea2bf1f; article characters 0-1805,VALIDATED_LEGACY_HINT,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:d145f806500e29891291,EVENT:MSFT:5bbc2571d43c0c99a2c1,EVENT_EVIDENCE,NEWS:MSFT:20250128:ae1ec6e12bf0,UNIT:NEWS:MSFT:20250128:ae1ec6e12bf0:C001,"By and Updated Jan. 28, 2025 2:00 pm ET Listen (1 min) Microsoft MSFT 2.94%increase; green up pointing triangle and Amazon Web Services could face an investigation by U.K. regulators after an independent enquiry found that competition isn’t working in the cloud services market. The U.K. Competition and Markets Authority said Tuesday that the enquiry provisionally found that the lack of competition could result in higher costs, less choice, less innovation and lower quality of service for businesses and organizations across the U.K. economy.",0,546,0,546,2025-01-28 19:00:00,JSONL node_id NEWS:MSFT:20250128:ae1ec6e12bf0; article characters 0-546,VALIDATED_LEGACY_HINT,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:afbef937d1afda8ecf60,EVENT:MSFT:8ecfda937bb09ff43e90,EVENT_EVIDENCE,NEWS:MSFT:20250129:3e218f75489d,UNIT:NEWS:MSFT:20250129:3e218f75489d:C001,"By Updated Jan. 29, 2025 4:37 pm ET Listen (2 min) Microsoft’s MSFT -1.09%decrease; red down pointing triangle flagship cloud computing business experienced a slowdown in growth last quarter, as constraints on data center supply prevented it from meeting booming demand from artificial intelligence companies. Revenue for tech giant’s Azure cloud computing division grew 31%, at the low end of the company’s projections. Analysts had been expecting growth to be around 32%, according to FactSet.",0,495,0,495,2025-01-29 21:37:00,JSONL node_id NEWS:MSFT:20250129:3e218f75489d; article characters 0-495,VALIDATED_LEGACY_HINT,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:dc5e6f2699ed6c722a34,EVENT:MSFT:515f12e9c8cdf03e4d73,EVENT_EVIDENCE,NEWS:MSFT:20250130:5f9795f0df8c,UNIT:NEWS:MSFT:20250130:5f9795f0df8c:C001,"By and Updated Jan. 30, 2025 12:13 am ET Listen (2 min) Meta Platforms unveiled plans to make artificial intelligence more personalized this year, and Microsoft MSFT -6.10%decrease; red down pointing triangle predicted “exponentially more demand” for AI products. The tech giants on Wednesday talked up their AI strategies and said they are sticking with ambitious investments in the technology despite the investor panic this week over the rise of DeepSeek. That Chinese company’s claim that it built an advanced AI model with far less money and fewer advanced chips than big-name U.S. competitors has caused many to question the wisdom of pouring oceans of cash into developing cutting-edge AI systems.",0,704,0,704,2025-01-30 05:13:00,JSONL node_id NEWS:MSFT:20250130:5f9795f0df8c; article characters 0-704,TITLE_AI_HEURISTIC,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:47fd86261cf791bb1892,EVENT:MSFT:d87e5c1d30f600507792,EVENT_EVIDENCE,NEWS:MSFT:20250201:f3072ad9108b,UNIT:NEWS:MSFT:20250201:f3072ad9108b:C001,"This aggressive strategy underscores Microsoft’s deep integration with OpenAI, as it continues to leverage its multi-billion-dollar investment in the AI company.",1012,1173,1012,1173,2025-02-01T23:34:08Z,JSONL node_id NEWS:MSFT:20250201:f3072ad9108b; article characters 0-1925,VALIDATED_LEGACY_HINT,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:d02dd60056392cfc744b,EVENT:MSFT:454c1433490602403273,EVENT_EVIDENCE,NEWS:MSFT:20250211:39f9fa6d6616,UNIT:NEWS:MSFT:20250211:39f9fa6d6616:C001,This agreement also establishes Microsoft Azure as Anduril's preferred hyperscale cloud for all workloads related to IVAS and Anduril AI technologies.,615,765,615,765,2025-02-11T23:52:00Z,JSONL node_id NEWS:MSFT:20250211:39f9fa6d6616; article characters 0-1661,VALIDATED_LEGACY_HINT,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:4c180daecbe29553c415,EVENT:MSFT:529019e3d11a926d85c3,EVENT_EVIDENCE,NEWS:MSFT:20250219:faedeac1bb5a,UNIT:NEWS:MSFT:20250219:faedeac1bb5a:C001,Microsoft has announced a $1 million investment to equip one million Nigerians with artificial intelligence (AI) skills.,0,120,0,120,2025-02-19T16:41:01Z,JSONL node_id NEWS:MSFT:20250219:faedeac1bb5a; article characters 0-1816,TITLE_INVESTMENT_HEURISTIC,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:ef0ab0c871beeb2cd712,EVENT:MSFT:eaad96bdae2dfdb7dcbc,EVENT_EVIDENCE,NEWS:MSFT:20250220:6fa8df51aaff,UNIT:NEWS:MSFT:20250220:6fa8df51aaff:C002,"Microsoft and Google have begun incorporating AI chatbots into their standard enterprise subscriptions rather than trying to charge extra, essentially forcing them on users following low adoption.",1322,1518,3093,3289,2025-02-20T21:20:20Z,JSONL node_id NEWS:MSFT:20250220:6fa8df51aaff; article characters 1771-3700,TITLE_AI_HEURISTIC,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:3016231ad6587b48acae,EVENT:MSFT:98175aa26f832d711040,EVENT_EVIDENCE,NEWS:MSFT:20250220:4a23b8fac7dc,UNIT:NEWS:MSFT:20250220:4a23b8fac7dc:C001,"Microsoft has just unveiled its new Majorana 1 quantum computing chip, with the company creating a new ""state of matter"" in the process.",0,136,0,136,2025-02-20T22:04:03Z,JSONL node_id NEWS:MSFT:20250220:4a23b8fac7dc; article characters 0-1852,OPEN_TAXONOMY_FALLBACK,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:903b4bafdd8d30f0cc87,EVENT:MSFT:8ed294b3289d9fff2a25,EVENT_EVIDENCE,NEWS:MSFT:20250228:62ad923426a2,UNIT:NEWS:MSFT:20250228:62ad923426a2:C001,"Microsoft said there were more than 300 million monthly Skype users in 2016, but its daily user count had dwindled to 36 million in 2023.",1500,1637,1500,1637,2025-02-28T16:48:21Z,JSONL node_id NEWS:MSFT:20250228:62ad923426a2; article characters 0-1870,VALIDATED_LEGACY_HINT,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:a41b05a660968817ec08,EVENT:MSFT:d3dc4d0486d1ddd03031,EVENT_EVIDENCE,NEWS:MSFT:20250301:ea1f978d284e,UNIT:NEWS:MSFT:20250301:ea1f978d284e:C001,”Earlier this week the communications platform Slack also experienced an outage that left thousands of users unable to use the service.,1070,1205,1070,1205,2025-03-01T22:30:27Z,JSONL node_id NEWS:MSFT:20250301:ea1f978d284e; article characters 0-1205,TITLE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:7230e3f5487c2db2574d,EVENT:MSFT:faeea63432be0e6afd5d,EVENT_EVIDENCE,NEWS:MSFT:20250302:e20f1c334536,UNIT:NEWS:MSFT:20250302:e20f1c334536:C001,United States technology behemoth Microsoft is the first hyperscaler to open a data centre in New Zealand and has acquired more land to build more.,0,147,0,147,2025-03-02T18:00:00Z,JSONL node_id NEWS:MSFT:20250302:e20f1c334536; article characters 0-817,VALIDATED_LEGACY_HINT,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:d8df9e43f01f92c0d44e,EVENT:MSFT:07d644105735f8738756,EVENT_EVIDENCE,NEWS:MSFT:20250318:74209d12311d,UNIT:NEWS:MSFT:20250318:74209d12311d:C001,"Microsoft has alerted users to a newly identified malware, StilachiRAT, which targets cryptocurrency wallets and collects sensitive browser information, including data from Google Chrome.",0,187,0,187,2025-03-18T09:54:42Z,JSONL node_id NEWS:MSFT:20250318:74209d12311d; article characters 0-1817,TITLE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:3f7f3925c9fb96bef3cb,EVENT:MSFT:717f6f2f94504fe7429f,EVENT_EVIDENCE,NEWS:MSFT:20250318:bc13107601a0,UNIT:NEWS:MSFT:20250318:bc13107601a0:C001,"Today, in a by ID@Xbox director Guy Richards, some impressive statistics were shared about the program's success since its launch in 2013.",145,283,145,283,2025-03-18T17:30:01Z,JSONL node_id NEWS:MSFT:20250318:bc13107601a0; article characters 0-1775,VALIDATED_LEGACY_HINT,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:5146c91a59ad9c283435,EVENT:MSFT:818001e9a267ea980863,EVENT_EVIDENCE,NEWS:MSFT:20250318:45cad6d6c296,UNIT:NEWS:MSFT:20250318:45cad6d6c296:C001,"Adobe and Microsoft Empower Marketers with AI Agents in Microsoft 365 Copilot LAS VEGAS--(BUSINESS WIRE)--Mar 18, 2025-- Today at Adobe Summit – the flagship digital experience conference – Adobe (Nasdaq:ADBE) announced the private preview of Adobe Marketing Agent, as well as continued agentic innovation within Microsoft 365 Copilot with Adobe Express Agent.",0,360,0,360,2025-03-18T17:40:33Z,JSONL node_id NEWS:MSFT:20250318:45cad6d6c296; article characters 0-794,TITLE_AI_HEURISTIC,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:6cc4a35074e4f1f96233,EVENT:MSFT:818001e9a267ea980863,EVENT_EVIDENCE,NEWS:MSFT:20250319:ce79f684d7e6,UNIT:NEWS:MSFT:20250319:ce79f684d7e6:C001,"Training AI models and large-scale data processing require huge computational power, which increases energy consumption.",988,1108,988,1108,2025-03-19T17:28:38Z,JSONL node_id NEWS:MSFT:20250319:ce79f684d7e6; article characters 0-1916,TITLE_AI_HEURISTIC,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:84b7adc1606c4775ce7b,EVENT:MSFT:818001e9a267ea980863,EVENT_EVIDENCE,NEWS:MSFT:20250320:4a1f1de85f5f,UNIT:NEWS:MSFT:20250320:4a1f1de85f5f:C001,"The Maharashtra government has initiated the use of artificial intelligence (AI) in its administrative processes, with Microsoft and the Gates Foundation set to support the state in becoming a national model for digital governance and the Right to Service.",0,256,0,256,2025-03-20T16:39:16Z,JSONL node_id NEWS:MSFT:20250320:4a1f1de85f5f; article characters 0-1937,TITLE_AI_HEURISTIC,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:82f89483209b9cd6aebb,EVENT:MSFT:818001e9a267ea980863,EVENT_EVIDENCE,NEWS:MSFT:20250320:06790883d5d4,UNIT:NEWS:MSFT:20250320:06790883d5d4:C001,Those running out of AI credits can get unlimited access to Copilot features by subscribing to Copilot Pro.,997,1104,997,1104,2025-03-20T16:42:02Z,JSONL node_id NEWS:MSFT:20250320:06790883d5d4; article characters 0-1163,TITLE_AI_HEURISTIC,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:42a83e97c331e550f595,EVENT:MSFT:7f8373d2ca93f24998a0,EVENT_EVIDENCE,NEWS:MSFT:20250320:63d868f270db,UNIT:NEWS:MSFT:20250320:63d868f270db:C001,“Our collaboration is built for the long term and reflects Taboola’s ability to help Microsoft provide richer experiences on its hugely popular digital properties.,965,1128,965,1128,2025-03-20T05:17:05Z,JSONL node_id NEWS:MSFT:20250320:63d868f270db; article characters 0-1307,TITLE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:de8e6e0894da26a902a5,EVENT:MSFT:cb892450df6a11788f25,EVENT_EVIDENCE,NEWS:MSFT:20250320:4b4bec2d3b52,UNIT:NEWS:MSFT:20250320:4b4bec2d3b52:C001,"The tech giant’s investment, announced in May last year, remains on track, underscored by the planned second-quarter 2025 launch of its Malaysia West cloud region, comprising three data centres in Greater Kuala Lumpur.",244,462,244,462,2025-03-20T05:45:48Z,JSONL node_id NEWS:MSFT:20250320:4b4bec2d3b52; article characters 0-1951,TITLE_INVESTMENT_HEURISTIC,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:c9d95d80c7e355c6d0d4,EVENT:MSFT:efbf9a9b052335cb6f6d,EVENT_EVIDENCE,NEWS:MSFT:20250320:dec53279c4f9,UNIT:NEWS:MSFT:20250320:dec53279c4f9:C001,"Before Microsoft, Hogan was a partner at McKinsey & Company and a development manager at Oracle.",675,771,675,771,2025-03-20T08:52:35Z,JSONL node_id NEWS:MSFT:20250320:dec53279c4f9; article characters 0-1367,VALIDATED_LEGACY_HINT,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:5145d89b9293cf8f852c,EVENT:MSFT:5eea0cd05d14887d6dda,EVENT_EVIDENCE,NEWS:MSFT:20250320:7d35722091ec,UNIT:NEWS:MSFT:20250320:7d35722091ec:C001,"Arabian Post -Pasqal, a French quantum computing startup, has integrated its neutral-atom quantum processors into Microsoft’s Azure Quantum cloud service, marking a significant advancement in cloud-based quantum computing accessibility.",0,236,0,236,2025-03-20T16:12:18Z,JSONL node_id NEWS:MSFT:20250320:7d35722091ec; article characters 0-1957,VALIDATED_LEGACY_HINT,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:3a66c7ed24654f46abb8,EVENT:MSFT:464fa59b2b71f844e046,EVENT_EVIDENCE,NEWS:MSFT:20250320:795f1baf6f5c,UNIT:NEWS:MSFT:20250320:795f1baf6f5c:C002,"it will stop working after Windows 10 reaches its expiration date.For millions of users still clinging to Windows 10, the decision isn’t so simple, though. Many older PCs aren’t eligible for Windows 11, leaving users with limited options. Then there are the myriad of AI features Microsoft is pushing with Windows 11 that many aren’t huge fans of.As the deadline gets closer, Microsoft’s messaging is only going to get louder. Whether you choose to upgrade, pay for extended security, or switch to another OS, Windows 10’s time is officially running out.Don't Miss: New Windows 11 update bug is one of the best things to happen to Windows in a whileThe post The end is near for Windows 10 and Microsoft won’t let you forget it appeared first on BGR.",0,749,1781,2530,2025-03-20T21:48:00Z,JSONL node_id NEWS:MSFT:20250320:795f1baf6f5c; article characters 1781-2530,VALIDATED_LEGACY_HINT,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:2e9277906a53ef9aee9b,EVENT:MSFT:ceb61ce096be5ba0cc88,EVENT_EVIDENCE,NEWS:MSFT:20250324:186722f179bb,UNIT:NEWS:MSFT:20250324:186722f179bb:C001,"The company unveiled its new Microsoft Security Copilot agents, powered by artificial intelligence, designed to autonomously tackle critical security tasks.",197,353,197,353,2025-03-24T19:10:21Z,JSONL node_id NEWS:MSFT:20250324:186722f179bb; article characters 0-1827,TITLE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:b6bb4b4b27d6e4fb583c,EVENT:MSFT:1f562de105b78945e7c1,EVENT_EVIDENCE,NEWS:MSFT:20250406:bca4cb4357cf,UNIT:NEWS:MSFT:20250406:bca4cb4357cf:C001,"Bloomberg reports Microsoft, widely seen as a leader in commercializing AI services, has recently halted or delayed development of data center sites in several countries, including Indonesia, the UK, Australia, and the United States.",171,404,171,404,2025-04-06T21:20:40Z,JSONL node_id NEWS:MSFT:20250406:bca4cb4357cf; article characters 0-1820,TITLE_AI_HEURISTIC,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:d101e687e28fd244a8f4,EVENT:MSFT:cc4add92e009366abfeb,EVENT_EVIDENCE,NEWS:MSFT:20250407:2330a6c19f9b,UNIT:NEWS:MSFT:20250407:2330a6c19f9b:C002,Dozens of Google workers were fired last year after internal protests surrounding a contract that the technology company has with the Israeli government.,977,1130,2758,2911,2025-04-07T19:49:46Z,JSONL node_id NEWS:MSFT:20250407:2330a6c19f9b; article characters 1781-3250,TITLE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:bc1ec13b218ee8c50979,EVENT:MSFT:1f0db61181c3fd6e0a4a,EVENT_EVIDENCE,NEWS:MSFT:20250417:9d5c171473e4,UNIT:NEWS:MSFT:20250417:9d5c171473e4:C001,Microsoft's GitHub today that both the o3 and o4-mini models are now available in GitHub Copilot and GitHub Models.,1069,1184,1069,1184,2025-04-17T02:18:01Z,JSONL node_id NEWS:MSFT:20250417:9d5c171473e4; article characters 0-1860,TITLE_PRODUCT_HEURISTIC,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:f12d52b9565d54ebdc8b,EVENT:MSFT:030d7b9ff790d1c96561,EVENT_EVIDENCE,NEWS:MSFT:20250417:d56902d86918,UNIT:NEWS:MSFT:20250417:d56902d86918:C003,"As carbon removal technologies move into the spotlight, partnerships like the one between Microsoft and CO280 will set new benchmarks for innovation, impact, and scale.",684,852,4065,4233,2025-04-17T17:31:45Z,JSONL node_id NEWS:MSFT:20250417:d56902d86918; article characters 3381-5065,TITLE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:a1dc8fe77a3af8b569f8,EVENT:MSFT:b669c11a604a10432931,EVENT_EVIDENCE,NEWS:MSFT:20250417:9d1973754fd3,UNIT:NEWS:MSFT:20250417:9d1973754fd3:C001,You may want to try Microsoft's Copilot Vision feature.,97,152,97,152,2025-04-17T18:10:30Z,JSONL node_id NEWS:MSFT:20250417:9d1973754fd3; article characters 0-1908,TITLE_AI_HEURISTIC,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:b6d1fc83484b85ec07b5,EVENT:MSFT:b669c11a604a10432931,EVENT_EVIDENCE,NEWS:MSFT:20250418:2c8068e4b437,UNIT:NEWS:MSFT:20250418:2c8068e4b437:C002,"They note that most of today’s AI infrastructure lacks suitable hardware for 1-bit models, so they plan to explore “co-designing future hardware accelerators” specifically designed for compressed AI.",814,1013,2578,2777,2025-04-18T17:30:03Z,JSONL node_id NEWS:MSFT:20250418:2c8068e4b437; article characters 1764-3097,TITLE_AI_HEURISTIC,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:e88aeabacc5250df41a4,EVENT:MSFT:1febab3f839a120d14a6,EVENT_EVIDENCE,NEWS:MSFT:20250422:221efc32df4d,UNIT:NEWS:MSFT:20250422:221efc32df4d:C001,54 million) agreement with Emirates Integrated Telecommunications Company PJSC (du) to develop a hyperscale data center in the United Arab Emirates.,104,252,104,252,2025-04-22T17:22:58Z,JSONL node_id NEWS:MSFT:20250422:221efc32df4d; article characters 0-1069,TITLE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:8e45cf1ff8a76ef3c558,EVENT:MSFT:e203e763a53f7e7c8993,EVENT_EVIDENCE,NEWS:MSFT:20250423:f387481a8e78,UNIT:NEWS:MSFT:20250423:f387481a8e78:C001,Another internal Microsoft document viewed by BI states that the payout to employees will be equal to 16 weeks of pay.,1015,1133,1015,1133,2025-04-23T17:26:01Z,JSONL node_id NEWS:MSFT:20250423:f387481a8e78; article characters 0-1933,VALIDATED_LEGACY_HINT,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:55ffde694e60dae22849,EVENT:MSFT:1d1866cb4fbbd57a3340,EVENT_EVIDENCE,NEWS:MSFT:20250425:f9928bb29ecc,UNIT:NEWS:MSFT:20250425:f9928bb29ecc:C001,"Separately, a new report by the tech newsletter Newcomer says Microsoft’s Copilot consumer AI chatbot has plateaued at around 20 million weekly users, while OpenAI’s ChatGPT has soared to 400 million weekly users, underscoring the challenges facing Microsoft’s AI CEO Mustafa Suleyman.",2071,2356,2071,2356,2025-04-25T17:25:28Z,JSONL node_id NEWS:MSFT:20250425:f9928bb29ecc; article characters 0-2356,TITLE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:15a385024b4665e2adaf,EVENT:MSFT:a8ac9778e11eb43a7bb8,EVENT_EVIDENCE,NEWS:MSFT:20250425:e5129cae7e4a,UNIT:NEWS:MSFT:20250425:e5129cae7e4a:C002,The changes come as Microsoft is trying to figured out how to make money from its significant AI investments.,726,835,2745,2854,2025-04-25T18:39:16Z,JSONL node_id NEWS:MSFT:20250425:e5129cae7e4a; article characters 2019-3282,TITLE_AI_HEURISTIC,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:51e4af7203037c0bbc0b,EVENT:MSFT:8e3ece65c9d323128f83,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P006:C001,"PART I
+Item 1
+
+6
+CASH FLOWS STATEMENTS
+
+(In millions) (Unaudited)
+Three Months Ended
+March 31,
+Nine Months Ended
+March 31,
+
+2025 2024 2025 2024
+
+Operations
+Net income $ 25,824 $ 21,939 $ 74,599 $ 66,100
+Adjustments to reconcile net income to net cash from
+operations:
+Depreciation, amortization, and other 8,740 6,027 22,950 15,907
+Stock-based compensation expense 2,980 2,703 8,901 8,038
+Net recognized losses (gains) on investments and
+derivatives (298) 49 553 261
+Deferred income taxes (2,244) (1,323) (4,835) (3,593)
+Changes in operating assets and liabilities:
+Accounts receivable (2,461) (2,028) 5,598 6,055
+Inventories 52 260 390 1,229
+Other current assets 1,076 951 642 880
+Other long-term assets (518) (2,137) (3,368) (5,577)
+Accounts payable 1,179 648 1,221 (659)
+Unearned revenue (1,032) (645) (12,923) (10,309)
+Income taxes 1,298 2,622 (1,081) 2,493
+Other current liabilities 2,839 2,803 576 215
+Other long-term liabilities (391) 48 292 313
+
+Net cash from operations 37,044 31,917 93,515 81,353
+
+Financing
+Proceeds from issuance (repayments) of debt, maturities of
+90 days or less, net 0 (3,810) (5,746) 6,392
+Proceeds from issuance of debt 0 6,352 0 24,198
+Repayments of debt (2,250) (11,589) (3,216) (16,005)
+Common stock issued 546 522 1,508 1,468
+Common stock repurchased (4,781) (4,213) (13,874) (13,044)
+Common stock cash dividends paid (6,169) (5,572) (17,913) (16,197)
+Other, net (382) (498) (1,614) (1,006)
+
+Net cash used in financing (13,036) (18,808) (40,855) (14,194)
+
+Investing
+Additions to property and equipment (16,745) (10,952) (47,472) (30,604)
+Acquisition of companies, net of cash acquired and
+divestitures, and purchases of intangible and other assets (981) (1,575) (4,235) (67,790)
+Purchases of investments (4,474) (2,183) (8,144) (14,901)
+Maturities of investments 6,721 3,350 11,461 23,218
+Sales of investments 2,161 1,941 6,688 8,871
+Other, net 604 (1,281) (325) (916)
+
+Net cash used in investing (12,714) (10,700) (42,027) (82,122)
+
+Effect of foreign exchange rates on cash and cash
+equivalents 52 (80) (120) (107)
+
+Net change in cash and cash equivalents 11,346 2,329 10,513 (15,070)
+Cash and cash equivalents, beginning of period 17,482 17,305 18,315 34,704
+
+Cash and cash equivalents, end of period $ 28,828 $ 19,634 $ 28,828 $ 19,634
+
+Refer to accompanying notes.",0,2305,7276,9581,2025-04-30,PDF page 6; page-text characters 0-2305,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:164a24b9a4e256b73a3c,EVENT:MSFT:90cad246590a89d73f53,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P022:C001,"PART I
+Item 1
+
+20
+The measurement periods for the valuation of assets acquired and liabilities assumed end as soon as information on the facts
+and circumstances that existed as of the acquisition dates becomes available, but do not exceed 12 months.",0,249,43275,43524,2025-04-30,PDF page 22; page-text characters 0-2296,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:e47374c44e90027e0ccb,EVENT:MSFT:f8b2b3a1fb58aafc3512,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P020:C001,"Fair value of intangible assets acquired $ 21,969 15 years",1049,1107,41757,41815,2025-04-30,PDF page 20; page-text characters 0-2531,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:4ef8d41b5c0ec85dc35a,EVENT:MSFT:310fac9258116b63a83b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P065:C001,"• Public scrutiny of our decisions regarding user privacy, data practices, content, or development and deployment of AI.",972,1092,195351,195471,2025-04-30,PDF page 65; page-text characters 0-2254,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:4661b717927e40f2efba,EVENT:MSFT:310fac9258116b63a83b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P043:C002,development expenses increased $2.2 billion or 10% driven by investments in cloud and AI engineering and the,0,108,99768,99876,2025-04-30,PDF page 43; page-text characters 2079-2924,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:16897a3d339c2f4f835b,EVENT:MSFT:310fac9258116b63a83b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P043:C001,"Three Months Ended March 31, 2025 Compared with Three Months Ended March 31, 2024
+Research and development expenses increased $545 million or 7% driven by investments in cloud and AI engineering.",1790,1985,99479,99674,2025-04-30,PDF page 43; page-text characters 0-2234,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:b618a3e9f1a613eb86ea,EVENT:MSFT:310fac9258116b63a83b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P042:C002,from our AI services. Server products revenue decreased 4% driven by a decrease in transactional purchasing.,274,382,96853,96961,2025-04-30,PDF page 42; page-text characters 2075-3168,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:f0a3a060477eafd6c970,EVENT:MSFT:310fac9258116b63a83b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P041:C002,from our AI services. Server products revenue decreased 6% primarily driven by a decrease in transactional,51,157,93332,93438,2025-04-30,PDF page 41; page-text characters 2074-3280,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:ca8f0de7c0bb23b8acc0,EVENT:MSFT:310fac9258116b63a83b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0934:C001,And what Satya's talking about is how quickly that's happening on the AI side of the business and you add to that model diversity.,627,757,40495,40625,2025-04-30T23:51:33Z,DOCX paragraph 934; Questions and Answers; speaker Amy Hood; characters 0-1474,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:fcdf9a8e65e36ef762ec,EVENT:MSFT:310fac9258116b63a83b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0915:C005,"we introduced Security Copilot agents to help Defenders autonomously handle high-volume security and IT tasks informed by 84 trillion daily threat signals. We also added new capabilities to Defender, Entra and Purview to help organizations secure and govern their AI deployments. All-up, we now have 1.4 million security customers, over 900,000, including EY Global, ManpowerGroup, TriNet, Regions Bank have 4 or more workloads, up 21% year-over-year. And in identity, Entra now has more than 900 million monthly active users.",0,526,11607,12133,2025-04-30T23:51:33Z,DOCX paragraph 915; Presentation; speaker Satya Nadella; characters 8426-10695,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:ca1bcdbe0b1250f6a0d5,EVENT:MSFT:310fac9258116b63a83b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0915:C006,"Now on to gaming. We continue to transform the business and focus on margin expansion as we bring our games to over 500 million monthly active users across devices. We ended the quarter as the top publisher by preorders and pre-installs on both Xbox and PlayStation store. PC Game Pass revenue increased over 45% year-over-year. With Xbox Play Anywhere, players now can access more than 1,000 games they can play across console and PC. And just last week, we brought cloud gaming to LG TVs. Cloud gaming set a new record, surpassing 150 million hours played for the first time this quarter. We are also integrating AI across the Xbox. New Copilot for Gaming is a personalized gaming companion that provides in-game assistance and expert coaching. And our first-of-its-kind Muse model can generate gameplay in real time.",158,977,13878,14697,2025-04-30T23:51:33Z,DOCX paragraph 915; Presentation; speaker Satya Nadella; characters 10539-12080,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:fa8679bfb8a37a754fa8,EVENT:MSFT:310fac9258116b63a83b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0915:C003,"has already reviewed over 8 million pull requests. And we are previewing a first-of-its-kind SWE-agent capable of asynchronously executing developer tasks. All-up, we now have over 15 million GitHub Copilot users, up over 4x year-over-year. And both digital natives like Twilio and enterprises like Cisco, HPE, Skyscanner and Target continue to choose GitHub Copilot to their developers with AI throughout the entire dev life cycle.",0,432,7369,7801,2025-04-30T23:51:33Z,DOCX paragraph 915; Presentation; speaker Satya Nadella; characters 4188-6474,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:dbe0caffbc55e8d09c3f,EVENT:MSFT:310fac9258116b63a83b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0915:C002,"Now on to developer tools. We're evolving GitHub Copilot from paired to peer programmer with agent mode in VS Code, Copilot can now iterate on code, recognize errors and fix them automatically. This adds to other Copilot agents like Autofix, which helps developers remediate vulnerabilities as well as code review agent, which has already reviewed over 8 million pull requests. And we are previewing a first-of-its-kind SWE-agent capable of asynchronously executing developer tasks.",1770,2252,7042,7524,2025-04-30T23:51:33Z,DOCX paragraph 915; Presentation; speaker Satya Nadella; characters 2091-4343,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:5e86a17dfb08a2bf4c3f,EVENT:MSFT:310fac9258116b63a83b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0915:C004,"When it comes to Windows, Copilot+ PCs are faster and have better battery life than any other device in their category. We also continue to win new customers with best-in-class AI capabilities. We offer a growing number of AI apps from partners like Adobe, Canva and Zoom. Just last week, we rolled out exclusive AI experiences like Recall, Click to Do and Windows Search to all Copilot+ PCs. And we continue to see increased commercial traction as we approach end of support for Windows 10. Windows 11 commercial deployments increased nearly 75% year-over-year.",1236,1798,10733,11295,2025-04-30T23:51:33Z,DOCX paragraph 915; Presentation; speaker Satya Nadella; characters 6316-8581,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:2162560e4c6004e9ab3c,EVENT:MSFT:310fac9258116b63a83b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0916:C003,"Next, the Intelligent Cloud segment. Revenue was $26.8 billion and grew 21% and 22% in constant currency, ahead of expectations, driven by Azure. In Azure and other cloud services, revenue grew 33% and 35% in constant currency, including 16 points from AI services. Focused execution drove non-AI services results, where we saw accelerated growth in our Enterprise customer segment as well as some improvement in our scale motions. And in Azure AI services, we brought capacity online faster than expected.",11,517,19487,19993,2025-04-30T23:51:33Z,DOCX paragraph 916; Presentation; speaker Amy Hood; characters 4174-6414,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:ddba98b69e0ec9e15b50,EVENT:MSFT:310fac9258116b63a83b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0915:C001,"When it comes to data and analytics, we have deeply integrated our AI platform with our data stack. PostgreSQL usage accelerated for the third consecutive quarter, and it is now used by nearly 60% of the Fortune 500, including companies like BMW and BNY Mellon. Cosmos DB revenue growth also accelerated again this quarter and remains the go-to database for globally distributed NoSQL workloads at any scale. It is used by customers in every industry like CarMax, DocuSign, NTT DATA and OpenAI.",1617,2111,4798,5292,2025-04-30T23:51:33Z,DOCX paragraph 915; Presentation; speaker Satya Nadella; characters 0-2249,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:59762499572189ecb5b9,EVENT:MSFT:310fac9258116b63a83b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0916:C001,"We continue to see strong demand for our cloud and AI offerings as they help customers drive productivity, increase efficiencies and grow their businesses. And again, this quarter, revenue from our AI business was above expectations. Commercial bookings increased 18% and 17% in constant currency, significantly ahead of expectations again this quarter, driven by an Azure commitment from OpenAI.",434,830,15736,16132,2025-04-30T23:51:33Z,DOCX paragraph 916; Presentation; speaker Amy Hood; characters 0-2230,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:1bf383b685ad2f971c51,EVENT:MSFT:2638e791521ec6dc7e03,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P065:C001,"• Public scrutiny of our decisions regarding user privacy, data practices, content, or development and deployment of AI.",972,1092,195351,195471,2025-04-30,PDF page 65; page-text characters 0-2254,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:d43aa58c83d1566c1313,EVENT:MSFT:fecf911376e8fc522c0a,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P040:C002,"SEGMENT RESULTS OF OPERATIONS
+
+(In millions, except percentages)
+Three Months Ended
+March 31,
+Percentage
+Change
+Nine Months Ended
+March 31,
+Percentage
+Change
+
+2025 2024 2025 2024
+
+Revenue
+
+Productivity and Business Processes $ 29,944 $ 27,113 10% $ 87,698 $ 78,193 12%
+Intelligent Cloud 26,751 22,141 21% 76,387 63,679 20%
+More Personal Computing 13,371 12,604 6% 41,198 38,523 7%
+
+Total $ 70,066 $ 61,858 13% $ 205,283 $ 180,395 14%
+
+Operating Income
+
+Productivity and Business Processes $ 17,379 $ 15,143 15% $ 50,780 $ 43,955 16%
+Intelligent Cloud 11,095 9,515 17% 32,449 27,978 16%
+More Personal Computing 3,526 2,923 21% 10,976 9,575 15%
+
+Total $ 32,000 $ 27,581 16% $ 94,205 $ 81,508 16%",126,819,90497,91190,2025-04-30,PDF page 40; page-text characters 2054-2873,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:c13421749a6f403c0dcf,EVENT:MSFT:fecf911376e8fc522c0a,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P043:C002,"Sales and Marketing
+
+(In millions, except percentages)
+Three Months Ended
+March 31,
+Percentage
+Change
+Nine Months Ended
+March 31,
+Percentage
+Change
+
+2025 2024 2025 2024
+
+Sales and marketing $ 6,212 $ 6,207 0% $ 18,369 $ 17,640 4%
+As a percent of revenue 9% 10% (1)ppt 9% 10% (1)ppt
+
+Sales and marketing expenses include payroll, employee benefits, stock-based compensation expense, and other headcount-
+related expenses associated with sales and marketing personnel, and the costs of advertising, promotions, trade shows,
+seminars, and other programs.",156,707,99924,100475,2025-04-30,PDF page 43; page-text characters 2079-2924,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:647c50d6d6fd7038d2f7,EVENT:MSFT:fecf911376e8fc522c0a,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P037:C002,"dollar relative to certain foreign currencies decreased reported
+revenue and expenses from our international operations for the three months ended March 31, 2025, and did not have a material
+impact on reported revenue and expenses from our international operations for the nine months ended March 31, 2025.",895,1201,80872,81178,2025-04-30,PDF page 37; page-text characters 2116-4290,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:2f1ffa54b3d681d2ac7a,EVENT:MSFT:fecf911376e8fc522c0a,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P039:C002,"Revenue $ 70,066 $ 61,858 13% $ 205,283 $ 180,395 14%",567,620,88041,88094,2025-04-30,PDF page 39; page-text characters 2079-2905,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:18cb8dd0823375ce04c8,EVENT:MSFT:fecf911376e8fc522c0a,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P042:C001,• Microsoft 365 Commercial products and cloud services revenue increased $7.4 billion or 13%. Microsoft 365,785,892,95289,95396,2025-04-30,PDF page 42; page-text characters 0-2232,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:4f388ceea063ea94829d,EVENT:MSFT:fecf911376e8fc522c0a,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P013:C001,"agency securities Level 2 1,953 0 0 1,953 1,944 9 0
+Foreign government
+bonds
+
+Level 2 321
+
+6 (13)
+
+314 1
+
+313
+
+0
+Mortgage- and asset-
+backed securities
+
+Level 2 1,610
+
+6 (27)
+
+1,589 0
+
+1,589
+
+0
+Corporate notes and
+bonds
+
+Level 2 8,637
+
+62 (139)
+
+8,560 0
+
+8,560
+
+0
+Corporate notes and
+bonds
+
+Level 3 2,410
+
+0 (12)
+
+2,398 0
+
+123
+
+2,275
+Municipal securities Level 2 216 1 (9) 208 0 208 0
+Municipal securities Level 3 104 0 (16) 88 0 88 0
+
+Total debt investments $ 72,218 $ 82 $ (1,963) $ 70,337 $ 17,278 $ 50,784 $ 2,275
+
+Changes in Fair Value
+Recorded in Net Income
+
+Equity investments Level 1 $ 4,427 $ 870 $ 0 $ 3,557
+Equity investments Other 9,930 0 0 9,930
+
+Total equity investments $ 14,357 $ 870 $ 0 $ 13,487
+
+Cash $ 10,680 $ 10,680 $ 0 $ 0
+Derivatives, net 279 0 6 273
+
+Total $ 95,653 $ 28,828 $ 50,790 $ 16,035
+
+(a)",580,1401,28640,29461,2025-04-30,PDF page 13; page-text characters 0-1401,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:6ecd7bae75b5524aa89b,EVENT:MSFT:fecf911376e8fc522c0a,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P004:C001,"PART I
+Item 1
+
+4
+COMPREHENSIVE INCOME STATEMENTS
+
+(In millions) (Unaudited)
+Three Months Ended
+March 31,
+Nine Months Ended
+March 31,
+
+2025 2024 2025 2024
+
+Net income $ 25,824 $ 21,939 $ 74,599 $ 66,100
+
+Other comprehensive income (loss), net of tax:
+Net change related to derivatives (20) 10 4 28
+Net change related to investments 450 (202) 1,130 869
+Translation adjustments and other 353 (294) (377) 11
+
+Other comprehensive income (loss) 783 (486) 757 908
+
+Comprehensive income $ 26,607 $ 21,453 $ 75,356 $ 67,008
+
+Refer to accompanying notes.",0,544,4925,5469,2025-04-30,PDF page 4; page-text characters 0-544,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:980e4f827e21e1f96e49,EVENT:MSFT:fecf911376e8fc522c0a,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P003:C001,"Net income $ 25,824 $ 21,939 $ 74,599 $ 66,100",914,960,4640,4686,2025-04-30,PDF page 3; page-text characters 0-1182,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:76cd4b3593013a8365e4,EVENT:MSFT:fecf911376e8fc522c0a,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P040:C001,Cost of revenue increased $3.4 billion or 18% driven by growth in Microsoft Cloud.,409,491,88726,88808,2025-04-30,PDF page 40; page-text characters 0-2209,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:dd9990fad161de2586e2,EVENT:MSFT:fecf911376e8fc522c0a,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P014:C001,"agency securities Level 2 17 0 0 17 0 17 0
+Foreign government
+bonds
+
+Level 2
+
+319
+
+3
+
+(16) 306
+
+0 306
+
+0
+
+Mortgage- and asset-
+backed securities
+
+Level 2
+
+944
+
+3
+
+(35) 912
+
+0 912
+
+0
+
+Corporate notes and
+bonds
+
+Level 2
+
+9,106
+
+28
+
+(318) 8,816
+
+0 8,816
+
+0
+
+Corporate notes and
+bonds
+
+Level 3
+
+1,641
+
+0
+
+(1) 1,640
+
+0 140
+
+1,500
+
+Municipal securities Level 2 262 0 (13) 249 0 249 0
+Municipal securities Level 3 104 0 (17) 87 0 87 0
+
+Total debt investments $ 68,209 $ 38 $ (3,348) $ 64,899 $ 6,183 $ 57,216 $ 1,500
+
+Changes in Fair Value
+Recorded in Net Income
+
+Equity investments Level 1 $ 3,547 $ 561 $ 0 $ 2,986
+Equity investments Other 10,114 0 0 10,114
+
+Total equity investments $ 13,661 $ 561 $ 0 $ 13,100
+
+Cash $ 11,571 $ 11,571 $ 0 $ 0
+Derivatives, net 12 0 12 0
+
+Total $ 90,143 $ 18,315 $ 57,228 $ 14,600
+
+(a) Refer to Note 5 – Derivatives for further information on the fair value of our derivative instruments.",487,1403,29965,30881,2025-04-30,PDF page 14; page-text characters 0-2109,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:60b64c1a4d4b6d64958c,EVENT:MSFT:fecf911376e8fc522c0a,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P043:C001,"OPERATING EXPENSES
+Research and Development
+
+(In millions, except percentages)
+Three Months Ended
+March 31,
+Percentage
+Change
+Nine Months Ended
+March 31,
+Percentage
+Change
+
+2025 2024 2025 2024
+
+Research and development $ 8,198 $ 7,653 7% $ 23,659 $ 21,454 10%
+As a percent of revenue 12% 12% 0ppt 12% 12% 0ppt
+
+Research and development expenses include payroll, employee benefits, stock-based compensation expense, and other
+headcount-related expenses associated with product development.",1053,1541,98742,99230,2025-04-30,PDF page 43; page-text characters 0-2234,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:38a907ba84dda5a51faa,EVENT:MSFT:fecf911376e8fc522c0a,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P044:C001,"General and Administrative
+
+(In millions, except percentages)
+Three Months Ended
+March 31,
+Percentage
+Change
+Nine Months Ended
+March 31,
+Percentage
+Change
+
+2025 2024 2025 2024
+
+General and administrative $ 1,737 $ 1,912 (9)% $ 5,233 $ 5,363 (2)%
+As a percent of revenue 2% 3% (1)ppt 3% 3% 0ppt
+
+General and administrative expenses include payroll, employee benefits, stock-based compensation expense, employee
+severance expense incurred as part of a corporate program, and other headcount-related expenses associated with finance,
+legal, facilities, certain human resources and other administrative personnel, certain taxes, and legal and other administrative
+fees.",253,918,100883,101548,2025-04-30,PDF page 44; page-text characters 0-2242,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:314a056878883b8ed435,EVENT:MSFT:fecf911376e8fc522c0a,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P006:C001,"Net income $ 25,824 $ 21,939 $ 74,599 $ 66,100",156,202,7432,7478,2025-04-30,PDF page 6; page-text characters 0-2305,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:e95e7c71ce31b5c2876e,EVENT:MSFT:fecf911376e8fc522c0a,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0916:C004,"driven by stronger-than-expected performance in third-party and first-party content. Segment gross margin dollars increased 9% and 11% in constant currency. Gross margin percentage increased 2 points year-over-year, driven by strong execution on margin improvement in search and gaming. Operating expenses increased 1%. Operating income increased 21% and 23% in constant currency, driven by continued prioritization of higher margin opportunities.",0,447,21560,22007,2025-04-30T23:51:33Z,DOCX paragraph 916; Presentation; speaker Amy Hood; characters 6258-8458,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:ebb083b64b29c96d7c78,EVENT:MSFT:fecf911376e8fc522c0a,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0915:C005,"Now on to our consumer businesses, starting with LinkedIn. Over 1 billion professionals use LinkedIn to connect, learn, hire and sell, and our membership continues to grow at double digits year-over-year. Time spent watching videos on the platform was up 36% and comments were up 32% year-over-year. We're also seeing more members use AI to gain new skills and find jobs. The number of learners who have used AI-powered coaching increased over 2x quarter-over-quarter, and we remain the market leader in hiring as customers like Equinix and Verizon use LinkedIn Hiring Assistant to find qualified candidates faster. When it comes to LinkedIn Premium, we saw 75% quarter-over-quarter subscriber growth to our premium pages offering for SMBs. And LinkedIn Marketing Solution continues to be the best way to reach B2B decision-makers with 2 consecutive quarters of accelerated revenue growth.",528,1417,12135,13024,2025-04-30T23:51:33Z,DOCX paragraph 915; Presentation; speaker Satya Nadella; characters 8426-10695,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:4455b5838f1110257e5d,EVENT:MSFT:fecf911376e8fc522c0a,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0916:C002,"Now to our segment results. Revenue from Productivity and Business Processes was $29.9 billion and grew 10% and 13% in constant currency, ahead of expectations, driven by LinkedIn, Microsoft 365 Commercial products, and Microsoft 365 Consumer. M365 commercial cloud revenue increased 12% and 15% in constant currency, in line with expectations.",290,634,17669,18013,2025-04-30T23:51:33Z,DOCX paragraph 916; Presentation; speaker Amy Hood; characters 2077-4330,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:772b7b55602e4cb91bab,EVENT:MSFT:fecf911376e8fc522c0a,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0916:C001,"Microsoft Cloud revenue was $42.4 billion, ahead of expectations and grew 20% and 22% in constant currency. Microsoft Cloud gross margin percentage was 69%, in line with expectations and decreased 3 points year-over-year, driven by the impact of scaling our AI infrastructure.",1469,1745,16771,17047,2025-04-30T23:51:33Z,DOCX paragraph 916; Presentation; speaker Amy Hood; characters 0-2230,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:5b52ee2689739c5d134f,EVENT:MSFT:fecf911376e8fc522c0a,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0915:C006,"Now on to gaming. We continue to transform the business and focus on margin expansion as we bring our games to over 500 million monthly active users across devices. We ended the quarter as the top publisher by preorders and pre-installs on both Xbox and PlayStation store. PC Game Pass revenue increased over 45% year-over-year. With Xbox Play Anywhere, players now can access more than 1,000 games they can play across console and PC. And just last week, we brought cloud gaming to LG TVs. Cloud gaming set a new record, surpassing 150 million hours played for the first time this quarter. We are also integrating AI across the Xbox. New Copilot for Gaming is a personalized gaming companion that provides in-game assistance and expert coaching. And our first-of-its-kind Muse model can generate gameplay in real time.",158,977,13878,14697,2025-04-30T23:51:33Z,DOCX paragraph 915; Presentation; speaker Satya Nadella; characters 10539-12080,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:6375532676466f216a37,EVENT:MSFT:fecf911376e8fc522c0a,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0916:C003,"Next, the Intelligent Cloud segment. Revenue was $26.8 billion and grew 21% and 22% in constant currency, ahead of expectations, driven by Azure. In Azure and other cloud services, revenue grew 33% and 35% in constant currency, including 16 points from AI services. Focused execution drove non-AI services results, where we saw accelerated growth in our Enterprise customer segment as well as some improvement in our scale motions. And in Azure AI services, we brought capacity online faster than expected.",11,517,19487,19993,2025-04-30T23:51:33Z,DOCX paragraph 916; Presentation; speaker Amy Hood; characters 4174-6414,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:8e5de7f985e7994215ad,EVENT:MSFT:fecf911376e8fc522c0a,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0915:C001,"Thank you, Jonathan. It was a record quarter, driven by continued strength of Microsoft Cloud, which surpassed $42 billion in revenue, up 22% in constant currency. Cloud and AI are the essential inputs for every business to expand output, reduce costs and accelerate growth.",0,274,3181,3455,2025-04-30T23:51:33Z,DOCX paragraph 915; Presentation; speaker Satya Nadella; characters 0-2249,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:167c53e02dfdc53b3d14,EVENT:MSFT:0b906adb3c2015088c06,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P011:C001,"The guidance expands the disclosures required for reportable segments in our annual and interim consolidated
+financial statements, primarily through enhanced disclosures about significant segment expenses.",245,450,23590,23795,2025-04-30,PDF page 11; page-text characters 0-2290,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:5e7874a57df23e2bec55,EVENT:MSFT:0b906adb3c2015088c06,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P027:C001,commercial portion of revenue. We expect to recognize approximately 40% of our total company remaining performance,264,378,51763,51877,2025-04-30,PDF page 27; page-text characters 0-1795,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:5958b1e0790ca3fe6b48,EVENT:MSFT:0b906adb3c2015088c06,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0916:C007,"Now back to company guidance. We expect COGS of USD 23.6 billion to USD 23.8 billion or growth of 19% to 20% in constant currency. And operating expense of USD 18 billion to USD 18.1 billion or growth of approximately 5% in constant currency. Therefore, even with ongoing AI investments as we scale, we continue to expect full year FY '25 operating margins to be up slightly year-over-year. Other income and expense is expected to be roughly negative $1.2 billion, primarily driven by investments accounted for under the equity method. As a reminder, we do not recognize mark-to-market gains or losses on equity method investments. And lastly, we expect our Q4 effective tax rate to be approximately 19%.",155,859,28028,28732,2025-04-30T23:51:33Z,DOCX paragraph 916; Presentation; speaker Amy Hood; characters 12571-14090,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:e6c37afb190e8161e456,EVENT:MSFT:5599b6e86ff3fd995319,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P015:C001,"Debt Investment Maturities
+The following table outlines maturities of our debt investments as of March 31, 2025:
+
+(In millions)
+Adjusted
+Cost Basis
+Estimated
+Fair Value
+
+March 31, 2025
+
+Due in one year or less $ 31,746 $ 31,609
+Due after one year through five years 32,127 30,870
+Due after five years through 10 years 6,919 6,530
+Due after 10 years 1,426 1,328
+
+Total $ 72,218 $ 70,337
+
+NOTE 5 — DERIVATIVES
+We use derivative instruments to manage risks related to foreign currencies, interest rates, equity prices, and credit; to enhance
+investment returns; and to facilitate portfolio diversification.",1518,2121,33122,33725,2025-04-30,PDF page 15; page-text characters 0-2637,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:4639fd84741bcc38579f,EVENT:MSFT:fce35f48a0b4f35cbeb8,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P036:C002,"OVERVIEW
+Microsoft is a technology company committed to making digital technology and artificial intelligence (“AI”) available broadly and
+doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more.",156,409,76029,76282,2025-04-30,PDF page 36; page-text characters 2045-4016,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:6a398d9d0b8ab22f5b2d,EVENT:MSFT:a21d18c6336fc4f346bd,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P042:C001,• Operating expenses increased $544 million or 3% driven by investments in cloud and AI engineering and commercial,1935,2049,96439,96553,2025-04-30,PDF page 42; page-text characters 0-2232,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:005a9f682f501ea536cd,EVENT:MSFT:a21d18c6336fc4f346bd,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P041:C001,• Operating expenses increased $53 million or 1% primarily driven by investments in cloud and AI engineering.,1621,1730,92828,92937,2025-04-30,PDF page 41; page-text characters 0-2231,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:d088b55a2f1108ef96b5,EVENT:MSFT:a21d18c6336fc4f346bd,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P040:C001,Operating expenses increased $375 million or 2% driven by investments in cloud and AI engineering.,755,853,89072,89170,2025-04-30,PDF page 40; page-text characters 0-2209,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:bbd629d3a97c3338e374,EVENT:MSFT:a21d18c6336fc4f346bd,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P043:C002,development expenses increased $2.2 billion or 10% driven by investments in cloud and AI engineering and the,0,108,99768,99876,2025-04-30,PDF page 43; page-text characters 2079-2924,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:f81dc01edc4c4cccd15c,EVENT:MSFT:a21d18c6336fc4f346bd,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P042:C002,• Operating expenses increased $1.2 billion or 8% driven by investments in cloud and AI engineering.,753,853,97332,97432,2025-04-30,PDF page 42; page-text characters 2075-3168,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:6d1e6f3253d01b4c7b15,EVENT:MSFT:a21d18c6336fc4f346bd,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P041:C002,• Operating expenses increased $302 million or 6% driven by investments in cloud and AI engineering.,598,698,93879,93979,2025-04-30,PDF page 41; page-text characters 2074-3280,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:2683af81a33cfc24bbbd,EVENT:MSFT:a21d18c6336fc4f346bd,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P043:C001,"Three Months Ended March 31, 2025 Compared with Three Months Ended March 31, 2024
+Research and development expenses increased $545 million or 7% driven by investments in cloud and AI engineering.",1790,1985,99479,99674,2025-04-30,PDF page 43; page-text characters 0-2234,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:7325341a46eb6fb72723,EVENT:MSFT:a21d18c6336fc4f346bd,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0916:C007,"Now back to company guidance. We expect COGS of USD 23.6 billion to USD 23.8 billion or growth of 19% to 20% in constant currency. And operating expense of USD 18 billion to USD 18.1 billion or growth of approximately 5% in constant currency. Therefore, even with ongoing AI investments as we scale, we continue to expect full year FY '25 operating margins to be up slightly year-over-year. Other income and expense is expected to be roughly negative $1.2 billion, primarily driven by investments accounted for under the equity method. As a reminder, we do not recognize mark-to-market gains or losses on equity method investments. And lastly, we expect our Q4 effective tax rate to be approximately 19%.",155,859,28028,28732,2025-04-30T23:51:33Z,DOCX paragraph 916; Presentation; speaker Amy Hood; characters 12571-14090,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:516b91fadc86dba2c493,EVENT:MSFT:ab6c9e92398d021bb3db,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P017:C001,unsecured debt to maintain an investment grade credit rating and require us to maintain minimum liquidity of $1.0 billion. To the,1806,1935,36093,36222,2025-04-30,PDF page 17; page-text characters 0-2215,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:5bd0b7e796f1006b38b5,EVENT:MSFT:95e3d352cf2397aacd7a,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P046:C001,"Cash, cash equivalents, and short-term investments totaled $79.6 billion and $75.5 billion as of March 31, 2025 and June 30,",569,693,107778,107902,2025-04-30,PDF page 46; page-text characters 0-2217,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:0444e051f2ee649426e9,EVENT:MSFT:95e3d352cf2397aacd7a,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P014:C001,"investments measured using the equity method were $6.8 billion and $6.0 billion, respectively.",2011,2105,31489,31583,2025-04-30,PDF page 14; page-text characters 0-2109,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:2684611248fc7f4871ce,EVENT:MSFT:e1da8f3dd62859f8734b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P012:C001,"Net Recognized Gains (Losses) on Investments
+Net recognized gains (losses) on debt investments were as follows:
+
+(In millions)
+Three Months Ended
+March 31,
+Nine Months Ended
+March 31,
+
+2025 2024 2025 2024
+
+Realized gains from sales of available-for-sale securities $ 8 $ 8 $ 25 $ 14
+Realized losses from sales of available-for-sale securities (17) (24) (51) (78)
+Impairments and allowance for credit losses 3 3 1 15
+
+Total $ (6) $ (13) $ (25) $ (49)
+
+Net recognized gains (losses) on equity investments were as follows:
+
+(In millions)
+Three Months Ended
+March 31,
+Nine Months Ended
+March 31,
+
+2025 2024 2025 2024
+
+Net realized gains on investments sold $ 9 $ 15 $ 66 $ 29
+Net unrealized gains (losses) on investments still held 135 (7) 572 156
+Impairments of investments (27) (20) (899) (199)
+
+Total $ 117 $ (12) $ (261) $ (14)",689,1516,27216,28043,2025-04-30,PDF page 12; page-text characters 0-1516,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:94741a1b3f65a8139dd1,EVENT:MSFT:4a39f86bdda55c5e46ff,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P006:C001,"PART I
+Item 1
+
+6
+CASH FLOWS STATEMENTS
+
+(In millions) (Unaudited)
+Three Months Ended
+March 31,
+Nine Months Ended
+March 31,
+
+2025 2024 2025 2024
+
+Operations
+Net income $ 25,824 $ 21,939 $ 74,599 $ 66,100
+Adjustments to reconcile net income to net cash from
+operations:
+Depreciation, amortization, and other 8,740 6,027 22,950 15,907
+Stock-based compensation expense 2,980 2,703 8,901 8,038
+Net recognized losses (gains) on investments and
+derivatives (298) 49 553 261
+Deferred income taxes (2,244) (1,323) (4,835) (3,593)
+Changes in operating assets and liabilities:
+Accounts receivable (2,461) (2,028) 5,598 6,055
+Inventories 52 260 390 1,229
+Other current assets 1,076 951 642 880
+Other long-term assets (518) (2,137) (3,368) (5,577)
+Accounts payable 1,179 648 1,221 (659)
+Unearned revenue (1,032) (645) (12,923) (10,309)
+Income taxes 1,298 2,622 (1,081) 2,493
+Other current liabilities 2,839 2,803 576 215
+Other long-term liabilities (391) 48 292 313
+
+Net cash from operations 37,044 31,917 93,515 81,353
+
+Financing
+Proceeds from issuance (repayments) of debt, maturities of
+90 days or less, net 0 (3,810) (5,746) 6,392
+Proceeds from issuance of debt 0 6,352 0 24,198
+Repayments of debt (2,250) (11,589) (3,216) (16,005)
+Common stock issued 546 522 1,508 1,468
+Common stock repurchased (4,781) (4,213) (13,874) (13,044)
+Common stock cash dividends paid (6,169) (5,572) (17,913) (16,197)
+Other, net (382) (498) (1,614) (1,006)
+
+Net cash used in financing (13,036) (18,808) (40,855) (14,194)
+
+Investing
+Additions to property and equipment (16,745) (10,952) (47,472) (30,604)
+Acquisition of companies, net of cash acquired and
+divestitures, and purchases of intangible and other assets (981) (1,575) (4,235) (67,790)
+Purchases of investments (4,474) (2,183) (8,144) (14,901)
+Maturities of investments 6,721 3,350 11,461 23,218
+Sales of investments 2,161 1,941 6,688 8,871
+Other, net 604 (1,281) (325) (916)
+
+Net cash used in investing (12,714) (10,700) (42,027) (82,122)
+
+Effect of foreign exchange rates on cash and cash
+equivalents 52 (80) (120) (107)
+
+Net change in cash and cash equivalents 11,346 2,329 10,513 (15,070)
+Cash and cash equivalents, beginning of period 17,482 17,305 18,315 34,704
+
+Cash and cash equivalents, end of period $ 28,828 $ 19,634 $ 28,828 $ 19,634
+
+Refer to accompanying notes.",0,2305,7276,9581,2025-04-30,PDF page 6; page-text characters 0-2305,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:5c57e4be7f39b6cbcd14,EVENT:MSFT:5e0a800c8f17306b873a,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P046:C003,"proceeds from the issuance of debt, net of repayments in the prior period. Cash used in investing decreased $40.1 billion to",156,280,111561,111685,2025-04-30,PDF page 46; page-text characters 4196-4875,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:67fb44bb1954c39184f4,EVENT:MSFT:fe93015178769919ff72,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P048:C001,"PART I
+Item 2
+
+44
+Other Planned Uses of Capital
+We will continue to invest in sales, marketing, product support infrastructure, and existing and advanced areas of technology, as
+well as acquisitions that align with our business strategy.",0,237,115344,115581,2025-04-30,PDF page 48; page-text characters 0-2281,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:fe68367d10e4680b7a44,EVENT:MSFT:e2a9264c7da3fd5b3858,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P009:C002,"We have an investment in OpenAI Global, LLC (“OpenAI”) and have made
+total funding commitments of $13 billion.",369,479,17207,17317,2025-04-30,PDF page 9; page-text characters 2115-4502,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:0324050f6d6ea085d2bf,EVENT:MSFT:ffa15a6443b5ece52cac,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P037:C001,The investments we are making in cloud and AI infrastructure and devices will continue to increase our operating costs and may,1260,1386,79121,79247,2025-04-30,PDF page 37; page-text characters 0-2267,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:07f848d08c52c64d1dd9,EVENT:MSFT:94178756575c1a20917b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P038:C002,"Commercial
+Our commercial business primarily consists of Server products and cloud services, Microsoft 365 Commercial products and cloud
+services, the commercial portion of LinkedIn, Enterprise and partner services, and Dynamics products and cloud services.",166,423,84450,84707,2025-04-30,PDF page 38; page-text characters 2116-3210,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:6a1ce5d01dd80f73e610,EVENT:MSFT:94178756575c1a20917b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P033:C001,"Revenue, classified by significant product and service offerings, was as follows:
+
+(In millions)
+Three Months Ended
+March 31,
+Nine Months Ended
+March 31,
+
+2025 2024 2025 2024
+
+Server products and cloud services $ 24,761 $ 20,266 $ 70,557 $ 57,925
+Microsoft 365 Commercial products and cloud services 21,883 19,712 63,449 56,077
+Gaming 5,721 5,451 17,923 16,481
+LinkedIn 4,311 4,013 13,190 12,121
+Windows and Devices 4,144 4,098 12,985 12,801
+Search and news advertising 3,504 3,055 10,287 9,241
+Enterprise and partner services 1,946 1,861 5,766 5,722
+Dynamics products and cloud services 1,929 1,740 5,691 5,025
+Microsoft 365 Consumer products and cloud services 1,821 1,648 5,369 4,970
+Other 46 14 66 32
+
+Total $ 70,066 $ 61,858 $ 205,283 $ 180,395
+
+(a)",1899,2653,69467,70221,2025-04-30,PDF page 33; page-text characters 0-2653,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:f33b06a85f24504f943d,EVENT:MSFT:d54ffb500037dfe62327,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P020:C001,"The goodwill was primarily attributed to increased synergies
+that are expected to be achieved from the integration of Activision Blizzard.",561,699,41269,41407,2025-04-30,PDF page 20; page-text characters 0-2531,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:fbd4a72f8bb6d5892e82,EVENT:MSFT:328b7588aa537843d249,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P039:C001,"Revenue from Microsoft 365 Commercial subscriptions, comprising Microsoft",342,415,85737,85810,2025-04-30,PDF page 39; page-text characters 0-2229,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:0ec587e5c41efc610f86,EVENT:MSFT:328b7588aa537843d249,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P008:C001,"These changes align our segments with how we
+currently manage our business, most notably bringing the commercial components of Microsoft 365 together in the Productivity
+and Business Processes segment.",1199,1400,11994,12195,2025-04-30,PDF page 8; page-text characters 0-2234,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:7c999bf8523789cdcbdb,EVENT:MSFT:328b7588aa537843d249,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P041:C001,"7 million, as
+well as growth in revenue per user from the price increase announced in January 2025, offset in part by continued
+mix shift to Microsoft 365 Basic.",880,1041,92087,92248,2025-04-30,PDF page 41; page-text characters 0-2231,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:587989d997a222c04151,EVENT:MSFT:328b7588aa537843d249,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P032:C001,"• Microsoft 365 Consumer products and cloud services, including Microsoft 365 Consumer subscriptions, Office",812,920,64658,64766,2025-04-30,PDF page 32; page-text characters 0-2230,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:a3941f8bceea4bfedbd2,EVENT:MSFT:328b7588aa537843d249,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P048:C002,together may require significant judgment. When a cloud-based service includes both on-premises software licenses and cloud,35,158,117502,117625,2025-04-30,PDF page 48; page-text characters 2123-4602,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:c0ed5bad146c155aaf82,EVENT:MSFT:328b7588aa537843d249,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P038:C001,"These changes align our segments with how we
+currently manage our business, most notably bringing the commercial components of Microsoft 365 together in the Productivity
+and Business Processes segment.",91,292,82259,82460,2025-04-30,PDF page 38; page-text characters 0-2273,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:83f0e7c02934d1fe5883,EVENT:MSFT:328b7588aa537843d249,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0916:C006,"variable due to in-period revenue recognition dynamics. M365 Consumer cloud revenue growth should be in the mid-teens, driven by the January price increase.",0,156,25711,25867,2025-04-30T23:51:33Z,DOCX paragraph 916; Presentation; speaker Amy Hood; characters 10409-12724,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:7e983669521574c85b39,EVENT:MSFT:328b7588aa537843d249,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0928:C001,"Maybe I'll start, and then Amy should add, Mark. The way at least I think we will approach it is, quite frankly, be very focused on how we help our customers if there is any turbulence in the macro because one of the things that we feel we can do just because of the efficiencies of the cloud and the footprint we have and the differentiated sort of layers of the stack from the SaaS application side to the infrastructure side. I think if you sort of buy into the argument that software is the most valuable resource we have to fight any type of inflationary pressure or any type of growth pressure where you need to do more with less, I think we can be super helpful in that. And so if anything, we would probably have more of that mindset is how do we make sure we are helping our customers. And then, of course, we'll look to share gains.",0,842,36825,37667,2025-04-30T23:51:33Z,DOCX paragraph 928; Questions and Answers; speaker Satya Nadella; characters 0-842,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:afcc412fbff7588300d8,EVENT:MSFT:328b7588aa537843d249,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0916:C005,"M365 Commercial products revenue growth should be in the mid-single digits. As a reminder, M365 commercial products includes both the Windows commercial on-premises components of M365 suite and office transactional purchasing, both of which can be variable due to in-period revenue recognition dynamics. M365 Consumer cloud revenue growth should be in the mid-teens, driven by the January price increase.",1854,2258,25463,25867,2025-04-30T23:51:33Z,DOCX paragraph 916; Presentation; speaker Amy Hood; characters 8307-10565,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:cc20315f369ea2a0d79b,EVENT:MSFT:328b7588aa537843d249,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0916:C002,"M365 Commercial products revenue increased 5% and 8% in constant currency, ahead of expectations due to higher-than-expected office transactional purchasing. M365 consumer cloud revenue increased 10% and 12% in constant currency, ahead of expectations, driven by higher-than-expected subscription growth following the January price increase. M365 Consumer subscriptions grew 9% to $87.7 million.",1006,1401,18385,18780,2025-04-30T23:51:33Z,DOCX paragraph 916; Presentation; speaker Amy Hood; characters 2077-4330,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:f11797db8d26245c70e3,EVENT:MSFT:328b7588aa537843d249,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0925:C001,"The second piece is good data growth. You saw some -- like Postgres on Azure -- I mean, forgetting even SQL server, Postgres on Azure is growing. Cosmos is growing. The analytics stuff I talked about with Fabric. It's even the others, whether it is Databricks or even Snowflake on Azure are growing. So we feel very good about Fabric growth and our data growth. Then the cloud-native growth. So this is again before we even get to AI, some of the core compute consumption of cloud-native players is also pretty very healthy. It was healthy throughout the quarter. We projected to go moving forward as well.",493,1099,34370,34976,2025-04-30T23:51:33Z,DOCX paragraph 925; Questions and Answers; speaker Satya Nadella; characters 0-2238,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:d57d4795dfd0f9c03e67,EVENT:MSFT:9cc32c2afdbed4b979a3,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P039:C002,"subscriptions, Xbox Cloud Gaming, advertising, third-party disc royalties, and",72,150,87546,87624,2025-04-30,PDF page 39; page-text characters 2079-2905,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:46486d8eacef4ed226f1,EVENT:MSFT:9cc32c2afdbed4b979a3,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P032:C002,"• Gaming, including Xbox hardware and Xbox content and services, comprising first- and third-party content (including
+games and in-game content), Xbox Game Pass and other subscriptions, Xbox Cloud Gaming, advertising, third-party
+disc royalties, and other cloud services.",453,724,66380,66651,2025-04-30,PDF page 32; page-text characters 2081-3705,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:3e794032352933206177,EVENT:MSFT:82a735d64ca5ef6701c9,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P066:C001,"Environmental
+regulations or changes in the supply, demand, or available sources of energy or other resources may affect the availability or cost
+of goods and services, including natural resources, necessary to run our business.",1806,2034,200669,200897,2025-04-30,PDF page 66; page-text characters 0-2262,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:72e0668959884f6c2ecf,EVENT:MSFT:6ae5736734fe62295b78,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P040:C002,"SEGMENT RESULTS OF OPERATIONS
+
+(In millions, except percentages)
+Three Months Ended
+March 31,
+Percentage
+Change
+Nine Months Ended
+March 31,
+Percentage
+Change
+
+2025 2024 2025 2024
+
+Revenue
+
+Productivity and Business Processes $ 29,944 $ 27,113 10% $ 87,698 $ 78,193 12%
+Intelligent Cloud 26,751 22,141 21% 76,387 63,679 20%
+More Personal Computing 13,371 12,604 6% 41,198 38,523 7%
+
+Total $ 70,066 $ 61,858 13% $ 205,283 $ 180,395 14%
+
+Operating Income
+
+Productivity and Business Processes $ 17,379 $ 15,143 15% $ 50,780 $ 43,955 16%
+Intelligent Cloud 11,095 9,515 17% 32,449 27,978 16%
+More Personal Computing 3,526 2,923 21% 10,976 9,575 15%
+
+Total $ 32,000 $ 27,581 16% $ 94,205 $ 81,508 16%",126,819,90497,91190,2025-04-30,PDF page 40; page-text characters 2054-2873,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:a4093d55a9287a4474e0,EVENT:MSFT:0213f163c1593de8f98b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P046:C001,"PART I
+Item 2
+
+42
+LIQUIDITY AND CAPITAL RESOURCES
+We expect existing cash, cash equivalents, short-term investments, cash flows from operations, and access to capital markets to
+continue to be sufficient to fund our operating activities and cash commitments for investing and financing activities, such as
+dividends, share repurchases, debt maturities, material capital expenditures, and the transition tax related to the Tax Cuts and
+Jobs Act (“TCJA”), for at least the next 12 months and thereafter for the foreseeable future.",0,528,107209,107737,2025-04-30,PDF page 46; page-text characters 0-2217,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:b3e42b33fb0e90521ffd,EVENT:MSFT:0213f163c1593de8f98b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P044:C001,"OTHER INCOME (EXPENSE), NET
+The components of other income (expense), net were as follows:
+
+(In millions)
+Three Months Ended
+March 31,
+Nine Months Ended
+March 31,
+
+2025 2024 2025 2024
+
+Interest and dividends income $ 597 $ 619 $ 1,878 $ 2,519
+Interest expense (594) (800) (1,770) (2,234)
+Net recognized gains (losses) on investments 111 (25) (286) (63)
+Net gains (losses) on derivatives 187 (24) (267) (198)
+Net gains (losses) on foreign currency remeasurements 89 (138) 112 (203)
+Other, net (1,013) (486) (2,861) (792)
+
+Total $ (623) $ (854) $ (3,194) $ (971)
+
+We use derivative instruments to manage risks related to foreign currencies, interest rates, equity prices, and credit; to enhance
+investment returns; and to facilitate portfolio diversification.",1321,2078,101951,102708,2025-04-30,PDF page 44; page-text characters 0-2242,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:69d3a55e6a569777165d,EVENT:MSFT:0213f163c1593de8f98b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P007:C001,Cash dividends declared per common share $ 0.83 $ 0.75 $ 2.49 $ 2.25,1082,1150,10680,10748,2025-04-30,PDF page 7; page-text characters 0-1180,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:93d63a3dc6bf38d88448,EVENT:MSFT:0213f163c1593de8f98b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P045:C001,"PART I
+Item 2
+
+41
+Nine Months Ended March 31, 2025 Compared with Nine Months Ended March 31, 2024
+Interest and dividends income decreased primarily due to lower portfolio balances.",0,180,103553,103733,2025-04-30,PDF page 45; page-text characters 0-2320,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:fab249a68e1e6dadb057,EVENT:MSFT:0213f163c1593de8f98b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P030:C001,"We repurchased the following shares of common stock under the share repurchase program:
+
+(In millions) Shares Amount Shares Amount
+
+Fiscal Year 2025 2024
+
+First Quarter 7 $ 2,800 11 $ 3,560
+Second Quarter 8 3,500 7 2,800
+Third Quarter 8 3,500 7 2,800
+
+Total 23 $ 9,800 25 $ 9,160
+
+All repurchases were made using cash resources.",719,1047,59953,60281,2025-04-30,PDF page 30; page-text characters 0-2171,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:68d3ff21fb49cb5f8eab,EVENT:MSFT:0213f163c1593de8f98b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P006:C001,"PART I
+Item 1
+
+6
+CASH FLOWS STATEMENTS
+
+(In millions) (Unaudited)
+Three Months Ended
+March 31,
+Nine Months Ended
+March 31,
+
+2025 2024 2025 2024
+
+Operations
+Net income $ 25,824 $ 21,939 $ 74,599 $ 66,100
+Adjustments to reconcile net income to net cash from
+operations:
+Depreciation, amortization, and other 8,740 6,027 22,950 15,907
+Stock-based compensation expense 2,980 2,703 8,901 8,038
+Net recognized losses (gains) on investments and
+derivatives (298) 49 553 261
+Deferred income taxes (2,244) (1,323) (4,835) (3,593)
+Changes in operating assets and liabilities:
+Accounts receivable (2,461) (2,028) 5,598 6,055
+Inventories 52 260 390 1,229
+Other current assets 1,076 951 642 880
+Other long-term assets (518) (2,137) (3,368) (5,577)
+Accounts payable 1,179 648 1,221 (659)
+Unearned revenue (1,032) (645) (12,923) (10,309)
+Income taxes 1,298 2,622 (1,081) 2,493
+Other current liabilities 2,839 2,803 576 215
+Other long-term liabilities (391) 48 292 313
+
+Net cash from operations 37,044 31,917 93,515 81,353
+
+Financing
+Proceeds from issuance (repayments) of debt, maturities of
+90 days or less, net 0 (3,810) (5,746) 6,392
+Proceeds from issuance of debt 0 6,352 0 24,198
+Repayments of debt (2,250) (11,589) (3,216) (16,005)
+Common stock issued 546 522 1,508 1,468
+Common stock repurchased (4,781) (4,213) (13,874) (13,044)
+Common stock cash dividends paid (6,169) (5,572) (17,913) (16,197)
+Other, net (382) (498) (1,614) (1,006)
+
+Net cash used in financing (13,036) (18,808) (40,855) (14,194)
+
+Investing
+Additions to property and equipment (16,745) (10,952) (47,472) (30,604)
+Acquisition of companies, net of cash acquired and
+divestitures, and purchases of intangible and other assets (981) (1,575) (4,235) (67,790)
+Purchases of investments (4,474) (2,183) (8,144) (14,901)
+Maturities of investments 6,721 3,350 11,461 23,218
+Sales of investments 2,161 1,941 6,688 8,871
+Other, net 604 (1,281) (325) (916)
+
+Net cash used in investing (12,714) (10,700) (42,027) (82,122)
+
+Effect of foreign exchange rates on cash and cash
+equivalents 52 (80) (120) (107)
+
+Net change in cash and cash equivalents 11,346 2,329 10,513 (15,070)
+Cash and cash equivalents, beginning of period 17,482 17,305 18,315 34,704
+
+Cash and cash equivalents, end of period $ 28,828 $ 19,634 $ 28,828 $ 19,634
+
+Refer to accompanying notes.",0,2305,7276,9581,2025-04-30,PDF page 6; page-text characters 0-2305,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:89d50ea2a5ea7cf25f97,EVENT:MSFT:0213f163c1593de8f98b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P012:C001,"PART I
+Item 1
+
+12
+NOTE 3 — OTHER INCOME (EXPENSE), NET
+The components of other income (expense), net were as follows:
+
+(In millions)
+Three Months Ended
+March 31,
+Nine Months Ended
+March 31,
+
+2025 2024 2025 2024
+
+Interest and dividends income $ 597 $ 619 $ 1,878 $ 2,519
+Interest expense (594) (800) (1,770) (2,234)
+Net recognized gains (losses) on investments 111 (25) (286) (63)
+Net gains (losses) on derivatives 187 (24) (267) (198)
+Net gains (losses) on foreign currency remeasurements 89 (138) 112 (203)
+Other, net (1,013) (486) (2,861) (792)
+
+Total $ (623) $ (854) $ (3,194) $ (971)
+
+Other, net primarily reflects net recognized losses on equity method investments, including OpenAI.",0,688,26527,27215,2025-04-30,PDF page 12; page-text characters 0-1516,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:d4d51016ff3da5512db7,EVENT:MSFT:0213f163c1593de8f98b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P047:C002,"For the nine months ended March 31, 2025 and 2024, our Board of Directors declared dividends totaling $18.5 billion and $16.7",673,798,114910,115035,2025-04-30,PDF page 47; page-text characters 2136-3226,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:bda2fbb2cf4db3f3e0f2,EVENT:MSFT:0213f163c1593de8f98b,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P044:C002,"Three Months Ended March 31, 2025 Compared with Three Months Ended March 31, 2024
+Interest and dividends income decreased primarily due to lower portfolio balances.",158,322,102873,103037,2025-04-30,PDF page 44; page-text characters 2085-2906,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:7e4d656ac010abc7b985,EVENT:MSFT:fe1dc85bf749f7e11dd4,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P042:C002,• Server products and cloud services revenue increased $12.6 billion or 22% driven by Azure and other cloud services.,40,157,96619,96736,2025-04-30,PDF page 42; page-text characters 2075-3168,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:08940393afbcbf0d2f22,EVENT:MSFT:fe1dc85bf749f7e11dd4,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P041:C001,• Server products and cloud services revenue increased $4.5 billion or 22% driven by Azure and other cloud services.,1892,2008,93099,93215,2025-04-30,PDF page 41; page-text characters 0-2231,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:399b6d451c96125d9b1b,EVENT:MSFT:fe1dc85bf749f7e11dd4,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P036:C002,• Server products and cloud services revenue increased 22% driven by Azure and other cloud services revenue growth,1662,1776,77535,77649,2025-04-30,PDF page 36; page-text characters 2045-4016,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:de1f1969715cbe94e98a,EVENT:MSFT:fe1dc85bf749f7e11dd4,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0916:C006,"In Azure, we expect Q4 revenue growth to be between 34% and 35% in constant currency, driven by strong demand for our portfolio of services. In our non-AI services, we expect focused execution to continue, driving healthy growth. And in our AI services, while we continue to bring data center capacity online as planned, demand is growing a bit faster. Therefore, we now expect to have some AI capacity constraints beyond June.",655,1082,26366,26793,2025-04-30T23:51:33Z,DOCX paragraph 916; Presentation; speaker Amy Hood; characters 10409-12724,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:3d623173382180253515,EVENT:MSFT:e5d684fda1f8f7036a1f,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P041:C002,"Windows OEM and Devices revenue increased 3%
+driven by growth in Windows OEM, with inventory levels remaining elevated due to tariff uncertainty.",820,965,94101,94246,2025-04-30,PDF page 41; page-text characters 2074-3280,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:b855631af61cce8840be,EVENT:MSFT:e5d684fda1f8f7036a1f,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P037:C002,"Further, global, regional, and local economic developments and changes in global trade policies such as restrictions on
+international trade, including tariffs and other controls on imports or exports, could result in increased supply chain challenges,
+cost volatility, and consumer and economic uncertainty which may adversely affect our results of operations.",1202,1562,81179,81539,2025-04-30,PDF page 37; page-text characters 2116-4290,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:08c4400f9855e374873e,EVENT:MSFT:e5d684fda1f8f7036a1f,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P066:C002,"Global, regional, and local economic developments, monetary
+policy, restrictions on international trade, such as tariffs and other controls on imports or exports, inflation, and recession, as well
+as political and military disputes, may adversely affect our results of operations.",394,674,201363,201643,2025-04-30,PDF page 66; page-text characters 2106-4361,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:6d55c66d4c405e8049b7,EVENT:MSFT:e5d684fda1f8f7036a1f,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0916:C003,"Now to More Personal Computing. Revenue was $13.4 billion and grew 6% and 7% in constant currency, ahead of expectations due to better-than-expected results across all businesses. Windows OEM and Devices revenue increased 3% year-over-year, ahead of expectations as tariffs uncertainty through the quarter resulted in inventory levels that remained elevated. Search and news advertising revenue ex TAC increased 21% and 23% in constant currency. Results were significantly ahead of expectations, driven by usage from a third-party partnership, better-than-expected rate expansion and volume growth across Edge and Bing.",1299,1918,20775,21394,2025-04-30T23:51:33Z,DOCX paragraph 916; Presentation; speaker Amy Hood; characters 4174-6414,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:807cbf63cfade0ec0825,EVENT:MSFT:efac16640eecc03b27a5,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P066:C003,"How
+employment-related laws are interpreted and applied to our workforce practices may result in increased operating costs and less
+flexibility in how we meet our workforce needs.",1100,1279,204170,204349,2025-04-30,PDF page 66; page-text characters 4207-5981,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:6e3e664fa67ebbce6a03,EVENT:MSFT:352cef6ed0eeffeccc0c,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:10Q,UNIT:MSFT:FY2025Q3:10Q:P037:C002,Our success is highly dependent on our ability to attract and retain qualified employees. We hire a mix of university and industry,182,312,80159,80289,2025-04-30,PDF page 37; page-text characters 2116-4290,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:2c70dff4a0e91230fbe3,EVENT:MSFT:5db382b4946ae173911f,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0934:C001,"Maybe I'll start, Kash, and let talk Satya add on, because I really think when you go back and read some of Satya's comments on how the S-curves build on themselves, that's actually the levers that go into the answer of the question that you're asking. And so the way, of course, you've seen that historically is right when we went through the prior cloud transitions, you see CapEx accelerate, you build out data center footprint.,, You slowly filled GPU capacity. And over time, you see software efficiencies and hardware efficiencies build on themselves. And you saw that process for us for goodness now quite a long time.",0,625,39868,40493,2025-04-30T23:51:33Z,DOCX paragraph 934; Questions and Answers; speaker Amy Hood; characters 0-1474,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:d297f9412237a07a54b5,EVENT:MSFT:0ae8373c235a243eb763,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0916:C005,"And now capital expenditures. We expect Q4 capital expenditures to increase on a sequential basis. H2 CapEx in total remains unchanged from our January H2 guidance. As a reminder, there can be quarterly spend variability from cloud infrastructure build-outs and the timing of delivery of finance leases.",1108,1411,24717,25020,2025-04-30T23:51:33Z,DOCX paragraph 916; Presentation; speaker Amy Hood; characters 8307-10565,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:ec091088cd77deaf5c8a,EVENT:MSFT:d03fae6a66223a892bd1,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0916:C004,"Now back to total company results. Capital expenditures, including finance leases were $21.4 billion, slightly lower than expected due to normal variability from the timing of delivery of data center leases. Cash paid for PP&E was $16.7 billion, Roughly half of our cloud and AI-related spend was on long-lived assets that will support monetization over the next 15 years and beyond. The remaining cloud and AI spend was primarily for servers, both CPUs and GPUs, to serve customers based on demand signals, including our customer contracted backlog of $315 billion.",449,1015,22009,22575,2025-04-30T23:51:33Z,DOCX paragraph 916; Presentation; speaker Amy Hood; characters 6258-8458,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:003b2230e778edb10b31,EVENT:MSFT:2ddf3159dec68ea1b5c0,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0915:C004,"When it comes to Windows, Copilot+ PCs are faster and have better battery life than any other device in their category. We also continue to win new customers with best-in-class AI capabilities. We offer a growing number of AI apps from partners like Adobe, Canva and Zoom. Just last week, we rolled out exclusive AI experiences like Recall, Click to Do and Windows Search to all Copilot+ PCs. And we continue to see increased commercial traction as we approach end of support for Windows 10. Windows 11 commercial deployments increased nearly 75% year-over-year.",1236,1798,10733,11295,2025-04-30T23:51:33Z,DOCX paragraph 915; Presentation; speaker Satya Nadella; characters 6316-8581,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:2ca7e2e1c6d3863ca155,EVENT:MSFT:1eea1c7a1d9ae7d130a2,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0915:C001,"When it comes to data and analytics, we have deeply integrated our AI platform with our data stack. PostgreSQL usage accelerated for the third consecutive quarter, and it is now used by nearly 60% of the Fortune 500, including companies like BMW and BNY Mellon. Cosmos DB revenue growth also accelerated again this quarter and remains the go-to database for globally distributed NoSQL workloads at any scale. It is used by customers in every industry like CarMax, DocuSign, NTT DATA and OpenAI.",1617,2111,4798,5292,2025-04-30T23:51:33Z,DOCX paragraph 915; Presentation; speaker Satya Nadella; characters 0-2249,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:740c0284bc2d4fc3847b,EVENT:MSFT:a1c20cd04035b8b12164,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0915:C005,"we introduced Security Copilot agents to help Defenders autonomously handle high-volume security and IT tasks informed by 84 trillion daily threat signals. We also added new capabilities to Defender, Entra and Purview to help organizations secure and govern their AI deployments. All-up, we now have 1.4 million security customers, over 900,000, including EY Global, ManpowerGroup, TriNet, Regions Bank have 4 or more workloads, up 21% year-over-year. And in identity, Entra now has more than 900 million monthly active users.",0,526,11607,12133,2025-04-30T23:51:33Z,DOCX paragraph 915; Presentation; speaker Satya Nadella; characters 8426-10695,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:c8775915c3f868bd367d,EVENT:MSFT:a1c20cd04035b8b12164,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0915:C003,"Now on to future of work. Microsoft 365 Copilot is built to facilitate human agent collaboration, hundreds of thousands of customers across geographies and industries now use Copilot, up 3x year-over-year. Our overall deal size continues to grow. In this quarter, we saw a record number of customers returning to buy more seats. And we're going further. Just last week, we announced a major update, bringing together agents, notebooks, search and create into a new scaffolding for work. Our new researcher and analyst deep reasoning agents analyze vast amounts of web and enterprise data to deliver highly skilled expertise on demand directly within Copilot.",791,1449,8160,8818,2025-04-30T23:51:33Z,DOCX paragraph 915; Presentation; speaker Satya Nadella; characters 4188-6474,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:b1e00d3ec936c74fa96c,EVENT:MSFT:b3c737d202fca8ca1339,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0915:C001,"Now I'll highlight examples starting with infrastructure. We continue to expand our data center capacity. This quarter alone, we opened DCs in 10 countries across 4 continents. Model capabilities are doubling in performance every 6 months, thanks to multiple compounding scaling laws. We continue to optimize and drive efficiencies across every layer, from DC design to hardware and silicon to system software to model optimization, all towards lowering costs and increasing performance. You see this in our supply chain where we have reduced dock to lead times for new GPUs by nearly 20% across our blended fleet where we have increased AI performance by nearly 30% ISO power and our cost per token, which has more than halved.",276,1004,3457,4185,2025-04-30T23:51:33Z,DOCX paragraph 915; Presentation; speaker Satya Nadella; characters 0-2249,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:d4360e7e726dc76dc4b5,EVENT:MSFT:9e19c4af5424fdd9a56e,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0934:C001,"Maybe I'll start, Kash, and let talk Satya add on, because I really think when you go back and read some of Satya's comments on how the S-curves build on themselves, that's actually the levers that go into the answer of the question that you're asking. And so the way, of course, you've seen that historically is right when we went through the prior cloud transitions, you see CapEx accelerate, you build out data center footprint.,, You slowly filled GPU capacity. And over time, you see software efficiencies and hardware efficiencies build on themselves. And you saw that process for us for goodness now quite a long time.",0,625,39868,40493,2025-04-30T23:51:33Z,DOCX paragraph 934; Questions and Answers; speaker Amy Hood; characters 0-1474,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:74d7ed1ed79513dfe8e5,EVENT:MSFT:4f586c80ba055a22d5f4,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0921:C001,"So fundamentally, given all of that, and then every time there's great Moore's Law, but remember, this is a compounding sort of S-curve, right, which is there's Moore's Law, there's system software, there's model architecture changes, there's the app server efficiency. Given all of that, we just want to make sure we're building accounting for the latest and greatest sort of information we have on all of that. And that's what you see reflected, and I feel very, very good about the pace. In fact, Amy just mentioned, we will be short power. And so therefore -- but it's not a blanket statement. I need power in specific places so that we can either lease or build at the pace at which we want. And so that's the sort of plan that we're executing to.",931,1683,31621,32373,2025-04-30T23:51:33Z,DOCX paragraph 921; Questions and Answers; speaker Satya Nadella; characters 0-1717,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
+EVIDENCE:c57a11dc683e03cc9476,EVENT:MSFT:fbba85a6a595947a991a,EVENT_EVIDENCE,DOC:MSFT:FY2025Q3:ECC,UNIT:MSFT:FY2025Q3:ECC:P0916:C002,"to 46%, better than expected as we continue to focus on building high-performing teams and increasing our agility by reducing layers with fewer managers. At a total company level, head count at the end of March was 2% higher than a year ago and was down slightly compared to last quarter.",0,288,17379,17667,2025-04-30T23:51:33Z,DOCX paragraph 916; Presentation; speaker Amy Hood; characters 2077-4330,PRIMARY_SOURCE_RULE,1,microsoft_fy2025_q3_knowledge_layer_v1.0
