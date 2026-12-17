@@ -1,0 +1,21 @@
+﻿check_id,passed,status,description
+exactly_one_financial_report,1,PASS,每季度恰好一份正式财报节点
+exactly_one_earnings_call,1,PASS,每季度恰好一份电话会节点
+news_count_50_to_100,1,PASS,新闻节点目标范围 50–100
+four_layers_present,1,PASS,统一图含四层
+chunks_not_nodes,1,PASS,切块不是节点
+all_documents_assigned,1,PASS,每个文档分配到一个社区
+entities_present,1,PASS,实体节点数量合理
+events_present,1,PASS,事件节点数量合理
+attributes_present,1,PASS,属性层保留真实数值
+event_evidence_complete,1,PASS,每个原子事件有证据
+attribute_evidence_complete,1,PASS,每个属性有证据
+evidence_offsets_exact,1,PASS,证据字符偏移可回查
+no_orphan_edges,1,PASS,统一边无孤儿端点
+no_future_nodes,1,PASS,无晚于 graph_as_of 的节点
+news_window_respected,1,PASS,新闻全部位于季度开始日至披露日
+candidate_flags_preserved,1,PASS,新闻事件候选标记保留
+retrieval_index_complete,1,PASS,所有节点进入检索索引
+neo4j_counts_match,1,PASS,Neo4j 节点数一致
+retrieval_smoke_pass,1,PASS,检索冒烟测试全部通过
+q4_has_2026_news,1,PASS,Q4 含披露日前 2026 年 1 月新闻

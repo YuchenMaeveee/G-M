@@ -1,0 +1,150 @@
+{
+  "ai_robotics": {
+    "keywords": [
+      "optimus",
+      "robot",
+      "robotics",
+      "artificial intelligence",
+      "ai chip",
+      "dojo",
+      "training compute"
+    ],
+    "title": "AI compute and Optimus"
+  },
+  "autonomy": {
+    "keywords": [
+      "robotaxi",
+      "cybercab",
+      "full self-driving",
+      "fsd",
+      "autopilot",
+      "autonomous",
+      "self-driving"
+    ],
+    "title": "FSD, autonomy and Robotaxi"
+  },
+  "competition": {
+    "keywords": [
+      "china",
+      "europe",
+      "tariff",
+      "trade",
+      "byd",
+      "competition",
+      "market share",
+      "eu"
+    ],
+    "title": "Markets, trade and competition"
+  },
+  "deliveries": {
+    "keywords": [
+      "deliveries",
+      "delivery",
+      "production",
+      "sales",
+      "demand",
+      "inventory"
+    ],
+    "title": "Vehicle production and deliveries"
+  },
+  "energy": {
+    "keywords": [
+      "megapack",
+      "powerwall",
+      "energy storage",
+      "solar",
+      "megafactory",
+      "battery"
+    ],
+    "title": "Energy generation and storage"
+  },
+  "financial": {
+    "keywords": [
+      "revenue",
+      "earnings",
+      "margin",
+      "profit",
+      "cash flow",
+      "capex",
+      "capital expenditure",
+      "bitcoin"
+    ],
+    "title": "Financial performance and capital"
+  },
+  "legal": {
+    "keywords": [
+      "lawsuit",
+      "court",
+      "legal",
+      "judge",
+      "governance",
+      "board",
+      "compensation",
+      "shareholder"
+    ],
+    "title": "Litigation and governance"
+  },
+  "manufacturing": {
+    "keywords": [
+      "factory",
+      "gigafactory",
+      "fremont",
+      "austin",
+      "shanghai",
+      "berlin",
+      "supply chain",
+      "4680",
+      "lithium"
+    ],
+    "title": "Manufacturing and supply chain"
+  },
+  "pricing": {
+    "keywords": [
+      "price",
+      "discount",
+      "incentive",
+      "tax credit",
+      "lease",
+      "financing"
+    ],
+    "title": "Pricing, incentives and demand"
+  },
+  "products": {
+    "keywords": [
+      "model y",
+      "model 3",
+      "model s",
+      "model x",
+      "cybertruck",
+      "semi",
+      "roadster",
+      "launch",
+      "refresh"
+    ],
+    "title": "Vehicles and product roadmap"
+  },
+  "safety": {
+    "keywords": [
+      "recall",
+      "crash",
+      "nhtsa",
+      "safety",
+      "investigation",
+      "regulator",
+      "approval"
+    ],
+    "title": "Safety, recalls and regulation"
+  },
+  "workforce": {
+    "keywords": [
+      "executive",
+      "chief",
+      "layoff",
+      "job",
+      "employee",
+      "workforce",
+      "departure"
+    ],
+    "title": "Leadership and workforce"
+  }
+}
