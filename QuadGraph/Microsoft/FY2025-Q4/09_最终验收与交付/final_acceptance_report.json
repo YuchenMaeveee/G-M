@@ -1,0 +1,64 @@
+{
+  "counts": {
+    "attribute_edges": 160,
+    "attribute_evidence_spans": 52,
+    "attributes": 52,
+    "benchmark_passed": 16,
+    "benchmark_queries": 16,
+    "candidate_events": 31,
+    "communities": 12,
+    "documents": 39,
+    "entities": 85,
+    "event_evidence_spans": 208,
+    "events": 94,
+    "evidence_spans": 260,
+    "extraction_units": 286,
+    "indexed_edges": 1484,
+    "indexed_nodes": 282,
+    "knowledge_edges": 846,
+    "knowledge_nodes": 179,
+    "neo4j_edges": 1484,
+    "neo4j_nodes": 282,
+    "news_documents": 37,
+    "primary_documents": 2,
+    "representative_paths": 4,
+    "unified_edges": 1484,
+    "unified_nodes": 282
+  },
+  "delivery_version": "microsoft_fy2025_q4_delivery_v1.0",
+  "evidence_audit": {
+    "error_ids": [],
+    "errors": 0,
+    "total": 260
+  },
+  "generated_at": "2026-10-21T07:06:58Z",
+  "layer_counts": {
+    "ATTRIBUTE": 52,
+    "COMMUNITY": 12,
+    "DOCUMENT": 39,
+    "KNOWLEDGE": 179
+  },
+  "limitations": [
+    "Single-company, single-quarter validation only.",
+    "The retrieval benchmark is an in-domain functional smoke test, not a general QA accuracy estimate.",
+    "Community nodes are candidate retrieval structures and are not causal relations.",
+    "No GFM training, downstream G-Reasoner evaluation, or delisting prediction is included.",
+    "News spans the fiscal-period start through the SEC filing date; post-quarter records are context-only and excluded from current-quarter label training."
+  ],
+  "quality_checks": {
+    "passed": 25,
+    "total": 25
+  },
+  "representative_paths": [
+    "P01_FINANCIAL_RESULTS",
+    "P02_AZURE_GUIDANCE",
+    "P03_AZURE_AI_DEVELOPMENT",
+    "P04_OPENAI_PARTNERSHIP"
+  ],
+  "retrieval_benchmark": {
+    "hit_rate": 1.0,
+    "passed": 16,
+    "total": 16
+  },
+  "verification_status": "VERIFIED"
+}
