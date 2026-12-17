@@ -1,0 +1,13 @@
+{
+  "dataset_version": "microsoft_fy2025_q1_attribute_layer_v1.0",
+  "quarter_id": "MICROSOFT_FY2025_Q1",
+  "company_id": "COMPANY:MSFT",
+  "graph_as_of": "2024-10-31T23:59:59Z",
+  "inputs": {
+    "document_nodes": "04_统一文档层/document_nodes.jsonl",
+    "extraction_units": "04_统一文档层/extraction_units.jsonl",
+    "entity_nodes": "05_知识图谱层/entity_nodes.csv",
+    "event_nodes": "05_知识图谱层/event_nodes.csv"
+  },
+  "output_directory": "06_属性层"
+}

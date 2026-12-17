@@ -1,0 +1,52 @@
+{
+  "dataset_version": "microsoft_fy2025_q1_knowledge_layer_v1.0",
+  "quarter_id": "MICROSOFT_FY2025_Q1",
+  "graph_as_of": "2024-10-31T23:59:59Z",
+  "company_id": "COMPANY:MSFT",
+  "inputs": {
+    "document_nodes": "04_统一文档层/document_nodes.jsonl",
+    "extraction_units": "04_统一文档层/extraction_units.jsonl",
+    "legacy_news_candidates": "02_后续知识抽取/news_relation_candidates.csv"
+  },
+  "output_directory": "05_知识图谱层",
+  "method": {
+    "entity_linking": "case-insensitive longest-alias exact matching with overlap removal",
+    "event_extraction": "deterministic high-precision rules; news candidates are routing hints only",
+    "event_clustering": "event type + time window + non-Microsoft entity overlap or lexical similarity",
+    "chunks_are_graph_nodes": false,
+    "review_policy": "single-source, rumor-like, open-taxonomy or weakly supported events remain CANDIDATE_REVIEW"
+  },
+  "event_taxonomy": [
+    "FINANCIAL_RESULTS", "GUIDANCE_OUTLOOK", "PRODUCT_LAUNCH_OR_UPDATE",
+    "AI_PRODUCT_DEVELOPMENT", "SUPPLY_CHAIN_CHANGE", "TARIFF_OR_TRADE_IMPACT",
+    "REGULATORY_ACTION", "LITIGATION_OR_LEGAL_DISPUTE",
+    "SHARE_REPURCHASE_OR_CAPITAL_RETURN", "INVESTMENT_OR_CAPEX",
+    "PARTNERSHIP_OR_INTEGRATION", "EXECUTIVE_OR_GOVERNANCE_CHANGE",
+    "ACQUISITION_OR_DIVESTITURE", "SERVICE_OR_PLATFORM_POLICY_CHANGE",
+    "CYBERSECURITY_OR_PRIVACY", "WORKFORCE_CHANGE", "MARKET_EXPANSION_OR_EXIT",
+    "OTHER_MATERIAL_EVENT"
+  ],
+  "relation_schema": [
+    "MENTIONS", "EVIDENCES", "INVOLVES_COMPANY", "INVOLVES_ORGANIZATION",
+    "INVOLVES_PERSON", "INVOLVES_POLICY_OR_TECHNOLOGY", "AFFECTS_PRODUCT",
+    "AFFECTS_SEGMENT", "HAS_FINANCIAL_CONCEPT", "OCCURRED_IN_MARKET"
+  ],
+  "entity_types": [
+    "Company", "Organization", "Person", "Product", "BusinessSegment",
+    "Geography", "FinancialConcept", "PolicyOrTechnology"
+  ],
+  "clustering": {
+    "default_window_days": 14,
+    "financial_primary_period_key": "MICROSOFT_FY2025_Q1",
+    "minimum_lexical_jaccard": 0.18,
+    "minimum_lexical_jaccard_without_entity_overlap": 0.30
+  },
+  "quality_gates": {
+    "require_evidence_for_every_event": true,
+    "require_exact_evidence_offsets": true,
+    "require_company_edge_for_every_event": true,
+    "reject_future_available_time": true,
+    "reject_orphan_edges": true,
+    "legacy_candidates_promoted_without_validation": 0
+  }
+}
