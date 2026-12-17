@@ -1,0 +1,318 @@
+﻿node_id:ID,:LABEL,name,node_type,available_time,status,quarter_id
+COMM:TSLA:Q4:AI_ROBOTICS,COMMUNITY,AI compute and Optimus,DisclosureCommunity,2026-01-24T09:27:01Z,DETERMINISTIC_TOPIC_COMMUNITY,TESLA_FY2025_Q4
+COMM:TSLA:Q4:AUTONOMY,COMMUNITY,"FSD, autonomy and Robotaxi",DisclosureCommunity,2026-01-23T05:43:59Z,DETERMINISTIC_TOPIC_COMMUNITY,TESLA_FY2025_Q4
+COMM:TSLA:Q4:COMPETITION,COMMUNITY,"Markets, trade and competition",DisclosureCommunity,2026-01-27T08:14:14Z,DETERMINISTIC_TOPIC_COMMUNITY,TESLA_FY2025_Q4
+COMM:TSLA:Q4:DELIVERIES,COMMUNITY,Vehicle production and deliveries,DisclosureCommunity,2026-01-02T14:11:36Z,DETERMINISTIC_TOPIC_COMMUNITY,TESLA_FY2025_Q4
+COMM:TSLA:Q4:ENERGY,COMMUNITY,Energy generation and storage,DisclosureCommunity,2026-01-15T11:00:01Z,DETERMINISTIC_TOPIC_COMMUNITY,TESLA_FY2025_Q4
+COMM:TSLA:Q4:FINANCIAL,COMMUNITY,Financial performance and capital,DisclosureCommunity,2026-01-29T01:59:58Z,DETERMINISTIC_TOPIC_COMMUNITY,TESLA_FY2025_Q4
+COMM:TSLA:Q4:LEGAL,COMMUNITY,Litigation and governance,DisclosureCommunity,2026-01-12T13:31:43Z,DETERMINISTIC_TOPIC_COMMUNITY,TESLA_FY2025_Q4
+COMM:TSLA:Q4:PRICING,COMMUNITY,"Pricing, incentives and demand",DisclosureCommunity,2025-12-25T07:31:00Z,DETERMINISTIC_TOPIC_COMMUNITY,TESLA_FY2025_Q4
+COMM:TSLA:Q4:PRODUCTS,COMMUNITY,Vehicles and product roadmap,DisclosureCommunity,2025-12-30T11:27:28Z,DETERMINISTIC_TOPIC_COMMUNITY,TESLA_FY2025_Q4
+COMM:TSLA:Q4:SAFETY,COMMUNITY,"Safety, recalls and regulation",DisclosureCommunity,2025-12-26T14:02:07Z,DETERMINISTIC_TOPIC_COMMUNITY,TESLA_FY2025_Q4
+DOC:TSLA:FY2025Q4:10K,DOCUMENT,Tesla 10-K for FY2025 Q4,FinancialReportDocument,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+DOC:TSLA:FY2025Q4:ECC,DOCUMENT,Tesla FY2025 Q4 Earnings Call,EarningsCallDocument,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+NEWS:TSLA:20251009:9d5587b07386,DOCUMENT,Tesla's New Cheaper Model Y Is Already Beat on Price By One of Our Favorite EVs,NewsDocument,2025-10-09T00:08:48Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251010:59dbeffaa092,DOCUMENT,"-Tesla launches $5 bln capital raise, tapping in on share surge",NewsDocument,2025-10-10T00:01:04Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251128:69d989ee2924,DOCUMENT,Tesla FSD News from Around the World — 9 Updates,NewsDocument,2025-11-28T20:17:10Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251128:e532c22b3d53,DOCUMENT,Tesla loses some AI staff to a new robotics startup,NewsDocument,2025-11-28T23:51:41Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251129:adb13213e3fd,DOCUMENT,Tesla Ramping Up Model Y Production In Germany,NewsDocument,2025-11-29T04:58:33Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251130:abb50a80eab5,DOCUMENT,The List of Analysts Who Think Tesla Will Benefit Immensely From Robotaxis Keeps Growing,NewsDocument,2025-11-30T02:05:00Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251203:7b38691bab6a,DOCUMENT,Ford Just Reported an Absolute Collapse in Its EV Sales. That Could Be a Key Warning for Tesla Stock.,NewsDocument,2025-12-03T21:49:13Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251203:9155294c2356,DOCUMENT,Tesla stock gains following good news from key region,NewsDocument,2025-12-03T23:03:00Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251205:ea4e8a6dac2e,DOCUMENT,Zeekr outsells sister brand Volvo as it triples sales with Tesla Model Y rival,NewsDocument,2025-12-05T01:31:18Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251212:a7f1bc2a05e3,DOCUMENT,"Gene Munster Predicts Tesla Deliveries Will Miss Expectations Next Year, Says Waymo To Hit 1 Million Rides Per Week Mark",NewsDocument,2025-12-12T09:59:50Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251212:ef5c4f5ff685,DOCUMENT,"As Tesla Gets Ready to Remove Its Robotaxi Safety Drivers and Launch New FSD Model, Should You Buy TSLA Stock Here?",NewsDocument,2025-12-12T17:05:32Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251212:ca1bdfe1a33f,DOCUMENT,Elon Musk’s brother unloads $25 million in Tesla (TSLA) stock as price surges past $450,NewsDocument,2025-12-12T17:33:34Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251213:686a4535e107,DOCUMENT,Tesla is offering a barrage of deals as it races to avoid another annual sales decline,NewsDocument,2025-12-13T08:01:01Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251215:cbb9e2d9fc4f,DOCUMENT,Tesla Is Finally Letting Robotaxis Drive Solo In Austin. Now Comes The Hard Part,NewsDocument,2025-12-15T08:43:50Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251215:7e8a6e0dd379,DOCUMENT,Tesla Deploys Robotaxis With Nobody In Them. Are They Unsupervised?,NewsDocument,2025-12-15T13:00:00Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251215:c742dde60dbb,DOCUMENT,SPIE signs a European framework agreement with Tesla for the deployment of battery energy storage systems (BESS),NewsDocument,2025-12-15T13:36:00Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251216:a472589e4f5c,DOCUMENT,Elon Musk's Net Worth Soars To $677 Billion Ahead of SpaceX's IPO: Tesla CEO Now Closer To Becoming World's First Trillionaire,NewsDocument,2025-12-16T09:06:11Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251216:ff14b4d01343,DOCUMENT,Tesla Rival Xpeng Receives Level 3 Autonomous Testing Permit Amid Planned Robotaxi Push: Report,NewsDocument,2025-12-16T10:08:27Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251216:586d53f977b0,DOCUMENT,"Robotaxis in 2025: Waymo plots global expansion as Zoox, Tesla roll to the starting line",NewsDocument,2025-12-16T12:00:01Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251217:3e8431b64f33,DOCUMENT,Why Tesla's Q4 sales may dissappoint - And why the stock doesn't care,NewsDocument,2025-12-17T07:55:24Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251217:875c76d2bc55,DOCUMENT,Tesla Stock Hits Record High After a Year as Robotaxi and AI Renew Investor Confidence,NewsDocument,2025-12-17T12:10:45Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251217:0ae1745ec6a5,DOCUMENT,"Unemployment rate rises, Tesla's 2025 turnaround, Siri's AI upgrade and more in Morning Squawk",NewsDocument,2025-12-17T13:10:50Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251218:3a054f887f3c,DOCUMENT,"BYD reaches 15 million NEV production milestone, surpassing Tesla and Volkswagen cumulative EV production",NewsDocument,2025-12-18T04:09:50Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251218:01476ae291dd,DOCUMENT,Ron DeSantis Thinks F-150 Lightning Production Scrap Could Benefit Tesla Cybertruck — JerryRigEverything Says Ford Sold '2X' More Trucks,NewsDocument,2025-12-18T09:24:10Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251218:a118b521ecca,DOCUMENT,Tesla's U.S. Sales Are On Track For A Very Bad 2025,NewsDocument,2025-12-18T14:00:13Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251219:95188ac78b86,DOCUMENT,Tesla drivers turn to escape tools — and even new cars — over fears of being trapped inside,NewsDocument,2025-12-19T08:50:22Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251219:6ceb5e54df15,DOCUMENT,"Italy closes probes into BYD, Tesla, Stellantis, and Volkswagen: check details",NewsDocument,2025-12-19T11:35:20Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251220:0e387daa778a,DOCUMENT,Elon Musk Wins Appeal As Delaware Supreme Court Restores 2018 Tesla Pay Package Now Worth $139 Billion: 'Vindicated',NewsDocument,2025-12-20T04:31:33Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251220:738db96ad9a6,DOCUMENT,Big win for Elon Musk: Delaware top court restores record $55 billion Tesla pay package; overturns 2024 ruling,NewsDocument,2025-12-20T05:56:08Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251220:05170936b991,DOCUMENT,Delaware Supreme Court Restores Elon Musk’s $55 Billion Tesla Pay Deal,NewsDocument,2025-12-20T08:41:07Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251221:5d79a017571d,DOCUMENT,"Elon Musk Nears Historic Milestone, Tesla Pay Ruling Pushes Net Worth Close To $750 Billion",NewsDocument,2025-12-21T04:33:44Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251221:8fd40edd2c17,DOCUMENT,Elon Musk becomes first person worth $700 billion after Tesla pay deal ruling,NewsDocument,2025-12-21T04:53:29Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251221:99f1cfedeb20,DOCUMENT,"Tesla has registered more than 1,000 new vehicles for its 'Robotaxi' fleet in California in just a few months",NewsDocument,2025-12-21T11:01:02Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251222:6be632822555,DOCUMENT,Tesla Model Y Standard review – less is more for Tesla’s cut-price SUV,NewsDocument,2025-12-22T09:28:49Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251222:10dd1e088d7c,DOCUMENT,"Tesla HEPA Filter In Model Y Removes 99.97% Pollutants, Sets New Standard for In-Car Air Purification, Elon Musk’s Company Shares Video (Watch Here)",NewsDocument,2025-12-22T11:29:06Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251223:d782c6441da6,DOCUMENT,Tesla Faces Sharp Decline in EU Sales,NewsDocument,2025-12-23T04:34:29Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251223:5ede8a838e25,DOCUMENT,"Tesla's EU sales plummet 34% in November amid Chinese competition, political backlash",NewsDocument,2025-12-23T09:08:58Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251223:529faf8134bc,DOCUMENT,Elon Musk-Led Tesla's European Decline Continues With November Sales Down Almost 12% — BYD Surges Ahead,NewsDocument,2025-12-23T09:32:14Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251225:f3340e39a80e,DOCUMENT,"Tesla is offering a S$5,000 incentive for customers who order and collect their new Tesla by the end of 2025",NewsDocument,2025-12-25T05:16:00Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251225:60023b35ed73,DOCUMENT,"£5,000 invested in Tesla shares at the start of 2025 is now worth...",NewsDocument,2025-12-25T07:31:00Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251225:718af2a4be7b,DOCUMENT,"After self-driving tech, Elon Musk's Tesla is under investigation over ‘door problems’",NewsDocument,2025-12-25T11:13:38Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251226:ed7f850b9461,DOCUMENT,"What’s cheaper than Nvidia stock as we move into 2026? Tesla, Alphabet, Micron?",NewsDocument,2025-12-26T06:21:00Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251226:9bc1e69f8e48,DOCUMENT,Tesla Model 3 sedans face federal safety probe over hidden emergency releases,NewsDocument,2025-12-26T14:02:07Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251228:82a27362d899,DOCUMENT,"As Tesla Faces a New Investigation Over Door Safety, How Should You Play TSLA Stock Heading into 2026?",NewsDocument,2025-12-28T14:00:01Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251229:0cda88c34dfe,DOCUMENT,BYD on track to surpass Tesla in global EV sales,NewsDocument,2025-12-29T05:08:15Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251229:26d5764904a5,DOCUMENT,"GM's record stock performance beats Tesla, Ford and other automakers in 2025",NewsDocument,2025-12-29T13:25:28Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251229:b46a11c2c123,DOCUMENT,"Tesla’s US$2.9 billion battery deal collapses to $7,386",NewsDocument,2025-12-29T15:16:00Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251230:0a3000c04d6b,DOCUMENT,"Tesla Malaysia has delivered over 6,900 EVs in 2025, Model 3 is Malaysia’s #1 electric sedan",NewsDocument,2025-12-30T11:27:28Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251230:c71b88cbcedf,DOCUMENT,"Tesla Quarterly Deliveries Seen Falling As Lack of Tax Credits, Competition Sap Demand",NewsDocument,2025-12-30T12:30:12Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251230:74bbe323ef22,DOCUMENT,How China's BYD dethrones Tesla in EV sales?,NewsDocument,2025-12-30T13:56:00Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20251231:f75e8552ed95,DOCUMENT,Why Did Tesla Publish Wall St. Delivery Estimates?,NewsDocument,2025-12-31T04:58:58Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20260102:2cb066292b77,DOCUMENT,Tesla sales fall for the second year in a row,NewsDocument,2026-01-02T14:11:36Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20260102:16b6c49ac045,DOCUMENT,"Tesla reports 418,227 deliveries for the fourth quarter, down 16%",NewsDocument,2026-01-02T14:18:28Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20260102:e98c90f362de,DOCUMENT,The world has a new EV king. It’s not Tesla,NewsDocument,2026-01-02T14:21:52Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20260112:ac84ec66d52c,DOCUMENT,Tesla hit with another lawsuit over 'defective' door handles,NewsDocument,2026-01-12T13:31:43Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20260115:988423c04b3b,DOCUMENT,Automakers like Ford and GM are jumping into a whole new business where Tesla is a serious player,NewsDocument,2026-01-15T11:00:01Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20260120:47f2793c8fbb,DOCUMENT,Elon Musk said automakers don't want to license Tesla FSD. We're starting to see why.,NewsDocument,2026-01-20T11:00:02Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20260123:37c48ef5ac2f,DOCUMENT,Elon Musk says subscription prices for Full Self-Driving mode are going up as Tesla kills Autopilot,NewsDocument,2026-01-23T05:43:59Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20260124:a55ee411a877,DOCUMENT,Tesla plans to start training Optimus at its Austin factory,NewsDocument,2026-01-24T09:27:01Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+NEWS:TSLA:20260127:cc19350a0a98,DOCUMENT,EU car sales grow 1.8% in 2025 with electric cars surging but Tesla loses market share – business live,NewsDocument,2026-01-27T08:14:14Z,FINAL_HIGH_PRECISION_SELECTED,TESLA_FY2025_Q4
+COMPANY:TSLA,KNOWLEDGE,"Tesla, Inc.",Company,2025-10-09T00:08:48Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+PERSON:ELON_MUSK,KNOWLEDGE,Elon Musk,Person,2025-10-10T00:01:04Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+PERSON:VAIBHAV_TANEJA,KNOWLEDGE,Vaibhav Taneja,Person,2025-12-28T14:00:01Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+PERSON:TRAVIS_AXELROD,KNOWLEDGE,Travis Axelrod,Person,2026-01-29T01:59:58Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+PERSON:ASHOK_ELLUSWAMY,KNOWLEDGE,Ashok Elluswamy,Person,2025-12-15T13:00:00Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+PRODUCT:MODEL_3,KNOWLEDGE,Model 3,Product,2025-10-09T00:08:48Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+PRODUCT:MODEL_Y,KNOWLEDGE,Model Y,Product,2025-10-09T00:08:48Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+PRODUCT:MODEL_S,KNOWLEDGE,Model S,Product,2025-12-22T11:29:06Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+PRODUCT:MODEL_X,KNOWLEDGE,Model X,Product,2025-12-22T11:29:06Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+PRODUCT:CYBERTRUCK,KNOWLEDGE,Cybertruck,Product,2025-10-10T00:01:04Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+PRODUCT:SEMI,KNOWLEDGE,Tesla Semi,Product,2025-10-10T00:01:04Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+PRODUCT:CYBERCAB,KNOWLEDGE,Cybercab,Product,2025-11-30T02:05:00Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+PRODUCT:ROBOTAXI,KNOWLEDGE,Robotaxi,Product,2025-11-28T20:17:10Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+PRODUCT:OPTIMUS,KNOWLEDGE,Optimus,Product,2025-11-28T23:51:41Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+PRODUCT:MEGAPACK,KNOWLEDGE,Megapack,Product,2025-12-03T21:49:13Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+PRODUCT:POWERWALL,KNOWLEDGE,Powerwall,Product,2026-01-15T11:00:01Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+TECH:FSD,KNOWLEDGE,Full Self-Driving,PolicyOrTechnology,2025-10-09T00:08:48Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+TECH:AUTOPILOT,KNOWLEDGE,Autopilot,PolicyOrTechnology,2025-10-09T00:08:48Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+TECH:AI,KNOWLEDGE,Artificial intelligence,PolicyOrTechnology,2025-11-28T23:51:41Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+TECH:4680,KNOWLEDGE,4680 battery cell,PolicyOrTechnology,2025-12-29T15:16:00Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+SEGMENT:AUTOMOTIVE,KNOWLEDGE,Automotive,BusinessSegment,2025-10-09T00:08:48Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+SEGMENT:ENERGY,KNOWLEDGE,Energy generation and storage,BusinessSegment,2025-12-03T21:49:13Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+SEGMENT:SERVICES,KNOWLEDGE,Services and other,BusinessSegment,2026-01-29T00:00:00Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+ORG:NHTSA,KNOWLEDGE,NHTSA,Organization,2025-11-28T20:17:10Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+ORG:SEC,KNOWLEDGE,SEC,Organization,2025-12-12T17:33:34Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+ORG:EU,KNOWLEDGE,European Union,Organization,2025-12-20T05:56:08Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+ORG:BYD,KNOWLEDGE,BYD,Company,2025-12-03T23:03:00Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+ORG:PANASONIC,KNOWLEDGE,Panasonic,Company,2026-01-29T00:00:00Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+ORG:CATL,KNOWLEDGE,CATL,Company,2026-01-15T11:00:01Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+GEO:UNITED_STATES,KNOWLEDGE,United States,Geography,2025-10-09T00:08:48Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+GEO:CHINA,KNOWLEDGE,China,Geography,2025-11-29T04:58:33Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+GEO:EUROPE,KNOWLEDGE,Europe,Geography,2025-11-28T20:17:10Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+GEO:TEXAS,KNOWLEDGE,Texas,Geography,2025-10-09T00:08:48Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+GEO:CALIFORNIA,KNOWLEDGE,California,Geography,2025-10-09T00:08:48Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+GEO:GERMANY,KNOWLEDGE,Germany,Geography,2025-10-10T00:01:04Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+FIN:REVENUE,KNOWLEDGE,Revenue,FinancialConcept,2025-10-09T00:08:48Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+FIN:GROSS_MARGIN,KNOWLEDGE,Gross margin,FinancialConcept,2025-12-03T21:49:13Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+FIN:NET_INCOME,KNOWLEDGE,Net income,FinancialConcept,2025-11-30T02:05:00Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+FIN:FREE_CASH_FLOW,KNOWLEDGE,Free cash flow,FinancialConcept,2025-12-12T17:05:32Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+FIN:CAPEX,KNOWLEDGE,Capital expenditures,FinancialConcept,2025-12-12T17:05:32Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+FIN:REGULATORY_CREDITS,KNOWLEDGE,Automotive regulatory credits,FinancialConcept,2026-01-29T00:00:00Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+POLICY:EV_TAX_CREDIT,KNOWLEDGE,U.S. EV tax credit,PolicyOrTechnology,2025-10-09T00:08:48Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+POLICY:TARIFFS,KNOWLEDGE,Tariffs and trade policy,PolicyOrTechnology,2025-11-29T04:58:33Z,CANONICAL_LINKED_ENTITY,TESLA_FY2025_Q4
+EVENT:TSLA:ab3970ad2235d7a829e5,KNOWLEDGE,"Recall Or Safety: includes sales of used vehicles, non-warranty maintenance services and collision, paid Supercha",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:17b1b0ea219048a2fa2a,KNOWLEDGE,Guidance Outlook: We expect this service will open access to an expanded customer base as modes of transportation,Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:b096d11d5710a167d023,KNOWLEDGE,"Recall Or Safety: collision, paid Supercharging sessions, automotive insurance",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:c18e49d32caf1734ec19,KNOWLEDGE,"Capacity Or Manufacturing Change: other things, increase utilization of existing generation and transmission capacity, resulting ",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:3a2ae2597d29e1f60eb9,KNOWLEDGE,Recall Or Safety: The performance and safety systems of our vehicles and their battery packs utilize sophisticate,Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:3cb8093930557c992ffe,KNOWLEDGE,"Recall Or Safety: the driver is responsible for remaining fully engaged in the driving operation, these systems p",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:06b3c39bbbdb224afa05,KNOWLEDGE,Capacity Or Manufacturing Change: increase our AI training compute capacity.,Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:9a1e861ff22dbd14fa54,KNOWLEDGE,"Recall Or Safety: Our team has significant experience in computer-aided design as well as durability, strength an",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:bd28be8c2cc7407f175a,KNOWLEDGE,Price Or Demand Change: We continue to monitor and increase our network of Tesla Superchargers in anticipation of futur,Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:ae734799c4f2535d8bd3,KNOWLEDGE,"Production Delivery Change: Generally, we continue to expand production capacity at our existing facilities, and strive to ",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:78d993750462ec33c58e,KNOWLEDGE,"Capacity Or Manufacturing Change: Internationally, we also have manufacturing facilities in China and Germany, which allows us to",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:5c01b85886d8ec0e017b,KNOWLEDGE,Energy Storage Expansion: standalone energy storage technology is eligible for a tax credit between 6% and 50% of qualifi,Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:3c80ee8c93a04fb70a6f,KNOWLEDGE,Guidance Outlook: Our current vehicles fully comply and we expect that our,Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:4cb8e36295b91cf8b766,KNOWLEDGE,Litigation Or Legal Dispute: Some automobile dealer trade associations have both challenged the legality of our operations i,Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:9e03c9177574a05bf0e4,KNOWLEDGE,"Guidance Outlook: We expect such challenges to continue, and we intend",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:e2f0b9434948021d1b6a,KNOWLEDGE,Litigation Or Legal Dispute: tomobile dealer trade associations have both challenged the legality of our operations in court,Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:e0b89ade8c2e91a03a93,KNOWLEDGE,Guidance Outlook: The worldwide automotive market is highly competitive and we expect it will become even more co,Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:5bb6f11139c6793a5ec6,KNOWLEDGE,"Guidance Outlook: expect our Robotaxi service to compete in this developing market, along with traditional ride-h",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:c58e06869868e787b29e,KNOWLEDGE,Product Launch Or Update: We also have previously experienced and may in the future experience launch and,Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:b008ba36cedb7e6383b4,KNOWLEDGE,Production Delivery Change: Any delay or other complication in ramping the production of our current products or the develo,Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:baa654bf59b6f8666bdb,KNOWLEDGE,"Production Delivery Change: Our ability to increase production of our vehicles and energy products on a sustained basis, ma",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:8f9359afecfbf343b626,KNOWLEDGE,"Production Delivery Change: Likewise, as we ramp our energy products, we are working to substantially increase our producti",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:f409da9da32443c5438d,KNOWLEDGE,"Litigation Or Legal Dispute: cyber-attacks or other security incidents, which could result in data breaches, intellectual pr",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:ad00cdb8abe2aa365ff3,KNOWLEDGE,"Litigation Or Legal Dispute: comply with applicable data breach notification laws, subject us to time consuming, distracting",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:2260d492299c5076a521,KNOWLEDGE,Regulatory Or Policy Action: vulnerabilities in the security of our products through our security vulnerability reporting po,Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:f210c5a0f35021d55d7d,KNOWLEDGE,Litigation Or Legal Dispute: income as a result of gains (losses) on the settlement and the re-measurement of monetary asset,Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:a33374bd3b607fe0b73a,KNOWLEDGE,"Production Delivery Change: pace at which we continue to design, develop and manufacture new products and increase producti",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:8449f568fdf8e7b829cc,KNOWLEDGE,"Financial Results: 2025, our net income attributable to common stockholders was $3.",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:464f78675df19b6fd85e,KNOWLEDGE,"Autonomous Driving Rollout: expand and refine our Robotaxi service after its June 2025 launch, capitalizing on our AI inves",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:6783e98cabf980c25a65,KNOWLEDGE,"Product Launch Or Update: In 2025, we completed the refresh of our vehicle lineup with the launch of the new Model Y and ",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:660d29192057dc8d4996,KNOWLEDGE,"Product Launch Or Update: In addition, we believe the launch of our",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:c218b40fd8f591eab4d8,KNOWLEDGE,"Autonomous Driving Rollout: In tandem with the launch of our Robotaxi business, we are focused on",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:1631728efb3d8026008e,KNOWLEDGE,"Supply Chain Change: For instance, import tariffs by the US government and the provisions of the OBBBA could signifi",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:0bb462815e7bfc8204c6,KNOWLEDGE,"Financial Results: Automotive regulatory credits revenue decreased $770 million, or 28%, in the year ended Decembe",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:c7c38cf41d450e75bc8b,KNOWLEDGE,"Financial Results: Energy generation and storage segment revenue 12,771 10,086 6,035 2,685 27 % 4,051 67 %",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:9016babd20adac5b6cf3,KNOWLEDGE,"Financial Results: Total gross profit $ 17,094 $ 17,450 $ 17,660",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:d930f39a963fdff84ec0,KNOWLEDGE,"Financial Results: Gross profit total automotive $ 12,361 $ 14,197 $ 16,030",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:60256af561b70ef5a598,KNOWLEDGE,"Energy Storage Expansion: a decrease in average cost per unit for Megapack and Powerwall from lower raw material costs, l",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:c27eb26a947fc939c788,KNOWLEDGE,"Energy Storage Expansion: compared to the year ended December 31, 2024, primarily from increases in Megapack and Powerwal",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:aad3e494f5ed4d22f7c5,KNOWLEDGE,"Executive Or Governance Change: employee and labor costs, including professional services, a $235 million increase in stock-bas",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:ae14d1c4753057d4d90b,KNOWLEDGE,Executive Or Governance Change: and technologies and an increase in stock-based compensation of $500 million.,Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:b1a431cc7a8e243f8dce,KNOWLEDGE,"Workforce Change: As a result, we recognized $583 million of employee termination expenses in Restructuring and o",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:99563dbca26609c60444,KNOWLEDGE,"Capital Allocation Or Financing: Net cash provided by financing activities $ 1,139 $ 3,853 $ 2,589",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:e73a1b7677e241fe3160,KNOWLEDGE,Capital Allocation Or Financing: of debt and a $158 million decrease in proceeds from issuances of debt.,Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:42b984fd45513c3e6d5a,KNOWLEDGE,Capital Allocation Or Financing: Net cash flows from financing activities decreased by $2.,Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:a364c0c00464d1b5cad5,KNOWLEDGE,"Executive Or Governance Change: For the year ended December 31, 2025, the Company recorded stock-based compensation expense of ",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:7d3f3f90705bbd3e6b39,KNOWLEDGE,"Executive Or Governance Change: As of December 31, 2025, the Company had unrecognized stock-based compensation expense of $10.",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:b1996f26ce1874cc3660,KNOWLEDGE,"Capital Allocation Or Financing: As of December 31, 2025 and 2024, we had current net financing receivables of $247 million and ",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:323098195c8684ec40c1,KNOWLEDGE,"Capital Allocation Or Financing: As of December 31, 2025 and 2024, we had current net financing receivables of $38 million and $",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:49a5e5cdc32cfb14bb29,KNOWLEDGE,Capacity Or Manufacturing Change: credits of up to $195 million in consideration of capital investment and hiring targets that we,Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:5375bc7a5dbecdbb6298,KNOWLEDGE,"Executive Or Governance Change: match 50% of each employee’s contributions up to a maximum of 6% (capped at $3,000) of the empl",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:cdd21e07a3f64c3c4871,KNOWLEDGE,"Executive Or Governance Change: elect to contribute up to 90% of their eligible compensation, subject to certain limitations.",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:ee674a782aa89a62e53e,KNOWLEDGE,Partnership Or Integration: The RCF Credit Agreement contains two optional one-year extensions and has a total commitment o,Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:42ac9ea9f8b5caee7378,KNOWLEDGE,"Partnership Or Integration: 99%, as applicable under the terms of the agreement.",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:8104e5e73162ddd6ce6b,KNOWLEDGE,"Partnership Or Integration: In January 2026, the Company entered into an agreement with xAI to invest approximately $2 bill",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:b1a431cc7a8e243f8dce,KNOWLEDGE,"Workforce Change: As a result, we recognized $583 million of employee termination expenses in Restructuring and o",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:ce5c0124c990f4dea972,KNOWLEDGE,"Regulatory Or Policy Action: transactions policy (the “RPT Policy”), Tesla entered into an agreement to invest approximately",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:68f99a0b46673f4241dc,KNOWLEDGE,"Regulatory Or Policy Action: cy (the “RPT Policy”), Tesla entered into an agreement to invest approximately $2 billion to ac",Event,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:65f21d4121dd191c2b8d,KNOWLEDGE,"Recall Or Safety: And obviously, along that way, we're going to keep improving safety, driving down the cost of g",Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:d6d8b0e452757637aeb2,KNOWLEDGE,"Guidance Outlook: And so if you're interested in buying a Model S and X, now would be the time to order it becaus",Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:eea00e19211c41695494,KNOWLEDGE,Production Delivery Change: But we're going to take the Model S and X production space in our Fremont factory and convert t,Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:463eb3a594274a7547b7,KNOWLEDGE,"Guidance Outlook: But nonetheless, even if it is city by city, state by state, we expect to be in, I don't know, ",Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:52da8b13b656c4916cc1,KNOWLEDGE,"Guidance Outlook: And we expect to have fully autonomous vehicles in probably, I don't know, somewhere between a ",Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:3b4e9822d77845c729cc,KNOWLEDGE,Guidance Outlook: And we're building more manufacturing capacity and expect that energy will have very high growt,Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:306da0c67c9d25025089,KNOWLEDGE,"Guidance Outlook: , state by state, we expect to be in, I don't know, thousands of cities, dozens of major cities",Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:8957ec9d314ccd105aca,KNOWLEDGE,"Financial Results: On the energy front, we achieved yet another record in terms of gross profit for the quarter an",Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:b39fa9502ff231eac45a,KNOWLEDGE,"Financial Results: The automotive gross profit was flat sequentially despite 16% lower deliveries, primarily due t",Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:e17feb1c40816553cb03,KNOWLEDGE,Financial Results: of gross profit for the quarter and ended the year with nearly $12.,Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:242e9716a11f40055e41,KNOWLEDGE,"Workforce Change: 8%, primarily from higher employee related costs for service centers as we start preparing for ",Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:43fc1cfa6139650b78b8,KNOWLEDGE,"Financial Results: On the free cash flow front, we ended up at $1.",Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:8c9cf4979a32d83045f3,KNOWLEDGE,"Financial Results: Net income was negatively impacted from mark-to-market charges on a Bitcoin holding, which depr",Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:de91b009e0fff96cab18,KNOWLEDGE,"Autonomous Driving Rollout: And over 90% of vehicle miles traveled are with 2 or less passengers now, which is why we desig",Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:11bed09e425141b5d0a4,KNOWLEDGE,"Autonomous Driving Rollout: It's -- the point that Lars made, which is that 90% of miles driven are with 1 or 2 passengers ",Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:878ca6a4277a79825a6d,KNOWLEDGE,Product Launch Or Update: Are there still plans to launch new models to address different price segments and vehicle type,Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:92c69715d388f5a05bb9,KNOWLEDGE,"Autonomous Driving Rollout: This new autonomous market, you have to start thinking about us as moving to providing Transpor",Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:eb9d1edfb4a2aa4de837,KNOWLEDGE,"Autonomous Driving Rollout: So with that in mind, we're going to move on to the next question, which is what is the current",Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:dbf55f767100dfdfd27a,KNOWLEDGE,Recall Or Safety: The safety and performance of the most recent models -- is it the safety and performance of the,Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:43dfb986284ef845b6a9,KNOWLEDGE,Recall Or Safety: One is like learn as much as possible from the fleet with the safety monitors.,Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:e4f18bf985d831ff04b8,KNOWLEDGE,Price Or Demand Change: We're using our vast network of charging and service centers that really only Tesla has in this,Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:1736578db60acb9c1657,KNOWLEDGE,Autonomous Driving Rollout: When is FSD going to be 100% unsupervised?,Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:4a7d2a9b8a235bc4cf42,KNOWLEDGE,Recall Or Safety: So -- and we're also just being paranoid about safety.,Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:4feb4964154dc8cd8046,KNOWLEDGE,"Recall Or Safety: I mean, we obviously have cars operating with no one in them and no safety monitor and no follo",Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:39fd221abf8ea0d633e3,KNOWLEDGE,Product Launch Or Update: And that's what enabled us to launch the unsupervised service in Austin.,Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:0d512d0fa1896d581f75,KNOWLEDGE,"Capacity Or Manufacturing Change: On top of it, we're -- just keep in mind that we're not -- none of these numbers, which I share",Event,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+EVENT:TSLA:35af294e573fa796fc79,KNOWLEDGE,"Product Launch Or Update: With these two EV SUV s now available for less than $42,000, how does the Tesla Model Y RWD Sta",Event,2025-10-09T00:08:48Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:ca632ffa1015f07b61b0,KNOWLEDGE,"Product Launch Or Update: The company also plans to launch new lines of vehicles, including a semi-truck called the Tesla",Event,2025-10-10T00:01:04Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:7508b570f8523a018d1a,KNOWLEDGE,"Executive Or Governance Change: With a market capitalization now around $465 billion, it became the world's biggest car company",Event,2025-10-10T00:01:04Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:0e492f8a916942b02604,KNOWLEDGE,"Autonomous Driving Rollout: Naturally, it’s not the latest iteration of FSD (because how could it be), but last month the U",Event,2025-11-28T20:17:10Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:bbbaf19d7645fde3049c,KNOWLEDGE,"Guidance Outlook: com/IHVywLMyTd — Sawyer Merritt (@SawyerMerritt) November 25, 2025 Notably, the 11th tranche of",Event,2025-11-28T20:17:10Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:0dfd644cb72403d55e6f,KNOWLEDGE,Financial Results: Here are a few of them: Cathie Wood of Ark Invest estimates that 90% of Tesla's enterprise valu,Event,2025-11-30T02:05:00Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:3dcc9747d6b339163339,KNOWLEDGE,Guidance Outlook: Cantor Fitzgerald's Andres Sheppard believes Tesla is on track with its autonomous Cybercab pro,Event,2025-11-30T02:05:00Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:09e35b96d35b3fe8352b,KNOWLEDGE,"Recall Or Safety: 2%, that strength couldn’t come close to offsetting a stunning 61% crash in all-electric sales ",Event,2025-12-03T21:49:13Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:4f69ca92747e499aaed0,KNOWLEDGE,"Executive Or Governance Change: Also, the company is under the spotlight due to scrutiny over Musk’s massive $1 trillion compen",Event,2025-12-03T21:49:13Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:9b5f7a9cf82c966fc61f,KNOWLEDGE,Financial Results: Tesla’s energy-storage division delivered a 44% annual revenue jump to $3.,Event,2025-12-03T21:49:13Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:bfcc2a5cae88af4c4a21,KNOWLEDGE,"Production Delivery Change: In early October, Tesla reported record deliveries of 497,099 vehicles in the third quarter on ",Event,2025-12-03T21:49:13Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:1927c3beae4eac7d7e93,KNOWLEDGE,Guidance Outlook: ” Tesla already trades above its average price target of $385.,Event,2025-12-03T21:49:13Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:23e7aa71060ebcb7bb67,KNOWLEDGE,Guidance Outlook: The firm expects the overall market to shrink by 3% to 5% next year.,Event,2025-12-03T23:03:00Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:45d242418937a93e097d,KNOWLEDGE,"Production Delivery Change: Fellow Geely-owned premium brands Polestar and Lotus have delivered 2189 and 60 vehicles, respe",Event,2025-12-05T01:31:18Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:37f6f235ac46ea19ee48,KNOWLEDGE,"Product Launch Or Update: October 2025 saw the official launch of the 7X, the brand’s Tesla Model Y-rivalling SUV launche",Event,2025-12-05T01:31:18Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:00fcf07c7f69b8748a3e,KNOWLEDGE,"Guidance Outlook: While not expected to add significant volume, it will enter an increasingly competitive segment",Event,2025-12-05T01:31:18Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:169a8b080b194890f6ab,KNOWLEDGE,"Autonomous Driving Rollout: Tesla Driverless Robotaxi In Five Cities, Waymo To Hit 1 Million Rides Per Week The investor pr",Event,2025-12-12T09:59:50Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:942c88445f5708eda698,KNOWLEDGE,"Production Delivery Change: TSLA stock is up roughly 11% year-to-date (YTD) , clawing back April slumps sparked by soft del",Event,2025-12-12T17:05:32Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:749a45a772fa5cd54d4a,KNOWLEDGE,"Recall Or Safety: Removing safety drivers would help Tesla catch up to competitors, like Waymo, which already has",Event,2025-12-12T17:05:32Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:be4067a8a80e574e38d0,KNOWLEDGE,"Capital Allocation Or Financing: 24 billion, capital expenditure was significantly lower at $2.",Event,2025-12-12T17:05:32Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:f5bd4932752a22655f47,KNOWLEDGE,"Guidance Outlook: Their analyst, Andrew Percoco, praised Tesla’s FSD and robotics progress but trimmed delivery f",Event,2025-12-12T17:05:32Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:76e9685e01bccc661310,KNOWLEDGE,"Financial Results: In short, owning Tesla’s stock right now is a bet that Tesla can ~6-10x earnings in the next ye",Event,2025-12-12T17:33:34Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:080a374e97f587625d28,KNOWLEDGE,Product Launch Or Update: Tesla is offering 0% APR financing for up to 72 months on select Model Y Standard purchases and,Event,2025-12-13T08:01:01Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:1adf627e57d163e4be1f,KNOWLEDGE,"Regulatory Or Policy Action: Tesla's US sales fell 35% between September and October after the tax credit disappeared, accor",Event,2025-12-13T08:01:01Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:37aefffd42844bbdb2e2,KNOWLEDGE,"Regulatory Or Policy Action: Since the human-supervised robotaxis rolled in Austin early this year, Tesla also reported seve",Event,2025-12-15T08:43:50Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:8cfe4876facf1a893498,KNOWLEDGE,Recall Or Safety: Waymo’s safety record is not perfect either.,Event,2025-12-15T08:43:50Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:2ed0e3486b7594880400,KNOWLEDGE,Autonomous Driving Rollout: comWhy Uber Picked The Lucid Gravity As Its Next-Gen RobotaxiHere's Waymo's New Autonomous Taxi,Event,2025-12-15T08:43:50Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:47ea5651af1e14afb0c4,KNOWLEDGE,Product Launch Or Update: Going unsupervised (and thus of course with no employee in the car) is the “big step” that Tesl,Event,2025-12-15T13:00:00Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:a8da156876d41faf157d,KNOWLEDGE,"Guidance Outlook: We know a few companies like Cruise did this, I expect all of them, including Waymo’s initial t",Event,2025-12-15T13:00:00Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:3c4158499f9137bc9b5c,KNOWLEDGE,"Executive Or Governance Change: Musk’s Trillion-Dollar Pay Package Even excluding his SpaceX holdings, Musk could still be in l",Event,2025-12-16T09:06:11Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:1c05c9eb12a1b7d86b71,KNOWLEDGE,"Financial Results: Xpeng's Robotaxi, Humanoid Robot Push Xpeng CEO and co-founder He Xiaopeng outlined during the ",Event,2025-12-16T10:08:27Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:9c576be228578c2938b3,KNOWLEDGE,Autonomous Driving Rollout: The company also said its autonomous tech had amassed 140 million driverless miles.,Event,2025-12-16T10:08:27Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:57a9e8990212c1c04582,KNOWLEDGE,"Autonomous Driving Rollout: felt fearful and 25% felt uncertain about autonomous vehicles, reflecting the same consumer ske",Event,2025-12-16T12:00:01Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:69d278ef5b6ae0a7b952,KNOWLEDGE,Product Launch Or Update: The company hasn't yet specified service launch timelines for those markets.,Event,2025-12-16T12:00:01Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:aef29cba8bacec2cb65d,KNOWLEDGE,"Financial Results: Alphabet doesn't break out Waymo's financials, but the company's ""Other Bets"" segment that incl",Event,2025-12-16T12:00:01Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:9e8c02f77ffc8332470c,KNOWLEDGE,Recall Or Safety: The company issued the recall as part of its efforts to hold itself to the highest safety stand,Event,2025-12-16T12:00:01Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:64550c41530452abcbbb,KNOWLEDGE,Regulatory Or Policy Action: The company issued a software recall in March for some of its test fleet to resolve a phantom b,Event,2025-12-16T12:00:01Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:fa8c611764a4243898f4,KNOWLEDGE,"Capacity Or Manufacturing Change: In June, the company opened a 220,000-square-foot factory in the San Francisco Bay Area, where ",Event,2025-12-16T12:00:01Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:9c2dbad69bc92273bac6,KNOWLEDGE,"Production Delivery Change: Wall Street has low expectations for Tesla’s Q4 sales numbers Last quarter, Tesla announced rec",Event,2025-12-17T07:55:24Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:addcedf16579659d5288,KNOWLEDGE,"Guidance Outlook: Tesla Guidance: Earlier in the year, Tesla CEO Elon Musk suggested sales could return to double",Event,2025-12-17T07:55:24Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:40f5ecc636abf5e41d05,KNOWLEDGE,"Product Launch Or Update: The more expensive Model Y L accounted for 27% of total Model Y sales in China, despite a 28% p",Event,2025-12-17T07:55:24Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:ffaaf0d39338798c94b2,KNOWLEDGE,"Product Launch Or Update: Also Read – Tesla Expands in India with EV Network, Superchargers, and Model Y Launch",Event,2025-12-17T12:10:45Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:4eff7dd4f1d62545b3d5,KNOWLEDGE,"Autonomous Driving Rollout: Robotaxiing to a record Shares of Tesla climbed 3% yesterday, setting both new intraday and clo",Event,2025-12-17T13:10:50Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:8df2c51793696284c3e5,KNOWLEDGE,Partnership Or Integration: Paramount launched its hostile bid last week after Netflix announced it had reached a $72 billi,Event,2025-12-17T13:10:50Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:ba398d427f8a8eb871a1,KNOWLEDGE,Product Launch Or Update: The iPhone maker has promised that it will launch the next generation of its AI voice assistant,Event,2025-12-17T13:10:50Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:0ceb75fead715cbfe6f0,KNOWLEDGE,"Production Delivery Change: The company’s cumulative production has been supported by its best-selling models, including th",Event,2025-12-18T04:09:50Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:4e709db85ef2cb13854e,KNOWLEDGE,"Autonomous Driving Rollout: Tesla's Falling Sales, Unsupervised FSD The comments come amid a decline in the automaker's sal",Event,2025-12-18T09:24:10Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:b07d304e80a52621fe5e,KNOWLEDGE,"Price Or Demand Change: Demand has since fallen off a cliff, and EV inventory tripled from just 40 days of market suppl",Event,2025-12-18T14:00:13Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:f2b6a30cbceb4a289f90,KNOWLEDGE,Recall Or Safety: 75%: China's Door Handle Safety Mandates Take Shape Photo by: TeslaChina has declared war on el,Event,2025-12-18T14:00:13Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:bbe67af926de63a64593,KNOWLEDGE,"Guidance Outlook: Car News China sums up what to expect:According to the ministry, the draft standard titled Auto",Event,2025-12-18T14:00:13Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:f9fe28f561177e415793,KNOWLEDGE,"Litigation Or Legal Dispute: Background: Why The Pay Package Was Struck Down In early 2024, Delaware Chancery Court Judge Ka",Event,2025-12-20T04:31:33Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:7b5cc0775ffe1c8a40cb,KNOWLEDGE,"Litigation Or Legal Dispute: Following the 2024 ruling, Musk publicly attacked the judge, encouraged other entrepreneurs to ",Event,2025-12-20T05:56:08Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:efbbb8aa67db3eec0a1d,KNOWLEDGE,"Production Delivery Change: At the time, Tesla was valued between $50 billion and $75 billion and was struggling with produ",Event,2025-12-20T05:56:08Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:f3ff0080bf7521334396,KNOWLEDGE,Litigation Or Legal Dispute: The Delaware Supreme Court has reinstated a $55 billion compensation package for Tesla CEO Elon,Event,2025-12-20T08:41:07Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:9ef41adbb4866f53a9d1,KNOWLEDGE,Litigation Or Legal Dispute: The big jump came after a US court decision restored Tesla stock options worth about USD 139 bi,Event,2025-12-21T04:33:44Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:327f079771b2daaed4ef,KNOWLEDGE,Litigation Or Legal Dispute: Tesla CEO Elon ‍Musk’s net worth surged to $749 billion ​late Friday after the ‌Delaware Suprem,Event,2025-12-21T04:53:29Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:7d839ab4244503bfd0b5,KNOWLEDGE,"Autonomous Driving Rollout: Last year, Tesla registered more than 220 test drivers and 100 vehicles with the California Dep",Event,2025-12-21T11:01:02Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:57278a0ae4c59cd37a06,KNOWLEDGE,"Product Launch Or Update: Less really is more here – and that’s why this cut-price Model Y makes so much sense, even thou",Event,2025-12-22T09:28:49Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:4e1ad3dd3526e26bd1e0,KNOWLEDGE,"Product Launch Or Update: 97% Pollutants The Tesla Model Y, like its larger siblings the Model S and Model X, features a ",Event,2025-12-22T11:29:06Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:3526824086ae61cd0979,KNOWLEDGE,Product Launch Or Update: Tesla is now reportedly planning to launch the successful China-exclusive Model Y L in the Euro,Event,2025-12-23T09:32:14Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:27c1eefa8f057183f902,KNOWLEDGE,"Price Or Demand Change: Finally, here are the prices of the various Tesla models with the S$5,000 incentive and based o",Event,2025-12-25T05:16:00Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:f8855e932e3b2a20a453,KNOWLEDGE,"Financial Results: Well, earnings growth averaged over the medium term is forecasted to be around 37%.",Event,2025-12-26T06:21:00Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:7f1255a4cd85fc20b512,KNOWLEDGE,"Recall Or Safety: Â£5,000 invested in Nvidia shares at the start of 2025 is now worthâ¦ Will the Nvidia share ",Event,2025-12-26T06:21:00Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:29bdb1222a99e597b34b,KNOWLEDGE,Product Launch Or Update: Bloomberg separately reported that potential safety issues with electric handles were raised wi,Event,2025-12-26T14:02:07Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:896cf5071015c8894ec0,KNOWLEDGE,"Financial Results: Investors cheered on record vehicle deliveries, strong free cash flow, optimism around robotaxi",Event,2025-12-28T14:00:01Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:9f1ca85c495366757246,KNOWLEDGE,"Guidance Outlook: Management offered limited formal guidance, but CFO Vaibhav Taneja said capital spending is exp",Event,2025-12-28T14:00:01Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:662d6939c3389756f9ef,KNOWLEDGE,"Production Delivery Change: 27% upside if Tesla delivers stronger vehicle deliveries, improved margins, and progress on rob",Event,2025-12-28T14:00:01Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:d1df78073a8d2413fdef,KNOWLEDGE,Guidance Outlook: This gap is likely to widen further as Tesla's sales for the upcoming quarter are expected to d,Event,2025-12-29T05:08:15Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:9814ca296b16308e2404,KNOWLEDGE,"Financial Results: Wall Street analysts overall have cited GM's cash generation, earnings resilience and track rec",Event,2025-12-29T13:25:28Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:4b54820bf418e6ca9414,KNOWLEDGE,"Autonomous Driving Rollout: Tesla CEO Elon Musk unveiled a plan in 2020 to mass-produce the 4680, a less expensive battery ",Event,2025-12-29T15:16:00Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:d0a5460c3ba8d6c80067,KNOWLEDGE,Financial Results: 41 billion) in expected revenue due to termination of battery supply deals from Ford and Freude,Event,2025-12-29T15:16:00Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:71c07e298e9a1478fcf6,KNOWLEDGE,"Guidance Outlook: From the looks of it, December 2025 is expected to be Tesla Malaysia’s record month with delive",Event,2025-12-30T11:27:28Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:8f493470e898e6252ef4,KNOWLEDGE,"Guidance Outlook: Analysts expect Tesla's sales to recover next year, as the Standard versions, priced about $5,0",Event,2025-12-30T12:30:12Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:f0d346f339b71fb85de1,KNOWLEDGE,Executive Or Governance Change: Shareholders in November also approved a new compensation package that could be worth roughly $,Event,2025-12-30T12:30:12Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:357d237cd0a28af9ae35,KNOWLEDGE,"Guidance Outlook: Considering these figures, analysts expect that Tesla will fall well short of BYD’s total.",Event,2025-12-30T13:56:00Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:742a26b7fba3692b8a02,KNOWLEDGE,Production Delivery Change: Tesla plans to unveil more advanced “full self-driving” features and start production of its au,Event,2025-12-30T13:56:00Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:19ed060010b8a6501a43,KNOWLEDGE,"Production Delivery Change: If they are estimating 1,750,243 deliveries in 2026, as they are, and Tesla reached 2 million, ",Event,2025-12-31T04:58:58Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:a272708c408d9dc4c7af,KNOWLEDGE,Financial Results: They had forecast $70 billion in earnings from robotaxis alone.,Event,2025-12-31T04:58:58Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:9ac1582248c4152a666f,KNOWLEDGE,"Guidance Outlook: Wall Street analysts were expecting the company to sell around 441,000 EVs, per data compiled b",Event,2026-01-02T14:11:36Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:a36d75e889a5ba0ec3f6,KNOWLEDGE,"Financial Results: In an earnings call in October, Musk said that the looming launch of Tesla's ""unsupervised"" Ful",Event,2026-01-02T14:11:36Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:aafec20b0774dc327f0e,KNOWLEDGE,"Production Delivery Change: Deliveries are the closest approximation of sales reported by Tesla, but are not precisely defi",Event,2026-01-02T14:18:28Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:361e33289d03fe5e4041,KNOWLEDGE,Production Delivery Change: Tesla’s deliveries had grown nearly 50% a year at one point.,Event,2026-01-02T14:21:52Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:90fef3cc5942ef88dab0,KNOWLEDGE,"Product Launch Or Update: To try to counter the loss of the tax credit, Tesla rolled out cheaper versions of its Model 3 ",Event,2026-01-02T14:21:52Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:6708ccb193c8640b1bf8,KNOWLEDGE,"Product Launch Or Update: A month later, Tesla was sued by the family of two Wisconsin residents who died after their 201",Event,2026-01-12T13:31:43Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:2a9ceef2c0182b684312,KNOWLEDGE,"Financial Results: Margins in that business are about double those of Tesla's automotive business, and its revenue",Event,2026-01-15T11:00:01Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:33ef5145ce9c563dd6d4,KNOWLEDGE,"Guidance Outlook: Now the forecast is 9% to 18%, Ford spokesperson Emma Bergg told CNBC.",Event,2026-01-15T11:00:01Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:340f2efedb533eea7f28,KNOWLEDGE,Autonomous Driving Rollout: Mercedes-Benz was revealed to be Nvidia's first major customer; the automaker plans to launch a,Event,2026-01-20T11:00:02Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+EVENT:TSLA:bac7b41cb7cdc7b85c65,KNOWLEDGE,"Autonomous Driving Rollout: The Tesla CEO said in an early Friday X post, ""I should also mention that the $99/month for sup",Event,2026-01-23T05:43:59Z,CANDIDATE_REVIEW,TESLA_FY2025_Q4
+ATTR:99ec14ad14e2e798ace7,ATTRIBUTE,Automotive sales: 65821.0 USD_MILLIONS,AttributeObservation,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:b7d4e3f710d28821a4b4,ATTRIBUTE,Automotive regulatory credits: 1993.0 USD_MILLIONS,AttributeObservation,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:59aa76ce04db05f6e62a,ATTRIBUTE,Automotive leasing revenue: 1712.0 USD_MILLIONS,AttributeObservation,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:3140b1b3c3b23e2dd123,ATTRIBUTE,Total automotive revenues: 69526.0 USD_MILLIONS,AttributeObservation,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:3f71953d3dbcb4a3659b,ATTRIBUTE,Energy generation and storage revenue: 12771.0 USD_MILLIONS,AttributeObservation,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:402250ff76992b343b25,ATTRIBUTE,Services and other revenue: 12530.0 USD_MILLIONS,AttributeObservation,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:c21a279b51d9175acfb6,ATTRIBUTE,Total revenues: 94827.0 USD_MILLIONS,AttributeObservation,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:5da6562d8449a5728688,ATTRIBUTE,Total automotive cost of revenues: 57165.0 USD_MILLIONS,AttributeObservation,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:0b291373aed018b3f924,ATTRIBUTE,Total cost of revenues: 77733.0 USD_MILLIONS,AttributeObservation,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:5b69959e675a2c3f0e93,ATTRIBUTE,Gross profit: 17094.0 USD_MILLIONS,AttributeObservation,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:09f01cb82c38690bad3a,ATTRIBUTE,Research and development expense: 6411.0 USD_MILLIONS,AttributeObservation,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:5f2de74cf91c1edb8247,ATTRIBUTE,"Selling, general and administrative expense: 5834.0 USD_MILLIONS",AttributeObservation,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:16f16742030046e3a602,ATTRIBUTE,Total operating expenses: 12739.0 USD_MILLIONS,AttributeObservation,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:3d3a1168e938632dc325,ATTRIBUTE,Income from operations: 4355.0 USD_MILLIONS,AttributeObservation,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:5d3cf17700d2b0016681,ATTRIBUTE,Net income: 3855.0 USD_MILLIONS,AttributeObservation,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:cf386e2b7453903f1d83,ATTRIBUTE,Net income attributable to common stockholders: 3794.0 USD_MILLIONS,AttributeObservation,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:fb2c34f4376e450c6c4f,ATTRIBUTE,Basic earnings per share: 1.18 USD_PER_SHARE,AttributeObservation,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:b69079620771423bffb6,ATTRIBUTE,Diluted earnings per share: 1.08 USD_PER_SHARE,AttributeObservation,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:2c156019ae250e5a12e6,ATTRIBUTE,Cash and cash equivalents: 16513.0 USD_MILLIONS,AttributeObservation,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:58aec5adb71cc6973aeb,ATTRIBUTE,Short-term investments: 27546.0 USD_MILLIONS,AttributeObservation,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:4942965e4a911621c962,ATTRIBUTE,Total assets: 137806.0 USD_MILLIONS,AttributeObservation,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:d0b7de40a012b90be5be,ATTRIBUTE,Total liabilities: 54941.0 USD_MILLIONS,AttributeObservation,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:c32e59ecba045b28deaa,ATTRIBUTE,FY2025 energy storage deployments: 46.7 GWH,AttributeObservation,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:a2184d839430386314f5,ATTRIBUTE,"Cash, cash equivalents and investments: 44060 USD_MILLIONS",AttributeObservation,2026-01-29T00:00:00Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:0e417fedf2b458871594,ATTRIBUTE,FY2026 capital expenditure guidance: 20000 USD_MILLIONS,AttributeObservation,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:faab97dbebaee802e284,ATTRIBUTE,Q4 automotive gross margin excluding credits: 17.9 PERCENT,AttributeObservation,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:192e511155ecff666ceb,ATTRIBUTE,Q4 total gross margin: 20.1 PERCENT,AttributeObservation,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:3cbd0d1fe411b32b21f4,ATTRIBUTE,Q4 free cash flow: 1400 USD_MILLIONS,AttributeObservation,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:71dd6a0a51b12a0cc901,ATTRIBUTE,Paid FSD customers: 1.1 CUSTOMERS_MILLIONS,AttributeObservation,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4
+ATTR:47f2f9fc1c2d645f0cf8,ATTRIBUTE,Q4 tariff cost impact: 500 USD_MILLIONS,AttributeObservation,2026-01-29T01:59:58Z,SOURCE_VERIFIED,TESLA_FY2025_Q4

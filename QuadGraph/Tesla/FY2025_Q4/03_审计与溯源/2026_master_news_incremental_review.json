@@ -1,0 +1,27 @@
+{
+  "generated_at_utc": "2026-10-21T14:24:54.848895+00:00",
+  "quarter_id": "TESLA_FY2025_Q4",
+  "window": {
+    "from": "2025-10-01",
+    "to": "2026-01-28"
+  },
+  "master_news": "D:\\G-M\\outputs\\10_Companies_news_2020_2026\\Tesla_Inc_news.jsonl.gz",
+  "current_final_nodes": 60,
+  "current_final_2026_nodes": 9,
+  "current_final_nodes_found_in_master": 60,
+  "current_final_nodes_missing_from_master": 0,
+  "master_window_rows": 1437,
+  "master_ranked_candidates": 348,
+  "original_ranked_candidates": 164,
+  "incremental_ranked_candidates": 185,
+  "accepted_incremental_candidates": 0,
+  "trusted_policy_rescreen": {
+    "selected_nodes": 60,
+    "unchanged_nodes": 60,
+    "would_remove": 0,
+    "would_add": 0,
+    "selected_2026_nodes": 9
+  },
+  "decision": "KEEP_CURRENT_60_NODES_NO_DOWNSTREAM_REBUILD",
+  "reason": "No incremental candidate passed the trusted-source, direct-relation, score>=42, and clean-title gates; the trusted-source rescreen reproduces all 60 current nodes."
+}

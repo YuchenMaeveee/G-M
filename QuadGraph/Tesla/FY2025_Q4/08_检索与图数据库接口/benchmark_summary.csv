@@ -1,0 +1,9 @@
+﻿query_id,query,expected_layers,expected_terms,passed,top_node_id,top_score
+Q01,Tesla revenue and net income,"[""ATTRIBUTE""]","[""revenue"", ""net income""]",1,NEWS:TSLA:20251228:82a27362d899,3.227038
+Q02,Tesla FSD robotaxi autonomous driving,"[""DOCUMENT"", ""KNOWLEDGE""]","[""fsd"", ""robotaxi"", ""autonomous""]",1,COMM:TSLA:Q4:AUTONOMY,5.5
+Q03,Tesla vehicle production and deliveries,"[""COMMUNITY"", ""DOCUMENT"", ""KNOWLEDGE""]","[""production"", ""deliveries""]",1,COMM:TSLA:Q4:DELIVERIES,4.414214
+Q04,Tesla energy storage Megapack Powerwall,"[""DOCUMENT"", ""KNOWLEDGE""]","[""energy storage"", ""megapack"", ""powerwall""]",1,COMM:TSLA:Q4:ENERGY,5.833333
+Q05,Tesla capital expenditures cash investments,"[""ATTRIBUTE""]","[""capital expenditure"", ""cash""]",1,COMM:TSLA:Q4:FINANCIAL,3.5547
+Q06,Tesla recalls safety NHTSA,"[""DOCUMENT"", ""KNOWLEDGE""]","[""recall"", ""safety"", ""nhtsa""]",1,COMM:TSLA:Q4:SAFETY,5.448683
+Q07,Tesla Model Y Cybertruck Semi products,"[""DOCUMENT"", ""KNOWLEDGE""]","[""model y"", ""cybertruck"", ""semi""]",1,COMM:TSLA:Q4:PRODUCTS,5.448683
+Q08,Tesla tariffs EV tax credits policy,"[""DOCUMENT"", ""KNOWLEDGE""]","[""tariff"", ""tax credit""]",1,NEWS:TSLA:20251230:74bbe323ef22,3.246183

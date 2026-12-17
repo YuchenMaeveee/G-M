@@ -1,0 +1,18 @@
+{
+  "ecc": {
+    "components": 60,
+    "keydev_id": 1976228567,
+    "path": "D:\\G-M\\ECC_Transcript.parquet",
+    "transcript_id": 3638868
+  },
+  "news": {
+    "documents": 60,
+    "path": "D:\\G-M\\outputs\\Tesla_QuadGraph\\FY2025_Q4\\01_最终新闻节点\\tesla_fy2025_q4_news_nodes.jsonl"
+  },
+  "quarter_id": "TESLA_FY2025_Q4",
+  "sec": {
+    "pages": 159,
+    "path": "D:\\G-M\\outputs\\SP100_Selected_Companies_SEC_Financial_Reports_PDF\\Tesla_Inc\\2026\\2026-01-29_10-K_report-2025-12-31_0001628280-26-003952.pdf",
+    "sha256": "03e29d0c0740c6b989929bb5370481ed492419092d86ebae6ea3136564efd67e"
+  }
+}

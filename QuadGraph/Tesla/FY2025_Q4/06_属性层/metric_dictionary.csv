@@ -1,0 +1,31 @@
+﻿metric_id,metric_name,category,canonical_unit,description,source_priority,dataset_version
+METRIC:AUTOMOTIVE_SALES,Automotive sales,revenue,USD_MILLIONS,Tesla Automotive sales,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:AUTOMOTIVE_REGULATORY_CREDITS,Automotive regulatory credits,revenue,USD_MILLIONS,Tesla Automotive regulatory credits,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:AUTOMOTIVE_LEASING_REVENUE,Automotive leasing revenue,revenue,USD_MILLIONS,Tesla Automotive leasing revenue,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:TOTAL_AUTOMOTIVE_REVENUE,Total automotive revenues,revenue,USD_MILLIONS,Tesla Total automotive revenues,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:ENERGY_REVENUE,Energy generation and storage revenue,revenue,USD_MILLIONS,Tesla Energy generation and storage revenue,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:SERVICES_OTHER_REVENUE,Services and other revenue,revenue,USD_MILLIONS,Tesla Services and other revenue,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:TOTAL_REVENUE,Total revenues,revenue,USD_MILLIONS,Tesla Total revenues,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:TOTAL_AUTOMOTIVE_COST,Total automotive cost of revenues,cost,USD_MILLIONS,Tesla Total automotive cost of revenues,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:TOTAL_COST_OF_REVENUE,Total cost of revenues,cost,USD_MILLIONS,Tesla Total cost of revenues,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:GROSS_PROFIT,Gross profit,profitability,USD_MILLIONS,Tesla Gross profit,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:R_AND_D_EXPENSE,Research and development expense,operating_expense,USD_MILLIONS,Tesla Research and development expense,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:SGA_EXPENSE,"Selling, general and administrative expense",operating_expense,USD_MILLIONS,"Tesla Selling, general and administrative expense",SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:TOTAL_OPERATING_EXPENSES,Total operating expenses,operating_expense,USD_MILLIONS,Tesla Total operating expenses,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:OPERATING_INCOME,Income from operations,profitability,USD_MILLIONS,Tesla Income from operations,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:NET_INCOME,Net income,profitability,USD_MILLIONS,Tesla Net income,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:NET_INCOME_COMMON,Net income attributable to common stockholders,profitability,USD_MILLIONS,Tesla Net income attributable to common stockholders,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:BASIC_EPS,Basic earnings per share,per_share,USD_PER_SHARE,Tesla Basic earnings per share,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:DILUTED_EPS,Diluted earnings per share,per_share,USD_PER_SHARE,Tesla Diluted earnings per share,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:CASH_AND_CASH_EQUIVALENTS,Cash and cash equivalents,balance_sheet,USD_MILLIONS,Tesla Cash and cash equivalents,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:SHORT_TERM_INVESTMENTS,Short-term investments,balance_sheet,USD_MILLIONS,Tesla Short-term investments,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:TOTAL_ASSETS,Total assets,balance_sheet,USD_MILLIONS,Tesla Total assets,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:TOTAL_LIABILITIES,Total liabilities,balance_sheet,USD_MILLIONS,Tesla Total liabilities,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:ENERGY_STORAGE_DEPLOYMENTS_FY,FY2025 energy storage deployments,operating_metric,GWH,Tesla FY2025 energy storage deployments,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:CASH_AND_INVESTMENTS,"Cash, cash equivalents and investments",liquidity,USD_MILLIONS,"Tesla Cash, cash equivalents and investments",SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:FY2026_CAPEX_GUIDANCE,FY2026 capital expenditure guidance,management_guidance,USD_MILLIONS,Tesla FY2026 capital expenditure guidance,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:AUTOMOTIVE_GROSS_MARGIN_EX_CREDITS,Q4 automotive gross margin excluding credits,profitability,PERCENT,Tesla Q4 automotive gross margin excluding credits,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:TOTAL_GROSS_MARGIN_Q4,Q4 total gross margin,profitability,PERCENT,Tesla Q4 total gross margin,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:FREE_CASH_FLOW_Q4,Q4 free cash flow,cash_flow,USD_MILLIONS,Tesla Q4 free cash flow,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:FSD_PAID_CUSTOMERS,Paid FSD customers,operating_metric,CUSTOMERS_MILLIONS,Tesla Paid FSD customers,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
+METRIC:TARIFF_COST_IMPACT_Q4,Q4 tariff cost impact,cost,USD_MILLIONS,Tesla Q4 tariff cost impact,SEC filing > earnings call > news,tesla_fy2025_q4_attribute_layer_v1.0
