@@ -1,0 +1,18 @@
+{
+  "ecc": {
+    "components": 55,
+    "keydev_id": 1872525213,
+    "path": "D:\\G-M\\ECC_Transcript.parquet",
+    "transcript_id": 3129922
+  },
+  "news": {
+    "documents": 22,
+    "path": "D:\\G-M\\outputs\\Walmart_QuadGraph\\FY2025_Q1\\01_最终新闻节点\\walmart_fy2025_q1_news_nodes.jsonl"
+  },
+  "quarter_id": "WALMART_FY2025_Q1",
+  "sec": {
+    "pages": 42,
+    "path": "D:\\G-M\\outputs\\SP100_Selected_Companies_SEC_Financial_Reports_PDF\\Walmart_Inc\\2024\\2024-06-07_10-Q_report-2024-04-30_0000104169-24-000105.pdf",
+    "sha256": "deba9f7ab2af93c5de3d646eabfab5b37c9018e271eb23b9bc3d20c26efb5f18"
+  }
+}

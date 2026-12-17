@@ -1,0 +1,11 @@
+{
+  "all_event_offsets_verified": true,
+  "candidate_review_events": 28,
+  "entity_mentions": 1298,
+  "entity_nodes": 36,
+  "event_evidence_spans": 79,
+  "event_nodes": 79,
+  "knowledge_edges": 691,
+  "orphan_edge_count": 0,
+  "status": "PASS"
+}

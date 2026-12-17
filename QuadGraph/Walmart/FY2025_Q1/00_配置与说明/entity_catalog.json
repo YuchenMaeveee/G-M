@@ -1,0 +1,398 @@
+[
+  {
+    "aliases": [
+      "Walmart Inc.",
+      "Walmart",
+      "WMT"
+    ],
+    "canonical_name": "Walmart Inc.",
+    "description": "Target company.",
+    "entity_id": "COMPANY:WMT",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Doug McMillon",
+      "McMillon"
+    ],
+    "canonical_name": "Doug McMillon",
+    "description": "President and Chief Executive Officer during FY2025.",
+    "entity_id": "PERSON:DOUG_MCMILLON",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "John David Rainey",
+      "John Rainey",
+      "Rainey"
+    ],
+    "canonical_name": "John David Rainey",
+    "description": "Executive Vice President and Chief Financial Officer.",
+    "entity_id": "PERSON:JOHN_DAVID_RAINEY",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "John Furner",
+      "Furner"
+    ],
+    "canonical_name": "John Furner",
+    "description": "President and CEO of Walmart U.S. during FY2025.",
+    "entity_id": "PERSON:JOHN_FURNER",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "Kathryn McLay",
+      "McLay"
+    ],
+    "canonical_name": "Kathryn McLay",
+    "description": "President and CEO of Walmart International during FY2025.",
+    "entity_id": "PERSON:KATHRYN_MCLAY",
+    "entity_type": "Person"
+  },
+  {
+    "aliases": [
+      "Walmart U.S.",
+      "Walmart US",
+      "U.S. segment"
+    ],
+    "canonical_name": "Walmart U.S.",
+    "description": "United States operating segment.",
+    "entity_id": "SEGMENT:WALMART_US",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Walmart International",
+      "International segment"
+    ],
+    "canonical_name": "Walmart International",
+    "description": "International operating segment.",
+    "entity_id": "SEGMENT:WALMART_INTERNATIONAL",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Sam's Club",
+      "Sams Club",
+      "Sam's Club U.S."
+    ],
+    "canonical_name": "Sam's Club U.S.",
+    "description": "Membership warehouse-club operating segment.",
+    "entity_id": "SEGMENT:SAMS_CLUB",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "e-commerce",
+      "eCommerce",
+      "online sales",
+      "digital sales"
+    ],
+    "canonical_name": "E-commerce",
+    "description": "Omnichannel and online retail business.",
+    "entity_id": "BUSINESS:ECOMMERCE",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Walmart Marketplace",
+      "marketplace sellers",
+      "third-party marketplace"
+    ],
+    "canonical_name": "Walmart Marketplace",
+    "description": "Third-party marketplace business.",
+    "entity_id": "BUSINESS:MARKETPLACE",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Walmart Connect",
+      "advertising business",
+      "advertising sales"
+    ],
+    "canonical_name": "Walmart Connect",
+    "description": "Retail-media and advertising business.",
+    "entity_id": "BUSINESS:ADVERTISING",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Flipkart"
+    ],
+    "canonical_name": "Flipkart",
+    "description": "India e-commerce subsidiary.",
+    "entity_id": "BUSINESS:FLIPKART",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "PhonePe"
+    ],
+    "canonical_name": "PhonePe",
+    "description": "India digital-payments affiliate.",
+    "entity_id": "BUSINESS:PHONEPE",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Vizio",
+      "SmartCast"
+    ],
+    "canonical_name": "Vizio",
+    "description": "Connected-TV business acquired by Walmart.",
+    "entity_id": "BUSINESS:VIZIO",
+    "entity_type": "BusinessSegment"
+  },
+  {
+    "aliases": [
+      "Walmart+",
+      "Walmart Plus"
+    ],
+    "canonical_name": "Walmart+",
+    "description": "Paid membership program.",
+    "entity_id": "PRODUCT:WALMART_PLUS",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Spark Driver",
+      "Spark delivery",
+      "Spark drivers"
+    ],
+    "canonical_name": "Spark Driver",
+    "description": "Last-mile delivery platform.",
+    "entity_id": "PRODUCT:SPARK",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "Walmart Luminate",
+      "Luminate"
+    ],
+    "canonical_name": "Walmart Luminate",
+    "description": "Retail data and analytics product.",
+    "entity_id": "PRODUCT:WALMART_LUMINATE",
+    "entity_type": "Product"
+  },
+  {
+    "aliases": [
+      "artificial intelligence",
+      "generative AI",
+      "AI"
+    ],
+    "canonical_name": "Artificial intelligence",
+    "description": "Artificial intelligence.",
+    "entity_id": "TECH:AI",
+    "entity_type": "PolicyOrTechnology"
+  },
+  {
+    "aliases": [
+      "automation",
+      "automated fulfillment",
+      "robotics"
+    ],
+    "canonical_name": "Retail automation",
+    "description": "Store, warehouse and fulfillment automation.",
+    "entity_id": "TECH:AUTOMATION",
+    "entity_type": "PolicyOrTechnology"
+  },
+  {
+    "aliases": [
+      "Amazon",
+      "Amazon.com"
+    ],
+    "canonical_name": "Amazon",
+    "description": "Retail and e-commerce competitor.",
+    "entity_id": "ORG:AMAZON",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Target Corp.",
+      "Target Corporation",
+      "Target"
+    ],
+    "canonical_name": "Target",
+    "description": "U.S. retail competitor.",
+    "entity_id": "ORG:TARGET",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Costco",
+      "Costco Wholesale"
+    ],
+    "canonical_name": "Costco",
+    "description": "Membership retail competitor.",
+    "entity_id": "ORG:COSTCO",
+    "entity_type": "Company"
+  },
+  {
+    "aliases": [
+      "Federal Trade Commission",
+      "FTC"
+    ],
+    "canonical_name": "Federal Trade Commission",
+    "description": "U.S. competition regulator.",
+    "entity_id": "ORG:FTC",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "Department of Justice",
+      "DOJ"
+    ],
+    "canonical_name": "U.S. Department of Justice",
+    "description": "U.S. justice authority.",
+    "entity_id": "ORG:DOJ",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "Securities and Exchange Commission",
+      "SEC"
+    ],
+    "canonical_name": "SEC",
+    "description": "U.S. securities regulator.",
+    "entity_id": "ORG:SEC",
+    "entity_type": "Organization"
+  },
+  {
+    "aliases": [
+      "United States",
+      "U.S.",
+      "US"
+    ],
+    "canonical_name": "United States",
+    "description": "Market and jurisdiction.",
+    "entity_id": "GEO:UNITED_STATES",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "India",
+      "Indian"
+    ],
+    "canonical_name": "India",
+    "description": "Market and operating geography.",
+    "entity_id": "GEO:INDIA",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "Mexico",
+      "Mexican"
+    ],
+    "canonical_name": "Mexico",
+    "description": "Market and operating geography.",
+    "entity_id": "GEO:MEXICO",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "China",
+      "Chinese"
+    ],
+    "canonical_name": "China",
+    "description": "Market and sourcing geography.",
+    "entity_id": "GEO:CHINA",
+    "entity_type": "Geography"
+  },
+  {
+    "aliases": [
+      "net sales",
+      "revenue",
+      "revenues"
+    ],
+    "canonical_name": "Net sales",
+    "description": "Net-sales concept.",
+    "entity_id": "FIN:NET_SALES",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "membership and other income",
+      "membership income"
+    ],
+    "canonical_name": "Membership and other income",
+    "description": "Membership and other income concept.",
+    "entity_id": "FIN:MEMBERSHIP_INCOME",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "gross margin",
+      "gross profit rate"
+    ],
+    "canonical_name": "Gross margin",
+    "description": "Gross-margin concept.",
+    "entity_id": "FIN:GROSS_MARGIN",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "operating income",
+      "income from operations"
+    ],
+    "canonical_name": "Operating income",
+    "description": "Operating-income concept.",
+    "entity_id": "FIN:OPERATING_INCOME",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "net income",
+      "profit",
+      "earnings"
+    ],
+    "canonical_name": "Net income",
+    "description": "Net-income concept.",
+    "entity_id": "FIN:NET_INCOME",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "operating cash flow",
+      "cash flow from operations"
+    ],
+    "canonical_name": "Operating cash flow",
+    "description": "Operating-cash-flow concept.",
+    "entity_id": "FIN:OPERATING_CASH_FLOW",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "inventory",
+      "inventories"
+    ],
+    "canonical_name": "Inventory",
+    "description": "Inventory concept.",
+    "entity_id": "FIN:INVENTORY",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "capital expenditures",
+      "capital expenditure",
+      "CapEx",
+      "capex"
+    ],
+    "canonical_name": "Capital expenditures",
+    "description": "Capital-expenditure concept.",
+    "entity_id": "FIN:CAPEX",
+    "entity_type": "FinancialConcept"
+  },
+  {
+    "aliases": [
+      "tariff",
+      "tariffs",
+      "trade policy"
+    ],
+    "canonical_name": "Tariffs and trade policy",
+    "description": "Tariffs and trade policy.",
+    "entity_id": "POLICY:TARIFFS",
+    "entity_type": "PolicyOrTechnology"
+  }
+]

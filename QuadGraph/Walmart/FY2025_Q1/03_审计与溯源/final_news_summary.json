@@ -1,0 +1,27 @@
+{
+  "candidate_count": 22,
+  "candidate_date_end": "2024-05-16",
+  "candidate_date_start": "2024-02-01",
+  "includes_2026_news": false,
+  "quarter_id": "WALMART_FY2025_Q1",
+  "selected_by_source": {
+    "Financial Times": 3,
+    "Reuters": 5,
+    "The Wall Street Journal": 14
+  },
+  "selected_by_theme": {
+    "financial": 2,
+    "healthcare": 1,
+    "legal": 2,
+    "logistics": 2,
+    "markets": 5,
+    "sams_club": 1,
+    "transactions": 6,
+    "us_retail": 3
+  },
+  "selected_count": 22,
+  "selected_date_end": "2024-05-16",
+  "selected_date_start": "2024-02-01",
+  "window_end": "2024-05-16",
+  "window_start": "2024-02-01"
+}
