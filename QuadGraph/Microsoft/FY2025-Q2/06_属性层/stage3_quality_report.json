@@ -1,0 +1,44 @@
+{
+  "checks": {
+    "all_attributes_have_company_edge": true,
+    "all_attributes_have_evidence": true,
+    "all_available_by_graph_as_of": true,
+    "all_evidence_offsets_exact": true,
+    "cross_source_reconciliation_passes": true,
+    "guidance_ranges_verified": true,
+    "known_values_verified": true,
+    "no_news_formal_attributes": true,
+    "no_orphan_edges": true
+  },
+  "counts": {
+    "attribute_edges": 505,
+    "attribute_nodes": 207,
+    "by_category": {
+      "balance_sheet": 64,
+      "capital_investment": 1,
+      "capital_return": 1,
+      "cash_flow": 45,
+      "growth_rate": 2,
+      "income_statement": 77,
+      "management_guidance": 10,
+      "operating_metric": 2,
+      "segment_actual": 5
+    },
+    "by_scenario": {
+      "ACTUAL": 197,
+      "MANAGEMENT_GUIDANCE": 10
+    },
+    "evidence_spans": 211,
+    "metric_definitions": 85,
+    "news_sourced_formal_attributes": 0,
+    "reconciliations": 4
+  },
+  "dataset_version": "microsoft_fy2025_q2_attribute_layer_v1.0",
+  "notes": [
+    "SEC 10-Q is canonical for precise historical values.",
+    "Earnings-call values corroborate SEC values and provide management guidance.",
+    "News does not create formal numeric attributes.",
+    "Extraction units are processing artifacts, not graph nodes."
+  ],
+  "verification_status": "VERIFIED"
+}

@@ -1,0 +1,39 @@
+{
+  "checks": {
+    "actual_document_nodes": 33,
+    "chunks_are_graph_nodes": false,
+    "document_type_counts": {
+      "EARNINGS_CALL": 1,
+      "NEWS": 31,
+      "SEC_10Q": 1
+    },
+    "documents_with_units": 33,
+    "ecc_qa_rounds": 8,
+    "ecc_source_paragraph_range": [
+      869,
+      908
+    ],
+    "expected_document_nodes": 33,
+    "extraction_units": 231,
+    "future_nodes_after_graph_as_of": 0,
+    "sec_blank_pages": [],
+    "sec_pdf_pages": 72,
+    "unique_document_node_ids": 33,
+    "unique_extraction_unit_ids": 231
+  },
+  "completed_at_utc": "2026-10-12T06:45:59.323470+00:00",
+  "dataset_version": "microsoft_fy2025_q2_document_layer_v1.0",
+  "errors": [],
+  "graph_as_of": "2025-01-30",
+  "news_details": {
+    "news_nodes": 31,
+    "temporal_role_counts": {
+      "DISCLOSURE_DAY": 1,
+      "IN_FISCAL_QUARTER": 26,
+      "POST_QUARTER_PRE_DISCLOSURE": 4
+    }
+  },
+  "schema_version": "1.0.0",
+  "status": "PASS",
+  "warnings": []
+}

@@ -1,0 +1,20 @@
+{
+  "delivery_version": "microsoft_fy2025_q2_delivery_v1.0",
+  "source_graph_version": "microsoft_fy2025_q2_quadgraph_v1.0",
+  "retrieval_version": "microsoft_fy2025_q2_retrieval_v1.0",
+  "graph_as_of": "2025-01-30T23:59:59Z",
+  "output_directory": "09_最终验收与交付",
+  "authoritative_stage_directories": ["04_统一文档层","05_知识图谱层","06_属性层","07_社区层与四层整合","08_检索与图数据库接口"],
+  "required_counts": {
+    "documents": 33, "entities": 89, "events": 69, "attributes": 207,
+    "communities": 12, "unified_nodes": 410, "unified_edges": 1912,
+    "candidate_events": 30, "news_documents": 31, "primary_documents": 2
+  },
+  "quality_gates": {
+    "require_stage_quality_reports_verified": true, "require_exact_layer_counts": true,
+    "require_all_edge_endpoints": true, "require_no_future_nodes_or_edges": true,
+    "require_all_evidence_offsets_verified": true, "require_candidate_boundaries_preserved": true,
+    "require_stage5_benchmark_hit_rate": 1.0, "require_manifest_hashes": true,
+    "require_representative_cross_layer_paths": true
+  }
+}

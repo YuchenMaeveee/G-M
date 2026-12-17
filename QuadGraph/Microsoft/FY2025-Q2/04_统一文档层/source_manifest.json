@@ -1,0 +1,59 @@
+{
+  "completed_at_utc": "2026-10-12T06:45:59.323470+00:00",
+  "counts": {
+    "document_nodes": 33,
+    "document_type_counts": {
+      "EARNINGS_CALL": 1,
+      "NEWS": 31,
+      "SEC_10Q": 1
+    },
+    "extraction_units": 231
+  },
+  "dataset_version": "microsoft_fy2025_q2_document_layer_v1.0",
+  "outputs": [
+    {
+      "bytes": 40185,
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q2\\04_统一文档层\\document_nodes.csv",
+      "sha256": "bbc9749c537a821ba56d0fdfdeafae694ad6ec950357be63ff093119e360c594"
+    },
+    {
+      "bytes": 461902,
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q2\\04_统一文档层\\document_nodes.jsonl",
+      "sha256": "484ba29f95c186e3ba8b5aecc194717dde6bb8636b386e1f6fdb3c427a62ecc9"
+    },
+    {
+      "bytes": 628576,
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q2\\04_统一文档层\\extraction_units.jsonl",
+      "sha256": "a5c584795d880dd0ec7f7d970d6955c172d7c15c291536988437a2880a0efdb6"
+    },
+    {
+      "bytes": 998,
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q2\\04_统一文档层\\stage1_quality_report.json",
+      "sha256": "cd9acda1816a33d13c218a657f86d42ee97e34f52673bee621d8cdd085df750c"
+    },
+    {
+      "bytes": 1327,
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q2\\04_统一文档层\\README.md",
+      "sha256": "c8733c882e020c1514c242e0e8b41e919ab6ac1a563325750e98969306ecb258"
+    }
+  ],
+  "raw_sources_immutable": true,
+  "schema_version": "1.0.0",
+  "sources": {
+    "ecc": {
+      "bytes": 479439,
+      "path": "D:\\G-M\\outputs\\ECC_2020_2025\\Microsoft Corporation_ECC.docx",
+      "sha256": "fba5797aaf18e83f2ea681a7e08129a4cc2ce896b3efeb0c233762406a4a5998"
+    },
+    "news": {
+      "bytes": 184186,
+      "path": "D:\\G-M\\outputs\\Microsoft_QuadGraph\\FY2025_Q2\\01_最终新闻节点\\microsoft_fy2025_q2_news_nodes.jsonl",
+      "sha256": "57e6db7a0be0ea51fa58c38558f06b86d2884bdace7d3d98f076c362766a521d"
+    },
+    "sec_10q": {
+      "bytes": 667023,
+      "path": "D:\\G-M\\outputs\\Apple_Microsoft_SEC_Financial_Reports_2020_2025_PDF\\Microsoft_Corporation\\2025\\2025-01-29_10-Q_report-2024-12-31_0000950170-25-010491.pdf",
+      "sha256": "28c6f6708e102f500acbfc0afd09685f2242ceda588489f77e48ad767ea7adf9"
+    }
+  }
+}

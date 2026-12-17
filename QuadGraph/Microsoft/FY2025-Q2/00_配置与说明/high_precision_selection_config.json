@@ -1,0 +1,52 @@
+{
+  "schema_version": "2.0.0",
+  "dataset_version": "msft_fy2025_q2_news_disclosure_aligned_v2.0",
+  "selection_policy": "HIGH_PRECISION_EVENT_LEVEL_SELECTION_WITH_STABLE_GLOBAL_NEWS_ID",
+  "news_temporal_scope": "FISCAL_START_TO_DISCLOSURE_DATE",
+  "target_range": {
+    "minimum": 50,
+    "maximum": 100,
+    "enforcement": "QUALITY_FIRST_NO_PADDING"
+  },
+  "selected_count": 31,
+  "human_validation_status": "PENDING_OPTIONAL_SPOT_CHECK",
+  "selected_raw_news_ids": [
+    "RAWNEWS:MSFT:28f9e9aa49a82868e3bf",
+    "RAWNEWS:MSFT:4795d967b8c869b8f524",
+    "RAWNEWS:MSFT:37da2f52262e70155409",
+    "RAWNEWS:MSFT:d4bcdc7bffe4439a83d2",
+    "RAWNEWS:MSFT:83b21b49ce54805add6f",
+    "RAWNEWS:MSFT:c6c176547176282755ea",
+    "RAWNEWS:MSFT:3ba1f8d3e305bee98a69",
+    "RAWNEWS:MSFT:ee906d1abf0ac6f223ab",
+    "RAWNEWS:MSFT:b75e02d3ff7b4d9454a4",
+    "RAWNEWS:MSFT:70d7be95617b935dbea1",
+    "RAWNEWS:MSFT:6df6b27300e52ebde5c8",
+    "RAWNEWS:MSFT:e4e136c97401037945f0",
+    "RAWNEWS:MSFT:4d2f160a12c63ef96b91",
+    "RAWNEWS:MSFT:4d6094dd236f27ee4bd6",
+    "RAWNEWS:MSFT:9de7e426fc1a7272029e",
+    "RAWNEWS:MSFT:74d42dcba44426095a16",
+    "RAWNEWS:MSFT:575fed33c987b1b04926",
+    "RAWNEWS:MSFT:515c43f4b471e942cd37",
+    "RAWNEWS:MSFT:0b3257915d0d6356ca11",
+    "RAWNEWS:MSFT:ff4e350ab7ab61c04110",
+    "RAWNEWS:MSFT:f8b66e15f4e0f5c11a14",
+    "RAWNEWS:MSFT:700a512629e8860f6235",
+    "RAWNEWS:MSFT:ec3addb337fc0a82a90e",
+    "RAWNEWS:MSFT:b6860784b60c3cea1172",
+    "RAWNEWS:MSFT:dab855ba6848fdf429f2",
+    "RAWNEWS:MSFT:5746e83c0621afb98145",
+    "RAWNEWS:MSFT:323d983a7a7da68463f7",
+    "RAWNEWS:MSFT:223052618491b627f5f4",
+    "RAWNEWS:MSFT:85fbee43111346fa499c",
+    "RAWNEWS:MSFT:c0a90ff746cca3507067",
+    "RAWNEWS:MSFT:3715ccc925d268facaa1"
+  ],
+  "selection_notes": [
+    "Fiscal-quarter nodes retain the previous high-precision decisions.",
+    "Q2 overlap additions reuse the same globally identified news already vetted in Q3.",
+    "Q3 post-quarter additions were selected from AUTO_KEEP candidates by material event relevance and event-level deduplication.",
+    "Post-quarter nodes are context-only and are not eligible for the current quarter's training label."
+  ]
+}
