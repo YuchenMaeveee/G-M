@@ -1,0 +1,8 @@
+{"expected_layers": ["ATTRIBUTE"], "expected_terms": ["net sales", "net income"], "query": "Walmart net sales and net income", "query_id": "Q01"}
+{"expected_layers": ["COMMUNITY", "DOCUMENT", "KNOWLEDGE"], "expected_terms": ["walmart u.s.", "store", "sales"], "query": "Walmart U.S. stores and comparable sales", "query_id": "Q02"}
+{"expected_layers": ["COMMUNITY", "DOCUMENT", "KNOWLEDGE"], "expected_terms": ["sam's club", "membership"], "query": "Walmart Sam's Club membership", "query_id": "Q03"}
+{"expected_layers": ["DOCUMENT", "KNOWLEDGE"], "expected_terms": ["international", "flipkart", "phonepe"], "query": "Walmart International Flipkart PhonePe", "query_id": "Q04"}
+{"expected_layers": ["ATTRIBUTE"], "expected_terms": ["inventory", "cash"], "query": "Walmart inventory and cash", "query_id": "Q05"}
+{"expected_layers": ["COMMUNITY", "DOCUMENT", "KNOWLEDGE"], "expected_terms": ["e-commerce", "marketplace", "advertising"], "query": "Walmart e-commerce marketplace advertising", "query_id": "Q06"}
+{"expected_layers": ["COMMUNITY", "DOCUMENT", "KNOWLEDGE"], "expected_terms": ["delivery", "supply chain", "automation"], "query": "Walmart delivery supply chain automation", "query_id": "Q07"}
+{"expected_layers": ["DOCUMENT", "KNOWLEDGE"], "expected_terms": ["tariff", "antitrust", "ftc"], "query": "Walmart tariffs antitrust FTC policy", "query_id": "Q08"}

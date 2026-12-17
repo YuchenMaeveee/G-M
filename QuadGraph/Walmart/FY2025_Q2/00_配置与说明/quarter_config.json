@@ -1,0 +1,47 @@
+{
+  "company": {
+    "company_id": "COMPANY:WMT",
+    "name": "Walmart Inc.",
+    "ticker": "WMT"
+  },
+  "dataset_version": "walmart_fy2025_q2_quadgraph_v1.0",
+  "policy": {
+    "chunks_are_graph_nodes": false,
+    "document_nodes": "one filing + one earnings call + each selected news article",
+    "formal_attribute_sources": [
+      "SEC filing",
+      "earnings call"
+    ],
+    "news_events_default_status": "CANDIDATE_REVIEW",
+    "raw_sources_are_immutable": true
+  },
+  "quarter": {
+    "filing_date": "2024-08-30",
+    "fiscal_quarter": "Q2",
+    "fiscal_year": 2025,
+    "graph_as_of": "2024-08-30T23:59:59Z",
+    "news_window_end": "2024-08-15",
+    "period_end": "2024-07-31",
+    "period_start": "2024-05-01",
+    "quarter_id": "WALMART_FY2025_Q2",
+    "results_date": "2024-08-15"
+  },
+  "schema_version": "1.0.0",
+  "sources": {
+    "ecc": {
+      "available_time": "2024-08-15T15:33:47Z",
+      "event_time": "2024-08-15T12:00:00Z",
+      "keydev_id": 1872525528,
+      "path": "D:\\G-M\\ECC_Transcript.parquet",
+      "transcript_id": 3230513
+    },
+    "news_master": "D:\\G-M\\outputs\\10_Companies_news_2020_2026\\Walmart_Inc_news.jsonl.gz",
+    "news_master_actual_end": "2026-07-26",
+    "sec": {
+      "accession": "0000104169-24-000141",
+      "form_type": "10-Q",
+      "path": "D:\\G-M\\outputs\\SP100_Selected_Companies_SEC_Financial_Reports_PDF\\Walmart_Inc\\2024\\2024-08-30_10-Q_report-2024-07-31_0000104169-24-000141.pdf"
+    },
+    "source_policy": "company-title relevance, material-event terms, source quality, deduplication and theme/day caps"
+  }
+}

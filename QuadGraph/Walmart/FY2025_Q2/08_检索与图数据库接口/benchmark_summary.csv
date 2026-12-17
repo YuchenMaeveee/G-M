@@ -1,0 +1,9 @@
+﻿query_id,query,expected_layers,expected_terms,passed,top_node_id,top_score
+Q01,Walmart net sales and net income,"[""ATTRIBUTE""]","[""net sales"", ""net income""]",1,NEWS:WMT:20240815:2ae935862388,3.390434
+Q02,Walmart U.S. stores and comparable sales,"[""COMMUNITY"", ""DOCUMENT"", ""KNOWLEDGE""]","[""walmart u.s."", ""store"", ""sales""]",1,COMM:WMT:Q2:US_RETAIL,6.081139
+Q03,Walmart Sam's Club membership,"[""COMMUNITY"", ""DOCUMENT"", ""KNOWLEDGE""]","[""sam's club"", ""membership""]",1,COMM:WMT:Q2:SAMS_CLUB,4.06066
+Q04,Walmart International Flipkart PhonePe,"[""DOCUMENT"", ""KNOWLEDGE""]","[""international"", ""flipkart"", ""phonepe""]",1,COMM:WMT:Q2:INTERNATIONAL,5.833333
+Q05,Walmart inventory and cash,"[""ATTRIBUTE""]","[""inventory"", ""cash""]",1,DOC:WMT:FY2025Q2:10Q,3.075905
+Q06,Walmart e-commerce marketplace advertising,"[""COMMUNITY"", ""DOCUMENT"", ""KNOWLEDGE""]","[""e-commerce"", ""marketplace"", ""advertising""]",1,EVENT:WMT:b148b2858fc9d1e97604,3.688247
+Q07,Walmart delivery supply chain automation,"[""COMMUNITY"", ""DOCUMENT"", ""KNOWLEDGE""]","[""delivery"", ""supply chain"", ""automation""]",1,DOC:WMT:FY2025Q2:ECC,4.615011
+Q08,Walmart tariffs antitrust FTC policy,"[""DOCUMENT"", ""KNOWLEDGE""]","[""tariff"", ""antitrust"", ""ftc""]",1,DOC:WMT:FY2025Q2:10Q,4.575905
