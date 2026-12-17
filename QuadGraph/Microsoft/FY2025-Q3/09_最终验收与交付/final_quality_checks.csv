@@ -1,0 +1,26 @@
+﻿check_id,scope,description,observed,expected,passed,severity
+S01_STAGE_REPORTS,stages,Stages 1-5 report PASS or VERIFIED,"PASS,PASS,VERIFIED,VERIFIED,VERIFIED",PASS/VERIFIED,1,ERROR
+S02_DOCUMENT_COUNT,document,Document count,38,38,1,ERROR
+S03_NEWS_COUNT,document,News-document count,36,36,1,ERROR
+S04_PRIMARY_DOCUMENT_COUNT,document,10-Q and ECC count,2,2,1,ERROR
+S05_ENTITY_COUNT,knowledge,Entity count,90,90,1,ERROR
+S06_EVENT_COUNT,knowledge,Event count,71,71,1,ERROR
+S07_CANDIDATE_EVENTS,knowledge,Candidate events remain candidate,33,33,1,ERROR
+S08_ATTRIBUTE_COUNT,attribute,Attribute count,206,206,1,ERROR
+S09_COMMUNITY_COUNT,community,Community count,12,12,1,ERROR
+S10_COMMUNITIES_CANDIDATE,community,Every community remains a candidate retrieval structure,12,12,1,ERROR
+S11_UNIFIED_NODE_COUNT,integration,Unified node count,417,417,1,ERROR
+S12_UNIFIED_EDGE_COUNT,integration,Unified edge count,1804,1804,1,ERROR
+S13_FOUR_LAYERS,integration,Exactly four layers,"ATTRIBUTE,COMMUNITY,DOCUMENT,KNOWLEDGE","ATTRIBUTE,COMMUNITY,DOCUMENT,KNOWLEDGE",1,ERROR
+S14_EDGE_ENDPOINTS,integration,Every edge endpoint exists,0,0,1,ERROR
+S15_NODE_TIME,temporal,No indexed node is available after graph cutoff,0,0,1,ERROR
+S16_EDGE_TIME,temporal,No indexed edge is available after graph cutoff,0,0,1,ERROR
+S17_COMMUNITY_TIME_GUARD,temporal,Complete-quarter communities activate only at graph cutoff,12,12,1,ERROR
+S18_EVIDENCE_OFFSETS,provenance,Event and attribute evidence offsets match source text,0,0,1,ERROR
+S19_RETRIEVAL_BENCHMARK,retrieval,Bilingual retrieval smoke-test hit rate,1.0,1.0,1,ERROR
+S20_INDEX_COUNTS,retrieval,Search indexes match unified graph,417/1804,417/1804,1,ERROR
+S21_NEO4J_COUNTS,database,Neo4j export matches unified graph,417/1804,417/1804,1,ERROR
+S22_PATHS_EXIST,demonstration,Representative evidence paths are complete,4,4,1,ERROR
+S23_FOUR_LAYER_PATHS,demonstration,At least two representative paths cover all four layers,2,2,1,ERROR
+S24_STAGE5_REPRODUCIBLE,reproducibility,Stage-5 core indexes reproduce exactly,True,True,1,ERROR
+S25_MANIFEST_HASHES,release,Release-manifest records are SHA256-verifiable,verified during build,all records match,1,ERROR

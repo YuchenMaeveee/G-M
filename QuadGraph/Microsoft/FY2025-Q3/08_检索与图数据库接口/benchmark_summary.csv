@@ -1,0 +1,17 @@
+﻿query_id,base_id,language,query,as_of,candidate_policy,seed_count,context_node_count,context_edge_count,expectation_group_count,passed_group_count,passed,top_seed_node_id,top_seed_label
+Q01_TOTAL_REVENUE_EN,Q01_TOTAL_REVENUE,en,What was Microsoft's total revenue for FY2025 Q3?,2025-04-30T23:59:59Z,flag,12,38,84,1,1,1,ATTR:a809376477709d102e6e,Total revenue | Microsoft Corporation | FY2025_Q3
+Q01_TOTAL_REVENUE_ZH,Q01_TOTAL_REVENUE,zh,微软2025财年第三季度的总收入是多少？,2025-04-30T23:59:59Z,flag,12,60,117,1,1,1,ATTR:fef97f3076f36158955b,Sales of investments | Microsoft Corporation | FY2025_Q3
+Q02_AZURE_GUIDANCE_EN,Q02_AZURE_GUIDANCE,en,What Azure revenue growth guidance did Microsoft give for FY2025 Q4?,2025-04-30T23:59:59Z,flag,12,60,116,1,1,1,ATTR:c25e382d8fb9448fc94c,Azure revenue growth guidance | Microsoft Azure | FY2025_Q4_GUIDANCE
+Q02_AZURE_GUIDANCE_ZH,Q02_AZURE_GUIDANCE,zh,微软对2025财年第四季度给出的Azure收入增长指引是什么？,2025-04-30T23:59:59Z,flag,12,60,125,1,1,1,ATTR:c25e382d8fb9448fc94c,Azure revenue growth guidance | Microsoft Azure | FY2025_Q4_GUIDANCE
+Q03_CAPEX_EN,Q03_CAPEX,en,How much cash did Microsoft pay for property and equipment in FY2025 Q3?,2025-04-30T23:59:59Z,flag,12,24,50,1,1,1,ATTR:64ce66a8c8e10d372c19,Property Equipment Net | Microsoft Corporation | 2025-03-31_INSTANT
+Q03_CAPEX_ZH,Q03_CAPEX,zh,微软2025财年第三季度为物业和设备支付了多少现金？,2025-04-30T23:59:59Z,flag,12,55,104,1,1,1,DOC:MSFT:FY2025Q3:10Q,Microsoft Corporation Form 10-Q for the fiscal quarter ended 2025-03-31
+Q04_MICROSOFT_CLOUD_EN,Q04_MICROSOFT_CLOUD,en,What was Microsoft Cloud revenue in FY2025 Q3?,2025-04-30T23:59:59Z,flag,12,48,103,1,1,1,ATTR:e946bde5687c67c14617,Microsoft Cloud revenue | Microsoft Cloud | FY2025_Q3
+Q04_MICROSOFT_CLOUD_ZH,Q04_MICROSOFT_CLOUD,zh,微软云在2025财年第三季度的收入是多少？,2025-04-30T23:59:59Z,flag,12,60,115,1,1,1,ATTR:e946bde5687c67c14617,Microsoft Cloud revenue | Microsoft Cloud | FY2025_Q3
+Q05_AI_DEVELOPMENT_EN,Q05_AI_DEVELOPMENT,en,What did Microsoft disclose about Azure and AI product development?,2025-04-30T23:59:59Z,flag,12,60,250,2,2,1,EVENT:MSFT:a8ac9778e11eb43a7bb8,Microsoft | Artificial intelligence | AI product development
+Q05_AI_DEVELOPMENT_ZH,Q05_AI_DEVELOPMENT,zh,微软披露了哪些与Azure和人工智能产品研发有关的信息？,2025-04-30T23:59:59Z,flag,12,60,207,2,2,1,TECH:ARTIFICIAL_INTELLIGENCE,Artificial intelligence
+Q06_OFFICIAL_RESULTS_DOCUMENTS_EN,Q06_OFFICIAL_RESULTS_DOCUMENTS,en,Which official documents reported Microsoft's FY2025 Q3 financial results?,2025-04-30T23:59:59Z,flag,12,60,218,1,1,1,COMM:MSFT:6d9713f782a8a1d0c3c9,财务业绩
+Q06_OFFICIAL_RESULTS_DOCUMENTS_ZH,Q06_OFFICIAL_RESULTS_DOCUMENTS,zh,哪些官方文档披露了微软2025财年第三季度的财务业绩？,2025-04-30T23:59:59Z,flag,12,60,221,1,1,1,COMM:MSFT:6d9713f782a8a1d0c3c9,财务业绩
+Q07_OPENAI_PARTNERSHIP_EN,Q07_OPENAI_PARTNERSHIP,en,What partnership or integration events involved Microsoft and OpenAI?,2025-04-30T23:59:59Z,flag,12,60,214,2,2,1,COMPANY:OPENAI,OpenAI
+Q07_OPENAI_PARTNERSHIP_ZH,Q07_OPENAI_PARTNERSHIP,zh,微软与OpenAI之间有哪些合作或集成事件？,2025-04-30T23:59:59Z,flag,12,60,189,2,2,1,COMPANY:OPENAI,OpenAI
+Q08_SHARE_REPURCHASE_EN,Q08_SHARE_REPURCHASE,en,How much Microsoft common stock was repurchased in FY2025 Q3?,2025-04-30T23:59:59Z,flag,12,21,62,1,1,1,ATTR:09336d4c77dee517c7b0,Common stock repurchased | Microsoft Corporation | FY2025_Q3
+Q08_SHARE_REPURCHASE_ZH,Q08_SHARE_REPURCHASE,zh,微软在2025财年第三季度回购了多少普通股？,2025-04-30T23:59:59Z,flag,12,47,102,1,1,1,ATTR:09336d4c77dee517c7b0,Common stock repurchased | Microsoft Corporation | FY2025_Q3
