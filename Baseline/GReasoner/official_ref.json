@@ -1,0 +1,13 @@
+{
+  "repository": "https://github.com/RManLuo/gfm-rag.git",
+  "version": "2.0.0",
+  "git_tag": "v2.0.0",
+  "commit": "ffc6ac61ed7ca85aa2380c110440f680ec8d73ce",
+  "checkpoint": "rmanluo/G-reasoner-34M",
+  "checkpoint_revision": "a3a4ed2c62281e1c3e0551bd42f2072d9204674f",
+  "checkpoint_text_encoder": "Qwen/Qwen3-Embedding-0.6B",
+  "checkpoint_text_encoder_revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+  "paper": "https://arxiv.org/html/2509.24276v4",
+  "purpose": "Exact official G-Reasoner 34M retrieval wrapped by the shared financial forecasting experiment contract"
+}
+

@@ -1,0 +1,103 @@
+project:
+  gm_root: "D:/G-M"
+  quadgraph_root: "D:/G-M/outputs"
+  questions_root: "D:/G-M/Questions/02_Data_and_Audit"
+  output_root: "D:/G-M/outputs/Baselines/GReasoner"
+  hf_cache_root: "F:/G-M/model_cache/huggingface"
+  colbert_model_path: "F:/G-M/models/retrievers/colbert-ir_colbertv2.0_c1e84128"
+
+official:
+  implementation: "RManLuo/gfm-rag"
+  version: "2.0.0"
+  git_tag: "v2.0.0"
+  commit: "ffc6ac61ed7ca85aa2380c110440f680ec8d73ce"
+  checkpoint: "rmanluo/G-reasoner-34M"
+  checkpoint_revision: "a3a4ed2c62281e1c3e0551bd42f2072d9204674f"
+  text_embedding_model: "Qwen/Qwen3-Embedding-0.6B"
+  text_embedding_revision: "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3"
+
+companies:
+  - "Alphabet"
+  - "Amazon"
+  - "Apple"
+  - "CocaCola"
+  - "JPMorgan"
+  - "Meta"
+  - "Microsoft"
+  - "NVIDIA"
+  - "Tesla"
+  - "Walmart"
+
+quarters:
+  - "FY2025_Q1"
+  - "FY2025_Q2"
+  - "FY2025_Q3"
+  - "FY2025_Q4"
+
+questions:
+  model_input_relative: "model_input/questions_30_en.jsonl"
+  evaluation_relative: "evaluation/questions_labels_sources_30.jsonl"
+
+adapter:
+  data_policy: "exact_quadgraph_reuse_no_method_specific_filtering"
+  text_transformation: "none"
+  canonical_type_by_layer:
+    DOCUMENT: "document"
+    KNOWLEDGE: "entity"
+    ATTRIBUTE: "attribute"
+    COMMUNITY: "summary"
+
+retrieval:
+  retrieval_method: "GReasoner_34M_QuadGraph"
+  top_k_per_type: 5
+  target_types:
+    - "document"
+    - "entity"
+    - "attribute"
+    - "summary"
+  ner_model_id: "gpt-4o-mini-2024-07-18"
+  ner_max_output_tokens: 300
+  entity_linker: "official_colbert"
+  entity_linker_batch_size: 32
+  embedding_backend: "sentence_transformers"
+  embedding_batch_size: 1
+  embedding_vllm_timeout_seconds: 600
+  embedding_max_seq_length: 32768
+  embedding_device: "cpu"
+  embedding_truncate_prompt_tokens: -1
+  resume_existing: true
+  pricing_per_million_tokens:
+    input: 0.15
+    cached_input: 0.075
+    output: 0.60
+
+prompt:
+  version: "greasoner_quadgraph_forecast_v1"
+  max_chars_per_node: 5000
+  max_context_chars: 50000
+  truncation: "deterministic_head_tail"
+
+answer:
+  provider: "openai"
+  model_id: "gpt-4o-mini-2024-07-18"
+  api_key_env: "OPENAI_API_KEY"
+  temperature: 0
+  max_output_tokens: 512
+  store: false
+  tools_enabled: false
+  pricing_per_million_tokens:
+    input: 0.15
+    cached_input: 0.075
+    output: 0.60
+
+experiment:
+  baseline: "GReasoner"
+  method_family: "graph_foundation_model_rag"
+  expected_company_quarters: 40
+  expected_questions_per_company_quarter: 30
+  expected_total_questions: 1200
+  answer_contract: "same_as_bm25_colbert_qwen_raptor_graphragms_lightrag"
+
+evaluation:
+  numeric_relative_error_threshold: 0.10
+
